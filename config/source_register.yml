@@ -57,6 +57,40 @@ sources:
       - data/reference/iea_etp2026_electrolyser_shares.csv
     status: integrated
 
+  - source_id: cost_evidence_table
+    name: Cost evidence table, published production costs against China for batteries, graphite and solar
+    publisher: This project (NEIS, RMI), compiled from the eight studies listed in config/cost_evidence.yml (IEA, Stanford, TU Munich, Stanford and SLAC, NLR, Fraunhofer ISE, IRENA)
+    licence: Per source, in config/cost_evidence.yml (reuse open or cite_only)
+    redistribution: cite_only
+    retrieved: "2026-12-24"
+    published: 2024 to 2026, by source
+    coverage: 10 products; United States, Europe, Korea, India, Southeast Asia and Australia against China; cost years 2023 to 2025
+    units: Each source's own units; gaps in percent above China within one source
+    frequency: By hand, when a source publishes a new edition
+    limitations: Test page only (/lab/cost-evidence); feeds no score or choice. Sources differ in what they count, and several disagree by more than 50 points. Not yet reviewed by an expert.
+    consumers:
+      - script:cost_evidence/02_export_cost_evidence.R
+    location:
+      - data/reference/cost_evidence/cost_evidence.csv
+    status: integrated
+
+  - source_id: irena_solar_cost_tool
+    name: Solar PV Supply Chain Cost Tool, workbook v1 (six-country recalculation)
+    publisher: International Renewable Energy Agency (IRENA)
+    url: https://www.cleanenergyministerial.org/resource/solar-pv-supply-chain-cost-tool/
+    licence: Report free to use, share and reproduce with acknowledgement of IRENA; the workbook states no terms of its own
+    redistribution: cite_only
+    retrieved: "2026-12-23"
+    published: February 2026
+    coverage: China, Viet Nam, India, Australia, Germany, United States; polysilicon, wafer, cell and module, 2025
+    units: USD/kg (polysilicon), USD/W (other steps)
+    limitations: The workbook is not committed. Costs are recalculated at one plant scale for every country and reproduce the four totals in the report's Table 10; the China and United States results are not tabulated by IRENA.
+    consumers:
+      - script:cost_evidence/01_recalculate_irena_solar.py
+    location:
+      - data/reference/cost_evidence/irena_solar_recalculated.csv
+    status: integrated
+
   - source_id: institutional_atlas
     name: US Institutional Atlas (Handbook Part III), registries of US institutions, programmes, authorities and congressional jurisdictions
     publisher: This project (NEIS, RMI), compiled from public US government sources (Congress.gov, govinfo, agency and statute pages)

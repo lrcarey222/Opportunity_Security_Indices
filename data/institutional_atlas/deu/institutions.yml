@@ -1,0 +1,2427 @@
+# German Industrial Policy Institutional Atlas: institutions. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+institutions:
+- institution_id: de_aa
+  name: Federal Foreign Office
+  name_local: Auswärtiges Amt
+  acronym: AA
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: trade
+  statutory_mandate: Ministry for foreign policy. It takes part in foreign trade control decisions under the Foreign Trade
+    and Payments Act.
+  mandate_authority_ids:
+  - de_awg_awv
+  operational_functions:
+  - Must agree to orders under the Foreign Trade and Payments Act (§ 13(3)).
+  - Its minister is a member of the National Security Council.
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 6025293000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 05
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 5989227000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 05
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  international_functions:
+  - export_controls
+  - investment_screening
+  operational_status: active
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: International climate policy moved to the environment ministry.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_awg_2013_page
+      location: § 13
+    - source_id: de_bgbl_2025_131_text
+      location: transfer of climate policy
+    - source_id: de_nsc_rules_2026_text
+      location: members
+    - source_id: de_bgbl_2026_394_text
+      location: overall plan, part I B, section 05
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded.
+- institution_id: de_bafa
+  name: Federal Office for Economic Affairs and Export Control
+  name_local: Bundesamt für Wirtschaft und Ausfuhrkontrolle
+  acronym: BAFA
+  parent_id: de_bmwe
+  institution_type: independent_agency
+  functional_group: economic_national_security
+  statutory_mandate: Higher federal authority in the area of the economics ministry, set up by its founding act (§§ 1-3).
+    It licenses exports and carries out energy and business support programmes.
+  mandate_authority_ids:
+  - de_bafa_act
+  - de_awg_awv
+  - de_kwkg
+  - de_erdoelbevg
+  operational_functions:
+  - Export licences under the Foreign Trade and Payments Act (§ 13).
+  - Approval of combined heat and power plants (§ 10).
+  - Oil stockholding notices and data (§§ 3, 34-37).
+  - Battery due diligence authority (Battery Law Implementation Act § 52).
+  - Adjustment allowance for coal workers (Coal Phase-Out Act § 57).
+  organizational_structure: 'Seat in Eschborn, with offices in Weißwasser, Borna and Berlin. President: Mandy Pastohr.'
+  decision_authority: President, under instructions of the economics ministry.
+  governance_independence: Subordinate federal authority.
+  international_functions:
+  - export_controls
+  - trusted_sourcing
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: staffing
+    program_or_authority: Export control posts exempt from the yearly staff cut
+    amount: 263
+    as_of: '2026-12-21'
+    period: '2027'
+    basis: maximum number of posts in law
+    source_id: de_bgbl_2026_394_text
+    location: rule on staff cuts, item 13
+    note: A cap on exempt posts, not total staff. The Budget Act 2026 gives the same number.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_baw_bafag_page
+      location: §§ 1-3
+    - source_id: de_awg_2013_page
+      location: § 13
+    - source_id: de_kwkg_2016_page
+      location: § 10
+    - source_id: de_erd_lbevg_2012_page
+      location: §§ 3, 34, 37
+    - source_id: de_battdg_page
+      location: §§ 52-53
+    - source_id: de_kvbg_page
+      location: § 57
+    - source_id: de_bafa_leadership_page
+      location: leadership
+    - source_id: de_bafa_tasks_page
+      location: tasks
+    - source_id: de_bafa_organisation_page
+      location: offices
+    - source_id: de_bgbl_2026_394_text
+      location: staff exemption for export control
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Total staff is not recorded. One official page gives 1,121 without a date.
+- institution_id: de_base
+  name: Federal Office for the Safety of Nuclear Waste Management
+  name_local: Bundesamt für die Sicherheit der nuklearen Entsorgung
+  acronym: BASE
+  parent_id: de_bmukn
+  institution_type: independent_regulatory_commission
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Higher federal authority in the area of the environment ministry for permits and supervision of nuclear
+    waste storage and disposal (founding act §§ 1-2).
+  mandate_authority_ids:
+  - de_standag
+  - de_atg
+  operational_functions:
+  - Regulates the search for a repository and runs public participation (Repository Site Selection Act § 4).
+  - Federal permits under the Atomic Energy Act (§ 23d).
+  governance_independence: Subordinate federal authority.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_bfkeg_page
+      location: §§ 1-3
+    - source_id: de_standag_2017_page
+      location: § 4
+    - source_id: de_atg_page
+      location: § 23d
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: de_bge
+  name: Federal Company for Radioactive Waste Disposal
+  name_local: Bundesgesellschaft für Endlagerung mbH
+  acronym: BGE
+  parent_id: de_bmukn
+  institution_type: government_corporation
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Federally owned company that searches for, builds and runs repositories for radioactive waste (Atomic
+    Energy Act § 9a; Repository Site Selection Act § 3).
+  mandate_authority_ids:
+  - de_standag
+  - de_atg
+  operational_functions:
+  - Project developer in the repository search.
+  - Operates the Konrad, Asse and Morsleben sites.
+  organizational_structure: Management and a supervisory board. Founded in July 2016.
+  decision_authority: Management.
+  governance_independence: Owned by the Federation, represented by the environment ministry. Supervised by the Federal Office
+    for the Safety of Nuclear Waste Management under the acts.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_bge_company_page
+      location: organisation and tasks
+    - source_id: de_standag_2017_page
+      location: § 3
+    - source_id: de_atg_page
+      location: § 9a
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number or accounts are recorded.
+- institution_id: de_bgr
+  name: Federal Institute for Geosciences and Natural Resources
+  name_local: Bundesanstalt für Geowissenschaften und Rohstoffe
+  acronym: BGR
+  parent_id: de_bmwe
+  institution_type: independent_agency
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Geoscience authority in the area of the economics ministry. The Carbon Dioxide Storage and Transport
+    Act and the Repository Site Selection Act name it as an expert body.
+  mandate_authority_ids:
+  - de_ksptg
+  - de_standag
+  operational_functions:
+  - Gives expert input on carbon dioxide storage (§§ 5, 39).
+  - Hosts the German Mineral Resources Agency (DERA), which advises on raw materials supply.
+  organizational_structure: The German Mineral Resources Agency is part of it.
+  governance_independence: Subordinate federal authority.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_kspg_page
+      location: §§ 5, 39
+    - source_id: de_standag_2017_page
+      location: § 8
+    - source_id: de_dera_page
+      location: imprint and profile
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number or founding text is recorded.
+- institution_id: de_bkarta
+  name: Federal Cartel Office
+  name_local: Bundeskartellamt
+  acronym: BKartA
+  parent_id: de_bmwe
+  institution_type: independent_regulatory_commission
+  functional_group: evaluation_oversight
+  statutory_mandate: Higher federal authority for competition law with its seat in Bonn, in the area of the economics ministry
+    (Competition Act §§ 48, 51).
+  mandate_authority_ids:
+  - de_procurement_acts
+  - de_enwg
+  operational_functions:
+  - Merger control, cartel and market abuse cases.
+  - Hosts the federal procurement review chambers (§ 158).
+  - Works with the Federal Network Agency on energy markets (Energy Industry Act § 58).
+  organizational_structure: Decision divisions (§ 51).
+  decision_authority: Decision divisions. The economics minister can allow a prohibited merger (§ 42).
+  governance_independence: Decisions are taken by its divisions.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gwb_page
+      location: §§ 42, 48, 51, 156, 158
+    - source_id: de_enwg_2005_page
+      location: § 58
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: de_bmf
+  name: Federal Ministry of Finance
+  name_local: Bundesministerium der Finanzen
+  acronym: BMF
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: public_finance
+  statutory_mandate: Ministry for the federal budget, taxes, customs, federal guarantees and federal shareholdings. The Budget
+    Act authorises it to give guarantees.
+  mandate_authority_ids:
+  - de_bho_funding_guidelines
+  - de_budget_act_guarantees
+  - de_ktfg
+  - de_svikg
+  - de_kfw_act
+  - de_stabfondsg
+  operational_functions:
+  - Administers the Climate and Transformation Fund (§ 3) and the Special Fund for Infrastructure and Climate Neutrality (§
+    5).
+  - Supervises KfW in consultation with the economics ministry (KfW Act § 12).
+  - Must consent before the Federation buys company shares (Federal Budget Code § 65).
+  - Decides on measures of the Economic Stabilisation Fund with the agreement of the economics ministry (§ 20).
+  organizational_structure: The customs administration and the Federal Finance Agency are in its area.
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  financial_authorities:
+  - Guarantees up to the ceilings in § 3 of the yearly Budget Act
+  - Borrowing of up to EUR 500 billion for the Special Fund for Infrastructure and Climate Neutrality (§ 6)
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 10823140000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 08
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 11265121000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 08
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  operational_status: active
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: Received transformation policy from the economics ministry.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings:
+    - BMF
+    - BMF / KfW
+  financial_position:
+  - measure: guarantee_ceiling
+    program_or_authority: All federal guarantees, Budget Act 2026
+    amount_eur: 1012710000000
+    as_of: '2026-01-01'
+    period: '2026'
+    basis: ceiling in law
+    source_id: de_hg_2026_page
+    location: § 3(1)
+    note: A legal ceiling. It is not money spent or guarantees issued.
+    verification_status: source_checked
+  - measure: guarantee_ceiling
+    program_or_authority: All federal guarantees, Budget Act 2027
+    amount_eur: 1014710000000
+    as_of: '2026-12-21'
+    period: '2027'
+    basis: ceiling in law
+    source_id: de_bgbl_2026_394_text
+    location: § 3(1)
+    note: A legal ceiling. It includes guarantees given under earlier Budget Acts that are still open (§ 3(2)).
+    verification_status: source_checked
+  - measure: guarantee_ceiling
+    program_or_authority: Domestic economy and liabilities at home and abroad, Budget Act 2027
+    amount_eur: 650000000000
+    as_of: '2026-12-21'
+    period: '2027'
+    basis: ceiling in law
+    source_id: de_bgbl_2026_394_text
+    location: § 3(1) no. 5
+    note: Part of the total ceiling.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_ekfg_page
+      location: § 3
+    - source_id: de_svikg_page
+      location: §§ 5-6
+    - source_id: de_kredanstwiag_page
+      location: § 12
+    - source_id: de_bho_page
+      location: §§ 39, 65
+    - source_id: de_fmstfg_page
+      location: § 20
+    - source_id: de_bgbl_2026_394_text
+      location: § 3; overall plan, part I B, section 08
+    - source_id: de_hg_2026_page
+      location: §§ 1, 3
+    - source_id: de_bgbl_2025_131_text
+      location: transfer of transformation policy
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded.
+- institution_id: de_bmftr
+  name: Federal Ministry of Research, Technology and Space
+  name_local: Bundesministerium für Forschung, Technologie und Raumfahrt
+  acronym: BMFTR
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Ministry for research, technology and space. In May 2025 it took over space, innovation and technology
+    policy from the economics ministry.
+  mandate_authority_ids:
+  - de_fzulg
+  - de_bho_funding_guidelines
+  operational_functions:
+  - Names the certification body for the research allowance by ordinance (Research Allowance Act § 14).
+  - Supervises the innovation agency SPRIND (SPRIND Act § 2).
+  - Funds research projects under the Federal Budget Code.
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 21818269000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 30
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 21966590000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 30
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  international_functions:
+  - research_collaboration
+  - technology_partnership
+  operational_status: active_restructured
+  status_note: Renamed and given new tasks in May 2025.
+  former_names:
+  - Federal Ministry of Education and Research (BMBF), until May 2025
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: Renamed. Received space, innovation and technology policy and SPRIND; education moved to the ministry for education
+      and family affairs.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings:
+    - BMBF (BMFTR from 2025)
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_131_text
+      location: renaming and transfers
+    - source_id: de_fzulg_page
+      location: § 14
+    - source_id: de_sprindfg_page
+      location: § 2
+    - source_id: de_bgbl_2026_394_text
+      location: overall plan, part I B, section 30
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded. Some acts still
+      use its former name.
+- institution_id: de_bmukn
+  name: Federal Ministry for the Environment, Climate Action, Nature Conservation and Nuclear Safety
+  name_local: Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit
+  acronym: BMUKN
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: industrial_energy_policy
+  statutory_mandate: Ministry for environment, climate action, nature conservation and nuclear safety. It took over climate
+    protection from the economics ministry in May 2025.
+  mandate_authority_ids:
+  - de_ksg
+  - de_atg
+  - de_standag
+  operational_functions:
+  - Supervises the search for a repository together with its federal bodies (Repository Site Selection Act).
+  - Reports on the Hydrogen Acceleration Act together with the economics ministry (§ 4).
+  - Acts for the Federation as sole shareholder of the repository company BGE.
+  organizational_structure: The German Environment Agency and the Federal Office for the Safety of Nuclear Waste Management
+    are in its area.
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 2772089000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 16
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 2731718000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 16
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  operational_status: active_restructured
+  status_note: Received climate protection and international climate policy in May 2025.
+  former_names:
+  - Federal Ministry for the Environment, Nature Conservation, Nuclear Safety and Consumer Protection (BMUV), until May 2025
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: Received climate protection and climate partnerships from the economics ministry and international climate policy
+      from the Foreign Office.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings:
+    - BMUKN
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_131_text
+      location: transfers of climate tasks
+    - source_id: de_wasserstoffbg_page
+      location: § 4(4)
+    - source_id: de_standag_2017_page
+      location: § 38
+    - source_id: de_bge_company_page
+      location: shareholder
+    - source_id: de_bgbl_2026_394_text
+      location: overall plan, part I B, section 16
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded.
+- institution_id: de_bmv
+  name: Federal Ministry of Transport
+  name_local: Bundesministerium für Verkehr
+  acronym: BMV
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Ministry for transport. The Fast Charging Act and the Clean Vehicles Procurement Act name it.
+  mandate_authority_ids:
+  - de_charging_rules
+  - de_saubfahrzeugbeschg
+  operational_functions:
+  - Provides fast charging sites by tender (Fast Charging Act § 3).
+  - Reports procurement shares of clean vehicles to the European Commission (Clean Vehicles Procurement Act § 9).
+  organizational_structure: The Federal Maritime and Hydrographic Agency is in its area.
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 27901360000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 12
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 25347606000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 12
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  operational_status: active_restructured
+  status_note: Renamed in May 2025. Digital policy moved to a new ministry.
+  former_names:
+  - Federal Ministry for Digital and Transport (BMDV), until May 2025
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: Renamed. Digital policy moved to the new ministry for digital affairs and state modernisation.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings:
+    - BMV
+    - BMDV
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_131_text
+      location: renaming and transfers
+    - source_id: de_schnelllg_page
+      location: §§ 3, 5
+    - source_id: de_saubfahrzeugbeschg_page
+      location: § 9
+    - source_id: de_bgbl_2026_394_text
+      location: overall plan, part I B, section 12
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded.
+- institution_id: de_bmvg
+  name: Federal Ministry of Defence
+  name_local: Bundesministerium der Verteidigung
+  acronym: BMVg
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: economic_national_security
+  statutory_mandate: Ministry for defence. The defence minister has command of the armed forces in peacetime (Basic Law art.
+    65a).
+  mandate_authority_ids:
+  - de_gg
+  - de_awg_awv
+  operational_functions:
+  - Must agree to orders under the Foreign Trade and Payments Act (§ 13(3)).
+  - Its minister is a member of the National Security Council.
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 82687312000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 14
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 109749619000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 14
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  international_functions:
+  - export_controls
+  - investment_screening
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: art. 65a
+    - source_id: de_awg_2013_page
+      location: § 13
+    - source_id: de_nsc_rules_2026_text
+      location: members
+    - source_id: de_bgbl_2026_394_text
+      location: § 1(2); overall plan, part I B, section 14
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded. The special fund
+      for the armed forces is separate from the section total.
+- institution_id: de_bmwe
+  name: Federal Ministry for Economic Affairs and Energy
+  name_local: Bundesministerium für Wirtschaft und Energie
+  acronym: BMWE
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: industrial_energy_policy
+  statutory_mandate: Ministry for economic, industrial, energy and foreign trade policy. Named as the responsible ministry
+    in energy, foreign trade and regional policy acts, and it supervises BAFA and the Federal Network Agency.
+  mandate_authority_ids:
+  - de_awg_awv
+  - de_enwg
+  - de_ensig
+  - de_grw_act
+  - de_coal_regions_act
+  - de_power_plant_act
+  operational_functions:
+  - Screens foreign investments (Foreign Trade and Payments Act § 13).
+  - Chairs the coordination committee of the regional Joint Task (§ 5).
+  - Runs the federal programme for coal regions (Coal Regions Investment Act § 15).
+  - Can order trusteeship over critical energy companies (Energy Security Act § 17).
+  - Funds building energy measures with the Finance Ministry (Buildings Energy Act § 89).
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 5903305000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 09
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 5646040000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 09
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  international_functions:
+  - investment_screening
+  - export_controls
+  - export_finance
+  - trusted_sourcing
+  international_responsibilities:
+  - Decides on foreign investment screening and issues supervisory instructions on export control.
+  operational_status: active_restructured
+  status_note: Renamed in May 2025. Climate, space and innovation tasks moved to other ministries.
+  former_names:
+  - Federal Ministry for Economic Affairs and Climate Action (BMWK), until May 2025
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: Renamed. Climate protection moved to the environment ministry, transformation policy to the Finance Ministry,
+      and space, innovation and technology policy to the research ministry.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings:
+    - BMWE
+    - BMWK
+    - BMWK (BMWE from May 2025)
+    - BMWE / BNetzA
+    - BMWE / DET
+    - BMWE / Euler Hermes / KfW
+    - BMWE / Hintco
+    - BMWE / Länder
+    - BMWE / THE
+    - BMWK / BMBF
+    - BMWK / KfW
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_131_text
+      location: renaming and transfers
+    - source_id: de_awg_2013_page
+      location: § 13
+    - source_id: de_invkg_page
+      location: § 15
+    - source_id: de_ensig_1975_page
+      location: §§ 17, 20, 29
+    - source_id: de_wistruktg_page
+      location: § 5
+    - source_id: de_geg_page
+      location: § 89
+    - source_id: de_bgbl_2026_394_text
+      location: overall plan, part I B, section 09
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded. The decree of May
+      2025 lists investment reviews among tasks moved to the digital ministry, while the Foreign Trade and Payments Act still
+      names this ministry for investment screening.
+- institution_id: de_bmz
+  name: Federal Ministry for Economic Cooperation and Development
+  name_local: Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung
+  acronym: BMZ
+  parent_id: de_federal_government
+  institution_type: executive_department
+  functional_group: trade
+  statutory_mandate: Ministry for development cooperation. The Budget Act sets a guarantee ceiling for bilateral financial
+    cooperation.
+  mandate_authority_ids:
+  - de_budget_act_guarantees
+  operational_functions:
+  - Bilateral financial and technical cooperation.
+  - Its minister is a member of the National Security Council.
+  decision_authority: Federal Minister.
+  governance_independence: Federal ministry. Its minister answers to the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 10055733000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 23
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 9578975000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 23
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  international_functions:
+  - development_finance
+  operational_status: active
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: Received development projects of other ministries, with exceptions.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_131_text
+      location: transfer of development projects
+    - source_id: de_nsc_rules_2026_text
+      location: members
+    - source_id: de_bgbl_2026_394_text
+      location: § 3(1) no. 3; overall plan, part I B, section 23
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total covers all tasks of the ministry. No current staff number is recorded. The Budget Act authorises
+      the Finance Ministry to give the guarantees.
+- institution_id: de_bnetza
+  name: Federal Network Agency
+  name_local: Bundesnetzagentur
+  acronym: BNetzA
+  parent_id: de_bmwe
+  institution_type: independent_regulatory_commission
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Independent higher federal authority in the area of the economics ministry (Federal Network Agency Act
+    § 1). It regulates electricity, gas, telecommunications, post and railways (§ 2).
+  mandate_authority_ids:
+  - de_bnetza_act
+  - de_enwg
+  - de_eeg
+  - de_windseeg
+  - de_grid_expansion_acts
+  - de_power_plant_act
+  operational_functions:
+  - Runs tenders for renewables, offshore wind, combined heat and power, and new power capacity.
+  - Confirms the network development plan (Energy Industry Act § 12c) and approves the hydrogen core network (§ 28q).
+  - Plans and permits large transmission lines (Grid Expansion Acceleration Act §§ 5, 18, 31).
+  organizational_structure: President and two vice presidents, five-year terms (§§ 3-4). An Advisory Council has 16 members
+    of the Bundestag and 16 of the Bundesrat (§ 5). Seat in Bonn.
+  decision_authority: President and ruling chambers.
+  governance_independence: Independent higher federal authority. The Advisory Council proposes the leadership.
+  staffing:
+    count: 3033.13
+    as_of: '2026-01-01'
+    basis: full-time equivalents
+    source_id: de_drs_21_3959_text
+    location: p. 2
+    note: 3,002.33 in 2025 and 2,717.47 in 2022.
+    verification_status: source_checked
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings:
+    - BNetzA
+    - BNetzA / BSH
+    - BNetzA / FNB Gas
+    - BNetzA / TSOs
+  provenance:
+    sources:
+    - source_id: de_begtpg_page
+      location: §§ 1-5
+    - source_id: de_enwg_2005_page
+      location: §§ 12c, 28q, 54
+    - source_id: de_stromvkg_page
+      location: § 3
+    - source_id: de_eeg_2014_page
+      location: §§ 22, 85
+    - source_id: de_windseeg_page
+      location: § 14
+    - source_id: de_nabeg_page
+      location: §§ 5, 18, 31
+    - source_id: de_drs_21_3959_text
+      location: p. 2
+    - source_id: de_bnetza_employer_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The employer page gives about 3,300 people, which counts persons and not full-time posts.
+- institution_id: de_brh
+  name: Federal Court of Audit
+  name_local: Bundesrechnungshof
+  acronym: BRH
+  parent_id: null
+  institution_type: inspector_general
+  functional_group: evaluation_oversight
+  statutory_mandate: Independent audit institution that examines the accounts and the financial management of the Federation
+    (Basic Law art. 114; Federal Court of Audit Act § 1).
+  mandate_authority_ids:
+  - de_gg
+  - de_brh_act
+  - de_bho_funding_guidelines
+  operational_functions:
+  - Audits all federal funds, special funds and enterprises (Federal Budget Code § 88).
+  - Can audit bodies outside the federal administration that receive federal money (§ 91).
+  organizational_structure: Seat in Bonn. The president has a twelve-year term.
+  decision_authority: Its members decide collectively.
+  governance_independence: Members have judicial independence.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 202239000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 20
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 218987000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 20
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  reporting_requirements:
+  - Reports every year to the Bundestag, the Bundesrat and the Federal Government (Basic Law art. 114).
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: art. 114
+    - source_id: de_brhg_1985_page
+      location: §§ 1-3
+    - source_id: de_bho_page
+      location: §§ 88, 91, 97
+    - source_id: de_bgbl_2026_394_text
+      location: overall plan, part I B, section 20
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: de_bsh
+  name: Federal Maritime and Hydrographic Agency
+  name_local: Bundesamt für Seeschifffahrt und Hydrographie
+  acronym: BSH
+  parent_id: de_bmv
+  institution_type: independent_agency
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Higher federal authority in the area of the transport ministry (Maritime Tasks Act § 5). It plans and
+    permits offshore wind farms and lines.
+  mandate_authority_ids:
+  - de_windseeg
+  operational_functions:
+  - Draws up the Site Development Plan (Offshore Wind Energy Act §§ 4-5).
+  - Plan approval authority for offshore installations (§ 66).
+  organizational_structure: Offices in Hamburg and Rostock.
+  governance_independence: Subordinate federal authority.
+  staffing:
+    count: 1000
+    as_of: '2026-12-24'
+    basis: rounded number on the agency page
+    source_id: de_bsh_page
+    location: agency as an employer
+    note: The page gives no date for the figure.
+    verification_status: source_checked
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_bseeschg_page
+      location: § 5
+    - source_id: de_windseeg_page
+      location: §§ 4, 5, 66
+    - source_id: de_bsh_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The staff number is a rounded figure without a date.
+- institution_id: de_bundeskanzleramt
+  name: Federal Chancellery
+  name_local: Bundeskanzleramt
+  acronym: BKAmt
+  parent_id: de_federal_government
+  institution_type: executive_office_component
+  functional_group: executive_coordination
+  statutory_mandate: Supports the Federal Chancellor, who sets policy guidelines under article 65 of the Basic Law. The article
+    names the Chancellor, not the Chancellery.
+  mandate_authority_ids:
+  - de_gg
+  operational_functions:
+  - Coordinates the work of the ministries.
+  - Its head is a member of the National Security Council.
+  - Its agreement is needed for some stabilisation measures for energy companies (Energy Security Act § 29).
+  decision_authority: Federal Chancellor.
+  governance_independence: Part of the Federal Government.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 4998292000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 04
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 5383776000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 04
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: art. 65
+    - source_id: de_chancellery_page
+      location: whole page
+    - source_id: de_nsc_rules_2026_text
+      location: members
+    - source_id: de_ensig_1975_page
+      location: § 29
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The section total includes other bodies placed with the Chancellery. No staff number is recorded.
+- institution_id: de_bundestag_services
+  name: Bundestag Research Services and Office of Technology Assessment
+  name_local: Wissenschaftliche Dienste und Büro für Technikfolgen-Abschätzung beim Deutschen Bundestag
+  acronym: WD / TAB
+  parent_id: null
+  institution_type: legislative_branch_agency
+  functional_group: evaluation_oversight
+  statutory_mandate: Research support for members and committees of the Bundestag. The Office of Technology Assessment is
+    run by the Karlsruhe Institute of Technology and works for the research committee.
+  mandate_authority_ids: []
+  operational_functions:
+  - Publishes papers on policy and law.
+  - Technology assessment studies for the Bundestag.
+  organizational_structure: Research Services in the Bundestag administration; the Office is run by an outside institute.
+  governance_independence: Works for the Bundestag.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 1275973000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 02
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 1286086000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 02
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_bundestag_research_page
+      location: whole page
+    - source_id: de_bt_forschung_page
+      location: section on technology assessment
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The budget shown is for the whole Bundestag. No staff number is recorded for these services.
+- institution_id: de_bverfg
+  name: Federal Constitutional Court
+  name_local: Bundesverfassungsgericht
+  acronym: BVerfG
+  parent_id: null
+  institution_type: statutory_office_holder
+  functional_group: evaluation_oversight
+  statutory_mandate: Constitutional court that decides disputes on the Basic Law and can review federal and Land laws (Basic
+    Law arts 93-94).
+  mandate_authority_ids:
+  - de_gg
+  operational_functions:
+  - Reviews laws, including budget and climate laws.
+  organizational_structure: Two senates of eight judges each, with twelve-year terms.
+  decision_authority: Senates and chambers.
+  governance_independence: Independent court and constitutional body.
+  budget_resources:
+  - fiscal_year: 2026
+    fiscal_measure: appropriated
+    amount_eur: 46423000
+    source_id: de_hg_2026_page
+    location: overall plan, part I, section 19
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  - fiscal_year: 2027
+    fiscal_measure: appropriated
+    amount_eur: 49228000
+    source_id: de_bgbl_2026_394_text
+    location: overall plan, part I B, section 19
+    note: Budgeted expenditure of the whole section, not money for industrial policy alone. Payments are not shown.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: arts 93-94
+    - source_id: de_bgbl_2026_394_text
+      location: overall plan, part I B, section 19
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: There is no category for courts, so the closest institution type is used.
+- institution_id: de_deg
+  name: German Investment Corporation
+  name_local: DEG - Deutsche Investitions- und Entwicklungsgesellschaft mbH
+  acronym: DEG
+  parent_id: de_kfw
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Subsidiary of KfW that finances private companies in developing and emerging market countries. KfW is
+    the only shareholder.
+  mandate_authority_ids:
+  - de_kfw_act
+  operational_functions:
+  - Loans and equity for private companies from its own funds.
+  - Mobilises money from other investors.
+  organizational_structure: Management and a supervisory board.
+  decision_authority: Management.
+  governance_independence: Owned by KfW.
+  staffing:
+    count: 795
+    as_of: '2025-12-31'
+    basis: average number of employees in 2025
+    source_id: de_deg_annual_report_2025_text
+    location: p. 53
+    note: 770 in 2024.
+    verification_status: source_checked
+  international_functions:
+  - development_finance
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: historical_deployment
+    program_or_authority: New commitments from own funds in 2025
+    amount_eur: 2350000000
+    as_of: '2025-12-31'
+    period: '2025'
+    basis: annual report
+    source_id: de_deg_annual_report_2025_text
+    location: management report, new commitments
+    note: EUR 2,470 million in 2024. Commitments, not payments.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Commitment volume
+    amount_eur: 11700000000
+    as_of: '2025-12-31'
+    period: position at end 2025
+    basis: annual report
+    source_id: de_deg_annual_report_2025_text
+    location: p. 22
+    note: Rounded. EUR 11.6 billion at the end of 2024.
+    verification_status: source_checked
+  - measure: funding_under_management
+    program_or_authority: Total assets
+    amount_eur: 8892039000
+    as_of: '2025-12-31'
+    period: position at end 2025
+    basis: audited accounts
+    source_id: de_deg_annual_report_2025_text
+    location: p. 36
+    note: Balance sheet total.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_deg_annual_report_2025_text
+      location: pp. 9, 22, 36, 53
+    - source_id: de_kfw_h1_2026_page
+      location: DEG
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The link to the KfW Act runs through its parent and is not stated in the report. Commitments are not payments.
+- institution_id: de_dena
+  name: German Energy Agency
+  name_local: Deutsche Energie-Agentur GmbH
+  acronym: dena
+  parent_id: de_bmwe
+  institution_type: government_corporation
+  functional_group: industrial_energy_policy
+  statutory_mandate: Federal company that works on energy efficiency, renewable energy and climate projects.
+  mandate_authority_ids: []
+  operational_functions:
+  - Projects, studies and dialogue on the energy transition for public and private clients.
+  organizational_structure: Supervisory board of nine; the Federal Government proposes six through the economics ministry.
+  decision_authority: Management.
+  governance_independence: Public company. A parliamentary state secretary of the economics ministry chairs the board.
+  staffing:
+    count: 700
+    as_of: '2026-12-24'
+    basis: more than 700 employees
+    source_id: de_dena_page
+    location: team
+    note: Rounded lower limit; the page gives no date.
+    verification_status: source_checked
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_dena_page
+      location: whole page
+    - source_id: de_dena_board_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Ownership shares are not recorded. The staff number is rounded and undated.
+- institution_id: de_ebv
+  name: Petroleum Stockholding Association
+  name_local: Erdölbevorratungsverband
+  acronym: EBV
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: economic_national_security
+  statutory_mandate: Federal corporation under public law that holds the required oil stocks, equal to 90 days of net imports
+    (Oil Stockholding Act §§ 2-3).
+  mandate_authority_ids:
+  - de_erdoelbevg
+  operational_functions:
+  - Holds stocks of crude oil and oil products.
+  - Collects contributions from its members.
+  organizational_structure: Members' assembly, advisory board and executive board (§ 14). Seat in Hamburg.
+  decision_authority: Executive board. The economics ministry releases stocks by ordinance (§ 12).
+  governance_independence: Self-governing body under federal supervision. Its financial rules need the agreement of the economics
+    and finance ministries (§ 25).
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_erd_lbevg_2012_page
+      location: §§ 2, 3, 12, 14, 25
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No current stocks, debt or staff number are recorded.
+- institution_id: de_expertenrat_klima
+  name: Council of Experts on Climate Change
+  name_local: Expertenrat für Klimafragen
+  acronym: ERK
+  parent_id: null
+  institution_type: interagency_body
+  functional_group: evaluation_oversight
+  statutory_mandate: Independent council that checks emissions data and projections and reviews climate programmes (Federal
+    Climate Protection Act §§ 11-12).
+  mandate_authority_ids:
+  - de_ksg
+  - de_kvbg
+  operational_functions:
+  - Checks emissions data and projections.
+  - Reviews the assessments under the Coal Phase-Out Act (§ 54).
+  organizational_structure: Five members, appointed by the Federal Government for five years (§ 11).
+  decision_authority: The Council.
+  governance_independence: Bound only by its legal mandate (§ 11).
+  reporting_requirements:
+  - Reports on emissions trends and climate measures every two years (Federal Climate Protection Act § 12).
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_ksg_page
+      location: §§ 11-12
+    - source_id: de_kvbg_page
+      location: § 54
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No budget or staff number is recorded.
+- institution_id: de_export_mandatary
+  name: Federal export guarantee mandatary (Euler Hermes)
+  name_local: Euler Hermes Aktiengesellschaft, Mandatar des Bundes
+  parent_id: de_bmwe
+  institution_type: government_corporation
+  functional_group: trade
+  statutory_mandate: Private company mandated by the Federal Government to run federal export credit guarantees and untied
+    loan guarantees. The guarantees are given for the Federation, within the ceilings of the Budget Act.
+  mandate_authority_ids:
+  - de_budget_act_guarantees
+  operational_functions:
+  - Handles applications and contracts for federal export credit guarantees.
+  - Handles untied loan guarantees, including for raw material supply.
+  organizational_structure: A private stock company acting on a federal mandate. It is not a federal body.
+  decision_authority: Decisions on cover are taken for the Federal Government.
+  governance_independence: Private company under a federal mandate.
+  international_functions:
+  - export_finance
+  - trusted_sourcing
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings:
+    - BMWE / Euler Hermes / KfW
+  financial_position:
+  - measure: guarantee_ceiling
+    program_or_authority: Export guarantees, Budget Act 2027
+    amount_eur: 140000000000
+    as_of: '2026-12-21'
+    period: '2027'
+    basis: ceiling in law
+    source_id: de_bgbl_2026_394_text
+    location: § 3(1) no. 1
+    note: The same ceiling applied in 2025 and 2026.
+    verification_status: source_checked
+  - measure: guarantee_ceiling
+    program_or_authority: Untied loans and direct investments abroad, Budget Act 2027
+    amount_eur: 70000000000
+    as_of: '2026-12-21'
+    period: '2027'
+    basis: ceiling in law
+    source_id: de_bgbl_2026_394_text
+    location: § 3(1) no. 2
+    note: The same ceiling applied in 2026.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Maximum liability from export guarantees
+    amount_eur: 107300000000
+    as_of: '2025-12-31'
+    period: position at end 2025
+    basis: annual report
+    source_id: de_export_guarantees_report_2025_text
+    location: p. 22
+    note: EUR 111 billion a year earlier. A possible liability, not spending.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: New export cover in 2025
+    amount_eur: 13300000000
+    as_of: '2025-12-31'
+    period: '2025'
+    basis: annual report
+    source_id: de_export_guarantees_report_2025_text
+    location: overview of the year
+    note: EUR 17.2 billion in 2024. Cover given, not payments.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_export_guarantees_report_2025_text
+      location: pp. 22, 26
+    - source_id: de_hg_2026_page
+      location: § 3(1) nos 1-2
+    - source_id: de_bgbl_2026_394_text
+      location: § 3(1) nos 1-2
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The terms of the mandate contract are not covered. The institution type is the closest available one, because
+      the company is private.
+- institution_id: de_federal_government
+  name: Federal Government
+  name_local: Bundesregierung
+  parent_id: null
+  institution_type: executive_office_component
+  functional_group: executive_coordination
+  statutory_mandate: The Federal Chancellor and the federal ministers form the Federal Government (Basic Law art. 62). The
+    Chancellor sets policy guidelines, each minister runs a ministry independently, and the Government decides disputes between
+    ministers (art. 65).
+  mandate_authority_ids:
+  - de_gg
+  - de_ksg
+  - de_ensig
+  operational_functions:
+  - Decides bills, ordinances and the draft federal budget.
+  - Adopts climate action programmes (Federal Climate Protection Act § 9).
+  - The National Security Council is a cabinet committee. It is chaired by the Chancellor and deals with important cases of
+    arms export control.
+  organizational_structure: Chancellor and ministers; cabinet committees.
+  decision_authority: Cabinet, and each minister within the ministry.
+  governance_independence: Answers to the Bundestag, which elects the Chancellor.
+  operational_status: active_restructured
+  status_note: Ministries were reorganised by the decree of 6 May 2025.
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: The Chancellor renamed ministries, moved tasks between them and created a ministry for digital affairs and state
+      modernisation.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: arts 62, 65
+    - source_id: de_ksg_page
+      location: § 9
+    - source_id: de_nsc_rules_2026_text
+      location: rules on tasks and members
+    - source_id: de_bgbl_2025_131_text
+      location: whole text
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the National Security Council and the end of the Federal Security Council are not confirmed,
+      so they are not given as dated events.
+- institution_id: de_finanzagentur
+  name: Federal Finance Agency
+  name_local: Bundesrepublik Deutschland - Finanzagentur GmbH
+  parent_id: de_bmf
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Federal company that manages federal debt (Federal Debt Management Act § 1) and the Economic Stabilisation
+    Fund.
+  mandate_authority_ids:
+  - de_stabfondsg
+  operational_functions:
+  - Issues federal securities.
+  - Manages the Economic Stabilisation Fund (Stabilisation Fund Act §§ 3a, 18).
+  - Supports the federal holding company for Uniper since July 2023.
+  organizational_structure: Company with its seat in Frankfurt am Main.
+  decision_authority: Management.
+  governance_independence: Supervised by the Finance Ministry.
+  staffing:
+    count: 278
+    as_of: '2025-12-31'
+    basis: employees including seconded staff
+    source_id: de_finanzagentur_report_2025_text
+    location: staff section
+    note: 238 own employees and 40 seconded staff.
+    verification_status: source_checked
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_bschuwg_page
+      location: §§ 1-2
+    - source_id: de_fmstfg_page
+      location: §§ 3a, 18-20
+    - source_id: de_finanzagentur_report_2025_text
+      location: staff section
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The staff number includes 40 seconded staff.
+- institution_id: de_gtai
+  name: Germany Trade & Invest
+  name_local: Germany Trade and Invest - Gesellschaft für Außenwirtschaft und Standortmarketing mbH
+  acronym: GTAI
+  parent_id: de_bmwe
+  institution_type: government_corporation
+  functional_group: trade
+  statutory_mandate: Economic development agency of the Federation. It helps companies based in Germany to export and foreign
+    companies to set up in Germany.
+  mandate_authority_ids: []
+  operational_functions:
+  - Market information for exporters.
+  - Advice for foreign investors.
+  organizational_structure: Two locations in Germany and 60 offices abroad.
+  decision_authority: Management.
+  governance_independence: Federal company.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gtai_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The source does not state the link to the economics ministry. No budget or staff number is recorded.
+- institution_id: de_hintco
+  name: Hintco
+  name_local: Hydrogen Intermediary Company GmbH
+  acronym: Hintco
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: trade
+  statutory_mandate: Company that runs the double auctions of the H2Global mechanism. The auctions match purchase and sales
+    contracts for clean hydrogen products.
+  mandate_authority_ids: []
+  operational_functions:
+  - Runs purchase and sales tenders under H2Global.
+  organizational_structure: Company linked to the H2Global Foundation.
+  decision_authority: Management.
+  governance_independence: Private company that carries out publicly funded tenders.
+  international_functions:
+  - international_procurement
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings:
+    - BMWE / Hintco
+  provenance:
+    sources:
+    - source_id: de_hintco_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The terms of its funding contract with the Federal Government are not covered. No act names the company.
+      The institution type is the closest available one.
+- institution_id: de_kfw
+  name: KfW
+  name_local: Kreditanstalt für Wiederaufbau
+  acronym: KfW
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Public-law promotional bank of the Federation and the Länder. It lends for tasks listed in the KfW Act
+    (§ 2) and carries out business of state interest that the Federal Government assigns to it (§ 2(4)).
+  mandate_authority_ids:
+  - de_kfw_act
+  - de_stabfondsg
+  - de_ensig
+  operational_functions:
+  - Promotional loans through commercial banks and direct finance.
+  - Holds federal stakes in transmission operators on assignment.
+  - May take shares in energy companies on assignment (Energy Security Act § 17a).
+  organizational_structure: Executive Board and Board of Supervisory Directors. The finance and economics ministers chair
+    the Board in turn, changing each year (§§ 5-7).
+  decision_authority: Executive Board. The Government decides on assigned business.
+  governance_independence: Legal supervision by the Finance Ministry in consultation with the economics ministry (§ 12). Profits
+    are not paid out (§ 10).
+  financial_authorities:
+  - Federal liability for KfW obligations (KfW Act § 1a)
+  staffing:
+    count: 9119
+    as_of: '2025-12-31'
+    basis: headcount, KfW Group
+    source_id: de_kfw_financial_report_2025_text
+    location: p. 109
+    note: Average number of employees in 2025 was 8,699 (p. 4).
+    verification_status: source_checked
+  international_functions:
+  - development_finance
+  - export_finance
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings:
+    - KfW / BMWE
+    - KfW / BMWK / Schleswig-Holstein
+  financial_position:
+  - measure: paid_in_capital
+    program_or_authority: Paid-in capital
+    amount_eur: 3300000000
+    as_of: '2025-12-31'
+    period: position at end 2025
+    basis: audited accounts
+    source_id: de_kfw_financial_report_2025_text
+    location: p. 171
+    note: 'Subscribed capital is EUR 3.75 billion: Federation EUR 3.0 billion and Länder EUR 0.75 billion (KfW Act § 1).'
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Volume of lending
+    amount_eur: 580500000000
+    as_of: '2025-12-31'
+    period: position at end 2025
+    basis: group accounts
+    source_id: de_kfw_financial_report_2025_text
+    location: p. 4
+    note: EUR 593.5 billion at the end of 2024. A stock of credit, not spending.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: New promotional business in 2025
+    amount_eur: 98000000000
+    as_of: '2025-12-31'
+    period: '2025'
+    basis: group report
+    source_id: de_kfw_financial_report_2025_text
+    location: p. 160
+    note: EUR 112.8 billion in 2024. New commitments of all kinds, not payments.
+    verification_status: source_checked
+  - measure: funding_under_management
+    program_or_authority: Total assets
+    amount_eur: 550400000000
+    as_of: '2026-06-30'
+    period: position at 30 June 2026
+    basis: press release
+    source_id: de_kfw_h1_2026_page
+    location: whole page
+    note: EUR 540.7 billion at the end of 2025. Balance sheet total, not money available for new support.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_kredanstwiag_page
+      location: §§ 1, 1a, 2, 5-7, 10, 12
+    - source_id: de_kfw_financial_report_2025_text
+      location: pp. 4, 109, 160, 163, 171
+    - source_id: de_kfw_h1_2026_page
+      location: whole page
+    - source_id: de_ensig_1975_page
+      location: § 17a
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Assets and lending are positions of the group. They are not yearly spending. New business is commitments,
+      not payments. The KfW website gives a slightly different headcount on another basis.
+- institution_id: de_now_gmbh
+  name: National Organisation for Hydrogen and Fuel Cell Technology
+  name_local: NOW GmbH
+  acronym: NOW
+  parent_id: de_bmv
+  institution_type: government_corporation
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Federally owned company that coordinates and supports programmes for climate-friendly mobility and hydrogen
+    for federal ministries.
+  mandate_authority_ids: []
+  operational_functions:
+  - Coordinates funding programmes for vehicles, charging and hydrogen.
+  organizational_structure: Supervisory board with members from the transport, economics, research and environment ministries.
+  decision_authority: Management.
+  governance_independence: Owned by the Federation.
+  staffing:
+    count: 170
+    as_of: '2026-12-24'
+    basis: more than 170 employees
+    source_id: de_now_page
+    location: team
+    note: Rounded lower limit; the page gives no date.
+    verification_status: source_checked
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_now_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The terms of its founding contract are not covered. The staff number is rounded and undated.
+- institution_id: de_project_agencies
+  name: Project management agencies
+  name_local: Projektträger
+  parent_id: null
+  institution_type: interagency_body
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Bodies entrusted by federal ministries to run grant programmes. The Federal Budget Code allows public
+    powers for grants to be given to private bodies under ministry supervision (§ 44).
+  mandate_authority_ids:
+  - de_bho_funding_guidelines
+  operational_functions:
+  - Advise applicants, assess proposals and handle grants.
+  - Project Management Jülich reports 27,621 projects and a funding volume of EUR 4.37 billion for 2025.
+  organizational_structure: Several separate bodies, for example Project Management Jülich and VDI/VDE Innovation + Technik.
+  decision_authority: The ministry in charge, or the agency where it holds public powers.
+  governance_independence: Supervised by the ministry that appoints them (§ 44).
+  staffing:
+    count: 1663
+    as_of: '2025-12-31'
+    basis: employees of Project Management Jülich only
+    source_id: de_ptj_profile_page
+    location: facts and figures
+    note: null
+    verification_status: source_checked
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: funding_under_management
+    program_or_authority: Funding volume handled by Project Management Jülich in 2025
+    amount_eur: 4365370000
+    as_of: '2025-12-31'
+    period: '2025'
+    basis: agency figures
+    source_id: de_ptj_profile_page
+    location: facts and figures
+    note: Includes work for clients other than the Federation. It is money of the ministries, not of the agency.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_bho_page
+      location: § 44
+    - source_id: de_ptj_profile_page
+      location: facts and figures
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A group record. There is no single list of all agencies. Staff and amounts are for Project Management Jülich
+      only.
+- institution_id: de_research_organisations
+  name: Publicly funded research organisations
+  name_local: Außeruniversitäre Forschungseinrichtungen
+  parent_id: null
+  institution_type: federal_laboratory_system
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Research organisations outside universities that the Federation and the Länder fund, such as the Fraunhofer-Gesellschaft
+    and the Helmholtz Association.
+  mandate_authority_ids: []
+  operational_functions:
+  - 'Fraunhofer: applied research in 74 institutes with a yearly volume of EUR 3.6 billion.'
+  - 'Helmholtz: 18 research centres with a yearly budget of EUR 5 billion.'
+  organizational_structure: Separate legal bodies.
+  decision_authority: Each organisation decides for itself.
+  governance_independence: Self-governing.
+  international_functions:
+  - research_collaboration
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_fraunhofer_page
+      location: whole page
+    - source_id: de_helmholtz_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A group record. Staff is more than 30,000 at Fraunhofer and more than 48,000 at Helmholtz, rounded and undated.
+      The volumes include money from companies and other clients. Other organisations are not covered.
+- institution_id: de_sefe
+  name: SEFE Securing Energy for Europe
+  name_local: SEFE Securing Energy for Europe GmbH
+  acronym: SEFE
+  parent_id: de_bmwe
+  institution_type: government_corporation
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Gas trading, storage and transport company owned by the Federation since November 2022 (formerly Gazprom
+    Germania). It was first under trusteeship under the Energy Security Act (§ 17).
+  mandate_authority_ids:
+  - de_ensig
+  operational_functions:
+  - Gas trading and supply, about 200 terawatt hours.
+  - Gas storage, about 25 percent of German capacity.
+  - Gas transport through its company WIGA.
+  organizational_structure: Shares are held by a federal holding company.
+  decision_authority: Management.
+  governance_independence: Owned by the Federation. The Commission approval requires a reduction to 25 percent plus one share
+    by the end of 2028; networks and storage are exempt.
+  staffing:
+    count: 2000
+    as_of: '2026-12-24'
+    basis: about 2,000 employees
+    source_id: de_sefe_facts_page
+    location: facts
+    note: Rounded; the page gives no date.
+    verification_status: source_checked
+  operational_status: active
+  status_note: A sale process with a planned capital increase started in April 2026.
+  former_names:
+  - Gazprom Germania GmbH
+  as_of: '2026-12-24'
+  history:
+  - date: '2022-12-20'
+    change: The European Commission approved a capital increase of EUR 6.3 billion.
+    source_id: eu_ip_22_7828_text
+    location: whole text
+  - date: '2025-04-30'
+    change: SEFE repaid about EUR 450 million of State aid, more than EUR 700 million in total.
+    source_id: de_sefe_repayment_2025_text
+    location: whole text
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: statutory_ceiling
+    program_or_authority: Capital increase approved by the European Commission
+    amount_eur: 6300000000
+    as_of: '2022-12-20'
+    period: '2022'
+    basis: amount approved in the State aid decision
+    source_id: eu_ip_22_7828_text
+    location: whole text
+    note: An approved amount, not a payment. Part of the aid was repaid later.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_bundestag_uniper_study_2026_text
+      location: section on SEFE
+    - source_id: eu_ip_22_7828_text
+      location: whole text
+    - source_id: de_sefe_facts_page
+      location: whole page
+    - source_id: de_sefe_repayment_2025_text
+      location: whole text
+    - source_id: de_drs_21_3012_text
+      location: whole answer
+    - source_id: de_seehg_accounts_2025_text
+      location: page 35
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The parent shown is the ministry that ordered the trusteeship. The holding company's 2025 accounts name the
+      Federal Ministry for Economic Affairs and Energy as the ministry behind the shares.
+- institution_id: de_sprind
+  name: Federal Agency for Breakthrough Innovation
+  name_local: Bundesagentur für Sprunginnovationen SPRIND GmbH
+  acronym: SPRIND
+  parent_id: de_bmftr
+  institution_type: government_corporation
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Federal company entrusted by the SPRIND Act with finding, validating and funding breakthrough innovations
+    (§ 1).
+  mandate_authority_ids: []
+  operational_functions:
+  - Funds innovation projects and challenges.
+  - May take company shares of up to 25 percent without prior consent.
+  organizational_structure: Company with its seat in Leipzig.
+  decision_authority: Management.
+  governance_independence: Legal and technical supervision by the research ministry (§ 2).
+  operational_status: active
+  as_of: '2026-12-24'
+  history:
+  - date: '2025-05-06'
+    change: The economics ministry's share of responsibility moved to the research ministry.
+    source_id: de_bgbl_2025_131_text
+    location: whole text
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_sprindfg_page
+      location: §§ 1-5
+    - source_id: de_bgbl_2025_131_text
+      location: transfer of SPRIND
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The act still uses the ministry's former name. No budget or staff number is recorded.
+- institution_id: de_sub_laender
+  name: Länder governments
+  name_local: Landesregierungen
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: The Länder carry out federal acts as their own matter unless the Basic Law says otherwise (arts 30, 83).
+    They take part in federal lawmaking through the Bundesrat (art. 50).
+  mandate_authority_ids:
+  - de_gg
+  - de_bimschg
+  - de_bbergg
+  - de_grw_act
+  - de_coal_regions_act
+  - de_svikg
+  - de_windbg
+  operational_functions:
+  - Permits under immission control, mining, water and building law.
+  - Carry out the regional Joint Task (Joint Task Act § 6).
+  - Pay at least 10 percent of coal region projects (Coal Regions Investment Act § 7).
+  - Receive EUR 100 billion of the Special Fund for Infrastructure and Climate Neutrality (§ 3).
+  organizational_structure: 16 Länder.
+  decision_authority: Each Land government and parliament.
+  governance_independence: Each Land is a state with its own constitution.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings:
+    - BMWE / Länder
+    - KfW / BMWK / Schleswig-Holstein
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: arts 30, 50, 83, 108
+    - source_id: de_wistruktg_page
+      location: § 6
+    - source_id: de_invkg_page
+      location: § 7
+    - source_id: de_svikg_page
+      location: § 3
+    - source_id: de_bbergg_page
+      location: § 142
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (Länder and municipalities)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A group record. Land laws, budgets and programmes are not covered one by one.
+- institution_id: de_sub_laender_banks
+  name: Länder promotional banks
+  name_local: Landesförderinstitute
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: Public banks of the Länder that carry out Land support programmes and pass on KfW and European funds.
+  mandate_authority_ids: []
+  operational_functions:
+  - Loans, guarantees and grants for companies and housing in the Land.
+  organizational_structure: Usually one bank for each Land, for example in North Rhine-Westphalia, Bavaria and Baden-Württemberg.
+  decision_authority: Each bank under its Land law.
+  governance_independence: Owned by the Länder.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: art. 30
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (Länder and municipalities)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: A group record from general knowledge. The Land laws that set up the banks are not covered. The cited article
+      only covers the general powers of the Länder.
+- institution_id: de_sub_municipalities
+  name: Municipalities and municipal utilities
+  name_local: Städte, Gemeinden, Landkreise und kommunale Unternehmen
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: Municipalities manage local matters under their own responsibility within the law (Basic Law art. 28(2)).
+    Many own energy, water and transport companies.
+  mandate_authority_ids:
+  - de_gg
+  - de_windbg
+  - de_saubfahrzeugbeschg
+  operational_functions:
+  - Land-use planning, including for wind energy where the Land passes on the duty (Wind Energy Land Requirements Act § 3).
+  - Buy vehicles under the clean vehicle quotas (Clean Vehicles Procurement Act § 5).
+  decision_authority: Local councils and mayors.
+  governance_independence: Local self-government; supervised by the Länder.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: art. 28
+    - source_id: de_windbg_page
+      location: § 3
+    - source_id: de_saubfahrzeugbeschg_page
+      location: § 5
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (Länder and municipalities)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: A group record. The statement on municipal companies is general knowledge. Municipal budgets are not covered.
+- institution_id: de_tso_stakes
+  name: Federal stakes in transmission system operators
+  name_local: Bundesbeteiligungen an Übertragungsnetzbetreibern
+  parent_id: de_kfw
+  institution_type: government_corporation
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Shareholdings in electricity transmission operators that KfW holds on assignment of the Federal Government
+    (KfW Act § 2(4)).
+  mandate_authority_ids:
+  - de_kfw_act
+  operational_functions:
+  - Holds 20 percent of 50Hertz and 24.95 percent of TransnetBW.
+  - Signed a contract on 3 February 2026 for 25.1 percent of TenneT Germany.
+  organizational_structure: Not a separate body. KfW holds the shares for the Federation.
+  decision_authority: The Federal Government assigns the purchases to KfW.
+  governance_independence: The operators are regulated by the Federal Network Agency.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-24'
+  history:
+  - date: '2026-02-03'
+    change: KfW signed the contract for 25.1 percent of TenneT Germany on behalf of the Federal Government.
+    source_id: de_kfw_tennet_2026_page
+    location: whole page
+  external_ids:
+    ips_owner_strings:
+    - BNetzA / TSOs
+  provenance:
+    sources:
+    - source_id: de_kfw_tennet_2026_page
+      location: whole page
+    - source_id: de_kredanstwiag_page
+      location: § 2(4)
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The closing of the TenneT purchase is not confirmed by an official source. No purchase prices are recorded.
+- institution_id: de_uba
+  name: German Environment Agency
+  name_local: Umweltbundesamt
+  acronym: UBA
+  parent_id: de_bmukn
+  institution_type: independent_agency
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Federal environment authority in the area of the environment ministry, set up by its founding act. It
+    hosts the German Emissions Trading Authority.
+  mandate_authority_ids:
+  - de_tehg
+  - de_behg
+  - de_batdg
+  - de_krwg_elektrog
+  - de_ksg
+  operational_functions:
+  - Runs European and national emissions trading (Greenhouse Gas Emissions Trading Act § 11; Fuel Emissions Trading Act §
+    13).
+  - Prepares emissions data and projections (Federal Climate Protection Act §§ 5, 5a).
+  - Keeps the register of guarantees of origin (Renewable Energy Sources Act § 79).
+  - Authority under the battery and electronic equipment acts.
+  organizational_structure: 'Seat in Dessau-Roßlau. President: Dirk Messner.'
+  decision_authority: President.
+  governance_independence: Subordinate federal authority.
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_ubag_page
+      location: §§ 1-3
+    - source_id: de_tehg_2025_page
+      location: § 11
+    - source_id: de_behg_page
+      location: § 13
+    - source_id: de_ksg_page
+      location: §§ 5, 5a
+    - source_id: de_eeg_2014_page
+      location: § 79
+    - source_id: de_battdg_page
+      location: § 30
+    - source_id: de_elektrog_2015_page
+      location: § 36
+    - source_id: de_uba_page
+      location: whole page
+    - source_id: de_dehst_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: de_uniper
+  name: Uniper
+  name_local: Uniper SE
+  parent_id: de_bmf
+  institution_type: government_corporation
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Energy company held by the Federation since 21 December 2022 through a federal holding company, after
+    stabilisation under the Energy Security Act (§ 29).
+  mandate_authority_ids:
+  - de_ensig
+  operational_functions:
+  - Power generation, gas trading and gas storage.
+  organizational_structure: European stock company with its seat in Düsseldorf. The Federation holds 99.12 percent through
+    UBG Uniper Beteiligungsholding GmbH.
+  decision_authority: Management board and supervisory board.
+  governance_independence: Stock company with the Federation as majority owner. The Commission approval requires a reduction
+    to 25 percent plus one share by the end of 2028.
+  staffing:
+    count: 7238
+    as_of: '2025-12-31'
+    basis: employees without apprentices
+    source_id: de_uniper_annual_report_2025_text
+    location: p. 65
+    note: A further 189 apprentices.
+    verification_status: source_checked
+  operational_status: active
+  status_note: The Finance Ministry opened a sale process on 20 May 2026.
+  as_of: '2026-12-24'
+  history:
+  - date: '2022-12-21'
+    change: The Federation became majority owner.
+    source_id: de_uniper_annual_report_2025_text
+    location: p. 20
+  - date: '2025-03-11'
+    change: Uniper paid EUR 2,551 million to the Federation as a contractual repayment.
+    source_id: de_uniper_annual_report_2025_text
+    location: p. 48
+  - date: '2026-05-20'
+    change: The Finance Ministry opened the sale process.
+    source_id: de_bundestag_uniper_study_2026_text
+    location: section on Uniper
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: paid_in_capital
+    program_or_authority: First capital increase by the Federation
+    amount_eur: 8000000000
+    as_of: '2022-12-31'
+    period: '2022'
+    basis: Bundestag research paper
+    source_id: de_bundestag_uniper_study_2026_text
+    location: section on Uniper
+    note: Capital put into the company.
+    verification_status: source_checked
+  - measure: statutory_ceiling
+    program_or_authority: Total capital approved for stabilisation
+    amount_eur: 26500000000
+    as_of: '2022-12-31'
+    period: '2022'
+    basis: Bundestag research paper
+    source_id: de_bundestag_uniper_study_2026_text
+    location: section on Uniper
+    note: An upper limit for authorised capital, not a payment.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: de_uniper_annual_report_2025_text
+      location: pp. 20, 48, 65
+    - source_id: de_bundestag_uniper_study_2026_text
+      location: whole paper
+    - source_id: de_drs_21_3012_text
+      location: whole answer
+    - source_id: de_ensig_1975_page
+      location: § 29
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The authorised capital of EUR 26.5 billion was a limit. It is not the amount paid.
+- institution_id: de_zoll
+  name: Customs Administration
+  name_local: Zollverwaltung
+  acronym: Zoll
+  parent_id: de_bmf
+  institution_type: independent_agency
+  functional_group: trade
+  statutory_mandate: Federal finance authority for customs, federal excise duties and motor vehicle tax (Basic Law art. 108;
+    Fiscal Administration Act §§ 1, 5a, 12).
+  mandate_authority_ids:
+  - de_electricity_tax_act
+  - de_energy_tax_act
+  - de_ev_tax_provisions
+  - de_awg_awv
+  operational_functions:
+  - Collects electricity and energy tax and grants reliefs through the main customs offices.
+  - Supervises goods trade and investigates breaches of foreign trade law.
+  organizational_structure: Central Customs Authority and main customs offices.
+  governance_independence: Federal finance administration under the Finance Ministry.
+  staffing:
+    count: 49000
+    as_of: '2026-12-24'
+    basis: about 49,000 customs officers
+    source_id: de_zoll_page
+    location: overview
+    note: Rounded; the page gives no date.
+    verification_status: source_checked
+  international_functions:
+  - export_controls
+  operational_status: active
+  as_of: '2026-12-24'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: de_gg_page
+      location: art. 108
+    - source_id: de_fvg_1971_page
+      location: §§ 1, 5a, 12
+    - source_id: de_stromstg_page
+      location: § 8
+    - source_id: de_energiestg_page
+      location: § 8
+    - source_id: de_awg_2013_page
+      location: §§ 21, 27
+    - source_id: de_zoll_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Customs tariffs and trade remedies are decided by the European Union. The staff number is rounded and undated.
+- institution_id: eu_commission
+  name: European Commission
+  acronym: EC
+  parent_id: null
+  institution_type: executive_office_component
+  functional_group: executive_coordination
+  statutory_mandate: Promotes the general interest of the Union, proposes legislation, ensures the application of the Treaties
+    and of Union law, executes the budget and manages programmes, and represents the Union externally outside the common foreign
+    and security policy (Treaty on European Union art. 17(1)-(2)).
+  mandate_authority_ids:
+  - eu_tfeu_trade
+  - eu_tfeu_industry
+  - eu_tfeu_state_aid
+  - eu_tfeu_budget
+  - eu_euratom_treaty
+  - eu_mff_regulation
+  - eu_financial_regulation
+  - eu_own_resources_decision
+  - eu_euri_regulation
+  - eu_rrf_regulation
+  - eu_investeu_regulation
+  - eu_executive_agencies_regulation
+  - eu_innovation_fund_regulation
+  - eu_modernisation_fund_regulation
+  - eu_social_climate_fund_regulation
+  - eu_cef_regulation
+  - eu_horizon_regulation
+  - eu_single_basic_act
+  - eu_life_regulation
+  - eu_jtf_regulation
+  - eu_erdf_cf_regulation
+  - eu_step_regulation
+  - eu_ndici_regulation
+  - eu_eit_regulation
+  - eu_nzia_2024
+  - eu_crma_2024
+  - eu_chips_act_2023
+  - eu_battery_regulation_2023
+  - eu_ecodesign_regulation
+  - eu_ipcei_communication_2021
+  - eu_cisaf_2025
+  - eu_tctf_2023
+  - eu_gber
+  - eu_ceeag_2022
+  - eu_red
+  - eu_electricity_market_acts
+  - eu_ten_e_regulation
+  - eu_hydrogen_gas_acts
+  - eu_gas_security_regulation
+  - eu_oil_stocks_directive
+  - eu_russian_gas_phaseout_regulation
+  - eu_energy_efficiency_directive
+  - eu_ets_directive
+  - eu_msr_decision
+  - eu_cbam_regulation
+  - eu_climate_law
+  - eu_co2_cars_regulation
+  - eu_afir
+  - eu_ccs_directive
+  - eu_anti_dumping_regulation
+  - eu_anti_subsidy_regulation
+  - eu_safeguard_regulation
+  - eu_steel_tariff_quota_regulation
+  - eu_foreign_subsidies_regulation
+  - eu_fdi_screening_regulation
+  - eu_ipi_regulation
+  - eu_anti_coercion_regulation
+  - eu_dual_use_regulation
+  - eu_customs_code
+  - eu_uk_tca
+  operational_functions:
+  - Proposes legislative acts; most can only be adopted on its proposal (Treaty on European Union art. 17(2)).
+  - Decides on State aid, trade defence duties and foreign subsidies that distort the internal market.
+  - Adopts delegated and implementing acts where a legislative act empowers it (TFEU arts 290-291).
+  - Implements the EU budget directly, with member states or through entrusted bodies (Financial Regulation art. 62).
+  - May bring a member state before the Court of Justice for failing to fulfil an obligation (TFEU art. 258).
+  organizational_structure: The College of Commissioners, supported by directorates-general and other services that form one
+    administrative service (Rules of Procedure art. 45). The Secretariat-General ensures coordination and assists the President
+    (art. 50); on 1 December 2026 it had Directorates A to H, a task force on the EU's future competitiveness and the Reform
+    and Investment Task Force.
+  decision_authority: The College decides collectively, by a majority of its members (TFEU art. 250; Rules of Procedure arts
+    2, 13). It decides by oral, written, empowerment or delegation procedure (art. 6). Routine management acts may be left
+    to a Commissioner or a director-general on its behalf and under its responsibility (arts 29, 36).
+  governance_independence: Members act in complete independence and take no instructions from any government (Treaty on European
+    Union art. 17(3)). The Commission answers to the Parliament (TFEU art. 234).
+  staffing:
+    count: 33071
+    as_of: '2026-01-01'
+    basis: staff members, all contract types
+    source_id: eu_hr_key_figures_2026_text
+    location: page 1, staff members
+    note: Officials, temporary, contract and local staff, special advisers and staff under national law. Of these, 661 work
+      in the Secretariat-General. The adopted 2026 budget authorises 23,316 posts; the two figures measure different things.
+    verification_status: source_checked
+  international_functions:
+  - trade_negotiation
+  - critical_minerals_agreement
+  - technology_partnership
+  reporting_requirements:
+  - Annual general report to the Parliament (TFEU art. 249) and accounts of budget implementation (TFEU art. 318).
+  operational_status: active_restructured
+  status_note: 'The present College took office on 1 December 2024. The President decided the same day on changes to the services,
+    to be carried out by 1 February 2025: a merger of the Directorate-General for Structural Reform Support with the Recovery
+    and Resilience Task Force, and a new directorate-general for the Middle East, North Africa and the Gulf. A review of the
+    Commission''s organisation, announced in September 2024, was under way in 2026.'
+  as_of: '2026-12-23'
+  history:
+  - date: '2024-12-01'
+    change: Decision of the President P(2024) 6 allocated responsibilities to the Members of the Commission.
+    source_id: eu_commission_p_2024_6_text
+    location: arts 1-2; annex
+  - date: '2024-12-04'
+    change: Decision (EU) 2024/3080 set new Rules of Procedure.
+    source_id: eu_celex_32024d3080
+    location: title
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: eu_celex_12016m017
+      location: art. 17
+    - source_id: eu_celex_12016e234
+      location: art. 234
+    - source_id: eu_celex_12016e250
+      location: art. 250
+    - source_id: eu_celex_12016e258
+      location: art. 258
+    - source_id: eu_celex_12016e290
+      location: art. 290
+    - source_id: eu_celex_12016e291
+      location: art. 291
+    - source_id: eu_celex_12016e317
+      location: art. 317
+    - source_id: eu_celex_32024d3080
+      location: arts 2-6, 13, 29, 36, 45, 50-51
+    - source_id: eu_celex_32024r2509
+      location: art. 62
+    - source_id: eu_orgchart_sg_text
+      location: chart in effect on 1 December 2026
+    - source_id: eu_commission_p_2024_6_text
+      location: arts 1-2; annex
+    - source_id: eu_hr_key_figures_2026_text
+      location: page 1
+    - source_id: eu_commission_large_scale_review_page
+      location: page text
+    - source_id: eu_celex_12016e249
+      location: art. 249(2)
+    - source_id: eu_celex_12016e318
+      location: art. 318
+    effective_date: '2024-12-04'
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Staff figures include the Joint Research Centre and offices; executive agencies have their own establishment
+      plans. The Secretariat-General is included here and has no separate record.
+- institution_id: eu_eib
+  name: European Investment Bank
+  acronym: EIB
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Bank of the European Union with its own legal personality. It grants loans and guarantees on a non-profit-making
+    basis for projects that contribute to the balanced and steady development of the internal market (TFEU arts 308-309; Protocol
+    No 5).
+  mandate_authority_ids:
+  - eu_eib_statute
+  operational_functions:
+  - Lends to public and private borrowers and gives guarantees, mainly from funds borrowed on capital markets.
+  - Implements EU mandates, including the InvestEU guarantee and the exclusive window for operations outside the EU under
+    the NDICI-Global Europe Regulation.
+  - Auctions allowances for the Modernisation Fund, manages its revenue and confirms priority investments (Directive 2003/87/EC
+    art. 10d).
+  organizational_structure: Board of Governors, Board of Directors, Management Committee (President and eight Vice-Presidents,
+    six-year terms) and Audit Committee.
+  decision_authority: Board of Directors approves financing. The Board of Governors sets credit policy, capital and, unanimously,
+    the maximum gearing ratio. If the Commission gives an unfavourable opinion on an operation, the Board of Directors must
+    be unanimous (Statute art. 19).
+  governance_independence: Owned by the 27 member states. The Board of Governors is made up of ministers. Member states and
+    the Commission nominate directors. An Audit Committee of six checks the operations and accounts (Statute art. 12).
+  financial_authorities:
+  - Own-resources lending, limited by a maximum ratio of outstanding loans and guarantees to subscribed capital, reserves
+    and surplus (Statute art. 16(5)).
+  - Operations under EU guarantees and third-party mandates.
+  international_functions:
+  - development_finance
+  reporting_requirements:
+  - Annual report of the Board of Directors, approved by the Board of Governors (Statute art. 7).
+  operational_status: active
+  valid_from: '1958'
+  as_of: '2026-12-23'
+  history:
+  - date: '2025-03-11'
+    change: Council Decision (EU) 2025/504 replaced the fixed 250% gearing limit in the Statute with a maximum ratio set unanimously
+      by the Board of Governors; in force 15 March 2025.
+    source_id: eu_celex_32025d0504
+    location: art. 1
+  - date: '2024-06-21'
+    change: Board of Governors decided to raise the gearing ratio from 250% to 290%.
+    source_id: eu_celex_32025d0504
+    location: recitals
+  external_ids:
+    ips_owner_strings:
+    - EIB / EIF
+    - European Commission / EIB
+  provenance:
+    sources:
+    - source_id: eu_celex_12016e_pro_05
+      location: arts 3-19
+    - source_id: eu_eib_statute_text
+      location: Statute
+    - source_id: eu_celex_32025d0504
+      location: art. 1; recitals
+    - source_id: eu_eib_financial_report_2025_text
+      location: capital, loans, risk and staff sections
+    - source_id: eu_celex_02021r0523_20251224
+      location: arts 4, 11, 13
+    - source_id: eu_celex_02003l0087_20240301
+      location: arts 10d, 10e
+    - source_id: eu_celex_02021r0947_20260524
+      location: art. 36
+    - source_id: eu_eib_shareholders_page
+      location: gearing ratio
+    effective_date: null
+    date_accessed: '2026-12-23'
+    geography: European Union (EU level)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: 'Two figures for the InvestEU guarantee share are kept: the amended Regulation and the Bank''s 2025 report.
+      The Bank''s shareholder page still shows the earlier 250% gearing limit.'

@@ -62,7 +62,7 @@ ia_flatten_registry <- function(recs, id_field) {
 
 # Crosswalk: guarantee the documented columns exist and trim values.
 ia_normalize_xw <- function(df, name) {
-  cols <- c(IA_XW_COLS[[name]], IA_PROV_COLS)
+  cols <- c(IA_XW_COLS[[name]] %||% IA_XW_OPTIONAL[[name]], IA_PROV_COLS)
   empty <- function() as.data.frame(stats::setNames(replicate(length(cols), character(), simplify = FALSE), cols), stringsAsFactors = FALSE)
   if (is.null(df) || (!nrow(df) && !ncol(df))) df <- empty()
   if ("amount" %in% cols && !"amount" %in% names(df)) {   # country files carry amount_usd / amount_aud
@@ -171,6 +171,7 @@ ia_compile <- function(inp) {
 
   xw <- lapply(names(IA_XW_COLS), function(n) ia_normalize_xw(inp$xw[[n]], n))
   names(xw) <- names(IA_XW_COLS)
+  for (n in names(IA_XW_OPTIONAL)) if (!is.null(inp$xw[[n]])) xw[[n]] <- ia_normalize_xw(inp$xw[[n]], n)
 
   prog_ips <- ia_program_ips_ids(reg$programs)
   ips_rows <- ia_ips_sector_rows(prog_ips, inp$ips_records, country)
@@ -210,13 +211,13 @@ ia_agg <- function(x, ...) {
 
 # EU-level IPS records appear in several member state sets with the same policy_id. Keep the first copy and add technology x
 # stage mappings found only in the other sets (a grant counts there only where the project is).
-ia_merge_member_ips <- function(sets, prefix = "^EU-") {
+ia_merge_member_ips <- function(sets, prefix = "^EU-", country = "EU") {
   out <- list()
   key <- function(m) paste(m[["tech"]], m[["stage"]], sep = "|")
   for (recs in sets) for (r in recs) {
     id <- r[["policy_id"]]
     if (is.null(id) || !grepl(prefix, id)) next
-    if (is.null(out[[id]])) { r$country <- "EU"; out[[id]] <- r; next }
+    if (is.null(out[[id]])) { r$country <- country; out[[id]] <- r; next }
     have <- vapply(out[[id]]$mappings, key, "")
     for (m in r$mappings) if (!key(m) %in% have) out[[id]]$mappings <- c(out[[id]]$mappings, list(m))
   }

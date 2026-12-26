@@ -1,0 +1,4152 @@
+# French Industrial Policy Institutional Atlas: legislation, provisions. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+legislation:
+- legislation_id: fr-amending-finance-law-1-2021
+  congress: 15
+  bill_type: budget
+  bill_number: No. 4215 (National Assembly, 15th legislature)
+  title: Amending finance law for 2021
+  title_local: Loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021
+  short_title: Amending finance law for 2021
+  public_law: Law No. 2021-953
+  enactment_date: '2021-07-19'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Changes the budget of 2021 during the year: it opens and cancels credits.'
+  status_note: 'Filed in the National Assembly on 2 June 2021. National Assembly, first reading: adopted on 11 June 2021.
+    Senate, first reading: adopted with changes on 1 July 2021. Joint committee: agreement (6 July 2021). Joint text adopted
+    by the National Assembly on 8 July 2021. Joint text adopted by the Senate on 12 July 2021. Promulgated on 19 July 2021.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N42526
+    - source_id: fr_an_adopted_text_2021_953_text
+      location: T.A. No. 643 of 8 July 2021
+    effective_date: '2021-07-19'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-amending-finance-law-1-2022
+  congress: 16
+  bill_type: budget
+  bill_number: No. 17 (National Assembly, 16th legislature)
+  title: First amending finance law for 2022
+  title_local: Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022
+  short_title: First amending finance law for 2022
+  public_law: Law No. 2022-1157
+  enactment_date: '2022-08-16'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Changes the budget of 2022 during the year: it opens and cancels credits. It opened 12.732 billion euros for State
+    shareholdings and 5.3 billion euros in payment appropriations for the energy and climate programme.'
+  status_note: 'Filed in the National Assembly on 7 July 2022. National Assembly, first reading: adopted on 26 July 2022.
+    Senate, first reading: adopted with changes on 2 August 2022. Joint committee: agreement (3 August 2022). Joint text adopted
+    by the Senate on 4 August 2022. Joint text adopted by the National Assembly on 4 August 2022. The Constitutional Council,
+    in decision No. 2022-842 DC of 12 August 2022, found the law in line with the Constitution, with reservations on its reading.
+    Promulgated on 16 August 2022.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N45943
+    - source_id: fr_an_adopted_text_2022_1157_text
+      location: T.A. No. 16 of 4 August 2022
+    effective_date: '2022-08-16'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-amending-finance-law-1-2023
+  congress: 16
+  bill_type: budget
+  bill_number: No. 1818 (National Assembly, 16th legislature)
+  title: End-of-year finance law for 2023
+  title_local: Loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023
+  short_title: End-of-year finance law for 2023
+  public_law: Law No. 2023-1114
+  enactment_date: '2023-11-30'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Changes the budget of 2023 during the year: it opens and cancels credits.'
+  status_note: 'Filed in the National Assembly on 31 October 2023. Accelerated procedure. National Assembly, first reading:
+    adopted on 8 November 2023. Senate, first reading: adopted with changes on 20 November 2023. Joint committee: agreement
+    (21 November 2023). Joint text adopted by the Senate on 22 November 2023. Joint text adopted by the National Assembly
+    on 22 November 2023. Promulgated on 30 November 2023.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N48839
+    - source_id: fr_an_adopted_text_2023_1114_text
+      location: T.A. No. 188 of 22 November 2023
+    effective_date: '2023-11-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-amending-finance-law-1-2024
+  congress: 17
+  bill_type: budget
+  bill_number: No. 538 (National Assembly, 17th legislature)
+  title: End-of-year finance law for 2024
+  title_local: Loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024
+  short_title: End-of-year finance law for 2024
+  public_law: Law No. 2024-1167
+  enactment_date: '2024-12-06'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Changes the budget of 2024 during the year: it opens and cancels credits.'
+  status_note: 'Filed in the National Assembly on 6 November 2024. Accelerated procedure. National Assembly, first reading:
+    rejected on 19 November 2024. Senate, first reading: adopted with changes on 25 November 2024. Joint committee: agreement
+    (3 December 2024). Joint text adopted by the Senate on 4 December 2024. Joint text adopted by the National Assembly on
+    4 December 2024. Promulgated on 6 December 2024.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N50838
+    - source_id: fr_an_adopted_text_2024_1167_text
+      location: T.A. No. 17 of 4 December 2024
+    effective_date: '2024-12-06'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-amending-finance-law-1-2025
+  congress: 17
+  bill_type: budget
+  bill_number: No. 2068 (National Assembly, 17th legislature)
+  title: End-of-year finance law for 2025
+  title_local: Loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025
+  short_title: End-of-year finance law for 2025
+  public_law: Law No. 2025-1173
+  enactment_date: '2025-12-08'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Changes the budget of 2025 during the year: it opens and cancels credits.'
+  status_note: 'Filed in the National Assembly on 10 November 2025. Accelerated procedure. National Assembly, first reading:
+    rejected on 18 November 2025. Senate, first reading: adopted with changes on 25 November 2025. Joint committee: agreement
+    (27 November 2025). Joint text adopted by the National Assembly on 2 December 2025. Joint text adopted by the Senate on
+    3 December 2025. Promulgated on 8 December 2025.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N53135
+    - source_id: fr_an_adopted_text_2025_1173_text
+      location: T.A. No. 185 of 2 December 2025
+    effective_date: '2025-12-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-amending-finance-law-1-2026
+  congress: 17
+  bill_type: budget
+  bill_number: No. 3434 (National Assembly, 17th legislature)
+  title: End-of-year finance law for 2026
+  title_local: Loi n° 2026-1112 du 3 décembre 2026 de finances de fin de gestion pour 2026
+  short_title: End-of-year finance law for 2026
+  public_law: Law No. 2026-1112
+  enactment_date: '2026-12-03'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Changes the budget of 2026 during the year: it opens and cancels credits.'
+  status_note: 'Filed in the National Assembly on 4 November 2026. Accelerated procedure. National Assembly, first reading:
+    rejected on 12 November 2026. Senate, first reading: adopted with changes on 18 November 2026. Joint committee: agreement
+    (23 November 2026). Joint text adopted by the Senate on 24 November 2026. Joint text adopted by the National Assembly
+    on 24 November 2026. Promulgated on 3 December 2026.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N55223
+    - source_id: fr_an_adopted_text_2026_1112_text
+      location: T.A. No. 373 of 24 November 2026
+    effective_date: '2026-12-03'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-amending-finance-law-2-2022
+  congress: 16
+  bill_type: budget
+  bill_number: No. 393 (National Assembly, 16th legislature)
+  title: Second amending finance law for 2022
+  title_local: Loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022
+  short_title: Second amending finance law for 2022
+  public_law: Law No. 2022-1499
+  enactment_date: '2022-12-01'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Changes the budget of 2022 during the year: it opens and cancels credits.'
+  status_note: 'Filed in the National Assembly on 2 November 2022. National Assembly, first reading: adopted on 8 November
+    2022. Senate, first reading: adopted with changes on 16 November 2022. Joint committee: agreement (22 November 2022).
+    Joint text adopted by the National Assembly on 23 November 2022. Joint text adopted by the Senate on 25 November 2022.
+    Promulgated on 1 December 2022.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N46617
+    - source_id: fr_an_adopted_text_2022_1499_text
+      location: T.A. No. 33 of 23 November 2022
+    effective_date: '2022-12-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-aper-law-2023
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 889 (Senate, session 2021-2022)
+  title: Law on speeding up the production of renewable energy
+  title_local: Loi n° 2023-175 du 10 mars 2023 relative à l'accélération de la production d'énergies renouvelables
+  short_title: Renewable Energy Acceleration Law (2023)
+  public_law: Law No. 2023-175
+  enactment_date: '2023-03-10'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Plans zones for renewable energy with municipalities, eases permits, requires solar panels on large car parks and
+    frames solar power on farmland and wind power at sea.
+  status_note: 'Filed in the Senate on 26 September 2022. Accelerated procedure. Senate, first reading: adopted on 4 November
+    2022. National Assembly, first reading: adopted with changes on 10 January 2023. Joint committee: agreement (25 January
+    2023). Joint text adopted by the National Assembly on 31 January 2023. Joint text adopted by the Senate on 7 February
+    2023. The Constitutional Council, in decision No. 2023-848 DC of 9 March 2023, found the law partly contrary to the Constitution.
+    In the numbering of the final text, it struck down articles 46, 48, 49, 55, 65, 79, 94, 97, 111, 113 and 115. Promulgated
+    on 10 March 2023.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N46539
+    - source_id: fr_an_adopted_text_2023_175_text
+      location: T.A. No. 72 of 31 January 2023
+    - source_id: fr_cc_renewables_acceleration_page
+      location: operative part
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-asap-law-2020
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 307 (Senate, session 2019-2020)
+  title: Law on speeding up and simplifying public action
+  title_local: Loi n° 2020-1525 du 7 décembre 2020 d'accélération et de simplification de l'action publique
+  short_title: Public Action Simplification Law (2020)
+  public_law: Law No. 2020-1525
+  enactment_date: '2020-12-07'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Simplifies many procedures, among them those for industrial sites.
+  status_note: 'Filed in the Senate on 5 February 2020. Accelerated procedure. Senate, first reading: adopted on 5 March 2020.
+    National Assembly, first reading: adopted with changes on 6 October 2020. Joint committee: agreement (22 October 2020).
+    Joint text adopted by the Senate on 27 October 2020. Joint text adopted by the National Assembly on 28 October 2020. The
+    Constitutional Council, in decision No. 2020-807 DC of 3 December 2020, found the law partly contrary to the Constitution.
+    Promulgated on 7 December 2020. A special committee examined it in the National Assembly and the Senate.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N38690
+    - source_id: fr_an_adopted_text_2020_1525_text
+      location: T.A. No. 491 of 28 October 2020
+    effective_date: '2020-12-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-budget-framework-reform-2021
+  congress: 15
+  bill_type: member_bill
+  bill_number: No. 4110 (National Assembly, 15th legislature)
+  title: Organic law on the modernisation of public finance management
+  title_local: Loi n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques
+  short_title: Reform of the Organic Law on Finance Laws (2021)
+  public_law: Organic Law No. 2021-1836
+  enactment_date: '2021-12-28'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Changes the organic law that governs finance laws, including multi-year planning and the information given to Parliament.
+  status_note: 'Filed in the National Assembly on 4 May 2021. Accelerated procedure. National Assembly, first reading: adopted
+    on 19 July 2021. Senate, first reading: adopted with changes on 27 September 2021. Joint committee: agreement (16 November
+    2021). Joint text adopted by the National Assembly on 18 November 2021. Joint text adopted by the Senate on 24 November
+    2021. The Constitutional Council, in decision No. 2021-831 DC of 23 December 2021, found the law partly contrary to the
+    Constitution. Promulgated on 28 December 2021. A special committee examined it in the National Assembly.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N42349
+    - source_id: fr_an_adopted_text_2021_1836_text
+      location: T.A. No. 694 of 18 November 2021
+    effective_date: '2021-12-28'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-circular-economy-law-2020
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 660 (Senate, session 2018-2019)
+  title: Law on the fight against waste and on the circular economy
+  title_local: Loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire
+  short_title: Anti-Waste and Circular Economy Law (2020)
+  public_law: Law No. 2020-105
+  enactment_date: '2020-02-10'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Reworks waste rules and the system in which producers pay for the end of life of their products.
+  status_note: 'Filed in the Senate on 10 July 2019. Accelerated procedure. Senate, first reading: adopted on 27 September
+    2019. National Assembly, first reading: adopted with changes on 19 December 2019. Joint committee: agreement (9 January
+    2020). Joint text adopted by the National Assembly on 21 January 2020. Joint text adopted by the Senate on 30 January
+    2020. Promulgated on 10 February 2020.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N37641
+    - source_id: fr_an_adopted_text_2020_105_text
+      location: T.A. No. 385 of 21 January 2020
+    effective_date: '2020-02-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-climate-resilience-law-2021
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 3875 (National Assembly, 15th legislature)
+  title: Law on the fight against climate change and stronger resilience to its effects
+  title_local: Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience
+    face à ses effets
+  short_title: Climate and Resilience Law (2021)
+  public_law: Law No. 2021-1104
+  enactment_date: '2021-08-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Wide climate law on consumption, production, transport, housing and land use. It opened the reform of the Mining
+    Code and created biogas production certificates.
+  status_note: 'Filed in the National Assembly on 10 February 2021. Accelerated procedure. National Assembly, first reading:
+    adopted on 4 May 2021. Senate, first reading: adopted with changes on 29 June 2021. Joint committee: agreement (13 July
+    2021). Joint text adopted by the Senate on 20 July 2021. Joint text adopted by the National Assembly on 20 July 2021.
+    The Constitutional Council, in decision No. 2021-825 DC of 13 August 2021, found the law partly contrary to the Constitution.
+    It struck down, among others, articles 16, 34, 38, 84, 102, 105, 152, 161, 168, 195, 204, 221, 235 and 255. Promulgated
+    on 22 August 2021. A special committee examined it in the National Assembly.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L15N41668
+    - source_id: fr_an_adopted_text_2021_1104_text
+      location: T.A. No. 651 of 20 July 2021
+    - source_id: fr_cc_2021_825_dc_text
+      location: operative part
+    effective_date: '2021-08-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-coal-conversion-law-2025
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 324 (Senate, session 2024-2025)
+  title: Law on converting coal power plants to fuels that emit less carbon dioxide
+  title_local: Loi n° 2025-336 du 14 avril 2025 visant à convertir des centrales à charbon vers des combustibles moins émetteurs
+    en dioxyde de carbone pour permettre une transition écologique plus juste socialement
+  short_title: Coal Plant Conversion Law (2025)
+  public_law: Law No. 2025-336
+  enactment_date: '2025-04-14'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Allows coal power plants to be converted to other fuels and gives converted plants access to capacity payments.
+  status_note: 'Filed in the Senate on 11 February 2025. Accelerated procedure. Senate, first reading: adopted on 25 March
+    2025. National Assembly, first reading: adopted without change on 7 April 2025. Promulgated on 14 April 2025.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N51485
+    - source_id: fr_an_adopted_text_2025_336_text
+      location: T.A. No. 95 of 8 April 2025
+    effective_date: '2025-04-14'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-edf-public-ownership-law-2024
+  congress: 16
+  bill_type: member_bill
+  bill_number: No. 671 (National Assembly, 16th legislature)
+  title: Law to protect the Électricité de France group from being split up
+  title_local: Loi n° 2024-330 du 11 avril 2024 visant à protéger le groupe Électricité de France d'un démembrement
+  short_title: EDF Public Ownership Law (2024)
+  public_law: Law No. 2024-330
+  enactment_date: '2024-04-11'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Writes full State ownership of Électricité de France into the Energy Code.
+  status_note: 'Filed in the National Assembly on 27 December 2022. National Assembly, first reading: adopted on 9 February
+    2023. Senate, first reading: adopted with changes on 6 April 2023. National Assembly, second reading: adopted with changes
+    on 4 May 2023. Senate, second reading: adopted with changes on 24 January 2024. National Assembly, third reading: adopted
+    with changes on 29 February 2024. Senate, third reading: adopted on 3 April 2024. Promulgated on 11 April 2024.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N46921
+    - source_id: fr_an_adopted_text_2024_330_text
+      location: T.A. No. 243 of 29 February 2024
+    effective_date: '2024-04-11'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data. The open data label the last Senate vote as a change, but
+      the law was promulgated without a further reading.
+- legislation_id: fr-energy-climate-law-2019
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 1908 (National Assembly, 15th legislature)
+  title: Law on energy and the climate
+  title_local: Loi n° 2019-1147 du 8 novembre 2019 relative à l'énergie et au climat
+  short_title: Energy and Climate Law (2019)
+  public_law: Law No. 2019-1147
+  enactment_date: '2019-11-08'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Rewrites the aims of energy policy, provides for a five-year energy planning law, limits power plants burning fossil
+    fuels, and changes the rules on energy savings certificates and on regulated access to nuclear power.
+  status_note: 'Filed in the National Assembly on 30 April 2019. Accelerated procedure. National Assembly, first reading:
+    adopted on 28 June 2019. Senate, first reading: adopted with changes on 18 July 2019. Joint committee: agreement (25 July
+    2019). Joint text adopted by the National Assembly on 11 September 2019. Joint text adopted by the Senate on 26 September
+    2019. The Constitutional Council, in decision No. 2019-791 DC of 7 November 2019, found the law in line with the Constitution,
+    with reservations on its reading. Promulgated on 8 November 2019.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N37447
+    - source_id: fr_an_adopted_text_2019_1147_text
+      location: T.A. No. 330 of 11 September 2019
+    - source_id: fr_cc_2019_791_dc_text
+      location: operative part
+    effective_date: '2019-11-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-energy-programming-bill-2024
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 555 (Senate, session 2023-2024)
+  title: Bill on national programming and simpler rules in the energy sector
+  title_local: Programmation nationale et simplification normative dans le secteur économique de l’énergie
+  short_title: Energy Programming Bill (2024)
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_one_chamber
+  category: proposal
+  summary: Would set national energy objectives in law, among them objectives for nuclear power, renewable energy and grids.
+  status_note: 'Filed in the Senate on 26 April 2024. Senate, first reading: adopted on 16 October 2024. National Assembly,
+    first reading: rejected on 24 June 2025. Senate, second reading: adopted with changes on 8 July 2025. Sent to the National
+    Assembly for second reading on 9 July 2025 (No. 1685). No later step was found.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L16N49849
+    - source_id: fr_an_bill_1685_text
+      location: articles 1 to 7
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- legislation_id: fr-eu-adaptation-bill-2025
+  congress: 17
+  bill_type: government_bill
+  bill_number: No. 118 (Senate, session 2025-2026)
+  title: Bill adapting national law to European Union law on the economy, finance, the environment, energy, transport, health
+    and agriculture
+  title_local: Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique,
+    financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche
+  short_title: EU Adaptation Bill (2025)
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_one_chamber
+  category: proposal
+  summary: Would bring national law into line with European Union rules, among them the 2024 reform of electricity markets.
+  status_note: 'Filed in the Senate on 10 November 2025. Accelerated procedure. Senate, first reading: adopted on 18 February
+    2026. Sent to the National Assembly on 20 February 2026 (No. 2518). The open data show committee work in the National
+    Assembly planned for January 2027.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N53140
+    - source_id: fr_an_bill_2518_text
+      location: title on energy
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- legislation_id: fr-eu-adaptation-bill-2026
+  congress: 17
+  bill_type: government_bill
+  bill_number: No. 192 (Senate, session 2026-2027)
+  title: Bill adapting national law to European Union law on the economy, finance, energy, consumer affairs and other fields
+  title_local: Projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique,
+    financière, énergétique, de consommation, de santé et de travail
+  short_title: EU Adaptation Bill (2026)
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Second pending bill that would bring national law into line with European Union rules, including rules on energy.
+  status_note: Filed in the Senate on 25 November 2026. Accelerated procedure. No later step was found.
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N55318
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted. The text of the bill was not consulted.
+- legislation_id: fr-eu-adaptation-law-2021
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 535 (Senate, session 2020-2021)
+  title: Law adapting national law to European Union law on transport, the environment, the economy and finance
+  title_local: Loi n° 2021-1308 du 8 octobre 2021 portant diverses dispositions d'adaptation au droit de l'Union européenne
+    dans le domaine des transports, de l'environnement, de l'économie et des finances
+  short_title: EU Adaptation Law (2021)
+  public_law: Law No. 2021-1308
+  enactment_date: '2021-10-08'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Brings national law into line with several European Union rules, including those on conflict minerals.
+  status_note: 'Filed in the Senate on 14 April 2021. Accelerated procedure. Senate, first reading: adopted on 19 May 2021.
+    National Assembly, first reading: adopted with changes on 6 July 2021. Joint committee: agreement (14 September 2021).
+    Joint text adopted by the Senate on 21 September 2021. Joint text adopted by the National Assembly on 28 September 2021.
+    Promulgated on 8 October 2021.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L15N42238
+    - source_id: fr_an_adopted_text_2021_1308_text
+      location: T.A. No. 664 of 28 September 2021
+    effective_date: '2021-10-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-eu-adaptation-law-2023
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 140 (Senate, session 2022-2023)
+  title: Law adapting national law to European Union law on the economy, health, labour, transport and agriculture
+  title_local: Loi n° 2023-171 du 9 mars 2023 portant diverses dispositions d'adaptation au droit de l'Union européenne dans
+    les domaines de l'économie, de la santé, du travail, des transports et de l'agriculture
+  short_title: EU Adaptation Law (2023)
+  public_law: Law No. 2023-171
+  enactment_date: '2023-03-09'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Brings national law into line with European Union rules in several fields. Article 12 of the law was later changed
+    by the Green Industry Law.
+  status_note: 'Filed in the Senate on 23 November 2022. Accelerated procedure. Senate, first reading: adopted on 13 December
+    2022. National Assembly, first reading: adopted with changes on 24 January 2023. Joint committee: agreement (10 February
+    2023). Joint text adopted by the Senate on 16 February 2023. Joint text adopted by the National Assembly on 28 February
+    2023. Promulgated on 9 March 2023.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N46734
+    - source_id: fr_an_adopted_text_2023_171_text
+      location: T.A. No. 81 of 28 February 2023
+    effective_date: '2023-03-09'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-eu-adaptation-law-2024
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 112 (Senate, session 2023-2024)
+  title: Law adapting national law to European Union law on the economy, finance, ecological transition, criminal law, social
+    law and agriculture
+  title_local: Loi n° 2024-364 du 22 avril 2024 portant diverses dispositions d'adaptation au droit de l'Union européenne
+    en matière d'économie, de finances, de transition écologique, de droit pénal, de droit social et en matière agricole
+  short_title: EU Adaptation Law (2024)
+  public_law: Law No. 2024-364
+  enactment_date: '2024-04-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Brings national law into line with European Union rules, including those on batteries, the carbon border levy and
+    emission allowances.
+  status_note: 'Filed in the Senate on 15 November 2023. Accelerated procedure. Senate, first reading: adopted on 20 December
+    2023. National Assembly, first reading: adopted with changes on 18 March 2024. Joint committee: agreement (4 April 2024).
+    Joint text adopted by the Senate on 9 April 2024. Joint text adopted by the National Assembly on 10 April 2024. Promulgated
+    on 22 April 2024. A special committee examined it in the Senate.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N48908
+    - source_id: fr_an_adopted_text_2024_364_text
+      location: T.A. No. 287 of 10 April 2024
+    effective_date: '2024-04-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-eu-adaptation-law-2025
+  congress: 17
+  bill_type: government_bill
+  bill_number: No. 529 (National Assembly, 17th legislature)
+  title: Law adapting national law to European Union law on the economy, finance, the environment, energy, transport, health
+    and the movement of persons
+  title_local: Loi n° 2025-391 du 30 avril 2025 portant diverses dispositions d'adaptation au droit de l'Union européenne
+    en matière économique, financière, environnementale, énergétique, de transport, de santé et de circulation des personnes
+  short_title: EU Adaptation Law (2025)
+  public_law: Law No. 2025-391
+  enactment_date: '2025-04-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Brings national law into line with European Union rules, among them those on electricity markets, renewable energy
+    and energy efficiency.
+  status_note: 'Filed in the National Assembly on 31 October 2024. Accelerated procedure. National Assembly, first reading:
+    adopted on 17 February 2025. Senate, first reading: adopted with changes on 10 March 2025. Joint committee: agreement
+    (1 April 2025). Joint text adopted by the National Assembly on 2 April 2025. Joint text adopted by the Senate on 3 April
+    2025. The Constitutional Council, in decision No. 2025-879 DC of 29 April 2025, found the law in line with the Constitution.
+    Promulgated on 30 April 2025.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N50796
+    - source_id: fr_an_adopted_text_2025_391_text
+      location: T.A. No. 87 of 2 April 2025
+    - source_id: fr_cc_2025_879_dc_text
+      location: operative part
+    effective_date: '2025-04-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-finance-law-2021
+  congress: 15
+  bill_type: budget
+  bill_number: No. 3360 (National Assembly, 15th legislature)
+  title: Finance law for 2021
+  title_local: Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021
+  short_title: Finance Law for 2021
+  public_law: Law No. 2020-1721
+  enactment_date: '2020-12-29'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Yearly budget of the State for 2021. It sets taxes and opens credits by mission and programme.
+  status_note: 'Filed in the National Assembly on 28 September 2020. National Assembly, first reading: adopted on 17 November
+    2020. Senate, first reading: adopted with changes on 8 December 2020. Joint committee: no agreement (9 December 2020).
+    National Assembly, new reading: adopted on 15 December 2020. Senate, new reading: rejected on 16 December 2020. National
+    Assembly, final reading: adopted on 17 December 2020. The Constitutional Council, in decision No. 2020-813 DC of 28 December
+    2020, found the law partly contrary to the Constitution. Promulgated on 29 December 2020.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N40245
+    - source_id: fr_an_adopted_text_2020_1721_text
+      location: T.A. No. 538 of 17 December 2020
+    effective_date: '2020-12-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-finance-law-2022
+  congress: 15
+  bill_type: budget
+  bill_number: No. 4482 (National Assembly, 15th legislature)
+  title: Finance law for 2022
+  title_local: Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022
+  short_title: Finance Law for 2022
+  public_law: Law No. 2021-1900
+  enactment_date: '2021-12-30'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Yearly budget of the State for 2022. It sets taxes and opens credits by mission and programme. Mission for ecology,
+    sustainable development and mobility: 21,577,007,728 euros in commitment authorisations and 21,248,916,288 euros in payment
+    appropriations. Mission France 2030: 34,009,300,000 euros and 7,003,621,863 euros.'
+  status_note: 'Filed in the National Assembly on 22 September 2021. National Assembly, first reading: adopted on 16 November
+    2021. Senate, first reading: rejected on 23 November 2021. Joint committee: no agreement (1 December 2021). National Assembly,
+    new reading: adopted on 10 December 2021. Senate, new reading: rejected on 14 December 2021. National Assembly, final
+    reading: adopted on 15 December 2021. The Constitutional Council, in decision No. 2021-833 DC of 28 December 2021, found
+    the law partly contrary to the Constitution. It struck down, among others, articles 93, 97, 118, 120, 137, 166, 190 and
+    206. Promulgated on 30 December 2021.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N42785
+    - source_id: fr_an_adopted_text_2021_1900_text
+      location: T.A. No. 737 of 15 December 2021
+    - source_id: fr_cc_2021_833_dc_text
+      location: operative part
+    - source_id: fr_an_finance_law_2022_tables_text
+      location: States B and D
+    effective_date: '2021-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-finance-law-2023
+  congress: 16
+  bill_type: budget
+  bill_number: No. 273 (National Assembly, 16th legislature)
+  title: Finance law for 2023
+  title_local: Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023
+  short_title: Finance Law for 2023
+  public_law: Law No. 2022-1726
+  enactment_date: '2022-12-30'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Yearly budget of the State for 2023. It sets taxes and opens credits by mission and programme. Mission for ecology,
+    sustainable development and mobility: 38,974,651,770 euros in commitment authorisations and 37,490,084,499 euros in payment
+    appropriations. Mission France 2030: 262,500,000 euros and 6,087,628,199 euros.'
+  status_note: 'Filed in the National Assembly on 26 September 2022. National Assembly, first reading: deemed adopted under
+    article 49(3) of the Constitution on 4 November 2022. Senate, first reading: adopted with changes on 6 December 2022.
+    Joint committee: no agreement (7 December 2022). National Assembly, new reading: deemed adopted under article 49(3) of
+    the Constitution on 13 December 2022. Senate, new reading: rejected on 15 December 2022. National Assembly, final reading:
+    deemed adopted under article 49(3) of the Constitution on 17 December 2022. The Constitutional Council, in decision No.
+    2022-847 DC of 29 December 2022, found the law partly contrary to the Constitution. It struck down articles 82, 83, 98,
+    142, 143, 171 and 187. Promulgated on 30 December 2022.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N45988
+    - source_id: fr_an_ta51_finance_law_2023_text
+      location: T.A. No. 51 of 17 December 2022
+    - source_id: fr_cc_2022_847_dc_text
+      location: operative part
+    - source_id: fr_an_finance_law_2023_tables_text
+      location: States B and D
+    effective_date: '2022-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-finance-law-2024
+  congress: 16
+  bill_type: budget
+  bill_number: No. 1680 (National Assembly, 16th legislature)
+  title: Finance law for 2024
+  title_local: Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024
+  short_title: Finance Law for 2024
+  public_law: Law No. 2023-1322
+  enactment_date: '2023-12-29'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Yearly budget of the State for 2024. It sets taxes and opens credits by mission and programme. Mission for ecology,
+    sustainable development and mobility: 24,103,112,477 euros in commitment authorisations and 21,618,029,487 euros in payment
+    appropriations. Mission France 2030: 0 euros and 7,701,710,000 euros.'
+  status_note: 'Filed in the National Assembly on 27 September 2023. National Assembly, first reading: deemed adopted under
+    article 49(3) of the Constitution on 9 November 2023. Senate, first reading: adopted with changes on 12 December 2023.
+    Joint committee: no agreement (12 December 2023). National Assembly, new reading: deemed adopted under article 49(3) of
+    the Constitution on 18 December 2023. Senate, new reading: rejected on 19 December 2023. National Assembly, final reading:
+    deemed adopted under article 49(3) of the Constitution on 21 December 2023. The Constitutional Council, in decision No.
+    2023-862 DC of 28 December 2023, found the law partly contrary to the Constitution. It struck down articles 31, 108, 109,
+    190, 193, 197, 198, 199, 208, 215, 233, 239 and 242. Promulgated on 29 December 2023.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N48397
+    - source_id: fr_an_ta223_finance_law_2024_text
+      location: T.A. No. 223 of 21 December 2023
+    - source_id: fr_cc_2023_862_dc_text
+      location: operative part
+    - source_id: fr_an_finance_law_2024_tables_text
+      location: States B and D
+    effective_date: '2023-12-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-finance-law-2025
+  congress: 17
+  bill_type: budget
+  bill_number: No. 324 (National Assembly, 17th legislature)
+  title: Finance law for 2025
+  title_local: Loi n° 2025-127 du 14 février 2025 de finances pour 2025
+  short_title: Finance Law for 2025
+  public_law: Law No. 2025-127
+  enactment_date: '2025-02-14'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Yearly budget of the State for 2025. It sets taxes and opens credits by mission and programme. Mission for ecology,
+    sustainable development and mobility: 22,928,096,894 euros in commitment authorisations and 21,704,135,923 euros in payment
+    appropriations. Mission France 2030: 0 euros and 5,265,285,842 euros.'
+  status_note: 'Filed in the National Assembly on 10 October 2024. National Assembly, first reading: rejected on 12 November
+    2024. Senate, first reading: adopted with changes on 23 January 2025. Joint committee: agreement (3 February 2025). Joint
+    text adopted by the Senate on 6 February 2025. Joint text deemed adopted under article 49(3) of the Constitution by the
+    National Assembly on 5 February 2025. The Constitutional Council, in decision No. 2025-874 DC of 13 February 2025, found
+    the law partly contrary to the Constitution. In the numbering of the final text, it struck down articles 108, 155, 174,
+    176, 177, 179, 180, 181, 187 and 194. Promulgated on 14 February 2025.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N50198
+    - source_id: fr_an_ta42_finance_law_2025_text
+      location: T.A. No. 42 of 5 February 2025
+    - source_id: fr_cc_2025_874_dc_text
+      location: operative part
+    - source_id: fr_an_finance_law_2025_tables_text
+      location: States B and D
+    effective_date: '2025-02-14'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-finance-law-2026
+  congress: 17
+  bill_type: budget
+  bill_number: No. 1906 (National Assembly, 17th legislature)
+  title: Finance law for 2026
+  title_local: Loi n° 2026-103 du 19 février 2026 de finances pour 2026
+  short_title: Finance Law for 2026
+  public_law: Law No. 2026-103
+  enactment_date: '2026-02-19'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: 'Yearly budget of the State for 2026. It sets taxes and opens credits by mission and programme. Mission for ecology,
+    sustainable development and mobility: 25,420,999,117 euros in commitment authorisations and 22,762,823,002 euros in payment
+    appropriations. Mission France 2030: 450,000,000 euros and 4,397,829,332 euros.'
+  status_note: 'Filed in the National Assembly on 14 October 2025. National Assembly, first reading: rejected on 21 November
+    2025. Senate, first reading: adopted with changes on 15 December 2025. Joint committee: no agreement (2 January 2026).
+    National Assembly, new reading: deemed adopted under article 49(3) of the Constitution on 27 January 2026. Senate, new
+    reading: rejected on 29 January 2026. National Assembly, final reading: deemed adopted under article 49(3) of the Constitution
+    on 2 February 2026. The Constitutional Council, in decision No. 2026-901 DC of 19 February 2026, found the law partly
+    contrary to the Constitution. It struck down, among others, articles 124 and 170 and parts of articles 59, 69 and 99.
+    Promulgated on 19 February 2026. Motions of no confidence filed against the use of article 49(3) were rejected on 23 and
+    27 January and on 2 February 2026.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N52428
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: T.A. No. 227 of 2 February 2026
+    - source_id: fr_cc_2026_901_dc_text
+      location: operative part
+    - source_id: fr_an_finance_law_2026_tables_text
+      location: States B and D
+    effective_date: '2026-02-19'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-finance-law-2027
+  congress: 17
+  bill_type: budget
+  bill_number: No. 3210 (National Assembly, 17th legislature)
+  title: Finance bill for 2027
+  title_local: Projet de loi de finances pour 2027
+  short_title: Finance Bill for 2027
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_both_chambers
+  category: appropriations
+  summary: Budget of the State for 2027. Parliament has completed its work on it, but it was not yet law on 24 December 2026.
+    No 2027 amounts are recorded.
+  status_note: 'Filed in the National Assembly on 1 October 2026. National Assembly, first reading: rejected on 4 November
+    2026. Senate, first reading: adopted with changes on 9 December 2026. Joint committee: no agreement (9 December 2026).
+    National Assembly, new reading: deemed adopted under article 49(3) of the Constitution on 16 December 2026. Senate, new
+    reading: rejected on 16 December 2026. National Assembly, final reading: deemed adopted under article 49(3) on 18 December
+    2026, after two motions of no confidence were rejected. Referred to the Constitutional Council on 21 December 2026 by
+    the Prime Minister, two groups of deputies and a group of senators.'
+  provenance:
+    sources:
+    - source_id: fr_an_file_finance_bill_2027_page
+      location: steps of the bill
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No decision of the Constitutional Council and no promulgation were found on 24 December 2026. The status
+      label means that the procedure in Parliament is complete. The Senate rejected the final version, and the National Assembly
+      had the last word.
+- legislation_id: fr-fleet-greening-bill-2025
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 965 (National Assembly, 17th legislature)
+  title: Bill to encourage low-emission vehicles in company and public fleets
+  title_local: Encourager le verdissement des flottes automobiles des entreprises et des collectivités
+  short_title: Fleet Greening Bill (2025)
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would put an environmental score for electric cars in the Environment Code and change the rules for fleets.
+  status_note: Filed in the National Assembly on 13 February 2025. No later step was found. The finance law for 2025 created
+    a tax linked to low-emission vehicles in fleets.
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N51515
+    - source_id: fr_an_bill_0965_text
+      location: article 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- legislation_id: fr-green-industry-law-2023
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 607 (Senate, session 2022-2023)
+  title: Law on green industry
+  title_local: Loi n° 2023-973 du 23 octobre 2023 relative à l'industrie verte
+  short_title: Green Industry Law (2023)
+  public_law: Law No. 2023-973
+  enactment_date: '2023-10-23'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Shortens procedures for industrial sites, creates projects of major national interest, changes public purchasing
+    rules and steers savings to industry.
+  status_note: 'Filed in the Senate on 16 May 2023. Accelerated procedure. Senate, first reading: adopted on 22 June 2023.
+    National Assembly, first reading: adopted with changes on 21 July 2023. Joint committee: agreement (10 October 2023).
+    Joint text adopted by the National Assembly on 10 October 2023. Joint text adopted by the Senate on 11 October 2023. Promulgated
+    on 23 October 2023. A special committee examined it in the National Assembly.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N47917
+    - source_id: fr_an_adopted_text_2023_973_text
+      location: T.A. No. 173 of 10 October 2023
+    effective_date: '2023-10-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-hydrocarbons-law-2017
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 155 (National Assembly, 15th legislature)
+  title: Law ending the exploration for and exploitation of hydrocarbons and containing various provisions on energy and the
+    environment
+  title_local: Loi n° 2017-1839 du 30 décembre 2017 mettant fin à la recherche ainsi qu'à l'exploitation des hydrocarbures
+    et portant diverses dispositions relatives à l'énergie et à l'environnement
+  short_title: Hydrocarbons Law (2017)
+  public_law: Law No. 2017-1839
+  enactment_date: '2017-12-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Ends the award of new permits to look for oil and gas and sets an end to production. Also deals with gas storage
+    and with the connection of biogas plants.
+  status_note: 'Filed in the National Assembly on 6 September 2017. Accelerated procedure. National Assembly, first reading:
+    adopted on 10 October 2017. Senate, first reading: adopted with changes on 8 November 2017. Joint committee: no agreement
+    (21 November 2017). National Assembly, new reading: adopted on 1 December 2017. Senate, new reading: rejected on 18 December
+    2017. National Assembly, final reading: adopted on 19 December 2017. Promulgated on 30 December 2017.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N35929
+    - source_id: fr_an_adopted_text_2017_1839_text
+      location: T.A. No. 62 of 19 December 2017
+    effective_date: '2017-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-hydrogen-ordinance-2021
+  congress: 15
+  bill_type: ordinance
+  bill_number: Ratification bill No. 4142 (National Assembly, 15th legislature)
+  title: Ordinance on hydrogen
+  title_local: Ordonnance n° 2021-167 du 17 février 2021 relative à l'hydrogène
+  short_title: Hydrogen Ordinance (2021)
+  public_law: Ordinance No. 2021-167
+  enactment_date: '2021-02-17'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Defines renewable, low-carbon and carbon-based hydrogen, sets up tracing and creates a support framework for hydrogen
+    made by electrolysis.
+  status_note: Issued by the Government under the mandate in the Energy and Climate Law of 2019. The bill to ratify it was
+    filed in the National Assembly on 5 May 2021. No vote on that bill was found.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_4142_text
+      location: statement of reasons
+    effective_date: '2021-02-17'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the ordinance was not consulted. Contents come from the official statement of reasons of the
+      ratification bill.
+- legislation_id: fr-hydropower-law-2026
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 2334 (National Assembly, 17th legislature)
+  title: Law to restart investment in hydropower and contribute to the energy transition
+  title_local: Loi n° 2026-554 du 29 juin 2026 visant à relancer les investissements dans le secteur de l'hydroélectricité
+    pour contribuer à la transition énergétique
+  short_title: Hydropower Law (2026)
+  public_law: Law No. 2026-554
+  enactment_date: '2026-06-29'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Ends most hydropower concessions above 4,500 kilowatts and replaces them with a long-term right of use, with auctions
+    of part of the capacity.
+  status_note: 'Filed in the National Assembly on 13 January 2026. Accelerated procedure. National Assembly, first reading:
+    adopted on 5 February 2026. Senate, first reading: adopted with changes on 13 April 2026. Joint committee: agreement (2
+    June 2026). Joint text adopted by the Senate on 16 June 2026. Joint text adopted by the National Assembly on 17 June 2026.
+    Promulgated on 29 June 2026.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N53530
+    - source_id: fr_an_adopted_text_2026_554_text
+      location: T.A. No. 317 of 17 June 2026
+    effective_date: '2026-06-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-industrial-grid-connection-bill-2026
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 3245 (National Assembly, 17th legislature)
+  title: Bill to cut the cost of connecting industrial sites to the power grid and speed up the electrification of industry
+  title_local: Réduire le coût de raccordement électrique des sites industriels et à accélérer l’électrification de l’industrie
+  short_title: Industrial Grid Connection Bill (2026)
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would lower the cost of grid connection for industrial sites.
+  status_note: Filed in the National Assembly on 6 October 2026. No later step was found.
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N54990
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted. The text of the bill was not consulted. The summary repeats
+      its title.
+- legislation_id: fr-innovative-nuclear-bill-2026
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 558 (Senate, session 2025-2026)
+  title: Bill to simplify procedures for the innovative nuclear industry
+  title_local: Proposition de loi visant à simplifier les procédures pour l'industrie nucléaire innovante
+  short_title: Innovative Nuclear Industry Bill (2026)
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would simplify procedures for the innovative nuclear industry.
+  status_note: Filed in the Senate on 15 April 2026. No later step was found.
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N54173
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted. The text of the bill was not consulted. The summary repeats
+      its title.
+- legislation_id: fr-mining-ordinance-2022
+  congress: 16
+  bill_type: ordinance
+  bill_number: Ratification bill No. 225 (Senate, session 2022-2023)
+  title: Ordinance containing various provisions on the Mining Code
+  title_local: Ordonnance n° 2022-1423 du 10 novembre 2022 portant diverses dispositions relatives au code minier
+  short_title: Mining Code Reform Ordinance (November 2022)
+  public_law: Ordinance No. 2022-1423
+  enactment_date: '2022-11-10'
+  legislative_status: enacted
+  category: enacted_major
+  summary: One of the ordinances that followed the mandate in the Climate and Resilience Law of 2021 to rework the Mining
+    Code.
+  status_note: Issued by the Government. A ratification bill was filed in Parliament. No vote on that bill was found.
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: 'file DLR5L16N46948: title'
+    - source_id: fr_an_adopted_text_2021_1104_text
+      location: article 81
+    effective_date: '2022-11-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Only the title, number and date were confirmed. The text of the ordinance was not consulted. Other ordinances
+      on the Mining Code of 2022 are not recorded here.
+- legislation_id: fr-mobility-law-2019
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 157 (Senate, session 2018-2019)
+  title: Mobility Orientation Law
+  title_local: Loi n° 2019-1428 du 24 décembre 2019 d'orientation des mobilités
+  short_title: Mobility Orientation Law (2019)
+  public_law: Law No. 2019-1428
+  enactment_date: '2019-12-24'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets the aims of transport policy, including the end of sales of new cars that use fossil fuels by 2040, charging
+    rules, and renewal targets for vehicle fleets.
+  status_note: 'Filed in the Senate on 26 November 2018. Accelerated procedure. Senate, first reading: adopted on 2 April
+    2019. National Assembly, first reading: adopted with changes on 18 June 2019. Joint committee: no agreement (11 July 2019).
+    National Assembly, new reading: adopted on 17 September 2019. Senate, new reading: rejected on 5 November 2019. National
+    Assembly, final reading: adopted on 19 November 2019. The Constitutional Council, in decision No. 2019-794 DC of 20 December
+    2019, found the law partly contrary to the Constitution. Promulgated on 24 December 2019.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N37029
+    - source_id: fr_an_adopted_text_2019_1428_text
+      location: T.A. No. 349 of 19 November 2019
+    effective_date: '2019-12-24'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-nuclear-acceleration-law-2023
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 100 (Senate, session 2022-2023)
+  title: Law on speeding up procedures for new nuclear installations near existing nuclear sites and on the operation of existing
+    installations
+  title_local: Loi n° 2023-491 du 22 juin 2023 relative à l'accélération des procédures liées à la construction de nouvelles
+    installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes
+  short_title: Nuclear Acceleration Law (2023)
+  public_law: Law No. 2023-491
+  enactment_date: '2023-06-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Removes the earlier limits on nuclear power from the Energy Code and shortens procedures for new reactors near
+    existing sites.
+  status_note: 'Filed in the Senate on 2 November 2022. Accelerated procedure. Senate, first reading: adopted on 24 January
+    2023. National Assembly, first reading: adopted with changes on 21 March 2023. Joint committee: agreement (4 May 2023).
+    Joint text adopted by the Senate on 9 May 2023. Joint text adopted by the National Assembly on 16 May 2023. The Constitutional
+    Council, in decision No. 2023-851 DC of 21 June 2023, found the law partly contrary to the Constitution. It struck down
+    articles 3, 4, 17, 19, 24 to 27 and 29 and part of article 9. Promulgated on 22 June 2023.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N46622
+    - source_id: fr_an_adopted_text_2023_491_text
+      location: T.A. No. 117 of 16 May 2023
+    - source_id: fr_cc_2023_851_dc_text
+      location: operative part
+    effective_date: '2023-06-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-nuclear-safety-governance-law-2024
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 229 (Senate, session 2023-2024)
+  title: Law on the organisation of nuclear safety and radiation protection governance
+  title_local: Loi n° 2024-450 du 21 mai 2024 relative à l'organisation de la gouvernance de la sûreté nucléaire et de la
+    radioprotection pour répondre au défi de la relance de la filière nucléaire
+  short_title: Nuclear Safety Governance Law (2024)
+  public_law: Law No. 2024-450
+  enactment_date: '2024-05-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Merges the nuclear safety authority and the radiation protection and safety institute into one authority from 1
+    January 2025.
+  status_note: 'Filed in the Senate on 20 December 2023. Accelerated procedure. Senate, first reading: adopted on 13 February
+    2024. National Assembly, first reading: adopted with changes on 19 March 2024. Joint committee: agreement (4 April 2024).
+    Joint text adopted by the Senate on 9 April 2024. Joint text adopted by the National Assembly on 9 April 2024. The Constitutional
+    Council, in decision No. 2024-868 DC of 17 May 2024, found the law in line with the Constitution. Promulgated on 21 May
+    2024.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N49124
+    - source_id: fr_an_adopted_text_2024_450_text
+      location: T.A. No. 283 of 9 April 2024
+    - source_id: fr_cc_2024_868_dc_text
+      location: operative part
+    effective_date: '2024-05-21'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-nuclear-sector-bill-2026
+  congress: 17
+  bill_type: government_bill
+  bill_number: No. 72 (Senate, session 2026-2027)
+  title: Bill with various provisions on the nuclear sector
+  title_local: Projet de loi portant diverses dispositions relatives au secteur nucléaire
+  short_title: Nuclear Sector Bill (2026)
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_one_chamber
+  category: proposal
+  summary: Would extend the fast procedures of the 2023 nuclear law to fuel cycle plants near existing sites and adjust safety
+    permit rules.
+  status_note: 'Filed in the Senate on 14 October 2026. Accelerated procedure. Reported by the Senate committee on 2 December
+    2026. Senate, first reading: adopted on 14 December 2026. Sent to the National Assembly on 15 December 2026 (No. 3648)
+    and referred to its Economic Affairs Committee. No later step was found.'
+  provenance:
+    sources:
+    - source_id: fr_an_file_nuclear_bill_2026_page
+      location: steps of the bill
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N55122
+    - source_id: fr_an_bill_3648_text
+      location: articles 1 to 3
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- legislation_id: fr-overseas-hydrocarbons-bill-2025
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 185 (Senate, session 2025-2026)
+  title: Bill to lift the ban on exploring for and producing hydrocarbons in overseas territories
+  title_local: Proposition de loi visant à lever dans les territoires d’outre-mer l’interdiction de recherche, d’exploration
+    et d’exploitation des hydrocarbures
+  short_title: Overseas Hydrocarbons Bill (2025)
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_one_chamber
+  category: proposal
+  summary: Would exempt overseas territories from the 2017 ban on new hydrocarbon permits.
+  status_note: 'Filed in the Senate on 3 December 2025. Senate, first reading: adopted on 29 January 2026. National Assembly,
+    first reading: rejected on 11 June 2026. It went back to the Senate for second reading on 11 June 2026. No later step
+    was found.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N53304
+    - source_id: fr_an_bill_2415_text
+      location: article 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- legislation_id: fr-pacte-law-2019
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 1088 (National Assembly, 15th legislature)
+  title: Law on the growth and transformation of companies
+  title_local: Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises
+  short_title: PACTE Law (2019)
+  public_law: Law No. 2019-486
+  enactment_date: '2019-05-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Wide company law. For industrial policy it matters because it strengthened the control of foreign investment.
+  status_note: 'Filed in the National Assembly on 19 June 2018. Accelerated procedure. National Assembly, first reading: adopted
+    on 9 October 2018. Senate, first reading: adopted with changes on 12 February 2019. Joint committee: no agreement (21
+    February 2019). National Assembly, new reading: adopted on 15 March 2019. Senate, new reading: rejected on 9 April 2019.
+    National Assembly, final reading: adopted on 11 April 2019. The Constitutional Council, in decision No. 2019-781 DC of
+    16 May 2019, found the law partly contrary to the Constitution. Promulgated on 22 May 2019. A special committee examined
+    it in the National Assembly and the Senate.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N36728
+    - source_id: fr_an_adopted_text_2019_486_text
+      location: T.A. No. 258 of 11 April 2019
+    effective_date: '2019-05-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-public-aid-fraud-law-2025
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 447 (National Assembly, 17th legislature)
+  title: Law against all fraud in public aid
+  title_local: Loi n° 2025-594 du 30 juin 2025 contre toutes les fraudes aux aides publiques
+  short_title: Public Aid Fraud Law (2025)
+  public_law: Law No. 2025-594
+  enactment_date: '2025-06-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Gives administrations more means to suspend aid and to check payments, with rules for renovation aid and energy
+    savings certificates.
+  status_note: 'Filed in the National Assembly on 15 October 2024. Accelerated procedure. National Assembly, first reading:
+    adopted on 27 January 2025. Senate, first reading: adopted with changes on 2 April 2025. Joint committee: agreement (9
+    May 2025). Joint text adopted by the National Assembly on 14 May 2025. Joint text adopted by the Senate on 21 May 2025.
+    The Constitutional Council, in decision No. 2025-887 DC of 26 June 2025, found the law partly contrary to the Constitution.
+    In the numbering of the final text, it struck down articles 3, 6 and 12 and part of article 20. Promulgated on 30 June
+    2025.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N50715
+    - source_id: fr_an_adopted_text_2025_594_text
+      location: T.A. No. 112 of 14 May 2025
+    - source_id: fr_cc_2025_887_dc_text
+      location: operative part
+    effective_date: '2025-06-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-public-finance-programming-law-2023
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 272 (National Assembly, 16th legislature)
+  title: Law on public finance programming for 2023 to 2027
+  title_local: Loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027
+  short_title: Public Finance Programming Law (2023)
+  public_law: Law No. 2023-1195
+  enactment_date: '2023-12-18'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets the path of public finances and spending ceilings by mission for several years. It is a plan and does not
+    open credits.
+  status_note: 'Filed in the National Assembly on 26 September 2022. Accelerated procedure. National Assembly, first reading:
+    rejected on 25 October 2022. Senate, first reading: adopted with changes on 2 November 2022. Joint committee: no agreement
+    (12 September 2023). National Assembly, new reading: deemed adopted under article 49(3) of the Constitution on 29 September
+    2023. Senate, new reading: vote on 16 October 2023, with no result shown in the open data. National Assembly, final reading:
+    deemed adopted under article 49(3) of the Constitution on 15 November 2023. The Constitutional Council, in decision No.
+    2023-857 DC of 14 December 2023, found the law in line with the Constitution. Promulgated on 18 December 2023.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N46346
+    - source_id: fr_an_adopted_text_2023_1195_text
+      location: T.A. No. 186 of 15 November 2023
+    effective_date: '2023-12-18'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-purchasing-power-law-2022
+  congress: 16
+  bill_type: government_bill
+  bill_number: No. 19 (National Assembly, 16th legislature)
+  title: Law on emergency measures to protect purchasing power
+  title_local: Loi n° 2022-1158 du 16 août 2022 portant mesures d'urgence pour la protection du pouvoir d'achat
+  short_title: Purchasing Power Law (2022)
+  public_law: Law No. 2022-1158
+  enactment_date: '2022-08-16'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Emergency law of summer 2022. Its energy part covers gas storage, floating gas terminals, coal plants and regulated
+    access to nuclear power.
+  status_note: 'Filed in the National Assembly on 7 July 2022. Accelerated procedure. National Assembly, first reading: adopted
+    on 21 July 2022. Senate, first reading: adopted with changes on 29 July 2022. Joint committee: agreement (2 August 2022).
+    Joint text adopted by the Senate on 3 August 2022. Joint text adopted by the National Assembly on 3 August 2022. The Constitutional
+    Council, in decision No. 2022-843 DC of 12 August 2022, found the law partly contrary to the Constitution. In the numbering
+    of the final text, it struck down article 46. Promulgated on 16 August 2022.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N45942
+    - source_id: fr_an_adopted_text_2022_1158_text
+      location: T.A. No. 12 of 3 August 2022
+    - source_id: fr_cc_2022_843_dc_text
+      location: operative part
+    effective_date: '2022-08-16'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-research-programming-law-2020
+  congress: 15
+  bill_type: government_bill
+  bill_number: No. 3234 (National Assembly, 15th legislature)
+  title: Law on research programming for 2021 to 2030
+  title_local: Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant
+    diverses dispositions relatives à la recherche et à l'enseignement supérieur
+  short_title: Research Programming Law (2020)
+  public_law: Law No. 2020-1674
+  enactment_date: '2020-12-24'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets a ten-year spending path for public research. The yearly budget laws still open the money.
+  status_note: 'Filed in the National Assembly on 22 July 2020. Accelerated procedure. National Assembly, first reading: adopted
+    on 23 September 2020. Senate, first reading: adopted with changes on 30 October 2020. Joint committee: agreement (9 November
+    2020). Joint text adopted by the National Assembly on 17 November 2020. Joint text adopted by the Senate on 20 November
+    2020. The Constitutional Council, in decision No. 2020-810 DC of 21 December 2020, found the law partly contrary to the
+    Constitution. Promulgated on 24 December 2020.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_15_page
+      location: file DLR5L15N40171
+    - source_id: fr_an_adopted_text_2020_1674_text
+      location: T.A. No. 501 of 17 November 2020
+    effective_date: '2020-12-24'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-simplification-law-2026
+  congress: 17
+  bill_type: government_bill
+  bill_number: No. 550 (Senate, session 2023-2024)
+  title: Law simplifying economic life
+  title_local: Loi n° 2026-403 du 26 mai 2026 de simplification de la vie économique
+  short_title: Economic Life Simplification Law (2026)
+  public_law: Law No. 2026-403
+  enactment_date: '2026-05-26'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Simplifies rules for companies. For energy and industry it covers major projects, mining titles, biogas and public
+    purchasing.
+  status_note: 'Filed in the Senate on 24 April 2024. Accelerated procedure. Senate, first reading: adopted on 22 October
+    2024. National Assembly, first reading: adopted with changes on 17 June 2025. Joint committee: agreement (7 April 2026).
+    Joint text adopted by the National Assembly on 14 April 2026. Joint text adopted by the Senate on 15 April 2026. The Constitutional
+    Council, in decision No. 2026-903 DC of 21 May 2026, found the law partly contrary to the Constitution. In the numbering
+    of the final text, it struck down articles 7, 9, 10, 21, 23, 27, 37, 45, 48, 50, 52, 53, 58, 67, 72, 74 to 77, 79 to 81
+    and 84 and parts of articles 1 and 35. Article 50 on the powers of the energy regulator and article 67 on solar shades
+    over car parks are therefore not in force. Promulgated on 26 May 2026. A special committee examined it in the National
+    Assembly and the Senate.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L16N49868
+    - source_id: fr_an_adopted_text_2026_403_text
+      location: T.A. No. 273 of 14 April 2026
+    - source_id: fr_cc_2026_903_dc_page
+      location: operative part
+    effective_date: '2026-05-26'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-special-law-2024
+  congress: 17
+  bill_type: budget
+  bill_number: No. 711 (National Assembly, 17th legislature)
+  title: Special law under article 45 of the Organic Law on Finance Laws, for 2025
+  title_local: Loi n° 2024-1188 du 20 décembre 2024 spéciale prévue par l'article 45 de la loi organique du 1er août 2001
+    relative aux lois de finances
+  short_title: Special law before the 2025 budget
+  public_law: Law No. 2024-1188
+  enactment_date: '2024-12-20'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Stopgap law because the budget for 2025 was not adopted in time. It allows the State to go on collecting taxes
+    and to borrow until the budget is adopted.
+  status_note: 'Filed in the National Assembly on 11 December 2024. National Assembly, first reading: adopted on 16 December
+    2024. Senate, first reading: adopted on 18 December 2024. Promulgated on 20 December 2024. The finance law for 2025 followed
+    on 14 February 2025.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N51079
+    - source_id: fr_an_adopted_text_2024_1188_text
+      location: T.A. No. 20 of 16 December 2024
+    effective_date: '2024-12-20'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-special-law-2025
+  congress: 17
+  bill_type: budget
+  bill_number: No. 2269 (National Assembly, 17th legislature)
+  title: Special law under article 45 of the Organic Law on Finance Laws, for 2026
+  title_local: Loi n° 2025-1316 du 26 décembre 2025 spéciale prévue par l'article 45 de la loi organique n° 2001-692 du 1er
+    août 2001 relative aux lois de finances
+  short_title: Special law before the 2026 budget
+  public_law: Law No. 2025-1316
+  enactment_date: '2025-12-26'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Stopgap law because the budget for 2026 was not adopted in time. It allows the State to go on collecting taxes
+    and to borrow until the budget is adopted.
+  status_note: 'Filed in the National Assembly on 22 December 2025. National Assembly, first reading: adopted on 23 December
+    2025. Senate, first reading: adopted on 23 December 2025. Promulgated on 26 December 2025. The finance law for 2026 followed
+    on 19 February 2026.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N53386
+    - source_id: fr_an_adopted_text_2025_1316_text
+      location: T.A. No. 207 of 23 December 2025
+    effective_date: '2025-12-26'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-third-party-finance-law-2023
+  congress: 16
+  bill_type: member_bill
+  bill_number: No. 574 (National Assembly, 16th legislature)
+  title: Law opening third-party financing to the State, its public bodies and local authorities for energy renovation
+  title_local: Loi n° 2023-222 du 30 mars 2023 visant à ouvrir le tiers financement à l'Etat, à ses établissements publics
+    et aux collectivités territoriales pour favoriser les travaux de rénovation énergétique
+  short_title: Third-Party Financing Law (2023)
+  public_law: Law No. 2023-222
+  enactment_date: '2023-03-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Allows a five-year trial in which public bodies pay for energy renovation of buildings over time.
+  status_note: 'Filed in the National Assembly on 29 November 2022. Accelerated procedure. National Assembly, first reading:
+    adopted on 19 January 2023. Senate, first reading: adopted with changes on 16 February 2023. Joint committee: agreement
+    (9 March 2023). Joint text adopted by the Senate on 21 March 2023. Joint text adopted by the National Assembly on 22 March
+    2023. Promulgated on 30 March 2023.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_16_page
+      location: file DLR5L16N46753
+    - source_id: fr_an_adopted_text_2023_222_text
+      location: T.A. No. 94 of 22 March 2023
+    effective_date: '2023-03-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data.
+- legislation_id: fr-urban-planning-simplification-law-2025
+  congress: 17
+  bill_type: member_bill
+  bill_number: No. 1240 (National Assembly, 17th legislature)
+  title: Law simplifying urban planning and housing law
+  title_local: Loi n° 2025-1129 du 26 novembre 2025 de simplification du droit de l'urbanisme et du logement
+  short_title: Urban Planning Simplification Law (2025)
+  public_law: Law No. 2025-1129
+  enactment_date: '2025-11-26'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Simplifies planning rules. It also eases the duty to fit solar shades on car parks.
+  status_note: 'Filed in the National Assembly on 1 April 2025. Accelerated procedure. National Assembly, first reading: adopted
+    on 15 May 2025. Senate, first reading: adopted with changes on 17 June 2025. Joint committee: agreement (7 July 2025).
+    Joint text adopted by the National Assembly on 15 October 2025. The Constitutional Council, in decision No. 2025-896 DC
+    of 20 November 2025, found the law partly contrary to the Constitution. It struck down, among others, articles 5, 6, 10
+    to 14, 16, 27, 28, 30 and 31. Promulgated on 26 November 2025.'
+  provenance:
+    sources:
+    - source_id: fr_an_open_data_files_17_page
+      location: file DLR5L17N51852
+    - source_id: fr_an_adopted_text_2025_1129_text
+      location: T.A. No. 172 of 15 October 2025
+    - source_id: fr_cc_2025_896_dc_text
+      location: operative part
+    effective_date: '2025-11-26'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published version on the official law portal could not be consulted. Contents were read in the text adopted
+      by the National Assembly, and dates come from its open data. The vote of the Senate on the joint text is missing from
+      the open data.
+provisions:
+- provision_id: fr-amending-finance-law-1-2022:state-shareholdings
+  legislation_id: fr-amending-finance-law-1-2022
+  section: budget table (State B)
+  heading: Money for State shareholdings
+  effect: appropriates
+  instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  institutions_affected:
+  - fr_ape
+  sectors_affected:
+  - nuclear
+  - capital_mobilization
+  amount_eur: 12732000000
+  fiscal_measure: appropriated
+  effective_date: '2022-08-16'
+  summary: Opens 12.732 billion euros to pay for operations of the State as a shareholder. The law does not name the companies.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2022_1157_text
+      location: budget table (State B)
+    effective_date: '2022-08-16'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-aper-law-2023:acceleration-zones
+  legislation_id: fr-aper-law-2023
+  section: article 3
+  heading: Zones to speed up renewable energy
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_sub_municipalities
+  - fr_sub_prefects
+  sectors_affected:
+  - solar
+  - wind
+  - geothermal
+  techs_affected:
+  - Solar
+  - Wind
+  - Geothermal
+  effective_date: '2023-03-10'
+  summary: Municipalities propose zones where renewable energy projects are to be encouraged.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_175_text
+      location: article 3
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-aper-law-2023:agrivoltaics
+  legislation_id: fr-aper-law-2023
+  section: article 11 decies
+  heading: Solar power on farmland
+  effect: establishes
+  instruments:
+  - standards_certification_testing
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - solar
+  techs_affected:
+  - Solar
+  effective_date: '2023-03-10'
+  summary: Defines solar installations that serve farming and sets the conditions for them.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_175_text
+      location: article 11 decies
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-aper-law-2023:car-parks
+  legislation_id: fr-aper-law-2023
+  section: article 11
+  heading: Solar shades on car parks
+  effect: establishes
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - solar
+  techs_affected:
+  - Solar
+  effective_date: '2023-03-10'
+  summary: Requires solar shades on at least half of the surface of outdoor car parks larger than 1,500 square metres.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_175_text
+      location: article 11
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-aper-law-2023:grid-connection
+  legislation_id: fr-aper-law-2023
+  section: articles 6 bis to 6 ter D
+  heading: Grid connection
+  effect: amends
+  instruments:
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_rte
+  - fr_cre
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: '2023-03-10'
+  summary: Lets network operators plan and start grid works earlier and changes the rules on connection.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_175_text
+      location: articles 6 bis to 6 ter D
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-aper-law-2023:offshore-wind
+  legislation_id: fr-aper-law-2023
+  section: articles 12 to 16
+  heading: Wind power at sea
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_cndp
+  - fr_rte
+  sectors_affected:
+  - wind
+  - grid_equipment
+  techs_affected:
+  - Wind
+  - Electric Grid
+  effective_date: '2023-03-10'
+  summary: Provides for maps of priority zones at sea for ten years and changes procedures for offshore wind and its grid
+    connection.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_175_text
+      location: articles 12 to 16
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-aper-law-2023:public-interest
+  legislation_id: fr-aper-law-2023
+  section: article 4
+  heading: Overriding public interest
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_sub_prefects
+  sectors_affected:
+  - solar
+  - wind
+  - batteries
+  techs_affected:
+  - Solar
+  - Wind
+  - Batteries
+  effective_date: '2023-03-10'
+  summary: Projects that meet conditions set by decree are deemed to meet an overriding reason of public interest under species
+    protection rules.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_175_text
+      location: article 4
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-asap-law-2020:permits
+  legislation_id: fr-asap-law-2020
+  section: articles 48 to 61
+  heading: Permits for industrial sites
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_sub_prefects
+  sectors_affected:
+  - advanced_manufacturing
+  effective_date: '2020-12-07'
+  summary: Changes environmental permit procedures, including the start of some works before the environmental permit where
+    the authority allows it.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2020_1525_text
+      location: articles 48 to 61
+    effective_date: '2020-12-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-budget-framework-reform-2021:budget-rules
+  legislation_id: fr-budget-framework-reform-2021
+  section: articles 1er to 4
+  heading: Rules for finance laws
+  effect: amends
+  instruments:
+  - public_data_information
+  financial_forms:
+  - none
+  institutions_affected:
+  - fr_min_economy
+  - fr_hcc
+  sectors_affected:
+  - capital_mobilization
+  effective_date: '2021-12-28'
+  summary: Adds a chapter on multi-year public finance planning laws and changes the rules on the contents of finance laws.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1836_text
+      location: articles 1er to 4
+    effective_date: '2021-12-28'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-circular-economy-law-2020:producer-responsibility
+  legislation_id: fr-circular-economy-law-2020
+  section: articles 8 and 9
+  heading: Producer responsibility schemes
+  effect: amends
+  instruments:
+  - circularity_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_ademe
+  - fr_min_ecology
+  sectors_affected:
+  - batteries
+  - evs
+  techs_affected:
+  - Batteries
+  - Electric Vehicles
+  effective_date: '2020-02-10'
+  summary: Rewrites the section of the Environment Code on producer responsibility, the list of products covered and the rules
+    for the bodies that run the schemes.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2020_105_text
+      location: articles 8 and 9
+    effective_date: '2020-02-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-climate-resilience-law-2021:biogas-certificates
+  legislation_id: fr-climate-resilience-law-2021
+  section: article 95
+  heading: Biogas production certificates
+  effect: establishes
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: '2021-08-22'
+  summary: Requires gas suppliers to hold biogas production certificates.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1104_text
+      location: article 95
+    effective_date: '2021-08-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-climate-resilience-law-2021:charging-buildings
+  legislation_id: fr-climate-resilience-law-2021
+  section: articles 111 and 118
+  heading: Charging in shared buildings and on the road network
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_cre
+  - fr_dgec
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2021-08-22'
+  summary: Lets network operators install shared charging equipment in residential buildings and extends help with grid connection
+    for public charging points.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1104_text
+      location: articles 111 and 118
+    effective_date: '2021-08-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-climate-resilience-law-2021:mining-code
+  legislation_id: fr-climate-resilience-law-2021
+  section: articles 65 to 81
+  heading: Mining Code reform
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgaln
+  - fr_sub_prefects
+  sectors_affected:
+  - critical_minerals
+  techs_affected:
+  - Batteries
+  - Electric Vehicles
+  - Wind
+  effective_date: '2021-08-22'
+  summary: Creates a national policy for underground resources, strengthens environmental review of mining titles and lets
+    the Government rework the mining model by ordinance.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1104_text
+      location: articles 65 to 81
+    effective_date: '2021-08-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-climate-resilience-law-2021:regional-targets
+  legislation_id: fr-climate-resilience-law-2021
+  section: article 83
+  heading: Regional targets for renewable energy
+  effect: establishes
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - fr_dgec
+  - fr_sub_regions
+  sectors_affected:
+  - solar
+  - wind
+  techs_affected:
+  - Solar
+  - Wind
+  effective_date: '2021-08-22'
+  summary: Provides for regional targets for renewable energy set by decree after consultation of the regions.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1104_text
+      location: article 83
+    effective_date: '2021-08-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-climate-resilience-law-2021:storage-tenders
+  legislation_id: fr-climate-resilience-law-2021
+  section: article 85
+  heading: Calls for storage and flexibility
+  effect: amends
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - fr_rte
+  - fr_cre
+  sectors_affected:
+  - batteries
+  - hydrogen
+  techs_affected:
+  - Batteries
+  - Green Hydrogen
+  effective_date: '2021-08-22'
+  summary: Provides for calls for tenders for storage capacity, including pumped storage, batteries and hydrogen.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1104_text
+      location: article 85
+    effective_date: '2021-08-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-coal-conversion-law-2025:conversion
+  legislation_id: fr-coal-conversion-law-2025
+  section: articles 1er and 2
+  heading: Converted plants
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - fr_dgec
+  - fr_rte
+  - fr_edf
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  - Gas
+  effective_date: '2025-04-14'
+  summary: Treats plants converted to below 550 grams of carbon dioxide per kilowatt-hour as new plants and sets rules for
+    their part in capacity auctions.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_336_text
+      location: articles 1er and 2
+    effective_date: '2025-04-14'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-coal-conversion-law-2025:state-company-plan
+  legislation_id: fr-coal-conversion-law-2025
+  section: article 4
+  heading: Conversion plan by State-owned companies
+  effect: directs_study
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_edf
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: '2025-04-14'
+  summary: Requires companies held by the State at more than 50 percent to present a plan to convert their coal plants by
+    31 December 2026.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_336_text
+      location: article 4
+    effective_date: '2025-04-14'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-edf-public-ownership-law-2024:state-capital
+  legislation_id: fr-edf-public-ownership-law-2024
+  section: article 2
+  heading: Full State ownership
+  effect: amends
+  instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  institutions_affected:
+  - fr_edf
+  - fr_ape
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2024-04-11'
+  summary: Raises the State share fixed by law from more than 70 percent to 100 percent, calls the company one of national
+    interest and provides for a contract with the State. The part held by employees can lower the State share, within a limit
+    set by decree.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_330_text
+      location: article 2
+    effective_date: '2024-04-11'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Read in the text adopted by the National Assembly on 29 February 2024. The Senate voted last, on 3 April
+      2024, and the final text could not be consulted, so the wording in force is not confirmed.
+- provision_id: fr-energy-climate-law-2019:coal
+  legislation_id: fr-energy-climate-law-2019
+  section: article 3
+  heading: Limit on power plants burning fossil fuels
+  effect: phases_out
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_rte
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: '2019-11-08'
+  summary: Allows a cap on the emissions of power plants that burn fossil fuels.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1147_text
+      location: article 3
+    effective_date: '2019-11-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-energy-climate-law-2019:hydrogen-mandate
+  legislation_id: fr-energy-climate-law-2019
+  section: article 6 octies
+  heading: Mandate for a hydrogen ordinance
+  effect: directs_study
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: '2019-11-08'
+  summary: Lets the Government set by ordinance the definitions, the tracing and a support framework for hydrogen.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1147_text
+      location: article 6 octies
+    effective_date: '2019-11-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-energy-climate-law-2019:nuclear-access
+  legislation_id: fr-energy-climate-law-2019
+  section: article 8
+  heading: Regulated access to nuclear power
+  effect: amends
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_cre
+  - fr_edf
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2019-11-08'
+  summary: Changes the rules on regulated access to power from existing nuclear plants.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1147_text
+      location: article 8
+    effective_date: '2019-11-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-energy-climate-law-2019:objectives
+  legislation_id: fr-energy-climate-law-2019
+  section: articles 1er and 1er bis A
+  heading: Energy objectives and planning law
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - nuclear
+  - solar
+  - wind
+  - fossil
+  techs_affected:
+  - Nuclear
+  - Solar
+  - Wind
+  effective_date: '2019-11-08'
+  summary: Rewrites the national energy objectives and requires a law every five years that sets the priorities of energy
+    policy.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1147_text
+      location: articles 1er and 1er bis A
+    effective_date: '2019-11-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-energy-climate-law-2019:savings-certificates
+  legislation_id: fr-energy-climate-law-2019
+  section: articles 5 and 5 bis
+  heading: Energy savings certificates
+  effect: amends
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_ademe
+  - fr_dgec
+  sectors_affected:
+  - industrial_infrastructure
+  effective_date: '2019-11-08'
+  summary: Requires regular estimates of possible savings, strengthens checks against fraud and excludes operations that raise
+    emissions.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1147_text
+      location: articles 5 and 5 bis
+    effective_date: '2019-11-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-energy-programming-bill-2024:objectives
+  legislation_id: fr-energy-programming-bill-2024
+  section: articles 1 to 7
+  heading: National energy objectives
+  effect: proposed_amendment
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - nuclear
+  - solar
+  - wind
+  - grid_equipment
+  techs_affected:
+  - Nuclear
+  - Solar
+  - Wind
+  - Electric Grid
+  effective_date: null
+  summary: Would add objectives to the Energy Code, such as keeping existing nuclear plants in operation and moving towards
+    27 gigawatts of new nuclear capacity by 2050.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_1685_text
+      location: articles 1 to 7
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- provision_id: fr-eu-adaptation-bill-2025:electricity-market
+  legislation_id: fr-eu-adaptation-bill-2025
+  section: articles on the Energy Code
+  heading: Electricity market reform
+  effect: proposed_amendment
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_cre
+  - fr_dgec
+  sectors_affected:
+  - grid_equipment
+  - nuclear
+  techs_affected:
+  - Electric Grid
+  - Nuclear
+  effective_date: null
+  summary: Would add rules on flexibility, on checks of supply offers and on direct price support for nuclear power plants.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_2518_text
+      location: title on energy
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- provision_id: fr-eu-adaptation-law-2021:conflict-minerals
+  legislation_id: fr-eu-adaptation-law-2021
+  section: article 32
+  heading: Checks on importers of conflict minerals
+  effect: establishes
+  instruments:
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgaln
+  sectors_affected:
+  - critical_minerals
+  techs_affected:
+  - Electric Grid
+  effective_date: '2021-10-08'
+  summary: Sets controls and measures for importers of tin, tantalum, tungsten and gold covered by the European rules on responsible
+    sourcing.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1308_text
+      location: article 32
+    effective_date: '2021-10-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-eu-adaptation-law-2023:sustainability-reporting
+  legislation_id: fr-eu-adaptation-law-2023
+  section: article 12 (published law)
+  heading: Mandate for sustainability reporting rules
+  effect: directs_study
+  instruments:
+  - public_data_information
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_min_economy
+  sectors_affected:
+  - capital_mobilization
+  effective_date: '2023-03-09'
+  summary: Lets the Government act by ordinance on company sustainability reporting.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_171_text
+      location: article 12 (published law)
+    effective_date: '2023-03-09'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-eu-adaptation-law-2024:batteries
+  legislation_id: fr-eu-adaptation-law-2024
+  section: articles 14 and 15
+  heading: Battery rules
+  effect: establishes
+  instruments:
+  - standards_certification_testing
+  - circularity_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_min_ecology
+  sectors_affected:
+  - batteries
+  techs_affected:
+  - Batteries
+  effective_date: '2024-04-22'
+  summary: Applies the European due diligence duties for batteries to companies with a turnover above 40 million euros and
+    sets national checks and penalties.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_364_text
+      location: articles 14 and 15
+    effective_date: '2024-04-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-eu-adaptation-law-2024:carbon-border
+  legislation_id: fr-eu-adaptation-law-2024
+  section: article 17
+  heading: Carbon border levy, transition period
+  effect: establishes
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_dgddi
+  sectors_affected:
+  - industrial_infrastructure
+  effective_date: '2024-04-22'
+  summary: Sets national rules and penalties for the transition period of the European carbon border levy.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_364_text
+      location: article 17
+    effective_date: '2024-04-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-eu-adaptation-law-2024:emission-allowances
+  legislation_id: fr-eu-adaptation-law-2024
+  section: articles 18 to 20
+  heading: Emission allowances
+  effect: amends
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_cdc
+  sectors_affected:
+  - industrial_infrastructure
+  effective_date: '2024-04-22'
+  summary: Writes the 2023 reform of the European emissions trading system into the Environment Code and extends it to shipping.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_364_text
+      location: articles 18 to 20
+    effective_date: '2024-04-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-eu-adaptation-law-2025:electricity-market
+  legislation_id: fr-eu-adaptation-law-2025
+  section: articles 20 to 22
+  heading: Electricity market rules
+  effect: amends
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_cre
+  - fr_rte
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: '2025-04-30'
+  summary: Changes the powers of the energy regulator, the rules on balancing power and the market surveillance rules.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_391_text
+      location: articles 20 to 22
+    effective_date: '2025-04-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-eu-adaptation-law-2025:planning-targets
+  legislation_id: fr-eu-adaptation-law-2025
+  section: article 23
+  heading: How energy targets are stated
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - solar
+  - wind
+  techs_affected:
+  - Solar
+  - Wind
+  effective_date: '2025-04-30'
+  summary: Lets renewable energy targets be stated as capacity awarded in tenders.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_391_text
+      location: article 23
+    effective_date: '2025-04-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-eu-adaptation-law-2025:renewables-map
+  legislation_id: fr-eu-adaptation-law-2025
+  section: article 24 bis
+  heading: Map of zones for renewable energy
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - solar
+  - wind
+  - grid_equipment
+  techs_affected:
+  - Solar
+  - Wind
+  - Electric Grid
+  - Batteries
+  effective_date: '2025-04-30'
+  summary: Requires a map of zones for renewable energy, grid links and storage.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_391_text
+      location: article 24 bis
+    effective_date: '2025-04-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-finance-law-2022:france-2030
+  legislation_id: fr-finance-law-2022
+  section: article 187
+  heading: France 2030 plan
+  effect: amends
+  instruments:
+  - rd_grant_mission
+  - demonstration_funding
+  - capital_grant
+  - public_equity
+  financial_forms:
+  - grant
+  - direct_loan
+  - equity
+  institutions_affected:
+  - fr_sgpi
+  - fr_ademe
+  - fr_anr
+  - fr_bpifrance
+  - fr_cdc
+  sectors_affected:
+  - advanced_manufacturing
+  - batteries
+  - hydrogen
+  - nuclear
+  - semiconductors
+  - critical_minerals
+  effective_date: '2021-12-30'
+  summary: Extends the rules of the Investments for the Future programmes to the France 2030 plan and allows it to fund the
+    growth and change of the industrial base.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2021_1900_text
+      location: article 187
+    effective_date: '2021-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-finance-law-2023:infra-marginal-rent
+  legislation_id: fr-finance-law-2023
+  section: article 54
+  heading: Levy on high power revenue
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - fr_dgfip
+  - fr_cre
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - Electric Grid
+  effective_date: '2022-12-30'
+  summary: Creates a contribution on part of the revenue of power producers during the energy price crisis.
+  provenance:
+    sources:
+    - source_id: fr_an_ta51_finance_law_2023_text
+      location: article 54
+    effective_date: '2022-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-finance-law-2024:bpifrance-guarantee
+  legislation_id: fr-finance-law-2024
+  section: article 188
+  heading: State guarantee for Bpifrance bonds
+  effect: establishes
+  instruments:
+  - loan_guarantee
+  financial_forms:
+  - loan_guarantee
+  institutions_affected:
+  - fr_bpifrance
+  - fr_dg_tresor
+  sectors_affected:
+  - advanced_manufacturing
+  - capital_mobilization
+  effective_date: '2023-12-29'
+  summary: Allows a State guarantee for bonds issued by Bpifrance in 2024 to fund capital-heavy production linked to France
+    2030.
+  provenance:
+    sources:
+    - source_id: fr_an_ta223_finance_law_2024_text
+      location: article 188
+    effective_date: '2023-12-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-finance-law-2024:green-industry-credit
+  legislation_id: fr-finance-law-2024
+  section: article 35
+  heading: Green industry tax credit
+  effect: establishes
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  institutions_affected:
+  - fr_dge
+  - fr_dgfip
+  - fr_ademe
+  sectors_affected:
+  - batteries
+  - solar
+  - wind
+  techs_affected:
+  - Batteries
+  - Solar
+  - Wind
+  effective_date: '2023-12-29'
+  summary: Creates a tax credit of 20 percent, or more in aided regions, for investment in making batteries, solar panels,
+    wind turbines and heat pumps. The general limit is 150 million euros per company, and up to 350 million euros in some
+    areas.
+  provenance:
+    sources:
+    - source_id: fr_an_ta223_finance_law_2024_text
+      location: article 35
+    effective_date: '2023-12-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-finance-law-2024:vehicle-weight-tax
+  legislation_id: fr-finance-law-2024
+  section: articles 97 and 99
+  heading: Tax on heavy cars
+  effect: amends
+  instruments:
+  - performance_standard
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - fr_dgfip
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2023-12-29'
+  summary: Reworks the rates of the tax based on vehicle weight.
+  provenance:
+    sources:
+    - source_id: fr_an_ta223_finance_law_2024_text
+      location: articles 97 and 99
+    effective_date: '2023-12-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-finance-law-2025:capacity-mechanism
+  legislation_id: fr-finance-law-2025
+  section: article 6
+  heading: Central capacity mechanism
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - capacity_contract
+  - tax_other
+  institutions_affected:
+  - fr_rte
+  - fr_cre
+  sectors_affected:
+  - grid_equipment
+  - fossil
+  techs_affected:
+  - Electric Grid
+  - Gas
+  - Coal
+  - Batteries
+  effective_date: '2025-02-14'
+  summary: Moves the capacity mechanism to a central model run by the grid operator and creates a tax that spreads its cost.
+  provenance:
+    sources:
+    - source_id: fr_an_ta42_finance_law_2025_text
+      location: article 6
+    effective_date: '2025-02-14'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text. The detailed
+      rules of the mechanism are in the Energy Code and in decrees.
+- provision_id: fr-finance-law-2025:fleet-tax
+  legislation_id: fr-finance-law-2025
+  section: article 8 bis
+  heading: Yearly tax linked to low-emission vehicles in fleets
+  effect: establishes
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - fr_dgfip
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2025-02-14'
+  summary: Creates a tax on companies whose fleets have too few low-emission vehicles.
+  provenance:
+    sources:
+    - source_id: fr_an_ta42_finance_law_2025_text
+      location: article 8 bis
+    effective_date: '2025-02-14'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-finance-law-2025:nuclear-payment
+  legislation_id: fr-finance-law-2025
+  section: article 4
+  heading: Universal nuclear payment
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - fr_edf
+  - fr_cre
+  - fr_dgfip
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2026-01-01'
+  summary: Replaces regulated access to nuclear power from 1 January 2026. High revenue from existing plants is taxed and
+    passed on to power users.
+  provenance:
+    sources:
+    - source_id: fr_an_ta42_finance_law_2025_text
+      location: article 4
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-finance-law-2026:green-industry-credit
+  legislation_id: fr-finance-law-2026
+  section: article 39
+  heading: Green industry tax credit, extension
+  effect: extends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  institutions_affected:
+  - fr_dge
+  - fr_dgfip
+  sectors_affected:
+  - batteries
+  - solar
+  - wind
+  techs_affected:
+  - Batteries
+  - Solar
+  - Wind
+  effective_date: null
+  summary: Extends the tax credit to projects approved up to 31 December 2028, places it under the 2025 European State aid
+    framework and changes the list of components covered. The base rate falls from 20 to 15 percent.
+  provenance:
+    sources:
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: article 39
+    - source_id: fr_an_file_finance_law_2026_page
+      location: table of implementing decrees, article 39
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it. Decree 2026-763
+      of 9 August 2026 set the start date, and the change has been in force since August 2026. The exact day is not confirmed.
+- provision_id: fr-finance-law-2026:nuclear-fuel-tax
+  legislation_id: fr-finance-law-2026
+  section: article 140
+  heading: Use of the tax on nuclear fuel
+  effect: amends
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - fr_rte
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2026-02-19'
+  summary: Assigns the tax on nuclear fuel used for power to the manager of the public transmission grid.
+  provenance:
+    sources:
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: article 140
+    effective_date: '2026-02-19'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-finance-law-2026:vehicle-taxes
+  legislation_id: fr-finance-law-2026
+  section: article 58
+  heading: Vehicle taxes
+  effect: amends
+  instruments:
+  - performance_standard
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - fr_dgfip
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2026-02-19'
+  summary: Changes the rules for taxes on vehicle registration.
+  provenance:
+    sources:
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: article 58
+    effective_date: '2026-02-19'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-fleet-greening-bill-2025:score
+  legislation_id: fr-fleet-greening-bill-2025
+  section: article 1
+  heading: Environmental score
+  effect: proposed_amendment
+  instruments:
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_ademe
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: Would define in law an environmental score based on the carbon footprint of making the car.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_0965_text
+      location: article 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- provision_id: fr-green-industry-law-2023:industry-strategy
+  legislation_id: fr-green-industry-law-2023
+  section: article 1er bis A
+  heading: National strategy for green industry
+  effect: establishes
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - fr_dge
+  - fr_sgpe
+  sectors_affected:
+  - advanced_manufacturing
+  effective_date: '2023-10-23'
+  summary: Requires a national strategy for green industry for 2023 to 2030.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_973_text
+      location: article 1er bis A
+    effective_date: '2023-10-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-green-industry-law-2023:major-projects
+  legislation_id: fr-green-industry-law-2023
+  section: article 9
+  heading: Industrial projects of major national interest
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dge
+  - fr_sub_municipalities
+  sectors_affected:
+  - advanced_manufacturing
+  - batteries
+  effective_date: '2023-10-23'
+  summary: Lets a decree name large industrial projects as being of major national interest, which opens faster changes to
+    local plans.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_973_text
+      location: article 9
+    effective_date: '2023-10-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-green-industry-law-2023:permits
+  legislation_id: fr-green-industry-law-2023
+  section: article 2
+  heading: Shorter permits for industry
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_sub_prefects
+  sectors_affected:
+  - advanced_manufacturing
+  effective_date: '2023-10-23'
+  summary: Runs the public consultation at the same time as the review of the environmental permit.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_973_text
+      location: article 2
+    effective_date: '2023-10-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-green-industry-law-2023:procurement
+  legislation_id: fr-green-industry-law-2023
+  section: articles 13 and 14
+  heading: Environmental criteria in public purchasing
+  effect: amends
+  instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  institutions_affected:
+  - fr_min_economy
+  sectors_affected:
+  - advanced_manufacturing
+  effective_date: '2023-10-23'
+  summary: Widens plans for responsible purchasing and allows exclusions linked to climate reporting duties.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_973_text
+      location: articles 13 and 14
+    effective_date: '2023-10-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-green-industry-law-2023:savings
+  legislation_id: fr-green-industry-law-2023
+  section: articles 16 to 18
+  heading: Savings for industry and the transition
+  effect: establishes
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - fr_dg_tresor
+  sectors_affected:
+  - capital_mobilization
+  effective_date: '2023-10-23'
+  summary: Creates a climate savings plan for young people and changes life insurance and investment fund rules.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_973_text
+      location: articles 16 to 18
+    effective_date: '2023-10-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-hydrocarbons-law-2017:biogas-connection
+  legislation_id: fr-hydrocarbons-law-2017
+  section: article 12
+  heading: Connection of biogas plants to gas networks
+  effect: establishes
+  instruments:
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_cre
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: '2017-12-30'
+  summary: Lets network tariffs carry part of the cost of connecting biogas plants, up to 40 percent.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2017_1839_text
+      location: article 12
+    effective_date: '2017-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-hydrocarbons-law-2017:end-of-permits
+  legislation_id: fr-hydrocarbons-law-2017
+  section: articles 2 and 3
+  heading: End of exploration and production of hydrocarbons
+  effect: phases_out
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  - Coal
+  effective_date: '2017-12-30'
+  summary: Adds a section to the Mining Code that stops the search for and production of hydrocarbons over time, and applies
+    it to pending applications.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2017_1839_text
+      location: articles 2 and 3
+    effective_date: '2017-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-hydrogen-ordinance-2021:definitions
+  legislation_id: fr-hydrogen-ordinance-2021
+  section: whole ordinance
+  heading: Definitions and tracing
+  effect: establishes
+  instruments:
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: '2021-02-17'
+  summary: Defines types of hydrogen by the way they are made and sets up guarantees of origin and of traceability.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_4142_text
+      location: statement of reasons
+    effective_date: '2021-02-17'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Drawn from the official statement of reasons.
+- provision_id: fr-hydrogen-ordinance-2021:support
+  legislation_id: fr-hydrogen-ordinance-2021
+  section: whole ordinance
+  heading: Support for hydrogen production
+  effect: establishes
+  instruments:
+  - production_incentive
+  - long_term_offtake
+  financial_forms:
+  - grant
+  institutions_affected:
+  - fr_dgec
+  - fr_ademe
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: '2021-02-17'
+  summary: Creates a support scheme for renewable or low-carbon hydrogen made by electrolysis. Projects are selected and then
+    examined one by one, with regard to price and climate effect.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_4142_text
+      location: statement of reasons
+    effective_date: '2021-02-17'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Drawn from the official statement of reasons. The bodies named are those that run the scheme according to
+      the Atlas, not according to this source.
+- provision_id: fr-hydropower-law-2026:capacity-auctions
+  legislation_id: fr-hydropower-law-2026
+  section: article 12
+  heading: Auctions of virtual capacity
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_edf
+  - fr_cre
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - Electric Grid
+  effective_date: '2026-06-29'
+  summary: Requires Électricité de France to offer virtual hydropower capacity to others for 20 years. The aim is that companies
+    other than Électricité de France have access to at least 40 percent of installed capacity.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2026_554_text
+      location: article 12
+    effective_date: '2026-06-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-hydropower-law-2026:end-of-concessions
+  legislation_id: fr-hydropower-law-2026
+  section: articles 1er to 5
+  heading: From concession to right of use
+  effect: terminates
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_cre
+  - fr_edf
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - Electric Grid
+  effective_date: '2026-06-29'
+  summary: Ends the concession contracts covered and gives present operators a right over the works for 70 years, after an
+    independent valuation.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2026_554_text
+      location: articles 1er to 5
+    effective_date: '2026-06-29'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-mobility-law-2019:charging
+  legislation_id: fr-mobility-law-2019
+  section: articles 64 to 69
+  heading: Charging infrastructure
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_dgitm
+  - fr_sub_municipalities
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2019-12-24'
+  summary: Defines charging points, provides for local plans for charging and sets rules for equipping parking places and
+    for access by residents.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1428_text
+      location: articles 64 to 69
+    effective_date: '2019-12-24'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-mobility-law-2019:fleet-targets
+  legislation_id: fr-mobility-law-2019
+  section: articles 76 to 78
+  heading: Low-emission vehicles in fleets
+  effect: establishes
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2019-12-24'
+  summary: Sets minimum shares of low-emission vehicles when public bodies and companies renew their fleets, with a first
+    company step of 10 percent from 1 January 2022.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1428_text
+      location: articles 76 to 78
+    effective_date: '2019-12-24'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-mobility-law-2019:vehicle-sales
+  legislation_id: fr-mobility-law-2019
+  section: article 73
+  heading: Path for sales of new vehicles
+  effect: establishes
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2019-12-24'
+  summary: Sets national aims for the share of low-emission vehicles in new sales on the way to 2040.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_1428_text
+      location: article 73
+    effective_date: '2019-12-24'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-nuclear-acceleration-law-2023:existing-plants
+  legislation_id: fr-nuclear-acceleration-law-2023
+  section: articles 20 to 22
+  heading: Existing plants
+  effect: amends
+  instruments:
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_asnr
+  - fr_edf
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2023-06-22'
+  summary: Changes the ten-year safety reviews of reactors after 35 years and the rules on plants that stop working for a
+    long time.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_491_text
+      location: articles 20 to 22
+    effective_date: '2023-06-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-nuclear-acceleration-law-2023:objectives
+  legislation_id: fr-nuclear-acceleration-law-2023
+  section: articles 1er and 2
+  heading: End of the limits on nuclear power
+  effect: repeals
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2023-06-22'
+  summary: Repeals the objective of cutting the share of nuclear power and the ceiling on installed nuclear capacity.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_491_text
+      location: articles 1er and 2
+    effective_date: '2023-06-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-nuclear-acceleration-law-2023:procedures
+  legislation_id: fr-nuclear-acceleration-law-2023
+  section: articles 7 to 16
+  heading: Procedures for new reactors
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_dinn
+  - fr_asnr
+  - fr_edf
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2023-06-22'
+  summary: Sets special planning, environmental, coastal, expropriation and court rules for reactors near existing nuclear
+    sites.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_491_text
+      location: articles 7 to 16
+    effective_date: '2023-06-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-nuclear-safety-governance-law-2024:high-commissioner
+  legislation_id: fr-nuclear-safety-governance-law-2024
+  section: article 12
+  heading: High Commissioner for Atomic Energy
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - fr_cea
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2024-05-21'
+  summary: Places rules on the High Commissioner for Atomic Energy, who advises on nuclear matters, in the Energy Code.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_450_text
+      location: article 12
+    effective_date: '2024-05-21'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-nuclear-safety-governance-law-2024:merger
+  legislation_id: fr-nuclear-safety-governance-law-2024
+  section: articles 1er to 7
+  heading: One nuclear safety authority
+  effect: establishes
+  instruments:
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_asnr
+  - fr_cea
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2025-01-01'
+  summary: Creates the Nuclear Safety and Radiation Protection Authority and moves staff, assets and duties of the former
+    institute to it and, for some, to the State and the Atomic Energy Commission.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_450_text
+      location: articles 1er to 7
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-nuclear-safety-governance-law-2024:procurement
+  legislation_id: fr-nuclear-safety-governance-law-2024
+  section: articles 16 to 18
+  heading: Public contracts for nuclear projects
+  effect: conditions
+  instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  institutions_affected:
+  - fr_edf
+  - fr_orano
+  - fr_andra
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2024-05-21'
+  summary: Allows contracts for listed nuclear projects to be awarded without lots and for longer periods.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_450_text
+      location: articles 16 to 18
+    effective_date: '2024-05-21'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-nuclear-sector-bill-2026:fuel-cycle
+  legislation_id: fr-nuclear-sector-bill-2026
+  section: article 1
+  heading: Fast procedures for fuel cycle plants
+  effect: proposed_amendment
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_asnr
+  - fr_orano
+  - fr_dgec
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: Would apply the special procedures of the 2023 law to plants that prepare, enrich, make, process or store nuclear
+    fuel next to existing sites, and allow some building work before the creation permit.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_3648_text
+      location: articles 1 to 3
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- provision_id: fr-nuclear-sector-bill-2026:safety-permits
+  legislation_id: fr-nuclear-sector-bill-2026
+  section: articles 2 and 3
+  heading: Permit rules
+  effect: proposed_amendment
+  instruments:
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_asnr
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: Would allow exceptions to building rules on safety grounds, create a lighter procedure for some permit changes
+    and change the rules on supervision by contractors.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_3648_text
+      location: articles 1 to 3
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- provision_id: fr-overseas-hydrocarbons-bill-2025:exemption
+  legislation_id: fr-overseas-hydrocarbons-bill-2025
+  section: article 1
+  heading: Exemption for overseas territories
+  effect: proposed_amendment
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: null
+  summary: Would exclude overseas regions and Saint-Pierre-et-Miquelon from the section of the Mining Code that ends hydrocarbon
+    exploration and production.
+  provenance:
+    sources:
+    - source_id: fr_an_bill_2415_text
+      location: article 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Bill only. It has no legal effect unless adopted.
+- provision_id: fr-pacte-law-2019:investment-screening
+  legislation_id: fr-pacte-law-2019
+  section: articles 152 to 154
+  heading: Control of foreign investment
+  effect: amends
+  instruments:
+  - export_investment_controls
+  financial_forms:
+  - investment_screening
+  institutions_affected:
+  - fr_dg_tresor
+  - fr_min_economy
+  sectors_affected:
+  - critical_minerals
+  - semiconductors
+  - nuclear
+  effective_date: '2019-05-22'
+  summary: Changes the powers of the economy minister over foreign investment subject to authorisation, adds reporting on
+    this control, and allows parliamentary follow-up.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2019_486_text
+      location: articles 152 to 154
+    effective_date: '2019-05-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.
+- provision_id: fr-public-aid-fraud-law-2025:renovation
+  legislation_id: fr-public-aid-fraud-law-2025
+  section: article 3
+  heading: Selling of renovation and home energy works
+  effect: conditions
+  instruments:
+  - standards_certification_testing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_anah
+  sectors_affected:
+  - solar
+  - industrial_infrastructure
+  effective_date: '2025-06-30'
+  summary: Limits the unsolicited selling of home works linked to energy savings and renewable energy, and adds duties to
+    inform customers.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_594_text
+      location: article 3
+    effective_date: '2025-06-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-public-aid-fraud-law-2025:savings-certificates
+  legislation_id: fr-public-aid-fraud-law-2025
+  section: articles 4 and 5
+  heading: Energy savings certificates
+  effect: amends
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - industrial_infrastructure
+  effective_date: '2025-06-30'
+  summary: Tightens the conditions, checks and penalties for energy savings certificates.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_594_text
+      location: articles 4 and 5
+    effective_date: '2025-06-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-public-finance-programming-law-2023:path
+  legislation_id: fr-public-finance-programming-law-2023
+  section: whole law
+  heading: Multi-year path
+  effect: establishes
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  institutions_affected:
+  - fr_min_economy
+  - fr_hcc
+  sectors_affected:
+  - capital_mobilization
+  effective_date: '2023-12-18'
+  summary: Sets the general direction of public finances for 2023 to 2027.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_1195_text
+      location: whole law
+    effective_date: '2023-12-18'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-purchasing-power-law-2022:coal-plants
+  legislation_id: fr-purchasing-power-law-2022
+  section: articles 15 and 16
+  heading: Coal plants in case of threat to supply
+  effect: conditions
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_rte
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: '2022-08-16'
+  summary: Allows staff of closed coal plants to be rehired and requires compensation for emissions when the limit on fossil
+    fuel plants is raised because power supply is under threat.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2022_1158_text
+      location: articles 15 and 16
+    effective_date: '2022-08-16'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-purchasing-power-law-2022:gas-storage
+  legislation_id: fr-purchasing-power-law-2022
+  section: articles 10 to 12
+  heading: Gas supply and storage
+  effect: amends
+  instruments:
+  - strategic_stockpile
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_cre
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: '2022-08-16'
+  summary: Gives the energy minister and gas companies new duties and powers on the supply and storage of natural gas.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2022_1158_text
+      location: articles 10 to 12
+    effective_date: '2022-08-16'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-purchasing-power-law-2022:lng-terminal
+  legislation_id: fr-purchasing-power-law-2022
+  section: articles 13 and 14
+  heading: Floating gas terminals
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  - fr_cre
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: '2022-08-16'
+  summary: Lets the minister place a floating terminal for liquefied gas under a special regime and shortens procedures for
+    the project in Le Havre.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2022_1158_text
+      location: articles 13 and 14
+    effective_date: '2022-08-16'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-purchasing-power-law-2022:nuclear-access
+  legislation_id: fr-purchasing-power-law-2022
+  section: articles 18 to 18 ter
+  heading: Regulated access to nuclear power
+  effect: amends
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_cre
+  - fr_edf
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: '2022-08-16'
+  summary: Sets the yearly ceiling of regulated nuclear access at 120 terawatt-hours and a lower limit of 49.5 euros per megawatt-hour
+    for its price.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2022_1158_text
+      location: articles 18 to 18 ter
+    effective_date: '2022-08-16'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-research-programming-law-2020:spending-path
+  legislation_id: fr-research-programming-law-2020
+  section: article 2
+  heading: Budget path for research
+  effect: establishes
+  instruments:
+  - rd_grant_mission
+  financial_forms:
+  - grant
+  institutions_affected:
+  - fr_min_research
+  - fr_anr
+  sectors_affected:
+  - research_testing
+  effective_date: '2020-12-24'
+  summary: Sets a multi-year path for research credits. It is a plan and does not open credits.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2020_1674_text
+      location: article 2
+    effective_date: '2020-12-24'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-simplification-law-2026:biogas
+  legislation_id: fr-simplification-law-2026
+  section: articles 21 and 21 bis
+  heading: Biogas tenders and guarantee fund
+  effect: establishes
+  instruments:
+  - loan_guarantee
+  financial_forms:
+  - loan_guarantee
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: '2026-05-26'
+  summary: Allows conditions on biogas tenders and creates a guarantee fund for biogas projects.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2026_403_text
+      location: articles 21 and 21 bis
+    effective_date: '2026-05-26'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-simplification-law-2026:major-projects
+  legislation_id: fr-simplification-law-2026
+  section: article 15 (article 35 in the text reviewed by the Constitutional Council)
+  heading: Projects of major national interest
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dge
+  sectors_affected:
+  - advanced_manufacturing
+  - industrial_infrastructure
+  effective_date: '2026-05-26'
+  summary: Opens the status of project of major national interest to infrastructure and to large data centres.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2026_403_text
+      location: article 15 (article 35 in the text reviewed by the Constitutional Council)
+    effective_date: '2026-05-26'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-simplification-law-2026:mining
+  legislation_id: fr-simplification-law-2026
+  section: article 19 (article 43 in the text reviewed by the Constitutional Council)
+  heading: Mining titles
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgaln
+  - fr_sub_prefects
+  sectors_affected:
+  - critical_minerals
+  techs_affected:
+  - Batteries
+  - Electric Vehicles
+  - Wind
+  effective_date: '2026-05-26'
+  summary: Changes many articles of the Mining Code, mainly to speed up the award of mining titles.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2026_403_text
+      location: article 19 (article 43 in the text reviewed by the Constitutional Council)
+    effective_date: '2026-05-26'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-third-party-finance-law-2023:trial
+  legislation_id: fr-third-party-finance-law-2023
+  section: articles 1er to 3
+  heading: Trial of deferred payment for renovation
+  effect: establishes
+  instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  institutions_affected:
+  - fr_min_economy
+  - fr_sub_municipalities
+  sectors_affected:
+  - industrial_infrastructure
+  effective_date: '2023-03-30'
+  summary: Lets the State and local authorities sign global performance contracts with deferred payment for five years, with
+    an evaluation.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2023_222_text
+      location: articles 1er to 3
+    effective_date: '2023-03-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Article numbers are those of the text adopted by the National Assembly. The published law
+      numbers them differently, and decisions of the Constitutional Council use the numbers of the final text.
+- provision_id: fr-urban-planning-simplification-law-2025:car-parks
+  legislation_id: fr-urban-planning-simplification-law-2025
+  section: article 8
+  heading: Solar shades on car parks
+  effect: amends
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - fr_dgec
+  sectors_affected:
+  - solar
+  techs_affected:
+  - Solar
+  effective_date: '2025-11-26'
+  summary: Lets owners meet the car park duty with a mix of solar shades and planted shade. Solar shades must cover at least
+    35 percent of the half that is to be shaded.
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2025_1129_text
+      location: article 8
+    effective_date: '2025-11-26'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The published law gives the full conditions, and later laws can change it.

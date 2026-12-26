@@ -1,0 +1,3950 @@
+# French Industrial Policy Institutional Atlas: programs. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+programs:
+- program_id: FRA-APER
+  name: Renewables Acceleration Law (2023)
+  name_local: Loi relative à l'accélération de la production d'énergies renouvelables (APER)
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-APER
+  jurisdiction_level: federal
+  objective: Speed up permits for renewable energy projects and let municipalities name areas where such projects should go.
+  eligibility: Developers of renewable energy plants, and municipalities that propose acceleration areas.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The law is in force. The number of acceleration areas adopted by municipalities was not checked.
+  effective_date: '2023-03-10'
+  expiration_date: null
+  valid_from: '2023-03-10'
+  valid_to: null
+  award_information: No awards. The law changes procedures and does not pay projects.
+  financial_exposure: No public money is attached to the law itself.
+  history:
+  - date: '2022-09-26'
+    change: Bill filed in the Senate
+    source_id: fr_an_renewables_acceleration_file_page
+    location: Senate, first reading
+  - date: '2023-03-09'
+    change: Constitutional Council upholds most of the law
+    source_id: fr_cc_renewables_acceleration_page
+    location: decision
+  - date: '2023-03-10'
+    change: Law 2023-175 promulgated
+    source_id: fr_an_renewables_acceleration_file_page
+    location: promulgation
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The bill was filed in 2022.
+    source_id: fr_an_renewables_acceleration_file_page
+    location: Senate, first reading
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The law had been in force since March 2023.
+    source_id: fr_an_renewables_acceleration_file_page
+    location: promulgation
+  - date: '2026-12-24'
+    status: active
+    change: unknown
+    note: The law remains in force. Later changes were not checked.
+    source_id: fr_an_renewables_acceleration_file_page
+    location: promulgation
+  provenance:
+    sources:
+    - source_id: fr_an_renewables_acceleration_file_page
+      location: whole file
+    - source_id: fr_cc_renewables_acceleration_page
+      location: decision
+    effective_date: '2023-03-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The dates and the course of the law come from the legislative file. The text of the law was not read, so
+      the acceleration areas are described from the NEIS policy record.
+  as_of: '2026-12-24'
+- program_id: FRA-BATTERY-GIGAFACTORY-AID
+  name: France 2030 aid to battery factories
+  name_local: Aides de France 2030 aux usines de batteries
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-BATTERY-GIGAFACTORY-AID
+  jurisdiction_level: federal
+  objective: Create battery cell production in France for electric vehicles.
+  eligibility: Large industrial projects negotiated with the State and approved by the European Commission, and smaller research
+    projects chosen through calls.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2023'
+    period: ProLogium
+    fiscal_measure: authorized
+    amount_eur: 1500000000
+    source_id: fr_ec_ip_23_4029_page
+    location: decision
+    note: Maximum aid approved by the European Commission. Not a payment.
+  - fiscal_year: '2023'
+    period: Verkor
+    fiscal_measure: authorized
+    amount_eur: 659000000
+    source_id: fr_ec_ip_23_5324_page
+    location: decision
+    note: Maximum aid approved by the European Commission. Not a payment.
+  - fiscal_year: '2026'
+    period: Verkor, to 30 June 2026
+    fiscal_measure: obligated
+    amount_eur: 570000000
+    source_id: fr_pap2027_france_2030_text
+    location: main individual aids
+    note: Aid stated in the budget documents. It differs from the maximum approved by the Commission.
+  - fiscal_year: '2026'
+    period: battery solutions call, 2022 to 2023
+    fiscal_measure: obligated
+    amount_eur: 164000000
+    source_id: fr_jaune2027_investments_text
+    location: battery strategy
+    note: Support for 33 projects and 65 beneficiaries.
+  implementation_status: active
+  status_note: Aid agreements are being carried out. ProLogium began building its Dunkirk plant in February 2026 and plans
+    production in 2028. No new battery factory grant was found in 2026.
+  effective_date: '2023-08-03'
+  expiration_date: null
+  valid_from: '2023-08-03'
+  valid_to: null
+  award_information: 'ProLogium: up to EUR 1.5 billion approved. Verkor: up to EUR 659 million approved and EUR 570 million
+    stated in budget documents. A research call supported 33 projects with EUR 164 million. The Automotive Cells Company received
+    aid under the European battery project instead.'
+  financial_exposure: Grants paid in steps as projects advance. The ProLogium decision includes a duty to pay back part of
+    the aid if profits are higher than expected.
+  history:
+  - date: '2023-08-03'
+    change: European Commission approves aid to ProLogium (SA.106740)
+    source_id: fr_ec_ip_23_4029_page
+    location: decision
+  - date: '2023-10-30'
+    change: European Commission approves aid to Verkor (SA.106361)
+    source_id: fr_ec_ip_23_5324_page
+    location: decision
+  - date: 2026-02
+    change: ProLogium starts building its Dunkirk plant
+    source_id: neis_ips_fra
+    location: record notes
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: France 2030 did not exist. Battery cells were supported through the first European battery project.
+    source_id: fr_ec_ip_19_6705_page
+    location: decision
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Aid to ProLogium and Verkor approved in 2023.
+    source_id: fr_ec_ip_23_5324_page
+    location: decision
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Payments follow project progress. No new battery factory grant was found.
+    source_id: fr_jaune2027_investments_text
+    location: battery strategy
+  provenance:
+    sources:
+    - source_id: fr_ec_ip_23_4029_page
+      location: whole page
+    - source_id: fr_ec_ip_23_5324_page
+      location: whole page
+    - source_id: fr_jaune2027_investments_text
+      location: battery strategy
+    effective_date: '2023-08-03'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Budget documents state aid of EUR 1.4 million for ProLogium, which appears to be a typing error for EUR 1.4
+      billion. The start of building work at ProLogium comes from the NEIS policy record. Aid to other cell makers was not
+      confirmed in an official source.
+  as_of: '2026-12-24'
+- program_id: FRA-BATTERY-RECYCLING
+  name: Battery recycling support and producer responsibility
+  name_local: 'Recyclage des batteries : appels à projets et responsabilité élargie du producteur'
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Recover critical metals from used batteries and factory scrap, and make producers pay for collection and treatment.
+  eligibility: 'Grants: companies and research bodies chosen in the France 2030 call on recycling, recyclability and reuse
+    of materials. Producer duties: every company that puts batteries on the French market.'
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - regulatory
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2023'
+    period: two battery projects
+    fiscal_measure: obligated
+    amount_eur: 30000000
+    source_id: fr_ecology_battery_recycling_winners_page
+    location: support for the winners
+    note: Support for the two battery projects selected in the recycling call, on top of earlier recovery plan support.
+  - fiscal_year: '2026'
+    period: whole recycling call
+    fiscal_measure: obligated
+    amount_eur: 110000000
+    source_id: fr_jaune2027_investments_text
+    location: raw materials, recycling call
+    note: Support for 39 projects and 78 beneficiaries in all materials. It includes the two battery projects. Do not add.
+  implementation_status: active
+  status_note: The recycling call closed on 13 March 2024 and its projects are being carried out. The producer responsibility
+    scheme is running, with collection and recycling targets now set by the EU batteries rules.
+  effective_date: '2023-02-13'
+  expiration_date: null
+  valid_from: '2023-02-13'
+  valid_to: null
+  award_information: 'Two battery projects were selected in February 2023: a Veolia, Solvay and Renault recycling plant and
+    ScrapCO2MET for factory scrap. The critical metals call also supported battery recycling projects.'
+  financial_exposure: Grants from France 2030. Producers pay for collection and treatment.
+  history:
+  - date: '1991'
+    change: Collection and treatment scheme for batteries set up in Europe
+    source_id: fr_ademe_battery_epr_page
+    location: introduction
+  - date: '2023-02-13'
+    change: Two battery recycling projects selected
+    source_id: fr_ecology_battery_recycling_winners_page
+    location: whole page
+  - date: '2024-03-13'
+    change: Recycling call closes
+    source_id: fr_jaune2027_investments_text
+    location: raw materials, recycling call
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Producer responsibility for batteries was in place. The France 2030 call did not exist.
+    source_id: fr_ademe_battery_epr_page
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Grants for battery recycling projects added in 2023.
+    source_id: fr_ecology_battery_recycling_winners_page
+    location: whole page
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: The call is closed. Projects and producer duties continue.
+    source_id: fr_jaune2027_investments_text
+    location: raw materials, recycling call
+  provenance:
+    sources:
+    - source_id: fr_ecology_battery_recycling_winners_page
+      location: whole page
+    - source_id: fr_jaune2027_investments_text
+      location: raw materials, recycling call
+    - source_id: fr_ademe_battery_epr_page
+      location: whole page
+    effective_date: '2023-02-13'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The present state of each project was not found in an official source. Press reports of delays were not confirmed.
+  as_of: '2026-12-24'
+- program_id: FRA-BIOMETHANE
+  name: Biomethane Support and Production Certificates
+  name_local: Soutien au biométhane et certificats de production de biogaz
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Raise the amount of biomethane fed into the gas grid.
+  eligibility: Smaller plants can apply for a purchase contract. Larger plants sell certificates that gas suppliers must buy.
+  geographic_scope: domestic_only
+  financial_forms:
+  - capacity_contract
+  - regulatory
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2026'
+    period: calendar year 2026, re-estimated
+    fiscal_measure: budget_estimate
+    amount_eur: 1109800000
+    source_id: fr_an_energy_report_2027_text
+    location: section on biomethane
+    note: Recognised cost of purchase contracts. Not a payment.
+  - fiscal_year: '2027'
+    period: calendar year 2027, forecast
+    fiscal_measure: forward_estimate
+    amount_eur: 1373300000
+    source_id: fr_an_energy_report_2027_text
+    location: section on biomethane
+    note: Forecast cost of purchase contracts.
+  implementation_status: active
+  status_note: Gas suppliers have had to hold certificates since 1 January 2026. Open access to purchase contracts ends on
+    31 December 2026 and is replaced by tenders for smaller plants.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: At 30 June 2026 there were 837 plants with a capacity of 16.2 TWh a year.
+  financial_exposure: The budget pays the purchase contracts. Gas suppliers, and in the end their customers, pay for certificates.
+    The penalty is at most EUR 100 per missing certificate.
+  history:
+  - date: '2021-08-22'
+    change: Law creates biogas production certificates
+    source_id: fr_an_energy_report_2027_text
+    location: section on biomethane
+  - date: '2023-06-10'
+    change: New order on purchase tariffs
+    source_id: fr_eco_biogas_page
+    location: page text
+  - date: '2026-01-01'
+    change: Certificate duty starts
+    source_id: fr_an_energy_report_2027_text
+    location: section on biomethane
+  - date: '2026-04-29'
+    change: European Commission sends a formal notice about limits to French biomethane
+    source_id: fr_an_energy_report_2027_text
+    location: section on biomethane
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: Purchase contracts existed; certificates did not.
+    source_id: fr_an_energy_report_2027_text
+    location: section on biomethane
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: New tariff order of 2023 and a first tender in December 2023.
+    source_id: fr_eco_biogas_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: The certificate duty applies.
+    source_id: fr_an_energy_report_2027_text
+    location: section on biomethane
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on biomethane
+    - source_id: fr_eco_biogas_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The plant size limit for purchase contracts differs between texts (19.5 and 25 GWh a year) because they describe
+      different contract types.
+  as_of: '2026-12-24'
+- program_id: FRA-C3IV
+  name: Green industry investment tax credit (C3IV)
+  name_local: Crédit d’impôt au titre des investissements en faveur de l’industrie verte (C3IV)
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-C3IV
+  jurisdiction_level: federal
+  objective: Encourage new factories in France for batteries, solar panels, wind turbines and heat pumps, their key parts
+    and the critical raw materials they need.
+  eligibility: 'Industrial companies that get a tax approval before they commit the spending. The aid is a share of the investment:
+    15%, 20% in assisted areas of type c and 35% in areas of type a, plus 10 points for medium and 20 points for small companies.
+    The limit is EUR 150 million per project, EUR 200 million in type c areas and EUR 350 million in type a areas.'
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_credit
+  funding_type: tax_expenditure
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 0
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 210333
+    note: Actual cost in 2024.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 140000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 210333
+    note: Forecast made in autumn 2025. The 2027 budget documents give EUR 39 million for 2025.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 39000000
+    source_id: fr_pap2027_economy_text
+    location: tax expenditures of programme 134
+    note: Figure in the 2027 budget documents. It differs from the earlier forecast. Do not add.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 116000000
+    source_id: fr_pap2027_economy_text
+    location: tax expenditures of programme 134
+    note: Forecast in the 2027 budget documents. The 2026 budget documents gave EUR 140 million.
+  - fiscal_year: '2026'
+    period: 2024 to 2026 approvals
+    fiscal_measure: budget_estimate
+    amount_eur: 3600000000
+    source_id: fr_dge_c3iv_extension_text
+    location: results of the scheme
+    note: Tax credits for about 73 approved projects, subject to completion. Not yet paid.
+  - fiscal_year: '2028'
+    period: extension to 2028
+    fiscal_measure: budget_estimate
+    amount_eur: 1100000000
+    source_id: fr_dge_c3iv_extension_text
+    location: expected results of the extension
+    note: Estimated cost of about 40 further projects.
+  implementation_status: active
+  status_note: The 2026 finance law extended the credit to 31 December 2028 on a new EU State aid basis, with lower rates.
+    The extension took effect with a decree published on 11 August 2026. The 2027 finance bill would add grid equipment, magnets
+    for electric motors and battery packs, but it was not in force on 24 December 2026.
+  effective_date: '2024-03-14'
+  expiration_date: '2028-12-31'
+  valid_from: '2024-03-14'
+  valid_to: null
+  award_information: About 73 projects had been approved by August 2026, for EUR 3.6 billion of tax credits and nearly EUR
+    22 billion of investment. Named examples are the Siemens Gamesa blade plant in Le Havre and the Carester magnet recycling
+    plant in Lacq.
+  financial_exposure: The cost is lost tax revenue. Any part above the tax due is paid to the company.
+  history:
+  - date: '2023-12-29'
+    change: Credit created by article 35 of the 2024 finance law
+    source_id: fr_an_ta223_finance_law_2024_text
+    location: article on the green industry tax credit
+  - date: '2024-03-14'
+    change: Credit enters into force after Decree No. 2024-212 of 11 March 2024
+    source_id: fr_plf2027_impact_assessment_text
+    location: article on the green industry tax credit
+  - date: '2026-02-19'
+    change: Article 39 of the 2026 finance law extends the credit to the end of 2028 and changes the rates
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: article 39
+  - date: '2026-08-11'
+    change: Decree No. 2026-763 published, and the extension takes effect
+    source_id: fr_dge_c3iv_extension_text
+    location: page 1
+  - date: '2026-08-12'
+    change: Order of 10 August 2026 with the new list of eligible items published
+    source_id: fr_dge_c3iv_extension_text
+    location: footnote 1
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The credit did not exist.
+    source_id: fr_an_ta223_finance_law_2024_text
+    location: article creating the credit
+  - date: '2024-01-01'
+    status: funded_not_launched
+    change: new
+    note: Created by the 2024 finance law. It entered into force in March 2024.
+    source_id: fr_an_ta223_finance_law_2024_text
+    location: article creating the credit
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Extended to 2028 with lower base rates and a limit per project.
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: article 39
+  provenance:
+    sources:
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: article 39
+    - source_id: fr_dge_c3iv_page
+      location: whole page
+    - source_id: fr_dge_c3iv_extension_text
+      location: whole page
+    effective_date: '2024-03-14'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The tax code article itself was not read. Rates and limits come from the 2026 finance law. The two cost series
+      differ and both are kept.
+  as_of: '2026-12-24'
+- program_id: FRA-CAPACITY-MECHANISM
+  name: Electricity Capacity Mechanism
+  name_local: Mécanisme de capacité
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-CAPACITY-MECHANISM
+  jurisdiction_level: federal
+  objective: Pay power plants, storage and flexible users to be available when electricity is scarce.
+  eligibility: All power plants, storage and demand response in mainland France must ask for certification. Interconnections
+    are counted separately.
+  geographic_scope: domestic_only
+  financial_forms:
+  - capacity_contract
+  funding_type: levy_funded
+  funding:
+  - fiscal_year: '2026'
+    period: winter 2026-2027
+    fiscal_measure: budget_estimate
+    amount_eur: 1667184865
+    source_id: fr_cre_capacity_cost_text
+    location: total amount to finance
+    note: Amount to be raised by the capacity tax for the first delivery period, rounded down to the euro.
+  - fiscal_year: '2025'
+    period: ten years from November 2026
+    fiscal_measure: authorized
+    amount_eur: 20000000000
+    source_id: fr_ec_capacity_mechanism_page
+    location: whole page
+    note: Estimated total in the State aid approval, about EUR 2 billion a year. Not a budget line; do not add.
+  implementation_status: active
+  status_note: The new central system replaced the earlier trading system in November 2026. RTE, the grid operator, runs the
+    auctions and collects the tax.
+  effective_date: '2026-11-01'
+  expiration_date: null
+  valid_from: '2026-11-01'
+  valid_to: null
+  award_information: The first auction in July 2026 contracted 82,447 MW at EUR 28,183 per MW. Nuclear had 44,755 MW, gas
+    combined cycle plants 5,824 MW and batteries 577 MW. No contract for several years was awarded.
+  financial_exposure: Suppliers and other buyers pay through a tax collected by RTE. The State budget does not pay.
+  history:
+  - date: '2016-11-08'
+    change: European Commission approves the earlier mechanism
+    source_id: fr_cre_capacity_opinion_text
+    location: background
+  - date: '2025-12-22'
+    change: European Commission approves the new mechanism
+    source_id: fr_ec_capacity_mechanism_page
+    location: whole page
+  - date: '2026-07-17'
+    change: RTE publishes the results of the first auction
+    source_id: fr_rte_capacity_auction_text
+    location: section 4
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The earlier trading system was in force.
+    source_id: fr_cre_capacity_opinion_text
+    location: background
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The earlier trading system was still in force.
+    source_id: fr_cre_capacity_opinion_text
+    location: background
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: New central auctions, with a reserved volume for batteries, pumped storage and demand response.
+    source_id: fr_rte_capacity_auction_text
+    location: sections 2 and 4
+  provenance:
+    sources:
+    - source_id: fr_cre_capacity_opinion_text
+      location: whole document
+    - source_id: fr_cre_capacity_cost_text
+      location: whole document
+    - source_id: fr_rte_capacity_auction_text
+      location: section 4.2
+    - source_id: fr_ec_capacity_mechanism_page
+      location: whole page
+    effective_date: '2026-11-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The code articles and the decree were read through the opinion of the regulator, not in the code itself.
+      The RTE table includes 550 MW labelled coal, although plants above 550 g of CO2 per kWh are not eligible; the reason
+      was not found.
+  as_of: '2026-12-24'
+- program_id: FRA-CEA-ENERGY-RESEARCH
+  name: State Funding of CEA Energy Research
+  name_local: Subvention au CEA pour la recherche énergétique
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-CEA-ENERGY-RESEARCH
+  jurisdiction_level: federal
+  objective: Pay for public research on nuclear reactors, the fuel cycle, nuclear clean-up and new energy technologies.
+  eligibility: The French Alternative Energies and Atomic Energy Commission (CEA). The research institute IFPEN is paid from
+    the same budget program.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2026'
+    period: fiscal year 2026
+    fiscal_measure: appropriated
+    amount_eur: 1303000000
+    source_id: fr_an_research_report_2027_text
+    location: table of grants to operators
+    note: Grant to the CEA from budget program 190, rounded to EUR million.
+  - fiscal_year: '2027'
+    period: fiscal year 2027
+    fiscal_measure: score_estimate
+    amount_eur: 1372000000
+    source_id: fr_an_research_report_2027_text
+    location: table of grants to operators
+    note: Draft budget for the same grant. Not enacted.
+  implementation_status: active
+  status_note: The grant is voted every year. The Jules Horowitz research reactor is also paid from shares of the energy excise
+    and of the nuclear installation tax.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: 'No competition: the grant goes to a public body.'
+  financial_exposure: In 2026, EUR 780 million was for long-term nuclear clean-up duties. These are part of the budget program,
+    not on top of it.
+  history:
+  - date: '2026-02-02'
+    change: Finance Law for 2026 adopted with EUR 1,474 million of commitments for the whole program
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: budget table, program 190
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: A yearly grant existed; the amount at this date was not checked.
+    source_id: neis_ips_fra
+    location: FRA-CEA-ENERGY-RESEARCH
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: EUR 1.399 billion is recorded for 2024.
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-144
+  - date: '2026-12-24'
+    status: active
+    change: unknown
+    note: EUR 1.303 billion in 2026. Whether the scope is the same as in 2024 was not checked.
+    source_id: fr_an_research_report_2027_text
+    location: table of grants to operators
+  provenance:
+    sources:
+    - source_id: fr_an_research_report_2027_text
+      location: section on energy research
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: budget table, program 190
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The grant is not split by technology in the table. Part of the CEA grant pays for clean-up rather than research.
+  as_of: '2026-12-24'
+- program_id: FRA-CO2-STORAGE
+  name: Carbon Capture and Storage Strategy
+  name_local: Stratégie de capture, stockage et utilisation du carbone (CCUS)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Prepare the capture, transport and storage of CO2 from industry.
+  eligibility: Industrial sites that are hard to clean up, and companies that look for storage sites.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - coordination
+  - regulatory
+  - grant
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2024'
+    period: 15 years
+    fiscal_measure: authorized
+    amount_eur: 3000000000
+    source_id: fr_ec_ip_24_6434_page
+    location: whole page
+    note: State aid ceiling for industrial decarbonisation, which includes carbon capture among other techniques. It belongs
+      to another program; do not add.
+  implementation_status: active
+  status_note: The strategy dates from July 2024. Agreements with Denmark and Norway allow CO2 to be sent abroad for storage.
+    No storage site operates under the strategy.
+  effective_date: '2024-07-04'
+  expiration_date: null
+  valid_from: '2024-07-04'
+  valid_to: null
+  award_information: No award for storage in France was confirmed.
+  financial_exposure: No separate budget was found.
+  history:
+  - date: '2024-07-04'
+    change: Strategy published
+    source_id: fr_eco_ccus_page
+    location: page text
+  - date: '2025-06-23'
+    change: Agreement with Norway
+    source_id: fr_eco_ccus_page
+    location: page text
+  - date: '2025-06-24'
+    change: Change to the London Protocol published in France
+    source_id: fr_eco_ccus_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The strategy was published in 2024.
+    source_id: fr_eco_ccus_page
+    location: page text
+  - date: '2024-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The strategy was published in July 2024.
+    source_id: fr_eco_ccus_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Strategy in place; storage potential is estimated at 1.1 billion tonnes in one of the studied types of rock.
+    source_id: fr_eco_ccus_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: fr_eco_ccus_page
+      location: whole page
+    - source_id: fr_ec_ip_24_6434_page
+      location: whole page
+    effective_date: '2024-07-04'
+    date_accessed: '2026-12-24'
+    geography: France and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: An application for a first research permit for storage was reported in the press; its result is not known.
+  as_of: '2026-12-24'
+- program_id: FRA-COAL-EXIT
+  name: Coal Power Phase-Out and Plant Conversion
+  name_local: Sortie du charbon et conversion des centrales
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: End power production from coal and let the last plants switch to cleaner fuels.
+  eligibility: Power plants above 550 g of CO2 per kWh. Converted plants below that level can enter the capacity mechanism,
+    including for contracts of several years.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - capacity_contract
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: Two plants closed in 2021. Cordemais stops from 31 March 2027. The Saint-Avold plant may convert to gas.
+  effective_date: '2019-11-08'
+  expiration_date: null
+  valid_from: '2019-11-08'
+  valid_to: null
+  award_information: No conversion contract was found.
+  financial_exposure: A converted plant could be paid through the capacity mechanism.
+  history:
+  - date: '2019-11-08'
+    change: Energy and climate law sets an emission cap from 1 January 2022
+    source_id: fr_an_coal_conversion_report_text
+    location: background
+  - date: 2022-08
+    change: Cordemais and Saint-Avold kept in service because of the energy crisis
+    source_id: fr_bdt_coal_conversion_page
+    location: page text
+  - date: '2025-04-14'
+    change: Law 2025-336 on conversion promulgated
+    source_id: fr_bdt_coal_conversion_page
+    location: reference
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: The cap had been adopted and was to apply from 2022.
+    source_id: fr_an_coal_conversion_report_text
+    location: background
+  - date: '2024-01-01'
+    status: active
+    change: restricted
+    note: Two plants were kept in service longer than first planned.
+    source_id: fr_bdt_coal_conversion_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: A conversion route was added; EDF will stop Cordemais in 2027.
+    source_id: fr_edf_cordemais_text
+    location: whole document
+  provenance:
+    sources:
+    - source_id: fr_an_coal_conversion_report_text
+      location: whole report
+    - source_id: fr_bdt_coal_conversion_page
+      location: whole page
+    - source_id: fr_edf_cordemais_text
+      location: whole document
+    effective_date: '2019-11-08'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The publication of the 2025 law is confirmed by a public bank page, not by the official journal. The capacity
+      auction of July 2026 lists 550 MW labelled coal.
+  as_of: '2026-12-24'
+- program_id: FRA-CRITICAL-METALS
+  name: 'Critical metals support: calls, investment fund and rare earth plan'
+  name_local: 'Métaux critiques : appels à projets, fonds d’investissement et plan terres rares'
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-CRITICAL-METALS
+  jurisdiction_level: federal
+  objective: Secure supplies of critical metals for French and European industry.
+  eligibility: 'Calls: companies with projects in France to extract, refine or recycle critical metals. Fund: mining, refining
+    and recycling projects in France or abroad that supply French or European industry.'
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - grant
+  - equity
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2026'
+    period: critical metals calls, to 30 June 2026
+    fiscal_measure: obligated
+    amount_eur: 363000000
+    source_id: fr_jaune2027_investments_text
+    location: raw materials, critical metals call
+    note: Committed to 33 projects under two editions of the call.
+  - fiscal_year: '2023'
+    period: critical metals fund
+    fiscal_measure: equity_exposure
+    amount_eur: 505000000
+    source_id: fr_jaune2027_investments_text
+    location: critical metals fund
+    note: State contribution to the fund, set by an agreement of 21 April 2023. Other documents give about EUR 500 million.
+  - fiscal_year: '2026'
+    period: rare earth projects
+    fiscal_measure: budget_estimate
+    amount_eur: 180000000
+    source_id: fr_dge_rare_earth_plan_text
+    location: closing paragraph
+    note: State support for projects in Lacq, La Rochelle and Grenoble, for nearly EUR 600 million of investment. It may overlap
+      with the calls and the tax credit. Do not add.
+  implementation_status: active
+  status_note: Two editions of the call opened in January 2022 and May 2025. A third edition was reported open from 30 October
+    2026 to 23 February 2027. A national plan for rare earths and permanent magnets with nine measures was presented on 5
+    May 2026.
+  effective_date: '2022-01-10'
+  expiration_date: null
+  valid_from: '2022-01-10'
+  valid_to: null
+  award_information: 33 projects had received EUR 363 million by 30 June 2026. The first five winners of October 2022 covered
+    lithium and battery metals recycling. Rare earth and magnet projects by Carester and MagREEsource are also supported.
+  financial_exposure: Grants and a State stake in a fund managed by InfraVia, which aims at EUR 2 billion in total.
+  history:
+  - date: '2022-01-10'
+    change: First critical metals call opens
+    source_id: fr_ecology_critical_metals_first_winners_page
+    location: introduction
+  - date: '2022-10-24'
+    change: First five winners announced
+    source_id: fr_ecology_critical_metals_first_winners_page
+    location: whole page
+  - date: '2023-04-21'
+    change: Agreement on the critical metals fund signed
+    source_id: fr_jaune2027_investments_text
+    location: critical metals fund
+  - date: '2025-05-15'
+    change: Second critical metals call opens
+    source_id: fr_dge_critical_metals_file_text
+    location: list of support tools
+  - date: '2026-05-05'
+    change: Rare earth and permanent magnet plan presented
+    source_id: fr_dge_rare_earth_plan_text
+    location: introduction
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The call and the fund did not exist.
+    source_id: fr_ecology_critical_metals_first_winners_page
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: First call running and fund agreement signed.
+    source_id: fr_jaune2027_investments_text
+    location: critical metals fund
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Second call, fund investments and a rare earth plan added.
+    source_id: fr_dge_rare_earth_plan_text
+    location: introduction
+  provenance:
+    sources:
+    - source_id: fr_jaune2027_investments_text
+      location: raw materials and critical metals fund
+    - source_id: fr_dge_rare_earth_plan_text
+      location: whole page
+    - source_id: fr_dge_critical_metals_file_text
+      location: list of support tools
+    effective_date: '2022-01-10'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The page of the third call was not read, so its dates are not confirmed. The first investments of the fund
+      were not confirmed in an official source.
+  as_of: '2026-12-24'
+- program_id: FRA-DUAL-USE-CONTROLS
+  name: Dual-use export controls
+  name_local: Contrôle des exportations de biens à double usage
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Stop exports of sensitive civil goods that could be used for weapons or harm security.
+  eligibility: Companies that export goods or technology listed in the EU regulation or in French orders, or that know of
+    a risky end use.
+  geographic_scope: domestic_only
+  financial_forms:
+  - export_control
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: In force under the EU regulation of 2021. France added its own list for quantum computers and advanced electronics
+    in February 2024.
+  effective_date: '2001-12-13'
+  expiration_date: null
+  valid_from: '2001-12-13'
+  valid_to: null
+  award_information: In 2024, 3,407 export authorisations were issued, 3,181 of them individual licences worth EUR 15.7 billion.
+    France notified 128 refusals.
+  financial_exposure: None.
+  history:
+  - date: '2001-12-13'
+    change: Decree No. 2001-1192 on control of dual-use exports
+    source_id: fr_sbdu_report_2025_text
+    location: legal texts
+  - date: '2010-03-18'
+    change: Decree No. 2010-294 sets up the interministerial committee
+    source_id: fr_sbdu_report_2025_text
+    location: legal texts
+  - date: '2024-02-02'
+    change: Order adds national controls on quantum computers and advanced electronics
+    source_id: fr_sbdu_report_2025_text
+    location: legal texts
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Earlier EU regulation applied.
+    source_id: fr_sbdu_report_2025_text
+    location: legal texts
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: EU regulation of 2021 applied. The national list was added a month later.
+    source_id: fr_sbdu_report_2025_text
+    location: legal texts
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: National list for quantum and advanced electronics in force.
+    source_id: fr_sbdu_report_2025_text
+    location: legal texts
+  provenance:
+    sources:
+    - source_id: fr_sbdu_report_2025_text
+      location: legal texts and statistics
+    - source_id: fr_sbdu_classification_page
+      location: whole page
+    effective_date: '2001-12-13'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The French decrees were not read. They are cited from the report to Parliament.
+  as_of: '2026-12-24'
+- program_id: FRA-EDF-STATE-OWNERSHIP
+  name: State Ownership of EDF
+  name_local: Détention d'EDF par l'État
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Keep the main power company, which owns the nuclear fleet, wholly in public hands.
+  eligibility: EDF only.
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2022'
+    period: '2022'
+    fiscal_measure: equity_exposure
+    amount_eur: 2653860000
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-031
+    note: State part of the capital increase of 2022.
+  - fiscal_year: '2022'
+    period: 2022-2023
+    fiscal_measure: equity_exposure
+    amount_eur: 9700000000
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-032
+    note: Purchase of the shares held by others. A share purchase, not new money for the company.
+  implementation_status: active
+  status_note: Law 2024-330 of 11 April 2024 requires the State to hold the whole capital, apart from shares held by staff.
+  effective_date: '2024-04-11'
+  expiration_date: null
+  valid_from: '2024-04-11'
+  valid_to: null
+  award_information: EDF paid the State a dividend of EUR 2 billion in 2025 and EUR 1.5 billion in 2026.
+  financial_exposure: The State bears the full value of the company as its owner.
+  history:
+  - date: '2024-02-29'
+    change: National Assembly adopts the text
+    source_id: fr_an_adopted_text_2024_330_text
+    location: whole text
+  - date: '2024-04-11'
+    change: Law 2024-330 promulgated
+    source_id: fr_cre_energy_law_letter_text
+    location: section on the law
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: The State was the main shareholder. Its share at this date was not checked.
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-032
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: The State had bought the shares held by others.
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-032
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Full public ownership is now required by law.
+    source_id: fr_cre_energy_law_letter_text
+    location: section on the law
+  provenance:
+    sources:
+    - source_id: fr_an_adopted_text_2024_330_text
+      location: article on the capital of EDF
+    - source_id: fr_cre_energy_law_letter_text
+      location: section on the law
+    - source_id: fr_an_state_holdings_report_2027_text
+      location: dividends
+    effective_date: '2024-04-11'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The two share amounts come from the NEIS ledger and were not checked in an official source. The text read
+      is the version adopted by the National Assembly in February 2024.
+  as_of: '2026-12-24'
+- program_id: FRA-ENERGY-PLANNING
+  name: Multiannual Energy Plan (PPE)
+  name_local: Programmation pluriannuelle de l'énergie
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Set targets for each energy source and guide tenders and investment over ten years.
+  eligibility: The plan binds the State. Separate plans cover Corsica and overseas areas and are written with the local authorities.
+  geographic_scope: domestic_only
+  financial_forms:
+  - coordination
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The third plan covers 2026 to 2035 and was published on 13 February 2026. It was adopted without the programming
+    law that the energy code foresees.
+  effective_date: '2016-10-28'
+  expiration_date: null
+  valid_from: '2016-10-28'
+  valid_to: null
+  award_information: No awards.
+  financial_exposure: The plan has no budget. Its targets lead to spending through tenders and other programs.
+  history:
+  - date: '2016-10-28'
+    change: First plan adopted
+    source_id: fr_eco_ppe_page
+    location: page text
+  - date: '2020-04-21'
+    change: Second plan adopted for 2019-2028
+    source_id: fr_eco_ppe_page
+    location: page text
+  - date: '2026-02-13'
+    change: Third plan published for 2026-2035
+    source_id: fr_eco_ppe_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The plan for 2019-2028 was in force.
+    source_id: fr_eco_ppe_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The plan for 2019-2028 was still in force.
+    source_id: fr_eco_ppe_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: The third plan is in force.
+    source_id: fr_eco_ppe_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: fr_eco_ppe_page
+      location: whole page
+    - source_id: fr_cre_ppe3_text
+      location: whole document
+    - source_id: fr_an_energy_report_2027_text
+      location: sections on each energy source
+    - source_id: fr_an_energy_opinion_2027_text
+      location: introduction
+    effective_date: '2016-10-28'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The decree itself was not read. Targets come from a National Assembly report.
+  as_of: '2026-12-24'
+- program_id: FRA-ENERGY-SAVINGS-CERTIFICATES
+  name: Energy Savings Certificates
+  name_local: Certificats d'économies d'énergie (CEE)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Make energy suppliers pay for energy savings by their customers.
+  eligibility: Suppliers of power, gas, heat and fuel must hold certificates. Homes, companies and public bodies that save
+    energy receive support from them.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: levy_funded
+  funding:
+  - fiscal_year: '2025'
+    period: calendar year 2025
+    fiscal_measure: budget_estimate
+    amount_eur: 6590000000
+    source_id: fr_an_energy_report_2027_text
+    location: section on certificates
+    note: Value of certificates issued. Paid by energy suppliers, not by the budget.
+  - fiscal_year: '2026'
+    period: calendar year 2026
+    fiscal_measure: forward_estimate
+    amount_eur: 7150000000
+    source_id: fr_an_energy_report_2027_text
+    location: section on certificates
+    note: Estimated value of certificates issued.
+  implementation_status: active
+  status_note: The sixth period runs from 2026 to 2030, with a duty of 1,050 TWh a year in lifetime savings, of which 280
+    TWh for low-income homes.
+  effective_date: '2005-07-13'
+  expiration_date: null
+  valid_from: '2005-07-13'
+  valid_to: null
+  award_information: Suppliers choose the projects. The State issues the certificates.
+  financial_exposure: Energy customers bear the cost through prices. The penalty is EUR 0.015 per missing kWh.
+  history:
+  - date: '2005-07-13'
+    change: Law 2005-781 creates the scheme
+    source_id: fr_eco_savings_certificates_page
+    location: page text
+  - date: '2025-06-30'
+    change: Law against public aid fraud adds controls
+    source_id: fr_an_energy_report_2027_text
+    location: section on certificates
+  - date: '2025-10-30'
+    change: Decree sets the sixth period
+    source_id: fr_an_energy_report_2027_text
+    location: section on certificates
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Fourth period, 2018 to 2021.
+    source_id: fr_eco_savings_certificates_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Fifth period, which started in 2022.
+    source_id: fr_eco_savings_certificates_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Sixth period, from 2026 to 2030.
+    source_id: fr_an_energy_report_2027_text
+    location: section on certificates
+  provenance:
+    sources:
+    - source_id: fr_eco_savings_certificates_page
+      location: whole page
+    - source_id: fr_an_energy_report_2027_text
+      location: section on certificates
+    effective_date: '2005-07-13'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Lifetime savings are discounted sums and cannot be compared with yearly energy use.
+  as_of: '2026-12-24'
+- program_id: FRA-EPR2
+  name: EPR2 New Reactor Program (six reactors)
+  name_local: Programme EPR2 (six premiers réacteurs)
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-EPR2
+  jurisdiction_level: federal
+  objective: Build six large reactors in pairs at Penly, Gravelines and Bugey.
+  eligibility: EDF, the state-owned power company, is the only beneficiary.
+  geographic_scope: domestic_only
+  financial_forms:
+  - direct_loan
+  - loan_guarantee
+  - capacity_contract
+  - regulatory
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2027'
+    period: loans contracted before the end of 2028
+    fiscal_measure: score_estimate
+    amount_eur: 60000000000
+    source_id: fr_an_ta413_finance_bill_2027_text
+    location: article 142
+    note: Ceiling of the State guarantee on loan principal. Adopted on 18 December 2026 but not promulgated on 24 December
+      2026, because the Constitutional Council had not ruled. Do not add to the loan.
+  - fiscal_year: '2027'
+    period: fiscal year 2027
+    fiscal_measure: score_estimate
+    amount_eur: 137820000
+    source_id: fr_an_ta413_finance_bill_2027_text
+    location: budget table, program 387
+    note: New budget line for new nuclear, same amount for commitments and payments. Adopted on 18 December 2026 but not promulgated
+      on 24 December 2026, because the Constitutional Council had not ruled.
+  - fiscal_year: '2026'
+    period: construction period
+    fiscal_measure: forward_estimate
+    amount_eur: 14400000000
+    source_id: fr_an_energy_report_2027_text
+    location: section on new nuclear
+    note: State cost of the reduced interest rate during construction, as estimated in the report.
+  implementation_status: proposed
+  status_note: The EDF board authorised the final investment decision on 10 December 2026, subject to European Commission
+    approval of the State support. The State loan also needs the Finance Law for 2027 to be published before it can take effect.
+    Neither had happened on 24 December 2026. The Commission opened an in-depth investigation on 31 March 2026.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: No State support had been paid under the planned package. The planned support is a subsidised loan for
+    60% of the cost, a price contract of 40 years capped at EUR 100 per MWh in 2024 prices, and sharing of cost overruns.
+  financial_exposure: EDF puts the cost at EUR 72.8 billion in 2020 prices. The planned loan is up to EUR 60 billion from
+    the regulated savings fund of Caisse des Depots, guaranteed by the State. The State would also lend for part of large
+    cost overruns.
+  history:
+  - date: '2026-03-12'
+    change: Nuclear Policy Council validates the cost estimate
+    source_id: fr_an_energy_report_2027_text
+    location: section on new nuclear
+  - date: '2026-03-31'
+    change: European Commission opens an in-depth investigation
+    source_id: fr_ec_epr2_investigation_page
+    location: whole page
+  - date: '2026-12-10'
+    change: EDF board authorises the final investment decision, with conditions
+    source_id: fr_edf_epr2_decision_page
+    location: whole page
+  - date: '2026-12-18'
+    change: Finance Bill for 2027 adopted with the State guarantee
+    source_id: fr_an_ta413_finance_bill_2027_text
+    location: article 142
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: unknown
+    note: The status of the program at this date was not established.
+    source_id: fr_an_energy_report_2027_text
+    location: section on new nuclear
+  - date: '2024-01-01'
+    status: proposed
+    change: unknown
+    note: EDF had applied in June 2023 for the permit for the two Penly reactors. No State support had been approved.
+    source_id: fr_an_energy_report_2027_text
+    location: section on new nuclear
+  - date: '2026-12-24'
+    status: proposed
+    change: not_yet_in_force
+    note: Support package designed, but not approved by the Commission and not fully enacted.
+    source_id: fr_edf_epr2_decision_page
+    location: whole page
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on new nuclear
+    - source_id: fr_edf_epr2_decision_page
+      location: whole page
+    - source_id: fr_ec_epr2_investigation_page
+      location: whole page
+    - source_id: fr_an_ta413_finance_bill_2027_text
+      location: articles 120 and 142
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Sources differ on total capacity (9,900 MW in the National Assembly report, 9,990 MW at the Commission) and
+      on the last start date (2043 or 2044). Both are kept.
+  as_of: '2026-12-24'
+- program_id: FRA-ETS-COMPENSATION
+  name: Compensation for indirect carbon costs in electricity prices
+  name_local: Compensation des coûts indirects du carbone
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Lower the risk that power-intensive industry leaves France because carbon costs raise electricity prices.
+  eligibility: Companies in the sectors listed in the EU guidelines, such as aluminium and steel. The aid covers 75% of the
+    indirect costs. It can be higher when the remaining costs exceed 1.5% of gross value added.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2022'
+    period: 2021 to 2030
+    fiscal_measure: authorized
+    amount_eur: 13500000000
+    source_id: fr_ec_ip_22_7235_page
+    location: decision
+    note: Estimated total budget of the scheme approved by the European Commission.
+  - fiscal_year: '2027'
+    period: 2027, for costs of 2026
+    fiscal_measure: score_estimate
+    amount_eur: 814100000
+    source_id: fr_pap2027_economy_text
+    location: transfers to companies
+    note: First draft of the budget. Finance bill for 2027. The bill was considered adopted on 18 December 2026 and sent to
+      the Constitutional Council. It was not found promulgated by 24 December 2026.
+  implementation_status: active
+  status_note: The scheme covers costs from 2021 to 2030 and is paid the year after, with an advance. The 2026 finance law
+    repealed one paragraph of the governing article for costs from 2026.
+  effective_date: '2021-01-01'
+  expiration_date: null
+  valid_from: '2021-01-01'
+  valid_to: null
+  award_information: The 2025 finance law set aside EUR 896 million and the 2026 law EUR 782 million.
+  financial_exposure: A yearly budget cost that follows the carbon price.
+  history:
+  - date: '2022-12-01'
+    change: European Commission approves the scheme for 2021 to 2030 (SA.63404)
+    source_id: fr_ec_ip_22_7235_page
+    location: decision
+  - date: '2026-02-19'
+    change: Article 186 of the 2026 finance law repeals paragraph IX bis of article L.122-8 of the Energy Code
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: article 186
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Earlier scheme running. The current scheme covers costs from 2021.
+    source_id: fr_ec_ip_22_7235_page
+    location: decision
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Current scheme approved and paid yearly.
+    source_id: fr_ec_ip_22_7235_page
+    location: decision
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: EUR 782 million opened for 2026.
+    source_id: fr_an_opinion_economy_2027_page
+    location: programme 134
+  provenance:
+    sources:
+    - source_id: fr_ec_ip_22_7235_page
+      location: whole page
+    - source_id: fr_pap2027_economy_text
+      location: transfers to companies
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: article 186
+    - source_id: fr_an_opinion_economy_2027_page
+      location: programme 134
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Energy Code article was not read. The effect of the 2026 repeal was not checked.
+  as_of: '2026-12-24'
+- program_id: FRA-EV-BONUS-ECOSCORE
+  name: Electric car purchase support with environmental score, and social leasing
+  name_local: Aides à l’achat de véhicules électriques, score environnemental et leasing social
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-EV-BONUS-ECOSCORE
+  jurisdiction_level: federal
+  objective: Help households and companies move to electric vehicles, and favour vehicles made with low emissions.
+  eligibility: Buyers of new electric cars with an environmental score of at least 60, a price up to EUR 47,000 and a weight
+    below 2.4 tonnes. Social leasing is for households with a reference income up to EUR 16,880 per share who drive a lot
+    for work.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: budget bonus, 2025
+    fiscal_measure: outlaid
+    amount_eur: 387000000
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+    note: 121,000 bonuses paid from the State budget.
+  - fiscal_year: '2026'
+    period: budget bonus, 2026
+    fiscal_measure: outlaid
+    amount_eur: 3900000
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+    note: 1,385 remaining files.
+  - fiscal_year: '2026'
+    period: savings certificate premium, July 2025 to August 2026
+    fiscal_measure: obligated
+    amount_eur: 529000000
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+    note: About 189,000 operations. Paid by energy suppliers through savings certificates, not by the State budget.
+  - fiscal_year: '2025'
+    period: social leasing, 2025 edition
+    fiscal_measure: obligated
+    amount_eur: 342600000
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+    note: 49,567 orders. Paid through savings certificates.
+  - fiscal_year: '2026'
+    period: social leasing, 2026 edition
+    fiscal_measure: authorized
+    amount_eur: 381000000
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+    note: Envelope. Orders reached EUR 282 million for 37,616 vehicles on 6 October 2026.
+  implementation_status: active
+  status_note: The State budget bonus for cars ended on 1 July 2025. A premium paid through energy savings certificates replaced
+    it. The conversion premium ended on 2 December 2024. A third edition of social leasing opened on 16 July 2026. The environmental
+    score still applies.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: In 2025, 121,000 budget bonuses were paid. By the end of August 2026, about 189,000 cars had used the
+    replacement premium.
+  financial_exposure: Energy suppliers now carry most of the cost under the savings certificate duty and can pass it on in
+    energy prices.
+  history:
+  - date: 2023-12
+    change: Environmental score becomes a condition for the bonus
+    source_id: fr_an_energy_report_2027_text
+    location: section on the environmental score
+  - date: '2024-12-02'
+    change: Conversion premium ends
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+  - date: '2025-07-01'
+    change: Budget bonus for cars ends and the savings certificate premium starts
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+  - date: '2026-07-16'
+    change: 2026 edition of social leasing opens
+    source_id: fr_service_public_social_leasing_page
+    location: introduction
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Budget bonus and conversion premium in place, without an environmental score.
+    source_id: fr_an_energy_report_2027_text
+    location: section on vehicle support
+  - date: '2024-01-01'
+    status: active
+    change: restricted
+    note: The environmental score applied and social leasing started.
+    source_id: fr_an_energy_report_2027_text
+    location: section on vehicle support
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Budget bonus closed. Support continues through savings certificates and social leasing.
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: table of vehicle support
+    - source_id: fr_service_public_social_leasing_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The decrees were not read. The score threshold, the price and weight limits come from official summaries.
+      The start date of the bonus was not checked.
+  as_of: '2026-12-24'
+- program_id: FRA-EV-CHARGING
+  name: Support for electric vehicle charging points
+  name_local: Soutien aux bornes de recharge (Advenir et aides fiscales)
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-EV-CHARGING
+  jurisdiction_level: federal
+  objective: Build a dense network of charging points at homes, workplaces and public places.
+  eligibility: Co-owned buildings, companies, local authorities and operators of public charging points. Heavy vehicle charging
+    is also covered.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - tax_credit
+  - tax_other
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: Advenir, to the end of 2027
+    fiscal_measure: authorized
+    amount_eur: 200000000
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+    note: Added in 2025 when the programme was extended. Paid through savings certificates.
+  - fiscal_year: '2026'
+    period: Advenir, to 2030
+    fiscal_measure: authorized
+    amount_eur: 400000000
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+    note: Extension announced in July 2026. The legal text was not found.
+  - fiscal_year: '2024'
+    period: tax credit for home chargers
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 13000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 110268
+    note: Actual cost.
+  - fiscal_year: '2025'
+    period: tax credit for home chargers
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 23000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 110268
+    note: Forecast.
+  - fiscal_year: '2026'
+    period: tax credit for home chargers
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 23000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 110268
+    note: Forecast for spending made in 2025.
+  implementation_status: active
+  status_note: The Advenir programme runs to the end of 2027, and an extension to 2030 was announced in July 2026. The income
+    tax credit for home chargers ended for spending after 2025.
+  effective_date: '2016-01-01'
+  expiration_date: null
+  valid_from: '2016-01-01'
+  valid_to: null
+  award_information: Advenir had supported close to 180,000 charging points by autumn 2026. France 2030 also gave EUR 1 million
+    to 19 projects at event sites.
+  financial_exposure: Energy suppliers pay for Advenir through the savings certificate duty. The tax credit is lost tax revenue.
+  history:
+  - date: '2016'
+    change: Advenir programme created
+    source_id: fr_advenir_home_page
+    location: introduction
+  - date: '2025'
+    change: Advenir extended to the end of 2027 with EUR 200 million more
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+  - date: 2026-07
+    change: Extension to 2030 with EUR 400 million more announced
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Advenir was running.
+    source_id: fr_advenir_home_page
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Advenir and the tax credit for home chargers were open.
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 110268
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Advenir continues with more money. The tax credit has ended.
+    source_id: fr_an_energy_report_2027_text
+    location: table of vehicle support
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on charging points
+    - source_id: fr_advenir_home_page
+      location: introduction
+    - source_id: fr_ways_means_2026_tax_expenditures_text
+      location: tax expenditure 110268
+    effective_date: '2016-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Only the start year of Advenir is known. The Advenir site still states 140,000 points financed and a budget
+      of EUR 520 million, which is older than the figure used here.
+  as_of: '2026-12-24'
+- program_id: FRA-EV-TAX
+  name: Tax advantages for electric company cars and zero-interest car loans
+  name_local: Avantages fiscaux pour les véhicules électriques
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-EV-TAX
+  jurisdiction_level: federal
+  objective: Encourage companies, employees and households to choose electric vehicles.
+  eligibility: Employers that give staff an electric company car with the required environmental score. Banks that gave zero-interest
+    loans for low-emission vehicles until the end of 2025.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  - tax_credit
+  funding_type: tax_expenditure
+  funding:
+  - fiscal_year: '2025'
+    period: zero-interest car loan
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 32000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 210331
+    note: Forecast. The 2024 cost was below the rounding limit.
+  - fiscal_year: '2026'
+    period: zero-interest car loan
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 32000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 210331
+    note: Forecast for loans already granted.
+  implementation_status: active
+  status_note: A reduction of 70% in the taxable benefit of an electric company car applies to cars supplied from 1 February
+    2025 to 31 December 2027, up to a yearly limit. The zero-interest car loan closed to new loans at the end of 2025.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: No official figure was found for the cost of the company car rule.
+  financial_exposure: Lost tax and social security revenue. The higher purchase tax on polluting cars raises revenue and is
+    not support.
+  history:
+  - date: '2025-02-01'
+    change: New rules for the taxable benefit of company cars start
+    source_id: fr_pap2027_ecology_text
+    location: section on fleet greening
+  - date: '2025-12-31'
+    change: Zero-interest car loan closes to new loans
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 210331
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: An earlier reduction for electric company cars applied.
+    source_id: fr_pap2027_ecology_text
+    location: section on fleet greening
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The earlier reduction and the zero-interest loan applied.
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 210331
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: The reduction now needs an environmental score, and the loan has closed.
+    source_id: fr_pap2027_ecology_text
+    location: section on fleet greening
+  provenance:
+    sources:
+    - source_id: fr_ways_means_2026_tax_expenditures_text
+      location: tax expenditure 210331
+    - source_id: fr_pap2027_ecology_text
+      location: section on fleet greening
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The order of 25 February 2025 and the social security guidance was not read. The rate and dates of the company
+      car rule come from a secondary summary.
+  as_of: '2026-12-24'
+- program_id: FRA-EXPORT-FINANCE
+  name: State export guarantees and strategic projects guarantee
+  name_local: Garanties publiques à l’exportation et garantie des projets stratégiques
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Help French companies sell abroad and secure projects of strategic interest for France.
+  eligibility: Exporters and their banks for credit insurance, prospecting insurance, exchange rate cover and guarantees.
+    The strategic projects guarantee covers bank loans for projects abroad or in France that show a French interest.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - insurance
+  - loan_guarantee
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2026'
+    period: management fee, 2026
+    fiscal_measure: budget_estimate
+    amount_eur: 81100000
+    source_id: fr_an_opinion_economy_2027_page
+    location: programme 134
+    note: Fee of Bpifrance Assurance Export for managing the guarantees.
+  - fiscal_year: '2027'
+    period: management fee, 2027
+    fiscal_measure: score_estimate
+    amount_eur: 81800000
+    source_id: fr_an_opinion_economy_2027_page
+    location: programme 134
+    note: First draft of the budget. Finance bill for 2027. The bill was considered adopted on 18 December 2026 and sent to
+      the Constitutional Council. It was not found promulgated by 24 December 2026.
+  implementation_status: active
+  status_note: Guarantees are granted all year. The rare earth plan of May 2026 opens the strategic projects guarantee more
+    widely to rare earth projects.
+  effective_date: '2017-01-01'
+  expiration_date: null
+  valid_from: '2017-01-01'
+  valid_to: null
+  award_information: The budget documents do not publish guarantees by clean technology. No clean technology transaction was
+    confirmed in an opened official source.
+  financial_exposure: The State bears the risk of all guarantees. Losses are paid from the programme for State guarantee calls
+    when the guarantee account is not enough.
+  history:
+  - date: '2017-01-01'
+    change: Bpifrance Assurance Export manages the guarantees for the State
+    source_id: fr_pap2027_state_commitments_text
+    location: action 4, exchange rate cover
+  - date: '2023-01-01'
+    change: Bpifrance Assurance Export takes over interest rate support for export credits
+    source_id: fr_pap2027_state_commitments_text
+    location: action 4
+  - date: '2026-05-05'
+    change: Rare earth plan refers to the strategic projects guarantee
+    source_id: fr_dge_rare_earth_plan_text
+    location: list of measures
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Managed by Bpifrance Assurance Export.
+    source_id: fr_pap2027_state_commitments_text
+    location: action 4
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Interest rate support added in 2023.
+    source_id: fr_pap2027_state_commitments_text
+    location: action 4
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Wider use for rare earth projects announced in 2026.
+    source_id: fr_dge_rare_earth_plan_text
+    location: list of measures
+  provenance:
+    sources:
+    - source_id: fr_pap2027_state_commitments_text
+      location: action 4
+    - source_id: fr_an_opinion_economy_2027_page
+      location: programme 134
+    - source_id: fr_dge_rare_earth_plan_text
+      location: list of measures
+    effective_date: '2017-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Insurance Code was not read. The start date is the first full year of management by Bpifrance Assurance
+      Export, read from an indicator note. The total amount guaranteed was not confirmed in an official source.
+  as_of: '2026-12-24'
+- program_id: FRA-FDI-SCREENING
+  name: Foreign investment screening
+  name_local: Contrôle des investissements étrangers en France (IEF)
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-FDI-SCREENING
+  jurisdiction_level: federal
+  objective: Protect public order, public security and national defence in sensitive activities.
+  eligibility: Investors from outside France that take control of a French company or business line in a listed activity.
+    Investors from outside the European Economic Area also need approval above 25% of voting rights, or 10% in listed companies.
+  geographic_scope: domestic_only
+  financial_forms:
+  - investment_screening
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: In force. The 10% limit for listed companies became permanent on 1 January 2024. Critical raw materials activities
+    and low-carbon energy technologies were added to the scope at the same time. A decree of July 2026 is reported to extend
+    the 10% limit to French companies listed abroad.
+  effective_date: '2019-12-31'
+  expiration_date: null
+  valid_from: '2019-12-31'
+  valid_to: null
+  award_information: In 2024, 392 files were submitted and 337 decisions taken. 182 eligible operations were approved, 99
+    of them with conditions.
+  financial_exposure: None.
+  history:
+  - date: '2019-12-31'
+    change: Decree restates the list of sensitive activities
+    source_id: fr_an_fdi_report_1453_page
+    location: history of the scope
+  - date: '2023-12-28'
+    change: Decree No. 2023-1293 makes the 10% limit permanent and adds critical raw materials
+    source_id: fr_an_fdi_report_1453_page
+    location: limits and list of activities
+  - date: '2023-12-28'
+    change: Order adds low-carbon energy and photonics to the critical technologies
+    source_id: fr_an_fdi_report_1453_page
+    location: critical technologies
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: expanded
+    note: Restated rules applied, with a temporary 10% limit for listed companies.
+    source_id: fr_an_fdi_report_1453_page
+    location: limits
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Permanent 10% limit and wider list of activities.
+    source_id: fr_an_fdi_report_1453_page
+    location: limits and list of activities
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Extension to French companies listed abroad reported from August 2026.
+    source_id: fr_an_fdi_report_1453_page
+    location: limits
+  provenance:
+    sources:
+    - source_id: fr_an_fdi_report_1453_page
+      location: sections on the French rules
+    - source_id: fr_dgt_fdi_report_2024_text
+      location: whole report
+    effective_date: '2019-12-31'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Monetary and Financial Code was not read. The decree of July 2026 is known only from press reports.
+  as_of: '2026-12-24'
+- program_id: FRA-FLEET-MANDATE
+  name: Low-emission vehicle duties for public and company fleets
+  name_local: Obligations de verdissement des flottes publiques et privées
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-FLEET-MANDATE
+  jurisdiction_level: federal
+  objective: Raise the share of low-emission vehicles in public and company fleets.
+  eligibility: Public bodies with more than 20 vehicles, companies with fleets of 100 light vehicles or more, large fleets
+    of two-wheelers, taxi and ride booking platforms, and delivery platforms.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - tax_other
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: 'Public fleets must meet minimum shares when they renew vehicles: 50% for the State until the end of 2026 and
+    70% from 2027, and 40% for local authorities since 2025. For company cars and vans, the 2025 finance law replaced the
+    minimum share with a yearly tax for missing low-emission vehicles.'
+  effective_date: '2019-12-24'
+  expiration_date: null
+  valid_from: '2019-12-24'
+  valid_to: null
+  award_information: Not a spending program.
+  financial_exposure: None for the State. The company tax is EUR 2,000 per missing vehicle in 2025, EUR 4,000 in 2026 and
+    EUR 5,000 from 2027, multiplied by a renewal rate.
+  history:
+  - date: '2019-12-24'
+    change: Mobility Orientation Law
+    source_id: fr_an_mobility_law_dossier_page
+    location: promulgation
+  - date: '2025-02-14'
+    change: 2025 finance law ends the minimum share for company cars and vans and creates the yearly tax
+    source_id: fr_ecology_fleet_greening_page
+    location: company fleets
+  - date: '2025-03-01'
+    change: Yearly tax starts to apply
+    source_id: fr_ecology_fleet_greening_page
+    location: company fleets
+  - date: '2026-01-01'
+    change: Public fleets must also reach 37.4% very low emission vehicles
+    source_id: fr_ecology_fleet_greening_page
+    location: public fleets
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: Duties of the mobility law were in place, with shares rising in later years.
+    source_id: fr_an_mobility_law_dossier_page
+    location: promulgation
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Shares had been set for public, company, taxi and platform fleets.
+    source_id: fr_ecology_fleet_greening_page
+    location: whole page
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Company cars and vans now fall under a tax. The target share in 2026 is 18%.
+    source_id: fr_ecology_fleet_greening_page
+    location: company fleets
+  provenance:
+    sources:
+    - source_id: fr_ecology_fleet_greening_page
+      location: whole page
+    - source_id: fr_an_ta42_finance_law_2025_text
+      location: article on the yearly tax
+    - source_id: fr_an_mobility_law_dossier_page
+      location: promulgation
+    effective_date: '2019-12-24'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The code articles were not read. The shares and rates come from the ministry page. The date of the first
+      public fleet duties is earlier than the 2019 law and was not checked.
+  as_of: '2026-12-24'
+- program_id: FRA-FRANCE-2030
+  name: France 2030 investment plan
+  name_local: France 2030
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Support innovation and new industrial capacity in energy, transport, health, food, electronics and other listed
+    priorities.
+  eligibility: Companies, research bodies, universities and public bodies, mostly through competitive calls. The plan has
+    ten objectives and seven cross-cutting levers, each with its own calls.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - direct_loan
+  - equity
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2022'
+    period: whole plan
+    fiscal_measure: authorized
+    amount_eur: 54000000000
+    source_id: fr_jaune2027_investments_text
+    location: presentation of the plan
+    note: 'Announced size of the plan: EUR 34 billion of new credits opened by the 2022 finance law, plus EUR 20 billion from
+      the fourth investments for the future programme.'
+  - fiscal_year: '2026'
+    period: to 30 June 2026
+    fiscal_measure: obligated
+    amount_eur: 42100000000
+    source_id: fr_pap2027_france_2030_text
+    location: operational deployment of the plan
+    note: Commitments authorised by the State. A yearly annex gives EUR 42.16 billion. The table by objective adds up to EUR
+      41.476 billion because it leaves out some costs.
+  - fiscal_year: '2026'
+    period: to 30 June 2026
+    fiscal_measure: outlaid
+    amount_eur: 19500000000
+    source_id: fr_pap2027_france_2030_text
+    location: operational deployment of the plan
+    note: Paid to final beneficiaries. The yearly annex gives EUR 19.4 billion. Part of the commitments above.
+  - fiscal_year: '2027'
+    period: '2027'
+    fiscal_measure: score_estimate
+    amount_eur: 3799870000
+    source_id: fr_an_ta413_finance_bill_2027_text
+    location: credits table, page 312
+    note: Payment credits. Finance bill for 2027. The bill was considered adopted on 18 December 2026 and sent to the Constitutional
+      Council. It was not found promulgated by 24 December 2026.
+  implementation_status: active
+  status_note: 'Calls remain open and payments run on earlier commitments. New commitment credits have been small since 2022:
+    the 2026 finance law opened EUR 450 million of them, with EUR 4.4 billion of payment credits.'
+  effective_date: '2022-01-01'
+  expiration_date: null
+  valid_from: '2022-01-01'
+  valid_to: null
+  award_information: At 30 June 2026, more than 9,200 projects and about 7,000 beneficiaries had been supported. Commitments
+    by objective include electric vehicles (EUR 4,029 million), electronics and robotics (EUR 5,046 million), raw materials
+    (EUR 2,397 million), hydrogen and renewables (EUR 1,995 million), industrial decarbonisation (EUR 1,468 million) and small
+    reactors (EUR 671 million).
+  financial_exposure: Grants and repayable advances are paid by the State budget through operators. Part of the plan is equity
+    held for the State.
+  history:
+  - date: '2021-10-12'
+    change: France 2030 announced by the President
+    source_id: fr_jaune2027_investments_text
+    location: presentation of the plan
+  - date: '2022-01-01'
+    change: 2022 finance law opens the credits of the plan
+    source_id: fr_data_lfi2022_text
+    location: mission Investing for the France of 2030
+  - date: '2026-02-19'
+    change: 2026 finance law opens EUR 450 million of commitment credits and EUR 4.4 billion of payment credits
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: credits table, page 378
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: France 2030 did not exist. Its predecessor, the fourth investments for the future programme, was being set up.
+    source_id: fr_pap2027_france_2030_text
+    location: presentation of the plan
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The 2024 finance law opened EUR 7.7 billion of payment credits for the mission.
+    source_id: fr_an_ta223_finance_law_2024_text
+    location: credits table, page 508
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Payment credits fell to EUR 4.4 billion in 2026. The 2027 amount is not yet in force.
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: credits table, page 378
+  provenance:
+    sources:
+    - source_id: fr_pap2027_france_2030_text
+      location: presentation and operational deployment
+    - source_id: fr_jaune2027_investments_text
+      location: whole document
+    effective_date: '2022-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts by objective come from a table that leaves out operator costs. The announcement date was read in
+      a secondary official page.
+  as_of: '2026-12-24'
+- program_id: FRA-GAS-SUPPLY-SECURITY
+  name: Gas Storage and Supply Security
+  name_local: Sécurité d’approvisionnement en gaz naturel
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Make sure that gas storage is filled before winter.
+  eligibility: Gas suppliers that book storage, and operators of the storage sites listed in the energy plan.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: unknown
+  funding: []
+  implementation_status: active
+  status_note: Suppliers must reach a minimum filling level on 1 November each year. They must offer stored gas when the grid
+    operators call for it.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: No awards.
+  financial_exposure: Storage operators can recover costs from grid users; the amount was not checked.
+  history:
+  - date: '2018-11-01'
+    change: Single balancing zone for the French gas market
+    source_id: fr_eco_gas_security_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: The state of the rules at this date was not checked.
+    source_id: fr_eco_gas_security_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: The state of the rules at this date was not checked.
+    source_id: fr_eco_gas_security_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: unknown
+    note: The storage duties are described as in force.
+    source_id: fr_eco_gas_security_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: fr_eco_gas_security_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The recovery of storage costs was not confirmed in an official source.
+  as_of: '2026-12-24'
+- program_id: FRA-GEOTHERMAL-GUARANTEE
+  name: Geothermal Drilling Risk Guarantee
+  name_local: Fonds de garantie géothermie (SAF)
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-GEOTHERMAL-GUARANTEE
+  jurisdiction_level: federal
+  objective: Cover the risk that a deep geothermal well finds less heat or water than expected.
+  eligibility: Owners of deep geothermal heat projects. One guarantee covers the first well; another covers the resource for
+    20 years.
+  geographic_scope: domestic_only
+  financial_forms:
+  - insurance
+  funding_type: unknown
+  funding: []
+  implementation_status: active
+  status_note: The fund is run by the company SAF-Environnement under an agreement with the ADEME agency. The government plans
+    to adapt it to lesser-known aquifers.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: The number and value of guarantees were not found.
+  financial_exposure: The size of the fund and its open guarantees were not found.
+  history:
+  - date: '2026-03-04'
+    change: Ministry page states that the fund is to be kept and adapted
+    source_id: fr_eco_geothermal_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: The fund has existed since the 1980s.
+    source_id: fr_eco_geothermal_page
+    location: support schemes
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: No change was identified.
+    source_id: fr_eco_geothermal_page
+    location: support schemes
+  - date: '2026-12-24'
+    status: active
+    change: unknown
+    note: In operation; adaptation to new aquifers is planned.
+    source_id: fr_eco_geothermal_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: fr_eco_geothermal_page
+      location: support schemes
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No official figure for the money in the fund was found.
+  as_of: '2026-12-24'
+- program_id: FRA-GREEN-INDUSTRY-LAW
+  name: Green industry law
+  name_local: Loi relative à l’industrie verte
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Make it faster to open factories, free up land, steer public buying and savings toward low-carbon industry.
+  eligibility: General rules for industrial sites, public buyers, savings products and land. Projects of major national interest
+    for ecological transition or sovereignty can get special planning treatment.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - coordination
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The law is in force. The law on the simplification of economic life of 26 May 2026 changed some of its permitting
+    rules.
+  effective_date: '2023-10-23'
+  expiration_date: null
+  valid_from: '2023-10-23'
+  valid_to: null
+  award_information: Not a spending program. The green industry tax credit was announced with this law but was created by
+    the 2024 finance law.
+  financial_exposure: None. The law sets rules and carries no appropriation.
+  history:
+  - date: '2023-05-16'
+    change: Bill tabled in the Senate and sent to its Economic Affairs Committee
+    source_id: fr_an_green_industry_dossier_page
+    location: first reading, Senate
+  - date: '2023-06-22'
+    change: Bill adopted by the Senate in first reading
+    source_id: fr_an_green_industry_dossier_page
+    location: first reading, Senate
+  - date: '2023-10-11'
+    change: Final adoption by the Senate, one day after the National Assembly
+    source_id: fr_an_green_industry_dossier_page
+    location: joint committee stage
+  - date: '2023-10-23'
+    change: Law No. 2023-973 promulgated
+    source_id: fr_an_green_industry_dossier_page
+    location: promulgation
+  - date: '2026-05-26'
+    change: Law No. 2026-403 on the simplification of economic life promulgated
+    source_id: fr_an_simplification_dossier_page
+    location: promulgation
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The law did not exist.
+    source_id: fr_an_green_industry_dossier_page
+    location: first reading
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: In force since October 2023.
+    source_id: fr_an_green_industry_dossier_page
+    location: promulgation
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: The 2026 simplification law added further changes to project permitting.
+    source_id: fr_an_simplification_dossier_page
+    location: promulgation
+  provenance:
+    sources:
+    - source_id: fr_an_green_industry_dossier_page
+      location: whole file
+    - source_id: fr_an_simplification_dossier_page
+      location: whole file
+    effective_date: '2023-10-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the law was not read. Its content is summarised from legislative files. The list of articles
+      changed in 2026 is not complete.
+  as_of: '2026-12-24'
+- program_id: FRA-GRID-PLAN
+  name: Ten-Year Transmission Grid Plan
+  name_local: Schéma décennal de développement du réseau (SDDR)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Plan the renewal and growth of the high-voltage grid up to 2040.
+  eligibility: RTE, the transmission grid operator, writes the plan. Grid users pay through the grid tariff.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - coordination
+  funding_type: own_source
+  funding:
+  - fiscal_year: '2025'
+    period: 2025-2040
+    fiscal_measure: forward_estimate
+    amount_eur: 100000000000
+    source_id: fr_cre_grid_plan_page
+    location: page text
+    note: Investment that the plan could lead to, stated as nearly EUR 100 billion. Paid by RTE and recovered through the
+      grid tariff, not by the budget.
+  implementation_status: active
+  status_note: RTE published the plan in February 2025. In February 2026 the regulator gave a broadly favourable decision
+    and asked for some changes.
+  effective_date: 2025-02
+  expiration_date: null
+  valid_from: 2025-02
+  valid_to: null
+  award_information: Contracts are awarded by RTE and were not reviewed.
+  financial_exposure: Costs are recovered from grid users. The regulator estimates an effect on the tariff of about 1% a year
+    above inflation.
+  history:
+  - date: 2025-02
+    change: RTE publishes the plan
+    source_id: fr_cre_grid_plan_page
+    location: page text
+  - date: '2025-08-01'
+    change: New transmission tariff applies
+    source_id: fr_cre_turpe7_text
+    location: decision
+  - date: '2026-02-23'
+    change: Regulator gives its decision on the plan
+    source_id: fr_cre_grid_plan_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: An earlier version of the plan existed; it was not read.
+    source_id: fr_cre_grid_plan_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: The new plan was being prepared.
+    source_id: fr_cre_grid_plan_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: The 2025 plan was examined by the regulator.
+    source_id: fr_cre_grid_plan_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: fr_cre_grid_plan_page
+      location: whole page
+    - source_id: fr_cre_turpe7_text
+      location: decision
+    effective_date: 2025-02
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The tariff decision was read only in a summary. The plan itself was not read.
+  as_of: '2026-12-24'
+- program_id: FRA-H2-SUPPORT
+  name: Hydrogen Production Support
+  name_local: Dispositif de soutien à la production d’hydrogène décarboné
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-H2-SUPPORT
+  jurisdiction_level: federal
+  objective: Pay a fixed premium for 15 years so that industry can use low-carbon hydrogen made with electrolysers.
+  eligibility: New electrolyser plants that sell hydrogen directly to industrial users. Winners are chosen by tender.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2026'
+    period: 15 years
+    fiscal_measure: budget_estimate
+    amount_eur: 778000000
+    source_id: fr_an_energy_report_2027_text
+    location: section on hydrogen
+    note: Aid for the three winners of the first round. The commitment was due in the last quarter of 2026 and was not confirmed.
+  - fiscal_year: '2026'
+    period: first round
+    fiscal_measure: authorized
+    amount_eur: 797000000
+    source_id: fr_ec_hydrogen_scheme_page
+    location: whole page
+    note: Estimated aid for the first round of 200 MW in the State aid approval. Not a budget line; do not add.
+  - fiscal_year: '2027'
+    period: fiscal year 2027
+    fiscal_measure: score_estimate
+    amount_eur: 1200000000
+    source_id: fr_an_energy_report_2027_text
+    location: section on hydrogen
+    note: Commitments planned in the draft budget for a second round of 250 MW. Not enacted.
+  implementation_status: active
+  status_note: Three rounds are planned, about 1 GW in total. The first round had three winners in July 2026. The second round
+    is planned for 2027.
+  effective_date: '2026-03-23'
+  expiration_date: null
+  valid_from: '2026-03-23'
+  valid_to: null
+  award_information: 'Three winners with 161.4 MW out of 200 MW on offer: HydroZere (5 MW), eM-Rhone (61.1 MW) and FertHySomme
+    (95.3 MW). Average aid is EUR 1.96 per kg.'
+  financial_exposure: Payments run for 15 years. The first round is worth EUR 778 million.
+  history:
+  - date: 2025-04
+    change: National hydrogen strategy revised
+    source_id: fr_an_energy_report_2027_text
+    location: section on hydrogen
+  - date: '2026-03-23'
+    change: European Commission approves the scheme
+    source_id: fr_ec_hydrogen_scheme_page
+    location: whole page
+  - date: '2026-07-22'
+    change: Three winners of the first round
+    source_id: fr_an_energy_report_2027_text
+    location: section on hydrogen
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The legal basis is an ordinance of February 2021.
+    source_id: neis_ips_fra
+    location: FRA-H2-SUPPORT
+  - date: '2024-01-01'
+    status: unknown
+    change: unknown
+    note: No round had been awarded. The state of the scheme at this date was not checked.
+    source_id: fr_an_energy_report_2027_text
+    location: section on hydrogen
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: First round awarded in July 2026.
+    source_id: fr_dge_hydrogen_winners_page
+    location: whole page
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on hydrogen
+    - source_id: fr_dge_hydrogen_winners_page
+      location: whole page
+    - source_id: fr_ec_hydrogen_scheme_page
+      location: whole page
+    effective_date: '2026-03-23'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: 'Sources differ on the start of the first round: 19 December 2024 in the National Assembly report, December
+      2025 at the Directorate-General for Enterprises. Factory aid under European projects is recorded with other programs.'
+  as_of: '2026-12-24'
+- program_id: FRA-HEAT-FUND
+  name: Heat Fund
+  name_local: Fonds chaleur
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Help pay for heat from renewable sources and for heat networks.
+  eligibility: Local authorities, companies and building owners that invest in renewable or recovered heat, or in heat networks.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2024'
+    period: calendar year 2024
+    fiscal_measure: obligated
+    amount_eur: 820000000
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-055
+    note: Awards of the ADEME agency.
+  - fiscal_year: '2025'
+    period: calendar year 2025
+    fiscal_measure: obligated
+    amount_eur: 801000000
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-056
+    note: Awards of the ADEME agency.
+  - fiscal_year: '2026'
+    period: calendar year 2026
+    fiscal_measure: budget_estimate
+    amount_eur: 800000000
+    source_id: fr_an_opinion_3337_energy_text
+    location: section on the Heat Fund
+    note: Commitments planned for 2026 when the budget was voted.
+  - fiscal_year: '2027'
+    period: fiscal year 2027
+    fiscal_measure: score_estimate
+    amount_eur: 500000000
+    source_id: fr_an_opinion_3337_energy_text
+    location: section on the Heat Fund
+    note: Commitments planned in the draft budget, EUR 300 million less than in 2026. Not enacted.
+  implementation_status: suspended
+  status_note: A National Assembly report states that the fund had to be suspended at the end of 2026 because money ran out.
+    The draft budget for 2027 would cut it by EUR 300 million, to EUR 500 million.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: About 1,200 installations and 643 km of heat networks were supported in 2025.
+  financial_exposure: In October 2026 requests worth EUR 580 million were waiting, according to ADEME figures quoted in the
+    report.
+  history:
+  - date: 2026-10
+    change: Report states that requests exceed the available money
+    source_id: fr_an_ecology_report_2027_text
+    location: section on ADEME
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: EUR 350 million is recorded for 2020.
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-051
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: EUR 601 million is recorded for 2023.
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-054
+  - date: '2026-12-24'
+    status: suspended
+    change: suspended
+    note: New awards suspended at the end of 2026 for lack of money.
+    source_id: fr_an_ecology_report_2027_text
+    location: section on ADEME
+  provenance:
+    sources:
+    - source_id: fr_an_ecology_report_2027_text
+      location: section on ADEME
+    - source_id: fr_an_opinion_3337_energy_text
+      location: section on the Heat Fund
+    - source_id: neis_fra_subsidy_ledger
+      location: FRA-050 to FRA-056
+    - source_id: fr_bdt_heat_fund_2025_page
+      location: page text
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The amounts for past years come from the NEIS ledger, and the 2025 results from a summary of a public bank
+      page. The page of the fund at ADEME was closed for maintenance. The date of the suspension and whether it has ended
+      are not known. The amount for 2027 is that of the draft budget. The final amount was not found.
+  as_of: '2026-12-24'
+- program_id: FRA-HYDROCARBON-PHASEOUT
+  name: End of Oil and Gas Exploration and Production
+  name_local: Fin de la recherche et de l’exploitation des hydrocarbures
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: End the search for oil, gas and coal in France and end production by 2040.
+  eligibility: Holders of mining titles on French land and at sea. No new exploration permit is granted.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The law is in force. A bill to lift the ban overseas passed the Senate in January 2026 and was rejected by
+    the National Assembly on 11 June 2026.
+  effective_date: '2017-12-30'
+  expiration_date: null
+  valid_from: '2017-12-30'
+  valid_to: null
+  award_information: No awards.
+  financial_exposure: No public money is attached to the ban.
+  history:
+  - date: '2017-12-30'
+    change: Law 2017-1839 promulgated
+    source_id: fr_an_hydrocarbons_file_page
+    location: promulgation
+  - date: '2026-06-11'
+    change: National Assembly rejects the bill to lift the ban overseas
+    source_id: fr_an_hydrocarbons_overseas_rejection_page
+    location: title
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The ban was in force.
+    source_id: fr_an_hydrocarbons_file_page
+    location: promulgation
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The ban was in force.
+    source_id: fr_an_hydrocarbons_file_page
+    location: promulgation
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: In force. There were 64 valid production titles and output of about 500,000 tonnes of oil in 2024.
+    source_id: fr_an_hydrocarbons_overseas_report_text
+    location: comment on article 1
+  provenance:
+    sources:
+    - source_id: fr_an_hydrocarbons_file_page
+      location: whole file
+    - source_id: fr_an_hydrocarbons_overseas_report_text
+      location: comment on article 1
+    effective_date: '2017-12-30'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Some titles can run past 2040 under exceptions in the law.
+  as_of: '2026-12-24'
+- program_id: FRA-INDUSTRY-DECARBONISATION
+  name: Support for industrial decarbonisation
+  name_local: Aides à la décarbonation de l’industrie
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Cut greenhouse gas emissions of industrial sites in France.
+  eligibility: Existing industrial sites. The large projects tender is for sites under the EU emissions trading system. The
+    DECARB IND call is for projects of at least EUR 3 million that save at least 1,000 tonnes of carbon dioxide a year.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2026'
+    period: France 2030, to 30 June 2026
+    fiscal_measure: obligated
+    amount_eur: 1500000000
+    source_id: fr_jaune2027_investments_text
+    location: objective 3, decarbonisation of industry
+    note: 460 projects and 587 beneficiaries.
+  - fiscal_year: '2024'
+    period: large projects tender
+    fiscal_measure: authorized
+    amount_eur: 3000000000
+    source_id: fr_ec_ip_24_6434_page
+    location: decision
+    note: Maximum of the scheme approved by the European Commission for 15 years of support.
+  - fiscal_year: '2026'
+    period: large projects tender, first round
+    fiscal_measure: obligated
+    amount_eur: 1600000000
+    source_id: fr_dge_gpid_winners_page
+    location: results
+    note: Seven winners, paid yearly over 15 years. Part of the maximum above.
+  - fiscal_year: '2027'
+    period: '2027'
+    fiscal_measure: score_estimate
+    amount_eur: 250000000
+    source_id: fr_pap2027_economy_text
+    location: industrial decarbonisation
+    note: Commitment credits planned in the first draft. Finance bill for 2027. The bill was considered adopted on 18 December
+      2026 and sent to the Constitutional Council. It was not found promulgated by 24 December 2026.
+  implementation_status: active
+  status_note: The first large projects tender chose seven sites in February 2026. A second tender was open from 7 May to
+    7 September 2026, and no result was found by 24 December 2026. The DECARB IND call was reopened in June 2026.
+  effective_date: '2020-09-03'
+  expiration_date: null
+  valid_from: '2020-09-03'
+  valid_to: null
+  award_information: 'First tender: Heidelberg Materials EUR 416 million, Aluminium Dunkerque EUR 360 million, Vicat EUR 331
+    million, Ineos Naptachimie EUR 297 million, Holcim EUR 170 million, Speciality Operations EUR 31 million and Eurolysine
+    EUR 21 million. DECARB IND gave EUR 570 million to 158 projects since 2020.'
+  financial_exposure: Large projects get yearly payments for 15 years, so the State carries a long commitment.
+  history:
+  - date: '2020'
+    change: First industrial decarbonisation calls under the recovery plan
+    source_id: fr_dge_decarbonisation_relaunch_page
+    location: results since 2020
+  - date: '2024-12-18'
+    change: European Commission approves the EUR 3 billion scheme (SA.112361)
+    source_id: fr_ec_ip_24_6434_page
+    location: decision
+  - date: '2026-02-12'
+    change: Seven winners of the first tender announced
+    source_id: fr_dge_gpid_winners_page
+    location: whole page
+  - date: '2026-05-07'
+    change: Second tender opens
+    source_id: fr_dge_gpid_2026_call_page
+    location: dates
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: First calls under the recovery plan.
+    source_id: fr_dge_decarbonisation_relaunch_page
+    location: results since 2020
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Support moved to France 2030.
+    source_id: fr_jaune2027_investments_text
+    location: objective 3
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Long-term support tender added, with EUR 500 million of commitment credits in 2026.
+    source_id: fr_an_opinion_economy_2027_page
+    location: programme 134
+  provenance:
+    sources:
+    - source_id: fr_jaune2027_investments_text
+      location: objective 3, decarbonisation of industry
+    - source_id: fr_dge_gpid_winners_page
+      location: whole page
+    - source_id: fr_dge_decarbonisation_relaunch_page
+      location: whole page
+    effective_date: '2020-09-03'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the start year of the first calls is confirmed. The start date is that of the recovery plan and was
+      not checked. Totals from different documents cover different calls and should not be added.
+  as_of: '2026-12-24'
+- program_id: FRA-IPCEI
+  name: French participation in important projects of common European interest
+  name_local: Projets importants d’intérêt européen commun (PIIEC)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Pay the French share of joint European projects in batteries, hydrogen, microelectronics and health.
+  eligibility: Companies chosen by the French State and included in a joint notification to the European Commission. Projects
+    must go beyond the state of the art and spill over to other member states.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2019'
+    period: first battery project
+    fiscal_measure: authorized
+    amount_eur: 960000000
+    source_id: fr_ec_ip_19_6705_page
+    location: amounts by member state
+    note: Upper limit of French aid approved, stated as up to approximately EUR 960 million. Not an award.
+  - fiscal_year: '2022'
+    period: hydrogen projects, France 2030
+    fiscal_measure: authorized
+    amount_eur: 1653000000
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, hydrogen project
+    note: Envelope under France 2030.
+  - fiscal_year: '2022'
+    period: hydrogen projects, France Relance
+    fiscal_measure: authorized
+    amount_eur: 1275000000
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, hydrogen project
+    note: Envelope under the national recovery plan, on top of the France 2030 envelope.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: obligated
+    amount_eur: 510000000
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, hydrogen project
+    note: Four new hydrogen equipment factories supported in 2025. Part of the hydrogen envelopes above.
+  implementation_status: active
+  status_note: The battery, microelectronics and four hydrogen projects are approved and being paid. No new French approval
+    in these fields was found in 2026.
+  effective_date: '2019-12-09'
+  expiration_date: null
+  valid_from: '2019-12-09'
+  valid_to: null
+  award_information: French companies take part in two battery projects, the 2023 microelectronics and communication project
+    and four hydrogen projects. Four hydrogen equipment factories received EUR 510 million in 2025.
+  financial_exposure: Grants are national money. Part of the hydrogen and electronics projects is also in the national recovery
+    plan, which the EU recovery fund reimburses.
+  history:
+  - date: '2019-12-09'
+    change: First battery project approved (SA.54794 for France)
+    source_id: fr_ec_ip_19_6705_page
+    location: decision
+  - date: '2021-01-26'
+    change: Second battery project approved (SA.55858 for France)
+    source_id: fr_ec_ip_21_226_page
+    location: decision
+  - date: '2022-07-15'
+    change: Hy2Tech approved (SA.64671 for France)
+    source_id: fr_ec_ip_22_4544_page
+    location: decision
+  - date: '2022-09-21'
+    change: Hy2Use approved (SA.64670 for France)
+    source_id: fr_ec_ip_22_5676_page
+    location: decision
+  - date: '2023-06-08'
+    change: Microelectronics and communication technologies approved (SA.101193 for France)
+    source_id: fr_ec_ip_23_3087_page
+    location: decision
+  - date: '2024-02-15'
+    change: Hy2Infra approved (SA.102821 for France)
+    source_id: fr_ec_ip_24_789_page
+    location: decision
+  - date: '2024-05-28'
+    change: Hy2Move approved (SA.104668 for France)
+    source_id: fr_ec_ip_24_2851_page
+    location: decision
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: One battery project approved in 2019. The second was approved later that month.
+    source_id: fr_ec_ip_19_6705_page
+    location: decision
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Two battery, two hydrogen and one new microelectronics project approved.
+    source_id: fr_ec_ip_23_3087_page
+    location: decision
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Two more hydrogen projects were approved in 2024.
+    source_id: fr_ec_ip_24_2851_page
+    location: decision
+  provenance:
+    sources:
+    - source_id: fr_ec_ip_19_6705_page
+      location: whole page
+    - source_id: fr_ec_ip_23_3087_page
+      location: whole page
+    - source_id: fr_jaune2027_investments_text
+      location: objective 2, hydrogen project
+    effective_date: '2019-12-09'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Aid paid to each French company was not found in an official source. Health projects are outside this Atlas.
+  as_of: '2026-12-24'
+- program_id: FRA-MINING-CODE-REFORM
+  name: Mining code reform and national mineral inventory
+  name_local: Réforme du code minier et inventaire des ressources minérales
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-MINING-CODE-REFORM
+  jurisdiction_level: federal
+  objective: Update mining law with stronger environmental rules, speed up mining titles and improve knowledge of French mineral
+    resources.
+  eligibility: Companies that apply for exploration permits, concessions or works permits on the mainland and overseas. The
+    inventory covers areas chosen by the State.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - technical_assistance
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: mineral inventory, five years
+    fiscal_measure: authorized
+    amount_eur: 53000000
+    source_id: fr_brgm_mineral_inventory_text
+    location: page 1 and 2
+    note: Total amount of the inventory project given by the French Geological Survey.
+  - fiscal_year: '2025'
+    period: mineral inventory
+    fiscal_measure: authorized
+    amount_eur: 63600000
+    source_id: fr_dge_critical_metals_file_text
+    location: mineral inventory
+    note: Amount given by the ministry of the economy. It differs from the amount above. Do not add.
+  implementation_status: active
+  status_note: The reform of 2022 is in force, and four decrees of August 2025 completed it. Exploration permits can last
+    up to 15 years. Article 43 of the simplification law of 26 May 2026 changed the mining code again to speed up mining titles.
+    The Constitutional Council had accepted the challenged parts of that article on 21 May 2026.
+  effective_date: '2022-04-13'
+  expiration_date: null
+  valid_from: '2022-04-13'
+  valid_to: null
+  award_information: Not a spending program, apart from the mineral inventory launched in February 2025.
+  financial_exposure: None for the legal reform. The inventory is paid by France 2030.
+  history:
+  - date: '2021-08-22'
+    change: Climate and Resilience Law No. 2021-1104 starts the reform
+    source_id: fr_dge_critical_metals_file_text
+    location: mining code reform
+  - date: '2022-04-13'
+    change: Ordinance No. 2022-536 changes the mining model and the legal regimes of the code
+    source_id: fr_dge_critical_metals_file_text
+    location: mining code reform
+  - date: '2022-11-10'
+    change: Ordinance No. 2022-1423 with further provisions
+    source_id: fr_dge_critical_metals_file_text
+    location: mining code reform
+  - date: 2025-02
+    change: Five-year national mineral inventory launched
+    source_id: fr_brgm_mineral_inventory_text
+    location: whole page
+  - date: '2025-08-28'
+    change: Four decrees complete the reform, including joint procedures for geothermal heat and lithium
+    source_id: fr_dge_critical_metals_file_text
+    location: mining code reform
+  - date: '2026-05-21'
+    change: Constitutional Council decides on the simplification law
+    source_id: fr_cc_2026_903_dc_page
+    location: paragraphs 77 to 107
+  - date: '2026-05-26'
+    change: Law No. 2026-403 promulgated
+    source_id: fr_an_simplification_dossier_page
+    location: promulgation
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The reform had not been voted.
+    source_id: fr_dge_critical_metals_file_text
+    location: mining code reform
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The ordinances of 2022 had changed the mining code.
+    source_id: fr_dge_critical_metals_file_text
+    location: mining code reform
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Mining titles made faster by the 2026 simplification law.
+    source_id: fr_cc_2026_903_dc_page
+    location: paragraph 77
+  provenance:
+    sources:
+    - source_id: fr_cc_2026_903_dc_page
+      location: paragraphs 77 to 107
+    - source_id: fr_an_simplification_dossier_page
+      location: promulgation
+    - source_id: fr_brgm_mineral_inventory_text
+      location: whole page
+    - source_id: fr_dge_critical_metals_file_text
+      location: mining code reform
+    effective_date: '2022-04-13'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The mining code, the 2022 ordinances and the text of article 43 were not read. Their content comes from official
+      summaries. The start date is that of the first ordinance. The two amounts for the inventory differ and both are kept.
+  as_of: '2026-12-24'
+- program_id: FRA-NICKEL-NEW-CALEDONIA
+  name: State loans to the nickel industry in New Caledonia
+  name_local: Prêts de l’État à la filière nickel en Nouvelle-Calédonie
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-NICKEL-NEW-CALEDONIA
+  jurisdiction_level: federal
+  objective: Keep nickel mines and plants in New Caledonia running.
+  eligibility: Loans decided case by case for nickel companies. The budget documents name Prony Resources New Caledonia.
+  geographic_scope: domestic_only
+  financial_forms:
+  - direct_loan
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2021'
+    period: '2021'
+    fiscal_measure: loan_principal
+    amount_eur: 200000000
+    source_id: fr_pap2027_loans_text
+    location: programme 878, presentation
+    note: Loan to the company now called Prony Resources New Caledonia.
+  - fiscal_year: '2022'
+    period: '2022'
+    fiscal_measure: loan_principal
+    amount_eur: 220000000
+    source_id: fr_rap2025_loans_text
+    location: programme 878
+    note: Loan to the same company, granted on 25 March 2022.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: loan_principal
+    amount_eur: 80000000
+    source_id: fr_rap2025_loans_text
+    location: programme 862, performance indicators
+    note: Loan to Prony Resources New Caledonia from the economic and social development fund, not from the nickel programme.
+  - fiscal_year: '2027'
+    period: '2027'
+    fiscal_measure: score_estimate
+    amount_eur: 350000000
+    source_id: fr_an_ta413_finance_bill_2027_text
+    location: loan accounts table, page 320
+    note: The first draft had EUR 130 million. Finance bill for 2027. The bill was considered adopted on 18 December 2026
+      and sent to the Constitutional Council. It was not found promulgated by 24 December 2026.
+  implementation_status: active
+  status_note: The 2026 finance law opened EUR 290 million for the nickel programme, although the first draft planned none.
+    The loans signed in 2026 were not found in an official source.
+  effective_date: '2021-01-01'
+  expiration_date: null
+  valid_from: '2021-01-01'
+  valid_to: null
+  award_information: Loans of EUR 200 million in 2021 and EUR 220 million in 2022, and EUR 80 million in 2025 from another
+    loan programme.
+  financial_exposure: The State is a direct lender and bears the credit risk.
+  history:
+  - date: '2021'
+    change: State loan of EUR 200 million
+    source_id: fr_pap2027_loans_text
+    location: programme 878, presentation
+  - date: '2022-03-25'
+    change: State loan of EUR 220 million
+    source_id: fr_rap2025_loans_text
+    location: programme 878
+  - date: '2026-02-19'
+    change: 2026 finance law opens EUR 290 million for the nickel programme
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: loan accounts table, page 384
+  snapshots:
+  - date: '2021-01-01'
+    status: funded_not_launched
+    change: new
+    note: The first loan of the programme was granted during 2021.
+    source_id: fr_pap2027_loans_text
+    location: programme 878, presentation
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Two loans granted. The 2024 finance law opened no new credits.
+    source_id: fr_an_ta223_finance_law_2024_text
+    location: loan accounts table, page 514
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: EUR 290 million opened for 2026.
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: loan accounts table, page 384
+  provenance:
+    sources:
+    - source_id: fr_pap2027_loans_text
+      location: programme 878
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: loan accounts table, page 384
+    - source_id: fr_rap2025_loans_text
+      location: programmes 862 and 878
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the year of the loans of 2021 and 2025 is known. Press reports of a loan in 2024 and of support for
+      other nickel companies were not confirmed in an official source.
+  as_of: '2026-12-24'
+- program_id: FRA-NUCLEAR-ACCELERATION-LAW
+  name: Nuclear Acceleration Law (2023)
+  name_local: Loi relative à l'accélération des procédures liées à la construction de nouvelles installations nucléaires
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-NUCLEAR-ACCELERATION-LAW
+  jurisdiction_level: federal
+  objective: Shorten the procedures for new reactors built next to existing nuclear sites.
+  eligibility: Projects for nuclear installations located at or near an existing nuclear site in France.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The law is in force. A new government bill, presented on 14 October 2026, would extend the faster procedures
+    to the fuel cycle and to deep waste storage. It is not law.
+  effective_date: '2023-06-22'
+  expiration_date: null
+  valid_from: '2023-06-22'
+  valid_to: null
+  award_information: No awards. The law changes procedures.
+  financial_exposure: No public money is attached to the law itself.
+  history:
+  - date: '2022-11-02'
+    change: Bill filed in the Senate
+    source_id: fr_an_nuclear_acceleration_file_page
+    location: Senate, first reading
+  - date: '2023-06-22'
+    change: Law 2023-491 promulgated
+    source_id: fr_an_nuclear_acceleration_file_page
+    location: promulgation
+  - date: '2026-10-14'
+    change: Government bill presented that would extend the faster procedures
+    source_id: fr_an_energy_report_2027_text
+    location: section on nuclear safety
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The bill was filed in November 2022.
+    source_id: fr_an_nuclear_acceleration_file_page
+    location: Senate, first reading
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: In force since June 2023.
+    source_id: fr_an_nuclear_acceleration_file_page
+    location: promulgation
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: In force. An extension was proposed but not enacted.
+    source_id: fr_an_energy_report_2027_text
+    location: section on nuclear safety
+  provenance:
+    sources:
+    - source_id: fr_an_nuclear_acceleration_file_page
+      location: whole file
+    - source_id: fr_cc_2023_851_dc_text
+      location: decision
+    - source_id: fr_an_energy_report_2027_text
+      location: section on nuclear safety
+    effective_date: '2023-06-22'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published law itself was not read; the record rests on the legislative file and on the Constitutional
+      Council decision. The state of the 2026 bill in Parliament was not confirmed from an official page.
+  as_of: '2026-12-24'
+- program_id: FRA-NUCLEAR-PRICE-FRAMEWORK
+  name: Price Framework for Existing Nuclear Power
+  name_local: Versement nucléaire universel (après la fin de l’ARENH)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Return part of the income of the existing nuclear fleet to electricity users when prices are high.
+  eligibility: EDF pays the tax. Electricity users would receive the payment through their bills.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  - regulatory
+  funding_type: levy_funded
+  funding:
+  - fiscal_year: '2026'
+    period: calendar year 2026
+    fiscal_measure: budget_estimate
+    amount_eur: 0
+    source_id: fr_an_energy_report_2027_text
+    location: section on the nuclear price
+    note: Unit payment set at zero for 2026, because expected income is below the threshold.
+  implementation_status: active
+  status_note: The earlier right to buy nuclear power at EUR 42 per MWh (ARENH) ended on 31 December 2025. Since 1 January
+    2026 a tax takes 50% of income above EUR 78 per MWh and 90% above EUR 110.
+  effective_date: '2026-01-01'
+  expiration_date: null
+  valid_from: '2026-01-01'
+  valid_to: null
+  award_information: No payment to users in 2026.
+  financial_exposure: The regulator estimates EDF income at EUR 66.08 per MWh for 2026 and EUR 63.82 for 2027, below the first
+    threshold.
+  history:
+  - date: '2023-11-14'
+    change: State and EDF announce an agreement on the new framework
+    source_id: fr_an_energy_report_2027_text
+    location: section on the nuclear price
+  - date: '2025-12-31'
+    change: ARENH ends
+    source_id: fr_an_energy_report_2027_text
+    location: section on the nuclear price
+  - date: '2026-01-01'
+    change: Tax and universal nuclear payment apply
+    source_id: fr_an_energy_report_2027_text
+    location: section on the nuclear price
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The earlier ARENH system was in force.
+    source_id: fr_an_energy_report_2027_text
+    location: section on the nuclear price
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: ARENH was still in force; its end had been announced.
+    source_id: fr_an_energy_report_2027_text
+    location: section on the nuclear price
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: The new tax and payment replaced ARENH.
+    source_id: fr_an_energy_report_2027_text
+    location: section on the nuclear price
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: section on the nuclear price
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The finance laws and orders are cited as described in a National Assembly report.
+  as_of: '2026-12-24'
+- program_id: FRA-NUCLEAR-WASTE
+  name: Radioactive Waste Management and Cigéo
+  name_local: Gestion des déchets radioactifs et projet Cigéo
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Manage radioactive waste and prepare a deep storage site for the most dangerous waste.
+  eligibility: Run by the National Radioactive Waste Management Agency (Andra). Waste producers pay for their own waste.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - regulatory
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2027'
+    period: fiscal year 2027
+    fiscal_measure: score_estimate
+    amount_eur: 3200000
+    source_id: fr_an_energy_report_2027_text
+    location: program 174
+    note: Operating grant to Andra in the draft budget, unchanged from the year before. Not enacted.
+  implementation_status: active
+  status_note: The decree that would allow construction of the Cigéo storage site is expected in 2027.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: 'No competition: the task is given to a public agency.'
+  financial_exposure: The State grant is small. The amount paid by waste producers was not found.
+  history:
+  - date: '2026-10-14'
+    change: Government bill presented that would extend faster procedures to Cigéo
+    source_id: fr_an_energy_report_2027_text
+    location: section on nuclear safety
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: The state of the program at this date was not checked.
+    source_id: fr_an_energy_report_2027_text
+    location: program 174
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: The state of the program at this date was not checked.
+    source_id: fr_an_energy_report_2027_text
+    location: program 174
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Cigéo is under review by the nuclear safety authority; no construction permit yet.
+    source_id: fr_an_energy_report_2027_text
+    location: section on nuclear safety
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: program 174 and section on nuclear safety
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The site of the waste agency could not be reached. The payment duty of waste producers and the legal basis
+      were not checked in an official text.
+  as_of: '2026-12-24'
+- program_id: FRA-OIL-STOCKS
+  name: Strategic Oil Stocks
+  name_local: Stocks stratégiques pétroliers
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Hold oil and fuel stocks for a supply crisis.
+  eligibility: Fuel distributors must hold stocks equal to 29.5% of the sales of the year before. They can pass 56% or 90%
+    of the duty to a professional committee.
+  geographic_scope: domestic_only
+  financial_forms:
+  - stockpile_purchase
+  - regulatory
+  funding_type: levy_funded
+  funding:
+  - fiscal_year: '2026'
+    period: yearly cost
+    fiscal_measure: budget_estimate
+    amount_eur: 500000000
+    source_id: fr_an_oil_stocks_hearing_text
+    location: hearing
+    note: Approximate yearly cost of the system, as stated at a hearing. Paid by distributors, not by the budget.
+  implementation_status: active
+  status_note: In October 2026 the government announced a release of 10 million barrels of diesel, about one fifth of the
+    strategic diesel stock.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: The company Sagess holds about two thirds of the stocks at about 80 sites.
+  financial_exposure: Distributors carry the cost. Releases are made as loans on the order of the State.
+  history:
+  - date: '1988'
+    change: Stock company Sagess created
+    source_id: fr_an_oil_stocks_hearing_text
+    location: hearing
+  - date: '1993'
+    change: Professional committee for strategic oil stocks created
+    source_id: fr_an_oil_stocks_hearing_text
+    location: hearing
+  - date: 2026-10
+    change: Release of 10 million barrels of diesel announced
+    source_id: fr_afp_diesel_release_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The system of 1993 was in force.
+    source_id: fr_an_oil_stocks_hearing_text
+    location: hearing
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The system of 1993 was in force.
+    source_id: fr_an_oil_stocks_hearing_text
+    location: hearing
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Same system, with releases in 2026.
+    source_id: fr_afp_diesel_release_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: fr_an_oil_stocks_hearing_text
+      location: whole hearing
+    - source_id: fr_afp_diesel_release_page
+      location: page text
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The diesel release comes from a news agency. The volume in fact released was not established.
+  as_of: '2026-12-24'
+- program_id: FRA-ORANO-STATE
+  name: State Ownership and Capital of Orano
+  name_local: Participation de l'État au capital d'Orano
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-ORANO-STATE
+  jurisdiction_level: federal
+  objective: Keep the nuclear fuel cycle company under State control and give it capital for more uranium enrichment.
+  eligibility: Orano only.
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2024'
+    period: October 2024
+    fiscal_measure: equity_exposure
+    amount_eur: 299999952
+    source_id: fr_orano_capital_increase_page
+    location: page text
+    note: Capital increase completed on 24 October 2024 for the extension of the Georges Besse II enrichment plant.
+  - fiscal_year: '2027'
+    period: fiscal year 2027
+    fiscal_measure: score_estimate
+    amount_eur: 1000000000
+    source_id: fr_an_state_holdings_report_2027_text
+    location: planned operations
+    note: Amount planned in the draft budget to buy the shares of the two Japanese shareholders if they decide to sell. Not
+      enacted.
+  implementation_status: active
+  status_note: The State holds 90.33% of the company. Mitsubishi Heavy Industries and Japan Nuclear Fuel each hold about 4.83%
+    and have an option to sell their shares.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: One capital increase of about EUR 300 million in October 2024.
+  financial_exposure: The State bears the value of its shares, and may have to buy the Japanese shares under the shareholder
+    agreement of 2018.
+  history:
+  - date: '2018-02-21'
+    change: Shareholder agreement with the two Japanese companies
+    source_id: fr_an_state_holdings_report_2027_text
+    location: note on Orano
+  - date: '2024-10-24'
+    change: Capital increase of about EUR 300 million completed
+    source_id: fr_orano_capital_increase_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: The State was the main shareholder under the agreement of 2018. Its exact share at this date was not checked.
+    source_id: fr_an_state_holdings_report_2027_text
+    location: note on Orano
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: State ownership continued; the capital increase came later in 2024.
+    source_id: fr_orano_capital_increase_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: The State share rose to 90.33% with the capital increase.
+    source_id: fr_orano_capital_increase_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: fr_orano_capital_increase_page
+      location: whole page
+    - source_id: fr_an_state_holdings_report_2027_text
+      location: section on Orano
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The NEIS policy record dates the capital increase to 2025; the company dates it to 24 October 2024. The company
+      date is used.
+  as_of: '2026-12-24'
+- program_id: FRA-RENEWABLE-TENDERS
+  name: 'Renewable electricity support: tenders, contracts for difference and feed-in tariffs'
+  name_local: Appels d'offres, complément de rémunération et obligation d'achat pour l'électricité renouvelable
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-RENEWABLE-TENDERS
+  jurisdiction_level: federal
+  objective: Pay renewable power producers a price set by tender or by tariff, so that new wind, solar and other renewable
+    plants are built.
+  eligibility: Solar roofs up to 100 kW can apply for a tariff at any time. Larger solar and wind plants must win a tender.
+    Offshore wind sites are awarded one by one by the State.
+  geographic_scope: domestic_only
+  financial_forms:
+  - capacity_contract
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2025'
+    period: calendar year 2025
+    fiscal_measure: budget_estimate
+    amount_eur: 6181000000
+    source_id: fr_an_energy_report_2027_text
+    location: table of public service charges by technology
+    note: Cost of renewable electricity support recognised for the year, all technologies. It is a recognised cost, not a
+      payment.
+  - fiscal_year: '2026'
+    period: calendar year 2026, re-estimated
+    fiscal_measure: budget_estimate
+    amount_eur: 7286600000
+    source_id: fr_an_energy_report_2027_text
+    location: table of public service charges by technology
+    note: Of which solar EUR 4,125.5 million, onshore wind EUR 1,157.1 million, offshore wind EUR 965.6 million.
+  - fiscal_year: '2027'
+    period: calendar year 2027, forecast
+    fiscal_measure: forward_estimate
+    amount_eur: 8378500000
+    source_id: fr_an_energy_report_2027_text
+    location: table of public service charges by technology
+    note: Forecast by the regulator. Of which solar EUR 4,579.2 million, onshore wind EUR 1,404.6 million, offshore wind EUR
+      1,306.7 million.
+  - fiscal_year: '2026'
+    period: 25 years from award
+    fiscal_measure: authorized
+    amount_eur: 63000000000
+    source_id: fr_an_energy_report_2027_text
+    location: section on offshore wind
+    note: Maximum aid that the European Commission approved on 13 July 2026 for offshore wind. This is a State aid ceiling,
+      not a budget.
+  implementation_status: active
+  status_note: The third energy plan of February 2026 sets targets of 31 GW of onshore wind and 48 GW of solar by 2030. The
+    tenth offshore wind tender, for about 10 GW, received bids in October 2026; winners are due in early 2027. The seventh
+    offshore tender failed in September 2025.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: In 2025 about 1.9 GW of onshore wind was awarded at an average of EUR 87.12 per MWh. The Centre Manche
+    2 offshore wind farm (1.5 GW) was awarded in September 2025 at EUR 66 per MWh.
+  financial_exposure: Future payments under existing contracts for renewable energy and cogeneration on the mainland were
+    valued at EUR 90.4 billion at the end of 2025, and at nearly EUR 118 billion with the islands and overseas areas. The
+    amount moves with power prices.
+  history:
+  - date: '2025-09-24'
+    change: Centre Manche 2 offshore wind farm awarded at EUR 66 per MWh
+    source_id: fr_an_energy_report_2027_text
+    location: section on offshore wind
+  - date: '2026-02-13'
+    change: Third energy plan published with new wind and solar targets
+    source_id: fr_eco_ppe_page
+    location: page text
+  - date: '2026-07-13'
+    change: European Commission approves up to EUR 63 billion for offshore wind
+    source_id: fr_an_energy_report_2027_text
+    location: section on offshore wind
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: The energy plan for 2019-2028 was in force and foresaw regular tenders.
+    source_id: fr_eco_ppe_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: Support continued under the energy plan for 2019-2028.
+    source_id: fr_eco_ppe_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: New plan targets, a 10 GW offshore tender and a new State aid approval.
+    source_id: fr_an_energy_report_2027_text
+    location: sections on wind and solar
+  provenance:
+    sources:
+    - source_id: fr_an_energy_report_2027_text
+      location: sections on wind and solar
+    - source_id: fr_eco_ppe_page
+      location: page text
+    - source_id: fr_eco_offshore_wind_page
+      location: page text
+    - source_id: fr_ec_floating_wind_page
+      location: whole page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The State aid ceiling for offshore wind is taken from a National Assembly report, because the Commission
+      page was not read. The start date of the present support rules was not established. The Finance Bill for 2027 would
+      end some old solar contracts; it was not promulgated on 24 December 2026.
+  as_of: '2026-12-24'
+- program_id: FRA-RENOVATION-AID
+  name: Home Renovation Grant (MaPrimeRénov')
+  name_local: MaPrimeRénov'
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Pay part of the cost of energy renovation in homes, including heat pumps and insulation.
+  eligibility: Home owners and co-ownerships. The grant depends on income and on the kind of work.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2025'
+    period: calendar year 2025
+    fiscal_measure: budget_estimate
+    amount_eur: 3600000000
+    source_id: fr_afp_renovation_aid_page
+    location: page text
+    note: Budget of the scheme as reported by a news agency.
+  - fiscal_year: '2026'
+    period: calendar year 2026
+    fiscal_measure: budget_estimate
+    amount_eur: 3200000000
+    source_id: fr_afp_renovation_aid_page
+    location: page text
+    note: Budget of the scheme as reported by a news agency.
+  - fiscal_year: '2027'
+    period: calendar year 2027
+    fiscal_measure: forward_estimate
+    amount_eur: 2100000000
+    source_id: fr_afp_renovation_aid_page
+    location: page text
+    note: Planned budget. The Finance Law for 2027 was not promulgated on 24 December 2026.
+  implementation_status: active
+  status_note: The National Housing Agency (Anah) runs the grant. From 2027 grants for single measures are to be paid only
+    through energy savings certificates.
+  effective_date: '2020'
+  expiration_date: null
+  valid_from: '2020'
+  valid_to: null
+  award_information: 'Full renovations supported: about 48,000 homes in 2024, 59,000 in 2025 and 32,000 from January to September
+    2026.'
+  financial_exposure: Paid from the State budget and, in part, from the sale of certificates. Part of the early spending was
+    financed by the EU recovery fund.
+  history:
+  - date: 2026-10
+    change: Draft budget plans to end budget grants for single measures
+    source_id: fr_an_housing_report_2027_text
+    location: section on energy renovation
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: The grant started in 2020.
+    source_id: fr_an_housing_report_2027_text
+    location: section on energy renovation
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: EUR 1.5 billion is recorded for 2023.
+    source_id: neis_fra_subsidy_ledger
+    location: FRA-139
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Support rates and some single measures were cut in 2026.
+    source_id: fr_an_housing_report_2027_text
+    location: section on energy renovation
+  provenance:
+    sources:
+    - source_id: fr_an_housing_report_2027_text
+      location: section on energy renovation
+    - source_id: fr_afp_renovation_aid_page
+      location: whole page
+    - source_id: neis_fra_subsidy_ledger
+      location: FRA-137 to FRA-140
+    effective_date: '2020'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The government page on the grant was not read. The budget figures come from a news agency. The part paid
+      by the EU recovery fund was not checked.
+  as_of: '2026-12-24'
+- program_id: FRA-RESEARCH-TAX-CREDIT
+  name: Research tax credit (CIR)
+  name_local: Crédit d’impôt recherche (CIR)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Lower the cost of research and development for companies.
+  eligibility: All companies taxed in France that carry out eligible research and development. A separate credit supports
+    research done with public laboratories.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_credit
+  funding_type: tax_expenditure
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 7800000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 200302
+    note: Cost for 17,593 companies, all sectors.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 8068000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 200302
+    note: Forecast.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 8041000000
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 200302
+    note: Forecast. No split by technology is published there.
+  implementation_status: active
+  status_note: A permanent, open-ended tax credit. It is the largest tax expenditure in the French budget. The 2026 finance
+    law extended the separate credit for research with public laboratories to 2028.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: 17,593 companies used the credit in 2024. The budget documents do not give a split by clean technology.
+  financial_exposure: Lost tax revenue of about EUR 8 billion a year.
+  history:
+  - date: '2025-02-14'
+    change: 2025 finance law changes the credit
+    source_id: fr_an_ta42_finance_law_2025_text
+    location: article on the research tax credit
+  - date: '2026-02-19'
+    change: Article 37 of the 2026 finance law extends the collaborative research credit to 2028
+    source_id: fr_an_ta227_finance_law_2026_text
+    location: article 37
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Long-standing tax credit.
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 200302
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Open to all sectors.
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 200302
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Still open to all sectors.
+    source_id: fr_ways_means_2026_tax_expenditures_text
+    location: tax expenditure 200302
+  provenance:
+    sources:
+    - source_id: fr_ways_means_2026_tax_expenditures_text
+      location: tax expenditure 200302
+    - source_id: fr_an_ta227_finance_law_2026_text
+      location: article 37
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The tax code article was not read. The credit dates from the early 1980s, but the exact start date was not
+      checked.
+  as_of: '2026-12-24'
+- program_id: FRA-SEMICONDUCTOR-AID
+  name: State aid for semiconductor factories (Crolles)
+  name_local: Aides aux usines de semi-conducteurs (projet Liberty à Crolles)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Raise chip production in France and secure supplies.
+  eligibility: STMicroelectronics and GlobalFoundries for the Crolles plant. Other chip companies through France 2030 calls
+    and the European microelectronics project.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2023'
+    period: STMicroelectronics
+    fiscal_measure: authorized
+    amount_eur: 1052000000
+    source_id: fr_ec_sa102430_text
+    location: paragraph 7
+    note: Estimated budget in nominal terms, approved by the European Commission.
+  - fiscal_year: '2023'
+    period: GlobalFoundries
+    fiscal_measure: authorized
+    amount_eur: 1843750000
+    source_id: fr_ec_sa102430_text
+    location: paragraph 109
+    note: Highest aid in nominal terms, approved by the European Commission.
+  - fiscal_year: '2026'
+    period: Crolles project, position on 30 June 2026
+    fiscal_measure: obligated
+    amount_eur: 2900000000
+    source_id: fr_pap2027_france_2030_text
+    location: main individual aids
+    note: Total committed from France 2030. A budget annex splits it into EUR 1.8 billion for GlobalFoundries and EUR 1.1
+      billion for STMicroelectronics. It covers the two amounts above. Do not add.
+  implementation_status: active
+  status_note: The plant has started production. A written question of July 2026 states that the Court of Accounts found no
+    concrete investment by GlobalFoundries at Crolles. That report was not read.
+  effective_date: '2023-04-28'
+  expiration_date: null
+  valid_from: '2023-04-28'
+  valid_to: null
+  award_information: EUR 2.9 billion for the Crolles project. The contract between the State and the companies was signed
+    on 5 June 2023 and has not been published.
+  financial_exposure: Direct grants paid by the national budget in steps.
+  history:
+  - date: '2023-04-28'
+    change: European Commission approves the aid (SA.102430)
+    source_id: fr_ec_ip_23_2447_page
+    location: decision
+  - date: '2023-06-05'
+    change: Contract signed between the State and the companies
+    source_id: fr_an_question_17305_text
+    location: text of the question
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The Crolles aid did not exist. An earlier support plan for microelectronics was running.
+    source_id: fr_ec_ip_23_2447_page
+    location: background
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Aid approved and contract signed in 2023.
+    source_id: fr_an_question_17305_text
+    location: text of the question
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Production has started. The share of GlobalFoundries is under question.
+    source_id: fr_an_question_17305_text
+    location: text of the question
+  provenance:
+    sources:
+    - source_id: fr_ec_ip_23_2447_page
+      location: whole page
+    - source_id: fr_ec_sa102430_text
+      location: paragraphs 7 to 10
+    - source_id: fr_jaune2027_investments_text
+      location: electronics, main projects
+    - source_id: fr_pap2027_france_2030_text
+      location: main individual aids
+    effective_date: '2023-04-28'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The payments made so far were not found in an official source. The statement on GlobalFoundries is that of
+      a member of parliament quoting the Court of Accounts.
+  as_of: '2026-12-24'
+- program_id: FRA-SMR-SUPPORT
+  name: France 2030 Support for Innovative and Small Reactors
+  name_local: Réacteurs nucléaires innovants et de petite taille (France 2030)
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-SMR-SUPPORT
+  jurisdiction_level: federal
+  objective: Bring small and innovative reactors that produce less waste to the demonstration stage.
+  eligibility: Companies developing reactor designs, selected through a call for projects that closed on 28 June 2023. The
+    French Alternative Energies and Atomic Energy Commission (CEA) gives technical help.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - technical_assistance
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2026'
+    period: plan to 30 June 2026
+    fiscal_measure: budget_estimate
+    amount_eur: 856000000
+    source_id: fr_an_f2030_report_2027_text
+    location: progress table by objective
+    note: Envelope of the France 2030 objective on small reactors.
+  - fiscal_year: '2026'
+    period: cumulative to 30 June 2026
+    fiscal_measure: obligated
+    amount_eur: 671000000
+    source_id: fr_an_f2030_report_2027_text
+    location: progress table by objective
+    note: Part of the envelope above; do not add.
+  - fiscal_year: '2026'
+    period: cumulative to 30 June 2026
+    fiscal_measure: outlaid
+    amount_eur: 275000000
+    source_id: fr_an_f2030_report_2027_text
+    location: progress table by objective
+    note: Part of the commitments above; do not add.
+  implementation_status: active
+  status_note: The first call is closed. Selected projects can apply for later phases. The state of the second phase was not
+    confirmed from an official page.
+  effective_date: '2022-03-02'
+  expiration_date: null
+  valid_from: '2022-03-02'
+  valid_to: null
+  award_information: Two winners received EUR 24.9 million in 2023. Six more were announced in November 2023 with EUR 77.2
+    million, plus EUR 18.9 million of support from the CEA.
+  financial_exposure: Grants under France 2030. EUR 671 million was committed and EUR 275 million paid by 30 June 2026.
+  history:
+  - date: '2022-03-02'
+    change: Call for innovative reactor projects opens
+    source_id: fr_dge_innovative_reactors_page
+    location: page text
+  - date: '2023-06-28'
+    change: Call closes
+    source_id: fr_dge_innovative_reactors_page
+    location: page text
+  - date: 2023-11
+    change: Six more winners announced
+    source_id: fr_dge_innovative_reactors_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The call opened in March 2022.
+    source_id: fr_dge_innovative_reactors_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Eight projects had been selected.
+    source_id: fr_dge_innovative_reactors_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: unknown
+    note: Money was still being committed and paid.
+    source_id: fr_an_f2030_report_2027_text
+    location: progress table by objective
+  provenance:
+    sources:
+    - source_id: fr_dge_innovative_reactors_page
+      location: whole page
+    - source_id: fr_an_f2030_report_2027_text
+      location: progress table by objective
+    effective_date: '2022-03-02'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The objective may include projects beyond the reactor call. Support for the Nuward design is in the NEIS
+      policy record but was not confirmed from an official page.
+  as_of: '2026-12-24'
+- program_id: FRA-SOLAR-MFG
+  name: France 2030 support for solar manufacturing
+  name_local: Soutien de France 2030 à l’industrie photovoltaïque
+  program_origin: ips_record
+  ips_policy_ids:
+  - FRA-SOLAR-MFG
+  jurisdiction_level: federal
+  objective: Rebuild solar panel manufacturing capacity in France.
+  eligibility: Companies with projects for factories or pilot lines in renewable energy equipment, chosen through calls.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2026'
+    period: pilot line
+    fiscal_measure: obligated
+    amount_eur: 10000000
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, renewable technologies
+    note: Support for a pilot line ahead of a large panel factory. The company is not named.
+  - fiscal_year: '2026'
+    period: call for renewable equipment factories
+    fiscal_measure: authorized
+    amount_eur: 85000000
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, renewable technologies
+    note: Envelope of a call open to all renewable equipment, not only solar.
+  - fiscal_year: '2026'
+    period: call for renewable equipment factories, to 2026
+    fiscal_measure: obligated
+    amount_eur: 55700000
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, renewable technologies
+    note: Committed under the envelope above. The solar share is not stated.
+  implementation_status: active
+  status_note: A call for renewable equipment factories was open in autumn 2026. Solar factories can also use the green industry
+    tax credit.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: EUR 10 million went to a pilot line for solar panels. Official documents do not confirm a State grant
+    to the planned Holosolis factory or the current status of the Carbon project.
+  financial_exposure: Grants from France 2030.
+  history:
+  - date: 2026-10
+    change: Budget documents report EUR 10 million for a pilot line and EUR 55.7 million committed under the wider call
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, renewable technologies
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: France 2030 did not exist.
+    source_id: fr_pap2027_france_2030_text
+    location: presentation of the plan
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: France 2030 calls for renewable technologies were open. The exact opening date of the factory call was not found.
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, renewable technologies
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: The factory call was open when the 2027 budget documents were published.
+    source_id: fr_jaune2027_investments_text
+    location: objective 2, renewable technologies
+  provenance:
+    sources:
+    - source_id: fr_jaune2027_investments_text
+      location: objective 2, renewable technologies
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The amounts were read in the official budget annex. The start date and the solar share of the wider call
+      were not found.
+  as_of: '2026-12-24'

@@ -1,0 +1,636 @@
+# French Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: fr_an_affaires_culturelles
+  congress: 17
+  chamber: National Assembly
+  name: Cultural Affairs and Education Committee
+  name_local: Commission des affaires culturelles et de l’éducation
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 1, translated: school education; higher education;
+    research; youth; sports; artistic and cultural activities; communication; intellectual property.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 1
+  relevant_policy_functions:
+  - Higher education
+  - Research
+  members: 72
+  chair: Alexandre Portier
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 1
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_an_affaires_economiques
+  congress: 17
+  chamber: National Assembly
+  name: Economic Affairs Committee
+  name_local: Commission des affaires économiques
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 2, translated: agriculture and fisheries;
+    energy and industries; applied research and innovation; consumer affairs, domestic and foreign trade; post and electronic
+    communications; tourism; urban planning and housing.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 2
+  relevant_policy_functions:
+  - Energy
+  - Industry
+  - Applied research and innovation
+  - Foreign trade
+  - Housing
+  members: 73
+  chair: Stéphane Travert
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 2
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_an_affaires_etrangeres
+  congress: 17
+  chamber: National Assembly
+  name: Foreign Affairs Committee
+  name_local: Commission des affaires étrangères
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 3, translated: foreign and European policy;
+    international treaties and agreements; international organisations; cooperation and development; French-speaking world;
+    international cultural relations.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 3
+  relevant_policy_functions:
+  - Treaties and international agreements
+  - Development cooperation
+  members: 71
+  chair: Bruno Fuchs
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 3
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_an_affaires_europeennes
+  congress: 17
+  chamber: National Assembly
+  name: European Affairs Committee
+  name_local: Commission des affaires européennes
+  committee_kind: oversight
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 151-1-1, translated: it may give observations on any
+    provision of a bill that covers an area of European Union activity, on its own initiative or at the request of the committee
+    in charge.'
+  rule_citation: Standing Orders of the National Assembly, art. 151-1-1; Constitution art. 88-4
+  relevant_policy_functions:
+  - European Union acts
+  - State aid and EU funding rules
+  members: 48
+  chair: Pieyre-Alexandre Anglade
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 151-1-1; Constitution, art. 88-4
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: It is not one of the eight standing committees and does not lead on bills. Its members also sit on a standing
+      committee. The chair has held the post since 2 October 2024.
+- committee_id: fr_an_affaires_sociales
+  congress: 17
+  chamber: National Assembly
+  name: Social Affairs Committee
+  name_local: Commission des affaires sociales
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 4, translated: employment and labour relations;
+    vocational training; health and solidarity; older people; people with disabilities; family; social protection; social
+    security financing laws and their monitoring; inclusion and equal opportunity.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 4
+  relevant_policy_functions:
+  - Employment
+  - Vocational training
+  members: 73
+  chair: Frédéric Valletoux
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 4
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_an_defense
+  congress: 17
+  chamber: National Assembly
+  name: National Defence and Armed Forces Committee
+  name_local: Commission de la défense nationale et des forces armées
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 5, translated: general organisation of defence;
+    links between the army and the Nation; military cooperation and assistance; strategic questions; defence industries; civilian
+    and military personnel; gendarmerie; military justice; veterans.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 5
+  relevant_policy_functions:
+  - Defence industries
+  - Strategic questions
+  members: 72
+  chair: Jean-Michel Jacques
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 5
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_an_developpement_durable
+  congress: 17
+  chamber: National Assembly
+  name: Sustainable Development and Regional Planning Committee
+  name_local: Commission du développement durable et de l’aménagement du territoire
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 6, translated: regional planning; construction;
+    transport; equipment, infrastructure, public works; environment; hunting.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 6
+  relevant_policy_functions:
+  - Environment
+  - Transport
+  - Infrastructure
+  - Regional planning
+  members: 69
+  chair: Sandrine Le Feur
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 6
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_an_finances
+  congress: 17
+  chamber: National Assembly
+  name: Finance, General Economy and Budget Monitoring Committee
+  name_local: Commission des finances, de l’économie générale et du contrôle budgétaire
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 7, translated: public finance; finance laws;
+    multi-year public finance planning laws; monitoring of budget execution; local taxation; economic conditions; monetary
+    policy; banks; insurance; State property and shareholdings.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 7
+  relevant_policy_functions:
+  - Finance laws
+  - Budget execution
+  - State shareholdings
+  - Banks and insurance
+  members: 72
+  chair: Éric Coquerel
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 7
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_an_lois
+  congress: 17
+  chamber: National Assembly
+  name: Constitutional Acts, Legislation and General Administration Committee
+  name_local: Commission des lois constitutionnelles, de la législation et de l’administration générale de la République
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Standing Orders of the National Assembly, art. 36, point 8, translated: constitutional laws; Standing
+    Orders; electoral law; fundamental rights; public freedoms; security; civil protection; administrative law; civil service;
+    court organisation; civil, commercial and criminal law; general and territorial administration of the State; local authorities.'
+  rule_citation: Standing Orders of the National Assembly, art. 36, point 8
+  relevant_policy_functions:
+  - Constitutional law
+  - Administrative law
+  - Local authorities
+  members: 71
+  chair: Vincent Caure
+  chair_as_of: '2026-12-24'
+  effective_date: '2009-05-27'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: art. 36, point 8
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    effective_date: '2009-05-27'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The English text was made for the Atlas and is not an official translation. The chair was elected on 1 October
+      2026. The number of members is a count of current mandates in the open data. A bill can go to a special committee instead
+      (Constitution art. 43), so jurisdiction is not exclusive.
+- committee_id: fr_opecst_office
+  congress: 17
+  chamber: National Assembly
+  name: Parliamentary Office for the Evaluation of Scientific and Technological Choices
+  name_local: Office parlementaire d’évaluation des choix scientifiques et technologiques
+  committee_kind: joint_body
+  formal_jurisdiction: 'Ordinance 58-1100, art. 6 ter, translated: it informs Parliament of the consequences of scientific
+    and technological choices in order to inform its decisions. It collects information, runs studies and makes evaluations.'
+  rule_citation: Ordinance 58-1100 of 17 November 1958, art. 6 ter
+  relevant_policy_functions:
+  - Science and technology
+  - Nuclear safety and energy studies
+  members: 36
+  chair: Pierre Henriet
+  chair_as_of: '2026-12-24'
+  effective_date: '1983'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_an_standing_orders_text
+      location: Ordinance 58-1100, art. 6 ter
+    - source_id: fr_an_opecst_page
+      location: presentation
+    - source_id: fr_an_open_data_deputies_text
+      location: membership and chair on the date of access
+    - source_id: fr_senate_open_data_offices_text
+      location: current membership and offices
+    effective_date: '1983'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Joint body of the National Assembly and the Senate, with 18 deputies and 18 senators by law. It is listed
+      under one chamber only for technical reasons. It does not examine bills. The senator Stéphane Piednoir is first vice-chair.
+      The Senate data listed 19 senators on the date of access.
+- committee_id: fr_se_affaires_economiques
+  congress: 17
+  chamber: Senate
+  name: Economic Affairs Committee of the Senate
+  name_local: Commission des affaires économiques
+  committee_kind: standing_committee
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 43 (standing committees); Standing Orders of the Senate
+  relevant_policy_functions:
+  - Energy
+  - Industry
+  - Housing
+  members: 51
+  chair: Dominique Estrosi Sassone
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 43
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Standing Orders of the Senate could not be consulted, so its subjects are not quoted. The subjects listed
+      are inferred from its name and from bills referred to it. The number of members is a count from the open data of the
+      Senate on the date of access. The chair was elected on 7 October 2026, after the renewal of the Senate.
+- committee_id: fr_se_affaires_etrangeres_defense
+  congress: 17
+  chamber: Senate
+  name: Foreign Affairs and Defence Committee of the Senate
+  name_local: Commission des affaires étrangères, de la défense et des forces armées
+  committee_kind: standing_committee
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 43 (standing committees); Standing Orders of the Senate
+  relevant_policy_functions:
+  - Foreign policy
+  - Defence
+  members: 49
+  chair: Cédric Perrin
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 43
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Standing Orders of the Senate could not be consulted, so its subjects are not quoted. The subjects listed
+      are inferred from its name and from bills referred to it. The number of members is a count from the open data of the
+      Senate on the date of access. The chair was elected on 7 October 2026, after the renewal of the Senate.
+- committee_id: fr_se_affaires_europeennes
+  congress: 17
+  chamber: Senate
+  name: European Affairs Committee of the Senate
+  name_local: Commission des affaires européennes
+  committee_kind: oversight
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 88-4
+  relevant_policy_functions:
+  - European Union acts
+  members: 41
+  chair: Ronan Le Gleut
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 88-4
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: It is not a standing committee, and its members also sit on one. The Standing Orders of the Senate could
+      not be consulted, so its subjects are not quoted. The subjects listed are inferred from its name and from bills referred
+      to it. The number of members is a count from the open data of the Senate on the date of access. The chair was elected
+      on 7 October 2026, after the renewal of the Senate.
+- committee_id: fr_se_affaires_sociales
+  congress: 17
+  chamber: Senate
+  name: Social Affairs Committee of the Senate
+  name_local: Commission des affaires sociales
+  committee_kind: standing_committee
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 43 (standing committees); Standing Orders of the Senate
+  relevant_policy_functions:
+  - Employment
+  - Social security financing
+  members: 51
+  chair: Philippe Mouiller
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 43
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Standing Orders of the Senate could not be consulted, so its subjects are not quoted. The subjects listed
+      are inferred from its name and from bills referred to it. The number of members is a count from the open data of the
+      Senate on the date of access. The chair was elected on 7 October 2026, after the renewal of the Senate.
+- committee_id: fr_se_culture_education
+  congress: 17
+  chamber: Senate
+  name: Culture and Education Committee of the Senate
+  name_local: Commission de la culture, de l’éducation, de la communication et du sport
+  committee_kind: standing_committee
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 43 (standing committees); Standing Orders of the Senate
+  relevant_policy_functions:
+  - Research
+  - Higher education
+  members: 49
+  chair: Pierre-Antoine Levi
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 43
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Standing Orders of the Senate could not be consulted, so its subjects are not quoted. The subjects listed
+      are inferred from its name and from bills referred to it. The number of members is a count from the open data of the
+      Senate on the date of access. The chair was elected on 7 October 2026, after the renewal of the Senate.
+- committee_id: fr_se_developpement_durable
+  congress: 17
+  chamber: Senate
+  name: Regional Planning and Sustainable Development Committee of the Senate
+  name_local: Commission de l’aménagement du territoire et du développement durable
+  committee_kind: standing_committee
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 43 (standing committees); Standing Orders of the Senate
+  relevant_policy_functions:
+  - Environment
+  - Transport
+  - Regional planning
+  members: 49
+  chair: Pascal Martin
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 43
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Standing Orders of the Senate could not be consulted, so its subjects are not quoted. The subjects listed
+      are inferred from its name and from bills referred to it. The number of members is a count from the open data of the
+      Senate on the date of access. The chair was elected on 7 October 2026, after the renewal of the Senate.
+- committee_id: fr_se_finances
+  congress: 17
+  chamber: Senate
+  name: Finance Committee of the Senate
+  name_local: Commission des finances
+  committee_kind: standing_committee
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 43 (standing committees); Standing Orders of the Senate
+  relevant_policy_functions:
+  - Finance laws
+  - Budget execution
+  members: 49
+  chair: Thierry Cozic
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 43
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Standing Orders of the Senate could not be consulted, so its subjects are not quoted. The subjects listed
+      are inferred from its name and from bills referred to it. The number of members is a count from the open data of the
+      Senate on the date of access. The chair was elected on 7 October 2026, after the renewal of the Senate.
+- committee_id: fr_se_lois
+  congress: 17
+  chamber: Senate
+  name: Laws Committee of the Senate
+  name_local: Commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d’administration
+    générale
+  committee_kind: standing_committee
+  formal_jurisdiction: The name of the committee shows its field. The list of subjects in the Standing Orders of the Senate
+    is not recorded here.
+  rule_citation: Constitution art. 43 (standing committees); Standing Orders of the Senate
+  relevant_policy_functions:
+  - Constitutional law
+  - Local authorities
+  members: 49
+  chair: Muriel Jourda
+  chair_as_of: '2026-12-24'
+  effective_date: '2026-10-07'
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-24'
+  provenance:
+    sources:
+    - source_id: fr_senate_open_data_committees_text
+      location: current membership and offices
+    - source_id: fr_an_standing_orders_text
+      location: Constitution, art. 43
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: France (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Standing Orders of the Senate could not be consulted, so its subjects are not quoted. The subjects listed
+      are inferred from its name and from bills referred to it. The number of members is a count from the open data of the
+      Senate on the date of access. The chair was elected on 7 October 2026, after the renewal of the Senate.

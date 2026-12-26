@@ -1,0 +1,3 @@
+"severity","check","record_type","record_id","field","message"
+"warning","inconsistent_roles","programs","FRA-CO2-STORAGE","institution_program_role","federal program with no executive delivery role (administrator/allocator/financier/purchaser/regulator)"
+"warning","inconsistent_roles","programs","FRA-GEOTHERMAL-GUARANTEE","institution_program_role","federal program with no executive delivery role (administrator/allocator/financier/purchaser/regulator)"

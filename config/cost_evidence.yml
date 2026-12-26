@@ -1,0 +1,188 @@
+# Cost evidence: products, economies, sources and reading rules for data/reference/cost_evidence/cost_evidence.csv.
+# Read by scripts/cost_evidence/02_export_cost_evidence.R (pure functions in R/cost_evidence/cost_evidence.R) and shown
+# at /lab/cost-evidence. Nothing here feeds a score, a choice or a published bundle.
+
+as_of: "2026-12-24"
+
+# How the gap to China is described. The gap is (cost there / cost in China - 1), in percent, within one source.
+bands:
+  small_max: 15          # under this: small
+  large_min: 50          # over this: large; between the two: material
+  dispute_spread: 50     # sources in different bands and further apart than this (points): sources disagree
+
+# Economies as the page groups them. Every row keeps the name its source uses.
+groups:
+  - {id: USA, label: United States}
+  - {id: EUR, label: Europe, note: "Sources use Germany, the European Union or Europe. The page names which."}
+  - {id: KOR, label: Korea}
+  - {id: IND, label: India}
+  - {id: SEA, label: Southeast Asia, note: "Sources use Viet Nam or a regional average. Many plants there are Chinese-owned, so a low cost is not proof of trusted supply."}
+  - {id: AUS, label: Australia}
+
+# tech and stage follow data/reference/energy_hs6_master.csv; node is the id in the Allied Industrial Base compacts.
+# capacity: rows of data/reference/handbook/iea_etp_2026_extract.csv (share = China's share, world = world total); covers
+#   says what the share is a share of, because the IEA's groups are often wider than the product.
+products:
+  - id: battery-cells
+    label: Battery cells
+    tech: Batteries
+    stage: Assembly
+    node: li-ion-cells-and-packs
+    hs6: ["850760"]
+    note: "Nickel-based (NMC) cells, except the IEA 2024 rows, which use the world average mix and are not counted. No like-for-like source that can be reused was found for LFP cells."
+    capacity: {share: ETP26-016, world: ETP26-005, covers: battery cells of every type}
+  - id: cathode
+    label: Cathode material
+    tech: Batteries
+    stage: Refining
+    node: cathode-materials-and-precursors
+    hs6: ["284190"]
+    note: "Nickel-rich (NMC811) cathode, cost per kWh of cell. One study only. Nothing was found for LFP cathode."
+    capacity: {share: ETP26-019, covers: all cathode material}
+  - id: precursor
+    label: Cathode precursor
+    tech: Batteries
+    stage: Refining
+    node: cathode-materials-and-precursors
+    hs6: ["285390"]
+    note: "Nickel-rich (NMC811) precursor. One study only. Metals are priced the same everywhere apart from shipping, which narrows the gap."
+  - id: anode-synthetic
+    label: Anode graphite, synthetic
+    tech: Batteries
+    stage: Refining
+    node: synthetic-graphite-anode-grade
+    hs6: ["380110"]
+    note: "Battery-grade synthetic graphite. One study only, covering the United States and China."
+    capacity: {share: ETP26-017, covers: "all anode material, natural and synthetic"}
+  - id: anode-natural
+    label: Anode graphite, natural
+    tech: Batteries
+    stage: Refining
+    node: synthetic-graphite-anode-grade
+    hs6: ["380190"]
+    note: "Battery-grade natural graphite, coated and purified. One study only, covering the United States and China. The Explorer has no separate step for it, so it sits with synthetic anode graphite."
+    capacity: {share: ETP26-017, covers: "all anode material, natural and synthetic"}
+  - id: polysilicon
+    label: Polysilicon
+    tech: Solar
+    stage: Refining
+    node: polysilicon
+    hs6: ["280461"]
+    capacity: {share: ETP26-023, covers: polysilicon and wafers together}
+  - id: wafer
+    label: Wafers
+    tech: Solar
+    stage: Components
+    node: wafers
+    hs6: ["381800"]
+    note: "Making the ingot and wafer only. Polysilicon is not included."
+    capacity: {share: ETP26-015, covers: solar wafers}
+  - id: pv-cell
+    label: Solar cells
+    tech: Solar
+    stage: Components
+    node: solar-cells
+    hs6: ["854142"]
+    note: "Making the cell only. The wafer is not included."
+  - id: module-assembly
+    label: Module assembly
+    tech: Solar
+    stage: Assembly
+    node: pv-modules-and-generators
+    hs6: ["854143"]
+    note: "Assembly only: glass, frame, labour and plant. The cell is not included."
+    capacity: {share: ETP26-014, world: ETP26-001, covers: solar modules}
+  - id: module-chain
+    label: Whole solar module
+    tech: Solar
+    stage: Assembly
+    node: pv-modules-and-generators
+    hs6: ["854143"]
+    note: "Every step from polysilicon to module made in the same economy. Rows that assume bought-in parts are shown and not counted."
+
+# publisher counts independent sources: two editions from one publisher count once.
+# reuse: open (licence allows reuse with credit), cite_only (no reuse licence stated: a few figures cited with credit),
+#        check (licence not confirmed: confirm before the page is published; none at present).
+sources:
+  - id: iea_etp_2026
+    label: IEA 2026
+    publisher: IEA
+    citation: "IEA (2026), Energy Technology Perspectives 2026"
+    url: https://www.iea.org/reports/energy-technology-perspectives-2026
+    licence: CC BY 4.0
+    reuse: open
+    counts: "Full production cost including a return on capital, before tax credits unless stated. Costs for 2024 battery cells and whole modules are measured from the bars of Figures 7.28 and 7.22."
+  - id: iea_etp_2024
+    label: IEA 2024
+    publisher: IEA
+    citation: "IEA (2024), Energy Technology Perspectives 2024, Figure 1.28"
+    url: https://www.iea.org/reports/energy-technology-perspectives-2024
+    licence: CC BY 4.0
+    reuse: open
+    counts: "Full production cost for 2023 with China = 100, before tax credits. For batteries and solar it covers only the last step, with parts bought from China."
+  - id: stanford_batteries
+    label: Stanford
+    publisher: Stanford Graduate School of Business
+    citation: "Kleiner, Karaduman and Xu (2026 update), Where Are Lithium-Ion Batteries Cheapest to Manufacture?"
+    url: https://web.stanford.edu/~kuangxu/papers/BatterySuppChain24/Where%20Are%20Lithium-Ion%20Batteries%20Cheapest%20to%20Manufacture_%20Insights%20from%20Four%20Major%20Markets.pdf
+    licence: None stated
+    reuse: cite_only
+    counts: "Full cost with a margin, before tariffs. Labour is priced at each country's minimum wage, which lowers the United States figure."
+  - id: tum_batteries
+    label: TU Munich
+    publisher: TU Munich and Fraunhofer IGCV
+    citation: "Lechner, Nanz, Diller and Daub (2026), Bridging the global cost gap in battery cell manufacturing, Next Energy 11, 100564"
+    url: https://doi.org/10.1016/j.nxener.2026.100564
+    licence: CC BY 4.0
+    reuse: open
+    counts: "Full cost over the plant's life, for a 15 GWh plant. China's cost is fitted to a reported Chinese cell price of about 60 USD/kWh, so the gap is shown and not counted."
+  - id: stanford_graphite
+    label: Stanford and SLAC
+    publisher: Stanford and SLAC
+    citation: "Bhuwalka and others (2025), Securing the supply of graphite for batteries, arXiv 2503.21521"
+    url: https://arxiv.org/abs/2503.21521
+    licence: arXiv licence, no reuse terms
+    reuse: cite_only
+    counts: "Full production cost with a 15% return on capital over 10 years."
+  - id: nlr_solar
+    label: NLR
+    publisher: NLR
+    citation: "National Laboratory of the Rockies, formerly NREL (July 2025), The Crystalline Silicon Solar PV Supply Chain and U.S. Market Cost Scenarios, NREL/PR-7A40-96077"
+    url: https://docs.nlr.gov/docs/fy25osti/96077.pdf
+    licence: None stated
+    reuse: cite_only
+    counts: "Factory-gate cost with overhead, financing and profit. Every chart is marked preliminary. United States wafer, cell and module figures include 25% tariffs on Chinese equipment or materials."
+  - id: ise_solar
+    label: Fraunhofer ISE
+    publisher: Fraunhofer ISE and SolarPower Europe
+    citation: "Fraunhofer ISE (November 2025), Solar PV supply chains, slide 16, from SolarPower Europe (2025), Reshoring Solar Module Manufacturing to Europe"
+    url: https://www.ise.fraunhofer.de/content/dam/ise/de/downloads/pdf/photovoltaics_supply_chains.pdf
+    licence: None stated
+    reuse: cite_only
+    counts: "Lowest price that covers cost, overhead and profit. NLR's slides credit a joint model with Fraunhofer ISE, so the two may not be independent."
+  - id: irena_solar
+    label: IRENA
+    publisher: IRENA
+    citation: "IRENA (2026), Solar PV Supply Chain Cost Tool, recalculated here for each country"
+    url: https://www.cleanenergyministerial.org/resource/solar-pv-supply-chain-cost-tool/
+    licence: Free to reuse with credit (report); workbook carries no terms of its own
+    reuse: cite_only
+    counts: "Full cost with a 15% margin, same plant size in every country. Several inputs come from NLR. The recalculation matches all four country totals IRENA publishes."
+
+# Looked for in the December 2026 search and not found as a public production cost by country.
+not_found:
+  - {label: Lithium chemicals, tech: Batteries, stage: Refining, note: "Trade prices are usable for lithium carbonate and hydroxide, but they are prices, not costs."}
+  - {label: LFP cells and cathode, tech: Batteries, stage: "Refining, Assembly", note: "Cells: costs for China, and a Germany to China gap in a briefing left out below for its licence. Cathode: nothing found."}
+  - {label: Battery cells in India and Southeast Asia, tech: Batteries, stage: Assembly, note: "Only a figure that assumes Chinese parts, and a range for emerging economies as a group (about 18% to 58%)."}
+  - {label: "Nickel, cobalt and manganese refining", tech: Batteries, stage: Refining, note: "Only a range for all minerals together."}
+  - {label: Large transformers, tech: Electric Grid, stage: Assembly, note: "Price indexes and buyers' costs only."}
+  - {label: Rare-earth magnets, tech: Wind, stage: Components, note: "One consultant's note from 2022."}
+  - {label: Uranium conversion and enrichment, tech: Nuclear, stage: Refining, note: "Contract prices only."}
+  - {label: Japan, tech: Batteries and Solar, stage: All, note: "None of the sources read gives a figure for Japan."}
+
+# Read or found, and left out on purpose.
+left_out:
+  - {label: "Transport & Environment battery briefing (2026)", reason: "Its figures come from a licensed BloombergNEF model."}
+  - {label: NLR cost model (DCAM), reason: "Its terms do not allow results to be redistributed."}
+  - {label: Trade unit values, reason: "They mix products and grades, and most United States weights are estimated."}
+  - {label: "The Explorer's own US battery plant estimates", reason: "They compare plant cost with market prices, some Korean and some Chinese, so they are not the same measure."}

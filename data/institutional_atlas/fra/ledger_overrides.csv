@@ -1,0 +1,101 @@
+record_id,ledger_policy_id,program_id,fiscal_measure,reason
+FRA-000,,FRA-IPCEI,,Aid to the battery cell maker ACC under the first battery project of common European interest.
+FRA-001,,FRA-BATTERY-GIGAFACTORY-AID,,France 2030 aid to the Verkor battery plant.
+FRA-002,,FRA-BATTERY-GIGAFACTORY-AID,,"Junior debt of the Caisse des Depots for the Verkor battery plant. Loan principal, not spending."
+FRA-010,,FRA-BATTERY-GIGAFACTORY-AID,,Remaining France 2030 battery awards. The amount is a residual and may overlap with the critical metals calls.
+FRA-013,,FRA-IPCEI,,French awards under the hydrogen technology project of common European interest.
+FRA-023,,FRA-FRANCE-2030,,"Awards of the 2023 call for local hydrogen ecosystems, paid from France 2030. The production support scheme started later, in 2026."
+FRA-025,,FRA-SMR-SUPPORT,,France 2030 awards for small and innovative reactors.
+FRA-026,,FRA-SMR-SUPPORT,,France 2030 awards for small and innovative reactors.
+FRA-027,,FRA-SMR-SUPPORT,,France 2030 awards for small and innovative reactors.
+FRA-028,,FRA-SMR-SUPPORT,,France 2030 awards for small and innovative reactors.
+FRA-031,,FRA-EDF-STATE-OWNERSHIP,,"State share of the EDF capital increase of 2022. Equity, not spending."
+FRA-032,,FRA-EDF-STATE-OWNERSHIP,,"Purchase of the remaining EDF shares from private holders. The money went to the holders, not to EDF."
+FRA-035,,FRA-EXPORT-FINANCE,,"State export credit cover for French contracts at Sizewell C in the United Kingdom. Exposure, not spending."
+FRA-036,,FRA-CRITICAL-METALS,,"Recovery plan grant for the Caremag rare earth plant, financed by the EU recovery fund."
+FRA-037,,FRA-C3IV,authorized,"Tax credit approved by the State. It depends on the investment being made, so it is not yet revenue forgone in full."
+FRA-038,,FRA-C3IV,authorized,"Tax credit approved by the State. It depends on the investment being made, so it is not yet revenue forgone in full. The amount combines the tax credit with a France 2030 grant."
+FRA-039,,FRA-C3IV,authorized,"Tax credit approved by the State. It depends on the investment being made, so it is not yet revenue forgone in full."
+FRA-040,,FRA-C3IV,authorized,"Tax credit approved by the State. It depends on the investment being made, so it is not yet revenue forgone in full."
+FRA-041,,FRA-C3IV,authorized,"Tax credit approved by the State. It depends on the investment being made, so it is not yet revenue forgone in full."
+FRA-043,,FRA-CRITICAL-METALS,,Awards of the critical metals and metal recycling calls.
+FRA-044,,FRA-CRITICAL-METALS,,"State commitment to the critical metals investment fund. Equity, not spending."
+FRA-046,,FRA-C3IV,authorized,"Tax credit approved by the State. It depends on the investment being made, so it is not yet revenue forgone in full."
+FRA-050,,FRA-HEAT-FUND,,Yearly commitments of the Heat Fund.
+FRA-051,,FRA-HEAT-FUND,,Yearly commitments of the Heat Fund.
+FRA-052,,FRA-HEAT-FUND,,Yearly commitments of the Heat Fund.
+FRA-053,,FRA-HEAT-FUND,,Yearly commitments of the Heat Fund.
+FRA-054,,FRA-HEAT-FUND,,Yearly commitments of the Heat Fund.
+FRA-055,,FRA-HEAT-FUND,,Yearly commitments of the Heat Fund.
+FRA-056,,FRA-HEAT-FUND,,Yearly commitments of the Heat Fund.
+FRA-060,,FRA-INDUSTRY-DECARBONISATION,,"Awards for industrial decarbonisation, cumulated over several years and shown in one year."
+FRA-061,,FRA-INDUSTRY-DECARBONISATION,,"Awards for industrial decarbonisation, cumulated over several years and shown in one year."
+FRA-062,,FRA-INDUSTRY-DECARBONISATION,,"Awards for industrial decarbonisation, cumulated over several years and shown in one year."
+FRA-070,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-071,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-072,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-073,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-074,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-075,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-076,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-077,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. The row covers hydropower, geothermal and waste incineration together, although the ledger tags it as geothermal."
+FRA-078,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-079,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-080,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-081,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-082,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. The row covers hydropower, geothermal and waste incineration together, although the ledger tags it as geothermal."
+FRA-083,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-084,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-085,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-086,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-087,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. The row covers hydropower, geothermal and waste incineration together, although the ledger tags it as geothermal."
+FRA-088,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-089,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-090,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-091,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-092,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-093,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. The row covers hydropower, geothermal and waste incineration together, although the ledger tags it as geothermal."
+FRA-094,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-095,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-096,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-097,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-098,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-099,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. The row covers hydropower, geothermal and waste incineration together, although the ledger tags it as geothermal."
+FRA-100,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-101,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-102,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-103,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-104,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-105,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. The row covers hydropower, geothermal and waste incineration together, although the ledger tags it as geothermal."
+FRA-106,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-107,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-108,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-109,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State."
+FRA-110,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. Biomass and biogas power."
+FRA-111,,FRA-RENEWABLE-TENDERS,outlaid,"Net yearly support paid for renewable electricity, as recorded by the energy regulator. Negative years are net receipts of the State. The row covers hydropower, geothermal and waste incineration together, although the ledger tags it as geothermal."
+FRA-112,,FRA-BIOMETHANE,outlaid,"Net yearly support paid for injected biomethane, as recorded by the energy regulator."
+FRA-119,,FRA-EV-BONUS-ECOSCORE,outlaid,Purchase bonus paid from the State budget. The environmental score applies only since the end of 2023.
+FRA-120,,FRA-EV-BONUS-ECOSCORE,outlaid,Purchase bonus paid from the State budget. The environmental score applies only since the end of 2023.
+FRA-121,,FRA-EV-BONUS-ECOSCORE,outlaid,Purchase bonus paid from the State budget. The environmental score applies only since the end of 2023.
+FRA-122,,FRA-EV-BONUS-ECOSCORE,outlaid,Purchase bonus paid from the State budget. The environmental score applies only since the end of 2023.
+FRA-123,,FRA-EV-BONUS-ECOSCORE,outlaid,Purchase bonus paid from the State budget. The environmental score applies only since the end of 2023.
+FRA-124,,FRA-EV-BONUS-ECOSCORE,outlaid,Purchase bonus paid from the State budget. The environmental score applies only since the end of 2023.
+FRA-125,,FRA-EV-BONUS-ECOSCORE,outlaid,Purchase bonus paid from the State budget. The environmental score applies only since the end of 2023.
+FRA-126,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-127,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-128,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-129,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-130,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-131,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-132,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-133,,FRA-EV-BONUS-ECOSCORE,outlaid,Scrappage premium paid from the State budget. It includes some vehicles that are not electric.
+FRA-134,,FRA-EV-BONUS-ECOSCORE,outlaid,"Social leasing of electric cars, paid from the State budget in 2024."
+FRA-135,,FRA-EV-BONUS-ECOSCORE,tax_expenditure_revenue_loss,Tax reduction for banks that grant interest-free loans for clean vehicles. Forecast amount.
+FRA-137,,FRA-RENOVATION-AID,outlaid,Budget payments for home renovation grants. Commitments of the housing agency are higher.
+FRA-138,,FRA-RENOVATION-AID,outlaid,Budget payments for home renovation grants. Commitments of the housing agency are higher.
+FRA-139,,FRA-RENOVATION-AID,outlaid,Budget payments for home renovation grants. Commitments of the housing agency are higher.
+FRA-140,,FRA-RENOVATION-AID,outlaid,Budget payments for home renovation grants. Commitments of the housing agency are higher.
+FRA-141,,FRA-RENOVATION-AID,tax_expenditure_revenue_loss,Home renovation tax credit that preceded the present grant. Estimated revenue forgone.
+FRA-142,,FRA-RENOVATION-AID,tax_expenditure_revenue_loss,Home renovation tax credit that preceded the present grant. Estimated revenue forgone.
+FRA-145,,FRA-CEA-ENERGY-RESEARCH,budget_estimate,Budget figure for new energy technologies quoted in a parliamentary debate.
+FRA-146,,FRA-CEA-ENERGY-RESEARCH,budget_estimate,Budget figure for new energy technologies quoted in a parliamentary debate.

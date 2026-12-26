@@ -1,0 +1,924 @@
+# German Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: AUS-ARR-CEM
+  name: Clean Energy Ministerial (CEM)
+  arrangement_type: multilateral
+  partners:
+  - CEM members
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - CEM Secretariat
+  - Energy ministries of member governments
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  sectors: []
+  description: Forum of energy ministries with technical work through the year. The page on Germany lists its initiatives,
+    among them the Electric Vehicles Initiative and the Transforming Solar Supply Chains Initiative.
+  status_note: The forum covers clean energy generally, so no sector is assigned.
+  provenance:
+    sources:
+    - source_id: de_cem_country_germany_page
+      location: initiatives and campaigns
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only participation in initiatives was checked. The date of joining is not stated.
+  as_of: '2026-12-24'
+- arrangement_id: AUS-ARR-DEU-HYDROGEN
+  name: Australia-Germany Hydrogen Accord and the German-Australian Hydrogen Innovation and Technology Incubator (HyGATE)
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - de_bmwe
+  - de_bmftr
+  - de_project_agencies
+  foreign_counterparts:
+  - Australian Renewable Energy Agency
+  - Australian Department of Climate Change, Energy, the Environment and Water
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: 2021-06
+  sectors:
+  - hydrogen
+  - solar
+  description: Cooperation on hydrogen announced in June 2021. The incubator supports joint projects; four were announced
+    in January 2023. An energy partnership also dates from 2021. A joint funding window of EUR 400 million for an H2Global
+    auction was announced in 2024.
+  status_note: A declaration of intent on the joint auction is reported for 19 June 2026. The annual report expected the auction
+    to start in the second half of 2026; whether it did was not checked.
+  provenance:
+    sources:
+    - source_id: de_energy_partnerships_report_2025_text
+      location: chapter on Australia
+    - source_id: au_arena_hygate_recipients_2023
+      location: whole release
+    - source_id: de_aus_hydrogen_auction_2026_page
+      location: not opened
+    effective_date: 2021-06
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The funding window and the partnership were checked in the German annual report, and the incubator in the
+      Australian release. The month of the 2021 accord comes from the Australian Atlas. The 2026 declaration was not opened.
+  as_of: '2026-12-24'
+- arrangement_id: AUS-ARR-SCMA
+  name: Sustainable Critical Minerals Alliance
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - AUS
+  - FRA
+  - JPN
+  - GBR
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Natural Resources Canada
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2022-12-12'
+  sectors:
+  - critical_minerals
+  description: Voluntary alliance of seven countries for environmentally sustainable and responsible mining, processing and
+    recycling of critical minerals. Canada announced it at the UN biodiversity conference in Montreal.
+  status_note: Current activity was not checked.
+  provenance:
+    sources:
+    - source_id: ca_nrcan_scma_2022
+      location: whole release
+    effective_date: '2022-12-12'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The members and the date were checked in the Canadian release. No German source was read.
+  as_of: '2026-12-24'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - KOR
+  - AUS
+  - CAN
+  - GBR
+  - IND
+  - NOR
+  - NZL
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - US Department of State
+  - Partner governments
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: 2022-06
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M1
+  description: Grouping of governments that supports critical mineral projects along the supply chain. The United States announced
+    it in February 2026 as the successor to the Minerals Security Partnership.
+  status_note: The date is the start of the Minerals Security Partnership.
+  provenance:
+    sources:
+    - source_id: dos_critical_minerals_ministerial_2026
+      location: list of delegations, not opened in full
+    effective_date: 2022-06
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The US page could not be loaded in full. It is reported to list Germany among the delegations at the February
+      2026 meeting. The partners are taken from the EU Atlas. No official member list of the forum was found, so formal German
+      membership is not confirmed.
+  as_of: '2026-12-24'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan (and Critical Minerals Production Alliance)
+  arrangement_type: plurilateral
+  partners:
+  - CAN
+  - FRA
+  - ITA
+  - JPN
+  - GBR
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  institution_ids:
+  - de_federal_government
+  foreign_counterparts:
+  - G7 governments
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  bilateral_mechanism_id: CCRM-M4
+  description: Plan of the G7 leaders on standards-based markets, investment and innovation for critical minerals. Germany
+    and Canada refer to its goals in their declaration of August 2025.
+  provenance:
+    sources:
+    - source_id: pm_ca_g7_cm_action_plan_2025
+      location: whole statement
+    - source_id: de_can_raw_materials_2025_text
+      location: preamble
+    effective_date: '2025-06-17'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The statement does not mention the Critical Minerals Production Alliance. That part of the name comes from
+      the US Atlas.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-BRA-MINERALS
+  name: Germany-Brazil declaration of intent on research cooperation on critical and strategic minerals
+  name_local: Gemeinsame Absichtserklärung über die wissenschaftlich-technologische Zusammenarbeit im Bereich kritischer strategischer
+    mineralischer Rohstoffe
+  arrangement_type: bilateral
+  partners:
+  - BRA
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - de_federal_government
+  - de_bmftr
+  foreign_counterparts:
+  - Government of Brazil
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-04-20'
+  sectors:
+  - critical_minerals
+  - research_testing
+  description: One of the results of the government consultations of 20 April 2026. Both sides also stated that they are ready
+    for talks on cooperation on critical raw materials.
+  status_note: The consultations also produced a declaration on research into climate-neutral energy.
+  provenance:
+    sources:
+    - source_id: de_bra_consultations_2026_text
+      location: section 3 and list of results, item III
+    effective_date: '2026-04-20'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the joint statement was read, not the declaration itself.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-CAN-CRITMIN
+  name: Germany-Canada Joint Declaration of Intent on cooperation on critical raw materials
+  name_local: Gemeinsame Absichtserklärung zur Zusammenarbeit zu kritischen Rohstoffen
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - research_collaboration
+  institution_ids:
+  - de_bmwe
+  - de_kfw
+  foreign_counterparts:
+  - Natural Resources Canada
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2025-08-26'
+  sectors:
+  - critical_minerals
+  description: Cooperation on processing, refining and recycling, with a focus on lithium, rare earths, copper, tungsten,
+    gallium, germanium and nickel. Both sides want to explore joint investment with the German Raw Materials Fund, Canadian
+    funds and export finance. A task force follows progress.
+  status_note: The declaration creates no legally binding financial obligations.
+  provenance:
+    sources:
+    - source_id: de_can_raw_materials_2025_text
+      location: whole text
+    effective_date: '2025-08-26'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Results of the task force were not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-CAN-HYDROGEN
+  name: German-Canadian Hydrogen Alliance
+  name_local: Deutsch-Kanadische Wasserstoffallianz
+  arrangement_type: bilateral
+  partners:
+  - CAN
+  international_functions:
+  - technology_partnership
+  - trusted_sourcing
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Government of Canada
+  - Natural Resources Canada
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2022'
+  sectors:
+  - hydrogen
+  description: Alliance to build a transatlantic hydrogen supply chain well before 2030, with first deliveries then planned
+    for 2025. The declaration is not legally binding and runs for five years from the last signature.
+  status_note: A joint H2Global funding window followed; the ministry reports that the European Commission approved it in
+    early 2026. The energy partnership with Canada dates from 2021.
+  provenance:
+    sources:
+    - source_id: de_can_hydrogen_alliance_2022_text
+      location: sections 1, 6 and 7
+    - source_id: de_energy_partnerships_report_2025_text
+      location: chapter on Canada
+    effective_date: '2022'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published copy leaves the day of signature blank. Whether hydrogen was delivered in 2025 was not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-CHL-ENERGY
+  name: German-Chilean Energy Partnership
+  name_local: Deutsch-Chilenische Energiepartnerschaft
+  arrangement_type: bilateral
+  partners:
+  - CHL
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Ministry of Energy of Chile
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2019'
+  sectors:
+  - hydrogen
+  - solar
+  - wind
+  - grid_equipment
+  description: Partnership of the energy ministries on energy security, long-term energy planning, climate protection and
+    economic development.
+  status_note: The founding declaration was not read. The ministry states that all such partnerships rest on a joint declaration
+    of intent.
+  provenance:
+    sources:
+    - source_id: de_energy_partnerships_report_2025_text
+      location: chapter on Chile
+    effective_date: '2019'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Year and partner ministry come from the annual report of the German ministry. The sectors were assigned from
+      the general subject of the partnership.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-CLIMATE-CLUB
+  name: Climate Club
+  name_local: Klimaclub
+  arrangement_type: plurilateral
+  partners:
+  - CHL
+  - EUU
+  international_functions:
+  - standards_cooperation
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  - de_federal_government
+  foreign_counterparts:
+  - Government of Chile (co-chair)
+  - OECD and International Energy Agency (secretariat)
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: 2023-12
+  sectors:
+  - advanced_manufacturing
+  description: Forum of countries on the decarbonisation of industry, launched at the UN climate conference in Dubai in 2023.
+    Germany and Chile were co-chairs in 2025. The OECD and the International Energy Agency are reported to host the secretariat.
+  status_note: The OECD gives 48 members in March 2026. Only two partners are listed here.
+  provenance:
+    sources:
+    - source_id: de_climate_club_toolkit_2026_text
+      location: acknowledgements and introduction
+    effective_date: 2023-12
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The co-chairs of 2025 and the number of members were checked in the OECD report. The month of the launch
+      and the hosts of the secretariat were not checked in an official source.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-DNK-ENERGY
+  name: Germany-Denmark strategic partnership on energy
+  arrangement_type: bilateral
+  partners:
+  - DNK
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Ministry of Climate, Energy and Utilities of Denmark
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-01-26'
+  sectors:
+  - wind
+  - hydrogen
+  - industrial_infrastructure
+  description: Joint declaration of intent on offshore wind and hydrogen projects in the North Sea and the Baltic Sea, including
+    cross-border connections of Danish wind farms to the German grid and a hydrogen pipeline.
+  status_note: It builds on earlier texts, among them the 2023 intergovernmental agreement on the Bornholm Energy Island.
+  provenance:
+    sources:
+    - source_id: de_dnk_energy_partnership_2026_text
+      location: preamble, sections 1 and 2
+    effective_date: '2026-01-26'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The earlier agreements were not read. Progress of the projects was not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-FIN-HYDROGEN
+  name: Germany-Finland Joint Declaration of Intent on hydrogen cooperation
+  arrangement_type: bilateral
+  partners:
+  - FIN
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Ministry of Economic Affairs and Employment of Finland
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-02-18'
+  sectors:
+  - hydrogen
+  description: Cooperation on hydrogen infrastructure, technology development and investment in the Baltic Sea region.
+  status_note: The declaration is not legally binding.
+  provenance:
+    sources:
+    - source_id: de_fin_hydrogen_2026_text
+      location: title, section I and signature page
+    effective_date: '2026-02-18'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Follow-up work was not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-FRA-COOPERATION
+  name: Franco-German economic cooperation (Treaty of Aachen, Ministerial Council and Economic Agenda)
+  name_local: Deutsch-französische Wirtschaftsagenda
+  arrangement_type: bilateral
+  partners:
+  - FRA
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  - critical_minerals_agreement
+  institution_ids:
+  - de_federal_government
+  - de_bmwe
+  - de_bmf
+  - de_bmftr
+  foreign_counterparts:
+  - Government of France
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: '2025-08-29'
+  sectors:
+  - hydrogen
+  - grid_equipment
+  - critical_minerals
+  - semiconductors
+  description: The Economic Agenda was presented at the Ministerial Council of 29 August 2025. It includes work on a possible
+    new electricity interconnector, support for the south-western hydrogen corridor and a joint raw materials initiative.
+    The council of 17 July 2026 added a roundtable with companies on rare earth magnets.
+  status_note: The council works under the Treaty of Aachen. The date given is that of the Economic Agenda.
+  provenance:
+    sources:
+    - source_id: de_fra_economic_agenda_2025_text
+      location: flagship projects on energy; raw materials; semiconductors
+    - source_id: de_fra_ministerial_council_2026_text
+      location: introduction; energy; critical raw materials
+    effective_date: '2025-08-29'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Treaty of Aachen itself was not read. The texts describe political intentions; delivery was not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-GBR-CRITMIN
+  name: Germany-United Kingdom joint statement on critical raw materials
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - UK Department for Business and Trade
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-04-27'
+  sectors:
+  - critical_minerals
+  description: The statement welcomes the UK-Germany Critical Minerals Policy Exchange, which meets every year at working
+    level. Topics include market developments, regulation, investment and ways to pool demand.
+  status_note: The statement refers to the Germany-UK Treaty on Friendship and Bilateral Cooperation (Kensington Treaty).
+  provenance:
+    sources:
+    - source_id: de_gbr_raw_materials_2026_text
+      location: whole statement
+    effective_date: '2026-04-27'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Kensington Treaty was not read.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-GBR-HYDROGEN
+  name: UK-German hydrogen partnership
+  name_local: Britisch-deutsche Wasserstoffpartnerschaft
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - UK Department for Energy Security and Net Zero
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-09-26'
+  sectors:
+  - hydrogen
+  description: Joint declaration of intent to speed up the hydrogen economy in both countries, develop markets, and promote
+    research, trade and investment.
+  status_note: It runs for five years and is extended by two years at a time unless one side objects. It is not a treaty under
+    international law.
+  provenance:
+    sources:
+    - source_id: de_gbr_hydrogen_2023_text
+      location: preamble and final provisions
+    effective_date: '2023-09-26'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Follow-up work was not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-IND-HYDROGEN
+  name: Indo-German Green Hydrogen Roadmap under the Green and Sustainable Development Partnership
+  name_local: Deutsch-Indische Partnerschaft für grüne und nachhaltige Entwicklung
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - technology_partnership
+  - development_finance
+  institution_ids:
+  - de_federal_government
+  - de_bmwe
+  - de_bmz
+  foreign_counterparts:
+  - Government of India
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2022-05-02'
+  sectors:
+  - hydrogen
+  - solar
+  description: The 2022 government consultations agreed to prepare a hydrogen roadmap as a result of the partnership. The
+    roadmap was launched at the consultations in October 2024 to support production, use and export of green hydrogen.
+  status_note: The 2022 statement also names a long-term aim of at least EUR 10 billion in German commitments by 2030 for
+    the wider partnership. This is an aim, not a budget line for hydrogen.
+  provenance:
+    sources:
+    - source_id: de_ind_consultations_2022_text
+      location: paragraph 20, item i
+    - source_id: de_ind_consultations_2024_text
+      location: paragraph 40, item a
+    effective_date: '2022-05-02'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The roadmap itself was not read. The consultations planned for late 2026 were not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-ITA-ACTION-PLAN
+  name: German-Italian Plan of Action for strategic bilateral and EU cooperation
+  arrangement_type: bilateral
+  partners:
+  - ITA
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  - research_collaboration
+  institution_ids:
+  - de_federal_government
+  - de_kfw
+  foreign_counterparts:
+  - Government of Italy
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2026-01-23'
+  sectors:
+  - critical_minerals
+  - hydrogen
+  - semiconductors
+  description: The protocol covers energy markets, hydrogen pipelines and semiconductors. Its project list names a possible
+    collaboration of the German Raw Materials Fund with the Strategic Fund for Made in Italy.
+  status_note: The protocol is not binding and is not an international treaty.
+  provenance:
+    sources:
+    - source_id: de_ita_plan_of_action_2026_text
+      location: energy; semiconductors; annex; final provisions
+    effective_date: '2026-01-23'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Whether the two funds have worked together was not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-NORTH-SEAS
+  name: Hamburg Declaration of the North Sea Summit
+  arrangement_type: plurilateral
+  partners:
+  - BEL
+  - DNK
+  - FRA
+  - IRL
+  - LUX
+  - NLD
+  - NOR
+  - GBR
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_federal_government
+  - de_bmwe
+  foreign_counterparts:
+  - Governments of the North Sea countries
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-01-26'
+  sectors:
+  - wind
+  - industrial_infrastructure
+  description: Heads of state and government recall the ambition of 300 gigawatts of offshore wind by 2050 and aim to develop
+    up to 100 gigawatts of it through cross-border projects.
+  status_note: Iceland is an observer.
+  provenance:
+    sources:
+    - source_id: de_hamburg_declaration_2026_text
+      location: introduction, paragraph 3 and signature page
+    effective_date: '2026-01-26'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The figures are political aims, not binding targets.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-SAU-HYDROGEN
+  name: Germany-Saudi Arabia cooperation on hydrogen and energy
+  name_local: Gemeinsame Absichtserklärung zur Zusammenarbeit im Bereich Wasserstoff
+  arrangement_type: bilateral
+  partners:
+  - SAU
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Ministry of Energy of Saudi Arabia
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021'
+  sectors:
+  - hydrogen
+  description: Declaration of 2021 on production, processing, use and transport of clean hydrogen within the energy dialogue
+    that dates from 2019.
+  status_note: During a visit of the German minister in January 2026 a further memorandum was signed to deepen energy cooperation,
+    including the decarbonisation of industry.
+  provenance:
+    sources:
+    - source_id: de_sau_hydrogen_2021_text
+      location: sections I and II
+    - source_id: de_energy_partnerships_report_2025_text
+      location: chapter on Saudi Arabia
+    effective_date: '2021'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published copy of the 2021 text leaves the day of signature blank. The 2026 memorandum was not read.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-UKR-ENERGY
+  name: German-Ukrainian Energy Partnership
+  name_local: Deutsch-Ukrainische Energiepartnerschaft
+  arrangement_type: bilateral
+  partners:
+  - UKR
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Ministry of Energy of Ukraine
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2020-08-26'
+  sectors:
+  - hydrogen
+  - grid_equipment
+  description: Joint declaration of intent of 26 August 2020 on an energy partnership. In April 2026 both governments said
+    that they will also cooperate on hydrogen, biomethane and critical minerals.
+  provenance:
+    sources:
+    - source_id: de_ukr_energy_partnership_2020_text
+      location: title and signature page
+    - source_id: de_ukr_consultations_2026_text
+      location: energy and economic cooperation
+    effective_date: '2020-08-26'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The sectors were assigned from the two texts. Project results were not checked.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-USA-ENERGY
+  name: US-German energy partnership
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - US Department of Energy
+  - US Department of State
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021'
+  sectors:
+  - hydrogen
+  - wind
+  description: Partnership on energy dating from 2021. The German ministry reports that in 2025 new governments took office
+    in both countries and that the dialogue was widened to new topics and partners.
+  provenance:
+    sources:
+    - source_id: de_energy_partnerships_report_2025_text
+      location: chapter on the United States
+    effective_date: '2021'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The founding text was not read. The sectors were assigned from the general subject.
+  as_of: '2026-12-24'
+- arrangement_id: DEU-ARR-ZAF-ENERGY
+  name: German-South African Energy Partnership
+  name_local: Deutsch-Südafrikanische Energiepartnerschaft
+  arrangement_type: bilateral
+  partners:
+  - ZAF
+  international_functions:
+  - technology_partnership
+  - trusted_sourcing
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Ministry of Mineral Resources and Energy of South Africa
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2013'
+  sectors:
+  - hydrogen
+  - batteries
+  - critical_minerals
+  description: Partnership on energy with a hydrogen task force set up in 2023. In 2025 it opened talks on refined metals
+    and battery materials from South Africa for German battery makers.
+  provenance:
+    sources:
+    - source_id: de_energy_partnerships_report_2025_text
+      location: chapter on South Africa
+    effective_date: '2013'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The founding text was not read. No supply contract was checked.
+  as_of: '2026-12-24'
+- arrangement_id: EU-ARR-JETP
+  name: Just Energy Transition Partnerships with South Africa, Indonesia, Viet Nam and Senegal
+  arrangement_type: plurilateral
+  partners:
+  - ZAF
+  - IDN
+  - VNM
+  - SEN
+  international_functions:
+  - development_finance
+  - technology_partnership
+  institution_ids:
+  - de_bmz
+  - de_kfw
+  - de_bmwe
+  foreign_counterparts:
+  - Governments of South Africa, Indonesia, Viet Nam and Senegal
+  - International Partners Group
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2021-11-02'
+  sectors:
+  - grid_equipment
+  - solar
+  - wind
+  - fossil
+  description: Partnerships in which a group of donors supports the move away from fossil fuels. Germany is named as a donor
+    for South Africa, Indonesia and Viet Nam. The total first announced for South Africa was USD 8.5 billion for all donors.
+  status_note: The part of Germany in the partnership with Senegal was not checked. The EU Atlas records that the United States
+    left the partnership with South Africa in March 2025.
+  provenance:
+    sources:
+    - source_id: eu_ip_21_5768_text
+      location: partners and initial commitment
+    - source_id: eu_ip_22_6926_text
+      location: partners
+    - source_id: eu_ip_22_7671_text
+      location: partners
+    effective_date: '2021-11-02'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The totals are pledges of all donors, not German money.
+  as_of: '2026-12-24'
+- arrangement_id: USAU-M7
+  name: Joint Ministerial Statement on Addressing Structural Excess Capacity (sectoral platforms)
+  arrangement_type: plurilateral
+  partners:
+  - ARG
+  - AUS
+  - CAN
+  - EUU
+  - FRA
+  - IND
+  - ITA
+  - JPN
+  - KOR
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  - USA
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  institution_ids:
+  - de_bmwe
+  foreign_counterparts:
+  - Trade ministers of the signatory economies
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  bilateral_mechanism_id: USAU-M7
+  description: Germany is one of 15 signatories that agree to work in sectoral platforms on structural excess capacity, starting
+    with cars and electric vehicles, batteries, chemicals, foundational semiconductors and solar panels.
+  status_note: Trade measures are a power of the EU.
+  provenance:
+    sources:
+    - source_id: agency_ustr_excess_capacity_jms_2026_text
+      location: whole statement
+    effective_date: '2026-10-07'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Germany is named in the text. The list of sectors and the date of release come from the EU Atlas. The statement
+      sets no tariff or other measure.
+  as_of: '2026-12-24'

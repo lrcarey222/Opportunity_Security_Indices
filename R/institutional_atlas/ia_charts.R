@@ -299,6 +299,7 @@ ia_committee_labels <- function(comp, ids) {
   letter <- ifelse(is.na(ch), toupper(substr(ids, 1, 1)), toupper(substr(ch, 1, 1)))   # House / Senate / Joint
   if (any(C$chamber %in% "House of Councillors"))   # Japan: both Houses start with "H"
     letter <- ifelse(ch %in% "House of Councillors", "HC", ifelse(ch %in% "House of Representatives", "HR", letter))
+  if (any(C$chamber %in% "Bundesrat")) letter <- ifelse(ch %in% "Bundesrat", "BR", "BT")   # Germany: both chambers start with "B"
   if (any(C$chamber %in% "European Parliament"))   # EU: Parliament committees and Council configurations
     { letter <- ifelse(ch %in% "European Parliament", "EP", "Council"); nm <- ifelse(C$committee_kind[match(ids, C$committee_id)] %in% "preparatory_body", sub(" of the Council$", "", C$name[match(ids, C$committee_id)]), sub("( of the)? Council$", "", nm)) }
   if (length(unique(stats::na.omit(C$chamber))) == 1) return(ifelse(is.na(nm), ids, nm))   # one chamber: no letter needed

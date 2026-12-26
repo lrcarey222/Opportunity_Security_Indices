@@ -113,3 +113,6 @@ outputs/portfolio/pilot_us/battery_chain/_runs/
 data/institutional_atlas/kor/_staging/
 # EU Institutional Atlas research staging (notes archived in data/institutional_atlas/eu/review_queue/batch_notes)
 data/institutional_atlas/eu/_staging/
+# German and French Institutional Atlas research staging (notes archived in review_queue/batch_notes)
+data/institutional_atlas/deu/_staging/
+data/institutional_atlas/fra/_staging/

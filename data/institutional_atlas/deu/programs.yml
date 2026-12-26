@@ -1,0 +1,4762 @@
+# German Industrial Policy Institutional Atlas: programs. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+programs:
+- program_id: DEU-BUILDING-EFFICIENCY-SUPPORT
+  name: Federal Funding for Efficient Buildings
+  name_local: Bundesförderung für effiziente Gebäude (BEG)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Support efficient buildings and new heating systems that use renewable energy.
+  eligibility: Owners of homes and other buildings. Extra support depends on income.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - direct_loan
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 14116820000
+    source_id: de_bt_21_600_text
+    location: title 893 10, outturn 2024
+    note: Budget outturn 2024, title 893 10.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 12858519000
+    source_id: de_bt_21_7300_text
+    location: title 893 10, outturn 2025
+    note: Budget outturn 2025, title 893 10.
+  implementation_status: active
+  status_note: New terms apply from 21 July 2026. The income bonus is 40 percent below EUR 30,000 of household income, 30
+    percent up to EUR 40,000 and 10 percent up to EUR 50,000. The cost ceiling for a heating system is EUR 28,000. The Building
+    Modernisation Act, in force since 29 July 2026, dropped the rule that new heating must use 65 percent renewable energy.
+  effective_date: '2021'
+  expiration_date: null
+  valid_from: '2021'
+  valid_to: null
+  award_information: Single awards were not recorded here.
+  financial_exposure: The largest line of the Climate and Transformation Fund among the programs in this group.
+  history:
+  - date: '2021'
+    change: First payments recorded
+    source_id: neis_deu_subsidy_ledger
+    location: program records 2021
+  - date: '2026-07-21'
+    change: New support terms
+    source_id: de_breg_building_act_page
+    location: page text
+  - date: '2026-07-29'
+    change: Building Modernisation Act in force
+    source_id: de_breg_building_act_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: Program started.
+    source_id: neis_deu_subsidy_ledger
+    location: program records 2021
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Payments rose to EUR 11.05 billion in 2023.
+    source_id: neis_deu_subsidy_ledger
+    location: program records 2023
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Lower cost ceiling; larger bonus for low incomes.
+    source_id: de_breg_building_act_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_breg_building_act_page
+      location: page text
+    - source_id: de_bt_21_7300_text
+      location: title 893 10
+    - source_id: de_bt_21_9301_text
+      location: title 893 10
+    effective_date: '2021'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the approximate start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-CCFD
+  name: CO2 contracts for difference
+  name_local: CO2-Differenzverträge (früher Klimaschutzverträge)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-CCFD
+  jurisdiction_level: federal
+  objective: Cover the extra cost of low-emission production in heavy industry and protect it against swings in carbon and
+    energy prices.
+  eligibility: Companies in energy- and emission-intensive industries that invest in low-emission production in Germany. They
+    must take part in a preliminary procedure and then bid in an auction by the price per tonne of CO2 avoided.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2024'
+    period: first round
+    fiscal_measure: authorized
+    amount_eur: 4000000000
+    source_id: eu_ip_24_845_text
+    location: the German measure
+    note: Maximum budget of the first scheme as approved by the Commission. Partly paid by the EU recovery fund.
+  - fiscal_year: '2026'
+    period: 2026 round
+    fiscal_measure: authorized
+    amount_eur: 4920000000
+    source_id: de_ptj_ccfd_winners_2026_page
+    location: whole item
+    note: Maximum support for 13 winning projects over 15 years. Actual payments depend on prices.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 12529000
+    source_id: de_bt_21_7300_text
+    location: line for decarbonisation of industry, outturn 2025
+    note: Part of the line that was spent on the contracts.
+  implementation_status: active
+  status_note: The 2026 round ended in December 2026 with 13 winning projects. The preliminary procedure for 2027 ran from
+    19 October to 14 December 2026; bidding is expected to start in May 2027.
+  effective_date: '2024-03-11'
+  expiration_date: null
+  valid_from: '2024-03-11'
+  valid_to: null
+  award_information: 'First round 2024: about 15 contracts. 2026 round: 13 projects in six industries, five of them in chemicals,
+    with a maximum of EUR 4.92 billion. Two large projects plan to capture and store CO2.'
+  financial_exposure: Commitments over 15 years. Companies pay money back when low-emission production becomes cheaper than
+    the usual process.
+  history:
+  - date: '2024-02-16'
+    change: Commission approves the first scheme of EUR 4 billion
+    source_id: eu_ip_24_845_text
+    location: whole item
+  - date: '2024-03-11'
+    change: Funding guideline for climate protection contracts
+    source_id: de_bt_21_1600_text
+    location: sheet 87
+  - date: 2026-12
+    change: Winners of the 2026 round announced
+    source_id: de_ptj_ccfd_winners_2026_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bt_21_1600_text
+    location: sheet 87
+  - date: '2024-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The guideline and the State aid approval came in early 2024.
+    source_id: eu_ip_24_845_text
+    location: whole item
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: A second round under the new name was completed.
+    source_id: de_ptj_ccfd_winners_2026_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: de_ptj_ccfd_winners_2026_page
+      location: whole item
+    - source_id: de_ptj_ccfd_page
+      location: whole page
+    - source_id: eu_ip_24_845_text
+      location: whole item
+    effective_date: '2024-03-11'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of contracts of the first round comes from repository records.
+  as_of: '2026-12-24'
+- program_id: DEU-CO2-STORAGE
+  name: Carbon dioxide storage and transport
+  name_local: Kohlendioxid-Speicherung und -Transport (KSpTG)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Allow the transport of carbon dioxide and its permanent storage under the seabed.
+  eligibility: Companies with a permit. Storage is allowed below the exclusive economic zone and the continental shelf, not
+    below the coastal sea. A Land may allow storage on land in its area.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 6821000
+    source_id: de_bt_21_600_text
+    location: title 686 16, outturn 2024
+    note: Budget outturn 2024, title 686 16.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 6147000
+    source_id: de_bt_21_7300_text
+    location: title 686 16, outturn 2025
+    note: Budget outturn 2025, title 686 16.
+  implementation_status: active
+  status_note: The Act of 2012 was opened for commercial storage by an amendment of 25 November 2025. Research storage is
+    also allowed. The separate budget line for the carbon management strategy ends after 2026. The 2027 draft budget places
+    its purpose in the line for decarbonisation of industry, with EUR 100 million for carbon capture infrastructure.
+  effective_date: '2025-11-25'
+  expiration_date: null
+  valid_from: '2025-11-25'
+  valid_to: null
+  award_information: No storage permit was found.
+  financial_exposure: Set by yearly budget lines.
+  history:
+  - date: '2012-08-17'
+    change: First Act adopted
+    source_id: de_kspg_page
+    location: title
+  - date: '2025-11-25'
+    change: Amendment allows commercial storage at sea
+    source_id: de_kspg_page
+    location: section 2
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Act of 2012 with narrow limits.
+    source_id: de_kspg_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Act of 2012 with narrow limits.
+    source_id: de_kspg_page
+    location: title
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Commercial storage at sea allowed.
+    source_id: de_kspg_page
+    location: section 2
+  provenance:
+    sources:
+    - source_id: de_kspg_page
+      location: section 2
+    - source_id: de_bt_21_7300_text
+      location: title 686 16; title 892 01, explanations
+    effective_date: '2025-11-25'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The wording of the Act before 2025 was not read. The start date shown is the day the act or guideline was
+      signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-COAL-EXIT
+  name: Coal power phase-out
+  name_local: Kohleausstieg nach dem Kohleverstromungsbeendigungsgesetz (KVBG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-COAL-EXIT
+  jurisdiction_level: federal
+  objective: End coal power by 31 December 2038 at the latest, in steps, with payments to operators and workers.
+  eligibility: Hard coal plants and small lignite plants could bid in seven tenders for closure payments. Large lignite plants
+    close on dates set by law. Older workers may receive an adjustment allowance.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2020'
+    period: to 2038
+    fiscal_measure: authorized
+    amount_eur: 2600000000
+    source_id: de_kvbg_page
+    location: section 44
+    note: Compensation set in law for RWE.
+  - fiscal_year: '2020'
+    period: to 2038
+    fiscal_measure: authorized
+    amount_eur: 1750000000
+    source_id: de_kvbg_page
+    location: section 44
+    note: Highest compensation set in law for LEAG.
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 363523000
+    source_id: de_bt_21_600_text
+    location: title 697 01, outturn 2024
+    note: Budget outturn 2024, title 697 01.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 832582000
+    source_id: de_bt_21_7300_text
+    location: title 697 01, outturn 2025
+    note: Budget outturn 2025, title 697 01.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 132204000
+    source_id: de_bt_21_7300_text
+    location: title 698 01, outturn 2025
+    note: Budget outturn 2025, title 698 01, adjustment allowance.
+  implementation_status: active
+  status_note: Tenders are finished. From the target year 2027 plants are closed by order. The Federal Network Agency found
+    that no order is needed for the target year 2029. The Act was last amended on 25 November 2025.
+  effective_date: '2020-08-08'
+  expiration_date: null
+  valid_from: '2020-08-08'
+  valid_to: null
+  award_information: Closure premiums from seven tenders. By law RWE is due EUR 2.6 billion and LEAG up to EUR 1.75 billion.
+  financial_exposure: Lignite compensation of up to EUR 4.35 billion is set in law.
+  history:
+  - date: '2020-08-08'
+    change: Act signed
+    source_id: de_kvbg_page
+    location: title
+  - date: '2025-11-25'
+    change: Act amended
+    source_id: de_kvbg_page
+    location: status line
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: Act in force and tenders under way.
+    source_id: de_kvbg_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Tenders completed up to target year 2026; closures going on.
+    source_id: de_bnetza_coal_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Closure by order applies; none needed for 2029.
+    source_id: de_bnetza_coal_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_kvbg_page
+      location: sections 2, 4, 44, 54
+    - source_id: de_bnetza_coal_page
+      location: page text
+    - source_id: de_bt_21_7300_text
+      location: title 697 01
+    - source_id: de_bt_21_9061_text
+      location: title 0902 698 01
+    effective_date: '2020-08-08'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date shown is the day the act or guideline was signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-COAL-REGIONS
+  name: Structural support for coal regions
+  name_local: Strukturhilfen nach dem Investitionsgesetz Kohleregionen (InvKG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-COAL-REGIONS
+  jurisdiction_level: federal_state
+  objective: Help the coal regions build new economic activity while coal power ends.
+  eligibility: States and municipalities in the Lusatian, Rhineland and Central German coal regions, and sites named in the
+    Act. Federal ministries carry out further measures in the regions.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2020'
+    period: 2020-2038
+    fiscal_measure: authorized
+    amount_eur: 14000000000
+    source_id: de_invkg_page
+    location: section 1
+    note: Highest amount of financial aid to Länder and municipalities.
+  - fiscal_year: '2020'
+    period: 2020-2038
+    fiscal_measure: authorized
+    amount_eur: 26000000000
+    source_id: de_invkg_page
+    location: section 27
+    note: Highest amount of federal measures.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 399433000
+    source_id: de_bt_21_7300_text
+    location: title 882 41, outturn 2025
+    note: Budget outturn 2025 for financial aid to the Länder, title 882 41 only.
+  implementation_status: active
+  status_note: The Act allows up to EUR 14 billion in aid to the Länder and up to EUR 26 billion in federal measures until
+    2038. It was last amended on 20 July 2026.
+  effective_date: '2020-08-08'
+  expiration_date: null
+  valid_from: '2020-08-08'
+  valid_to: null
+  award_information: Projects are chosen by the Länder and the federal ministries. Single projects were not recorded here.
+  financial_exposure: Up to EUR 40 billion until 2038, paid through yearly budgets.
+  history:
+  - date: '2020-08-08'
+    change: Act signed
+    source_id: de_invkg_page
+    location: title
+  - date: '2026-07-20'
+    change: Act last amended
+    source_id: de_invkg_page
+    location: status line
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: Act in force since August 2020.
+    source_id: de_invkg_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: First funding period, 2020 to 2026.
+    source_id: de_invkg_page
+    location: section 6
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Last year of the first funding period.
+    source_id: de_invkg_page
+    location: section 6
+  provenance:
+    sources:
+    - source_id: de_invkg_page
+      location: sections 1, 3, 4, 6, 15, 27
+    - source_id: de_bt_21_7300_text
+      location: chapter 6002
+    - source_id: de_bt_21_9301_text
+      location: chapter 6002
+    effective_date: '2020-08-08'
+    date_accessed: '2026-12-24'
+    geography: Germany (Länder and municipalities)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date shown is the day the act or guideline was signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-COMBINED-HEAT-POWER
+  name: Combined heat and power support
+  name_local: Förderung nach dem Kraft-Wärme-Kopplungsgesetz (KWKG)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Support efficient plants that produce heat and power together, and heat networks and stores.
+  eligibility: Operators of new, modernised or upgraded plants. Medium-sized plants must win an auction.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: levy_funded
+  funding: []
+  implementation_status: active
+  status_note: Plants must be running by 31 December 2026, or have a permit or auction award by then and start later under
+    the terms of the Act. A government bill to renew the Act went to the Bundesrat on 18 December 2026. It is not law.
+  effective_date: '2015-12-21'
+  expiration_date: null
+  valid_from: '2015-12-21'
+  valid_to: null
+  award_information: Auction results were not recorded here.
+  financial_exposure: Paid through a levy on electricity use, not from the federal budget.
+  history:
+  - date: '2015-12-21'
+    change: Act adopted
+    source_id: de_kwkg_2016_page
+    location: title
+  - date: '2026-12-18'
+    change: Government bill sent to the Bundesrat
+    source_id: de_br_761_26_page
+    location: record
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Act in force.
+    source_id: de_kwkg_2016_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Act in force.
+    source_id: de_kwkg_2016_page
+    location: title
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Support open to plants running or permitted by the end of 2026; renewal bill pending.
+    source_id: de_kwkg_2016_page
+    location: section 6
+  provenance:
+    sources:
+    - source_id: de_kwkg_2016_page
+      location: sections 6, 8, 8a
+    - source_id: de_br_761_26_page
+      location: bill and explanation
+    effective_date: '2015-12-21'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total yearly support payments were not found. The start date shown is the day the act or guideline was signed
+      or published.
+  as_of: '2026-12-24'
+- program_id: DEU-DEUTSCHLANDFONDS
+  name: Germany Fund
+  name_local: Deutschlandfonds
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Draw private capital into investment in industry, energy infrastructure and young companies with public guarantees,
+    loans and stakes.
+  eligibility: Industrial and medium-sized companies, energy suppliers, and start-ups and growing companies. Each module has
+    its own terms. The Germany Fund is a frame for several instruments, not an investment fund.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - loan_guarantee
+  - direct_loan
+  - equity
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: from December 2025
+    fiscal_measure: authorized
+    amount_eur: 30000000000
+    source_id: de_kfw_deutschlandfonds_factsheet_text
+    location: section 5
+    note: About EUR 30 billion of public money and guarantees, as announced. Most of it is exposure, not spending. It includes
+      modules recorded as programs of their own.
+  - fiscal_year: '2026'
+    period: budget year 2026
+    fiscal_measure: appropriated
+    amount_eur: 1000000
+    source_id: de_bt_21_7300_text
+    location: chapter 0902, growth and innovation capital, column for 2026
+    note: Budget line for growth and innovation capital under the Germany Fund.
+  implementation_status: active
+  status_note: Started on 18 December 2025 and built up in steps. By October 2026 the raw materials module had signed two
+    financings. Loan programs for energy suppliers and a wider set of guarantees were being prepared in July 2026.
+  effective_date: '2025-12-18'
+  expiration_date: null
+  valid_from: '2025-12-18'
+  valid_to: null
+  award_information: Two raw material investments of up to EUR 200 million together. KfW Capital had promised about EUR 185
+    million to venture capital funds by July 2026. Direct investment in growing companies can reach EUR 1 billion by the end
+    of 2030.
+  financial_exposure: Mainly federal guarantees and stakes. Guarantees cost the budget money only when they are called.
+  history:
+  - date: '2025-12-18'
+    change: Federal Government and KfW start the Germany Fund
+    source_id: de_kfw_deutschlandfonds_launch_page
+    location: whole page
+  - date: '2026-07-15'
+    change: Half-year report; an increase of the raw materials module to EUR 1.5 billion is planned
+    source_id: de_kfw_deutschlandfonds_half_year_page
+    location: whole page
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_kfw_deutschlandfonds_launch_page
+    location: start date
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_kfw_deutschlandfonds_launch_page
+    location: start date
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: First modules are running and others are being prepared.
+    source_id: de_kfw_deutschlandfonds_factsheet_text
+    location: whole document
+  provenance:
+    sources:
+    - source_id: de_kfw_deutschlandfonds_factsheet_text
+      location: sections 1 to 6
+    - source_id: de_bt_hib_767_2026_page
+      location: whole item
+    effective_date: '2025-12-18'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The aim of about EUR 130 billion of total investment is a government expectation, not a result.
+  as_of: '2026-12-24'
+- program_id: DEU-EEG
+  name: Renewable Energy Sources Act support (market premium and auctions)
+  name_local: Förderung nach dem Erneuerbare-Energien-Gesetz (EEG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-EEG
+  jurisdiction_level: federal
+  objective: Raise the share of renewable energy in gross electricity use to at least 80 percent by 2030 through payments
+    to plant operators, grid priority and auctions.
+  eligibility: Operators of plants that produce electricity from renewable sources or mine gas. Larger wind, solar and biomass
+    plants must win an auction run by the Federal Network Agency; smaller plants receive payments set by law.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 16487839000
+    source_id: de_bt_21_7300_text
+    location: title 683 07, outturn 2025
+    note: Budget outturn 2025, title 683 07.
+  implementation_status: active
+  status_note: The version of the Act known as EEG 2023 applies today. A reform signed on 21 December 2026 starts on 1 January
+    2027. It adds a payment back to the system when market prices are high, and yearly auction volumes to 2032. Its new support
+    rules may be used only after the European Commission approves them.
+  effective_date: '2014-07-21'
+  expiration_date: null
+  valid_from: '2014-07-21'
+  valid_to: null
+  award_information: 'Onshore wind auction of August 2026: 237 bids for 2,523 megawatts accepted, average 4.79 cents per kilowatt-hour.
+    Innovation auction of 1 September 2026: 32 bids for 480 megawatts accepted, all solar with storage.'
+  financial_exposure: The federal budget covers the gap between payments to operators and market revenue. The gap depends
+    on power prices.
+  history:
+  - date: '2014-07-21'
+    change: Act adopted (basis of the current text)
+    source_id: de_eeg_2014_page
+    location: title
+  - date: '2023-01-01'
+    change: The surcharge on power bills no longer applies; the federal budget pays
+    source_id: de_eeg_2014_page
+    location: Act as amended
+  - date: '2026-12-18'
+    change: Bundesrat lets the 2027 reform pass
+    source_id: de_br_735_26_page
+    location: session 1071, item 58
+  - date: '2026-12-21'
+    change: Reform signed, in force on 1 January 2027
+    source_id: de_bgbl_2026_426_text
+    location: entry into force
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Support was paid by a surcharge on power bills.
+    source_id: de_eeg_2014_page
+    location: Act of 21 July 2014
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: The 2023 version set the 80 percent goal for 2030 and higher auction volumes. The federal budget had replaced the
+      surcharge.
+    source_id: de_eeg_2014_page
+    location: sections 1, 4, 28 to 28e
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: EEG 2023 in force. The 2027 reform is law but starts on 1 January 2027.
+    source_id: de_bgbl_2026_426_text
+    location: entry into force; section 104
+  provenance:
+    sources:
+    - source_id: de_eeg_2014_page
+      location: sections 1, 4, 28 to 28e
+    - source_id: de_bgbl_2026_426_text
+      location: Article 1 and entry into force
+    - source_id: de_bnetza_wind_aug_2026_page
+      location: press release
+    - source_id: de_bnetza_innovation_2026_page
+      location: result table
+    - source_id: de_bt_21_9301_text
+      location: title 683 07
+    effective_date: '2014-07-21'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date on which the surcharge ended was not read in the text of the repealing act.
+  as_of: '2026-12-24'
+- program_id: DEU-ELECTRICITY-PRICE-COMPENSATION
+  name: Electricity price compensation
+  name_local: Strompreiskompensation
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Refund part of the carbon costs contained in electricity prices, so that energy-intensive production does not
+    move abroad.
+  eligibility: Companies in sectors named in the EU emissions trading aid guidelines. The aid generally covers up to 75 percent
+    of the indirect carbon costs, measured against efficiency benchmarks.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2021'
+    period: 2021 to 2030
+    fiscal_measure: authorized
+    amount_eur: 27500000000
+    source_id: eu_ip_22_4925_text
+    location: the German measure
+    note: Estimated total budget approved by the Commission. Not an appropriation.
+  - fiscal_year: '2023'
+    period: budget year 2023
+    fiscal_measure: outlaid
+    amount_eur: 1643727000
+    source_id: de_bt_20_12400_text
+    location: title 683 03, outturn 2023
+    note: Paid for costs of the year before.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 2398122000
+    source_id: de_bt_21_600_text
+    location: title 683 03, outturn 2024
+    note: Paid for costs of the year before.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 2785602000
+    source_id: de_bt_21_7300_text
+    location: title 683 03, outturn 2025
+    note: Paid for costs of the year before.
+  implementation_status: active
+  status_note: The scheme covers costs from 2021 to 2030 and pays one year later. The last payment is due in 2031.
+  effective_date: '2021-01-01'
+  expiration_date: '2030-12-31'
+  valid_from: '2021-01-01'
+  valid_to: '2030-12-31'
+  award_information: Spending is known by budget line, not by company.
+  financial_exposure: Yearly payments from the Climate and Transformation Fund.
+  history:
+  - date: '2022-08-19'
+    change: Commission approves the scheme for 2021 to 2030
+    source_id: eu_ip_22_4925_text
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: An earlier scheme covered costs up to 2020; the new period began on this date.
+    source_id: de_bt_20_1000_text
+    location: title 683 03
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The scheme for 2021 to 2030 applied.
+    source_id: eu_ip_22_4925_text
+    location: whole item
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: The Budget Committee raised the line for 2026 to EUR 4 billion.
+    source_id: de_bt_21_2060_text
+    location: title 683 03
+  provenance:
+    sources:
+    - source_id: eu_ip_22_4925_text
+      location: whole item
+    - source_id: de_bt_20_7800_text
+      location: title 683 03, explanations
+    - source_id: de_bt_21_1600_text
+      location: sheet 27
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Whether more sectors were added in 2026 was reported but not checked.
+  as_of: '2026-12-24'
+- program_id: DEU-ELECTRICITY-TAX-RELIEF
+  name: Electricity tax relief for manufacturing
+  name_local: Stromsteuerentlastung für das Produzierende Gewerbe
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Lower the electricity tax for companies in manufacturing, farming and forestry.
+  eligibility: Manufacturing, farming and forestry companies, on application, for electricity used in the business. Electricity
+    for electric vehicles is not covered. Relief below EUR 250 a year is not paid.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  funding_type: tax_expenditure
+  funding:
+  - fiscal_year: '2023'
+    period: '2023'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 873000000
+    source_id: de_bt_21_1600_text
+    location: annex, overview of tax breaks, number 61
+    note: Estimate. Federal tax.
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 1101000000
+    source_id: de_bt_21_1600_text
+    location: annex, overview of tax breaks, number 61
+    note: Estimate. Federal tax.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 3750000000
+    source_id: de_bt_21_1600_text
+    location: annex, overview of tax breaks, number 61
+    note: Estimate. Federal tax.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 2500000000
+    source_id: de_bt_21_1600_text
+    location: annex, overview of tax breaks, number 61
+    note: Estimate. Federal tax.
+  implementation_status: active
+  status_note: In 2026 the relief is EUR 20 per megawatt-hour, which leaves the EU minimum of EUR 0.50. The deeper relief
+    began in 2024 and is in the law without an end date. For electricity used in 2027 only, the general tax rate falls to
+    EUR 1 per megawatt-hour for all users and the relief falls to EUR 0.50. This is enacted and starts on 1 January 2027.
+    The tax left to pay for manufacturing stays at EUR 0.50.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: No awards.
+  financial_exposure: Lost tax revenue of the Federation.
+  history:
+  - date: '2023-12-31'
+    change: Older tax cap for energy-intensive companies ends
+    source_id: de_bt_21_1600_text
+    location: paragraph 73
+  - date: '2024-01-01'
+    change: Relief raised to the EU minimum rate for 2024 and 2025
+    source_id: de_bt_21_1600_text
+    location: paragraph 73
+  - date: 2025-12
+    change: Higher relief made lasting
+    source_id: de_stromstg_page
+    location: section 9b
+  - date: '2026-12-21'
+    change: Lower general rate and smaller relief enacted for 2027 only
+    source_id: de_bgbl_2026_393_text
+    location: Article 15, new section 16
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: A smaller relief and the older tax cap applied.
+    source_id: de_bt_21_1600_text
+    location: paragraph 73
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Relief raised to the EU minimum rate from this date.
+    source_id: de_bt_21_1600_text
+    location: paragraph 73
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: The higher relief continues without an end date.
+    source_id: de_stromstg_page
+    location: section 9b
+  provenance:
+    sources:
+    - source_id: de_stromstg_page
+      location: section 9b
+    - source_id: de_bt_21_1600_text
+      location: paragraph 73 and number 61 of the overview
+    - source_id: de_bt_hib_971_2026_page
+      location: whole item
+    - source_id: de_bgbl_2026_393_text
+      location: Articles 15 and 18
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Revenue losses are estimates of the Federal Government.
+  as_of: '2026-12-24'
+- program_id: DEU-EMOBILITY-BATTERY-RD
+  name: Research and development for electric mobility and batteries
+  name_local: Maßnahmen zur Weiterentwicklung der Elektromobilität; Batterieforschung
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-EMOBILITY-BATTERY-RD
+  jurisdiction_level: federal
+  objective: Support research, development and trials for electric vehicles, their use in the energy system, and batteries.
+  eligibility: Companies, universities and research bodies that apply under the calls of the ministries for economic affairs,
+    transport and research.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 210904000
+    source_id: de_bt_21_7300_text
+    location: title 683 04, outturn 2025
+    note: Spending on the electric mobility line.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 323238000
+    source_id: de_bt_21_600_text
+    location: title 683 04, outturn 2024
+    note: Spending on the electric mobility line.
+  implementation_status: active
+  status_note: From 2026 battery research has its own budget line under the research ministry, while the older electric mobility
+    line is shrinking.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: Spending is known by budget line, not by project.
+  financial_exposure: Grants.
+  history:
+  - date: '2026-01-01'
+    change: Battery research gets its own budget line
+    source_id: de_bt_21_7300_text
+    location: title 683 12
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Funded from the predecessor of the Climate and Transformation Fund.
+    source_id: de_bt_20_1000_text
+    location: title 683 04
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Funded from the Climate and Transformation Fund.
+    source_id: de_bt_20_12400_text
+    location: title 683 04
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Battery research has a line of its own.
+    source_id: de_bt_21_7300_text
+    location: titles 683 04 and 683 12
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: titles 683 04 and 683 12
+    - source_id: de_bt_21_600_text
+      location: title 683 04, explanations
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the line was not checked. The lines hold many separate calls.
+  as_of: '2026-12-24'
+- program_id: DEU-ENERGY-RESEARCH
+  name: Federal Energy Research Programme
+  name_local: Energieforschungsprogramm des Bundes
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Fund applied and basic energy research for a climate neutral and secure energy supply.
+  eligibility: Companies, universities and research bodies with projects that fit the program missions.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 504540000
+    source_id: de_bt_21_600_text
+    location: title 683 01, chapter 0903, outturn 2024
+    note: Budget outturn 2024, title 683 01, chapter 0903.
+  implementation_status: active
+  status_note: The 8th Energy Research Programme guides the applied research of the economics ministry. The research ministry
+    funds basic energy research, including fusion.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: Single projects were not recorded here.
+  financial_exposure: Set by yearly budget lines.
+  history:
+  - date: '2026'
+    change: Money moves to the Climate and Transformation Fund
+    source_id: de_bt_21_7300_text
+    location: titles 683 02 and 685 04
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The 7th program applied.
+    source_id: neis_deu_subsidy_ledger
+    location: program records 2021
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The 8th program followed the 7th; payments recorded for 2023 and 2024.
+    source_id: neis_deu_subsidy_ledger
+    location: program records 2023, 2024
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: 8th program running.
+    source_id: de_energy_research_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_energy_research_page
+      location: page text
+    - source_id: de_bt_21_7300_text
+      location: titles 683 02 and 685 04
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the 8th program was not checked.
+  as_of: '2026-12-24'
+- program_id: DEU-EV-CHARGING
+  name: Support for charging infrastructure
+  name_local: Förderung der Ladeinfrastruktur; Deutschlandnetz
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-EV-CHARGING
+  jurisdiction_level: federal
+  objective: Build a nationwide charging network for electric vehicles.
+  eligibility: Grants for public and private charging points under several guidelines. For the national fast charging network,
+    the transport ministry tenders lots and pays contractors to build and run sites with at least 150 kilowatts per charging
+    point.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - procurement
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2023'
+    period: budget year 2023
+    fiscal_measure: outlaid
+    amount_eur: 175938000
+    source_id: de_bt_20_12400_text
+    location: title 893 02, outturn 2023
+    note: Includes refuelling stations.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 398408000
+    source_id: de_bt_21_600_text
+    location: title 893 02, outturn 2024
+    note: Includes refuelling stations.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 422543000
+    source_id: de_bt_21_7300_text
+    location: title 893 02, outturn 2025
+    note: Includes refuelling stations.
+  implementation_status: active
+  status_note: The Fast Charging Act makes the transport ministry responsible for a nationwide fast charging network. Several
+    older grant programs have ended, and new calls follow under the general guidelines.
+  effective_date: '2017-02-13'
+  expiration_date: null
+  valid_from: '2017-02-13'
+  valid_to: null
+  award_information: Spending is known by budget line, not by charging point.
+  financial_exposure: Grants and payments to contractors that run fast charging sites.
+  history:
+  - date: '2017-02-13'
+    change: First guideline on charging infrastructure
+    source_id: de_bt_21_1600_text
+    location: sheet 116
+  - date: '2021-06-25'
+    change: Fast Charging Act
+    source_id: de_schnelllg_page
+    location: date of the Act
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Grants under the guideline of 2017 and for home charging.
+    source_id: de_bt_21_1600_text
+    location: sheet 116
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: The Fast Charging Act and further guidelines had been added.
+    source_id: de_bt_21_1600_text
+    location: sheet 116
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Public and private charging and the national fast charging network are funded.
+    source_id: de_bt_21_600_text
+    location: title 893 02, explanations
+  provenance:
+    sources:
+    - source_id: de_schnelllg_page
+      location: sections 1 to 5
+    - source_id: de_bt_21_1600_text
+      location: sheet 116
+    - source_id: de_bt_21_600_text
+      location: title 893 02, explanations
+    effective_date: '2017-02-13'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The budget line also covers refuelling stations, so it is wider than charging.
+  as_of: '2026-12-24'
+- program_id: DEU-EV-COMPANY-CAR-TAX
+  name: Tax advantages for electric vehicles
+  name_local: Dienstwagenbesteuerung, Abschreibung und Kraftfahrzeugsteuerbefreiung für Elektrofahrzeuge
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-EV-COMPANY-CAR-TAX
+  jurisdiction_level: federal_state
+  objective: Raise the number of electric vehicles through lower taxes.
+  eligibility: Employees and owners who use an electric company car privately, companies that buy electric vehicles, and keepers
+    of electric vehicles.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  funding_type: tax_expenditure
+  funding:
+  - fiscal_year: '2023'
+    period: '2023'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 1070000000
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheet 65
+    note: Company cars, all levels of government. Estimate.
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 1275000000
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheet 65
+    note: Company cars, all levels of government. Estimate.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 1480000000
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheet 65
+    note: Company cars, all levels of government. Estimate.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 1730000000
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheet 65
+    note: Company cars, all levels of government. Estimate.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 145000000
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheet 72
+    note: Vehicle tax exemption. Estimate, federal only. Made before the exemption was extended.
+  implementation_status: active
+  status_note: For an electric company car with a list price up to EUR 100,000, only a quarter of the price counts for private
+    use; above that, half. A company can write off 75 percent of a new electric vehicle in the first year. Vehicles first
+    registered by the end of 2030 pay no vehicle tax for up to ten years, at the latest until the end of 2035.
+  effective_date: '2019-01-01'
+  expiration_date: null
+  valid_from: '2019-01-01'
+  valid_to: null
+  award_information: No awards. The subsidy report counts about 800,000 company cars in 2024.
+  financial_exposure: Lost tax revenue, shared by the Federation, the Länder and the municipalities for the income tax rules.
+    Vehicle tax is federal.
+  history:
+  - date: '2019-01-01'
+    change: Lower tax value for electric company cars starts
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheet 65
+  - date: 2025-07
+    change: Faster write-off for electric vehicles and a higher list price limit adopted
+    source_id: de_bt_21_629_text
+    location: recommendation
+  - date: 2025-12
+    change: Vehicle tax exemption extended to vehicles registered by the end of 2030
+    source_id: de_kraftstg_page
+    location: section 3d
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Lower tax value for company cars and vehicle tax exemption applied.
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheets 65 and 72
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Same rules, with a wider price limit over time.
+    source_id: de_bt_21_1600_text
+    location: annex, tax sheet 65
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Faster write-off, a higher price limit and a longer vehicle tax exemption.
+    source_id: de_estg_page
+    location: sections 6(1) no 4 and 7(2a)
+  provenance:
+    sources:
+    - source_id: de_estg_page
+      location: sections 6(1) no 4 and 7(2a)
+    - source_id: de_kraftstg_page
+      location: section 3d
+    - source_id: de_bt_21_1600_text
+      location: annex, tax sheets 65 and 72
+    effective_date: '2019-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Revenue losses are estimates of the Federal Government.
+  as_of: '2026-12-24'
+- program_id: DEU-EV-PROCUREMENT
+  name: Purchase support for electric buses and trucks
+  name_local: Förderung alternativer Antriebe von Bussen und klimafreundlicher Nutzfahrzeuge (KsNI)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-EV-PROCUREMENT
+  jurisdiction_level: federal
+  objective: Bring low-emission buses and trucks onto the road.
+  eligibility: Transport operators and companies that buy buses or commercial vehicles with alternative drives. Public buyers
+    must also meet minimum shares of clean vehicles under a separate law.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - regulatory
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 292389000
+    source_id: de_bt_21_600_text
+    location: title 893 08, outturn 2024
+    note: Commercial vehicles.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 232899000
+    source_id: de_bt_21_600_text
+    location: title 893 09, outturn 2024
+    note: Buses.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 162554000
+    source_id: de_bt_21_7300_text
+    location: title 893 08, outturn 2025
+    note: Commercial vehicles.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 359111000
+    source_id: de_bt_21_7300_text
+    location: title 893 09, outturn 2025
+    note: Buses.
+  implementation_status: active
+  status_note: Both budget lines continue in 2026 and fall in 2027. For trucks the money mainly pays earlier approvals. Minimum
+    shares for public buyers apply until the end of 2030 and beyond unless new ones are set.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: Spending is known by budget line, not by vehicle.
+  financial_exposure: Grants.
+  history:
+  - date: '2021-06-09'
+    change: Clean Vehicles Procurement Act
+    source_id: de_saubfahrzeugbeschg_page
+    location: date of the Act
+  - date: '2024-05-20'
+    change: Act amended
+    source_id: de_saubfahrzeugbeschg_page
+    location: amendment note
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Budget lines for buses and commercial vehicles were in place.
+    source_id: de_bt_20_1000_text
+    location: titles 893 08 and 893 09
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Minimum shares for public buyers had been added in 2021.
+    source_id: de_saubfahrzeugbeschg_page
+    location: sections 5 and 6
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Budget lines continue at lower amounts than in 2023.
+    source_id: de_bt_21_7300_text
+    location: titles 893 08 and 893 09
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: titles 893 08 and 893 09
+    - source_id: de_bt_21_1600_text
+      location: sheets 123 and 124
+    - source_id: de_saubfahrzeugbeschg_page
+      location: sections 3 to 6
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Whether new calls for trucks will open was not checked.
+  as_of: '2026-12-24'
+- program_id: DEU-EV-PURCHASE-2026
+  name: Electric car support for households
+  name_local: E-Auto-Förderung
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-EV-PURCHASE-2026
+  jurisdiction_level: federal
+  objective: Help households with low and middle incomes buy or lease an electric car.
+  eligibility: Private households, for new cars first registered in Germany from 1 January 2026. Battery and fuel cell cars
+    qualify, and plug-in hybrids and cars with range extenders under climate conditions. Support depends on income, family
+    size and vehicle.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2026'
+    period: 2026 to 2029
+    fiscal_measure: authorized
+    amount_eur: 3000000000
+    source_id: de_bmukn_ev_programme_page
+    location: introduction
+    note: Total planned for about 800,000 vehicles. It is an envelope, not an appropriation.
+  implementation_status: active
+  status_note: Applications opened on 19 May 2026 and can be made for registrations since 1 January 2026. Grants range from
+    EUR 1,500 to EUR 6,000. The office had approved 100,000 applications by early October 2026.
+  effective_date: '2026-01-01'
+  expiration_date: null
+  valid_from: '2026-01-01'
+  valid_to: null
+  award_information: 100,000 approvals by early October 2026. About 90 percent were for fully electric cars, and about half
+    of the applicants had a household income of up to EUR 45,000.
+  financial_exposure: Grants from the Climate and Transformation Fund.
+  history:
+  - date: 2025-11
+    change: Budget Committee adds a budget line for 2026
+    source_id: de_bt_21_2060_text
+    location: title 893 18
+  - date: '2026-05-19'
+    change: Applications open
+    source_id: de_bmukn_ev_programme_page
+    location: introduction
+  - date: '2026-10-05'
+    change: 100,000 approvals reached
+    source_id: de_bmukn_ev_100k_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: This program did not exist. An earlier purchase bonus was in place.
+    source_id: de_bmukn_ev_programme_page
+    location: introduction
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: This program did not exist. The earlier purchase bonus had closed in December 2023.
+    source_id: de_bmukn_ev_programme_page
+    location: introduction
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Open for applications since May 2026.
+    source_id: de_bmukn_ev_programme_page
+    location: introduction
+  provenance:
+    sources:
+    - source_id: de_bmukn_ev_programme_page
+      location: whole page
+    - source_id: de_bmukn_ev_100k_page
+      location: whole item
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The end of the earlier bonus in December 2023 was not checked again.
+  as_of: '2026-12-24'
+- program_id: DEU-EXPORT-CONTROLS
+  name: Export controls
+  name_local: Exportkontrolle
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Control exports of military and dual-use goods for security and foreign policy reasons.
+  eligibility: Exporters of goods on the national list or the EU dual-use list, and exporters who know of a sensitive use.
+  geographic_scope: foreign_only
+  financial_forms:
+  - export_control
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: National rules cover military goods and a small number of additional goods. The EU list covers most dual-use
+    goods.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: No awards. License numbers were not collected.
+  financial_exposure: No federal money involved.
+  history:
+  - date: '2026-10-14'
+    change: Latest amendment of the Ordinance
+    source_id: de_awv_2013_page
+    location: amendment note
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: National list and licensing duties applied.
+    source_id: de_awv_2013_page
+    location: section 8 and annex 1
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: National list and licensing duties applied.
+    source_id: de_awv_2013_page
+    location: section 8 and annex 1
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: National list and licensing duties apply.
+    source_id: de_awv_2013_page
+    location: section 8 and annex 1
+  provenance:
+    sources:
+    - source_id: de_awv_2013_page
+      location: sections 8, 9 and 21 and annex 1
+    - source_id: de_awg_2013_page
+      location: section 13
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Changes to the national list between the dates shown were not compared.
+  as_of: '2026-12-24'
+- program_id: DEU-EXPORT-CREDIT-ENERGY
+  name: Export credit guarantees for energy equipment
+  name_local: Exportkreditgarantien des Bundes
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-EXPORT-CREDIT-ENERGY
+  jurisdiction_level: federal
+  objective: Protect German exporters and their banks against buyers abroad that do not pay.
+  eligibility: Exporters based in Germany and banks that finance their exports. Covers all sectors. A climate strategy sorts
+    deals into groups and gives better terms to climate-friendly ones.
+  geographic_scope: foreign_only
+  financial_forms:
+  - loan_guarantee
+  - insurance
+  funding_type: none
+  funding:
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: guarantee_exposure
+    amount_eur: 13300000000
+    source_id: de_export_guarantees_report_2025_text
+    location: overview
+    note: New cover in 2025, all sectors.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: guarantee_exposure
+    amount_eur: 2400000000
+    source_id: de_export_guarantees_report_2025_text
+    location: energy sector
+    note: New single cover for the energy sector, of which EUR 2.2 billion for renewable energy.
+  - fiscal_year: '2025'
+    period: end of 2025
+    fiscal_measure: guarantee_exposure
+    amount_eur: 79100000000
+    source_id: de_export_guarantees_report_2025_text
+    location: risk of claims
+    note: Highest possible claims at the end of 2025, all sectors.
+  - fiscal_year: '2026'
+    period: budget year 2026
+    fiscal_measure: authorized
+    amount_eur: 140000000000
+    source_id: de_hg_2026_page
+    location: section 3(1) no 1
+    note: Ceiling for all guarantees on exports. Not spending.
+  implementation_status: active
+  status_note: Energy made up 35 percent of single cover in 2025, mainly because of wind turbines for two offshore wind farms
+    in Polish waters. The climate strategy was under review.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: The two Polish wind farm deals account for EUR 1.8 billion of cover in 2025.
+  financial_exposure: Federal guarantees within a legal ceiling. Claims paid came to EUR 534.2 million in 2025, and the year
+    ended with a positive result.
+  history:
+  - date: 2023-11
+    change: Climate strategy for export guarantees starts
+    source_id: de_export_guarantees_report_2025_text
+    location: climate strategy
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The scheme has existed since 1949.
+    source_id: de_export_guarantees_report_2025_text
+    location: results over time
+  - date: '2024-01-01'
+    status: active
+    change: restricted
+    note: A climate strategy had applied since November 2023.
+    source_id: de_export_guarantees_report_2025_text
+    location: climate strategy
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Ceiling of EUR 140 billion for 2026.
+    source_id: de_hg_2026_page
+    location: section 3(1) no 1
+  provenance:
+    sources:
+    - source_id: de_export_guarantees_report_2025_text
+      location: overview, energy sector and climate strategy
+    - source_id: de_hg_2026_page
+      location: section 3(1) no 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The report gives sectors, not technology stages.
+  as_of: '2026-12-24'
+- program_id: DEU-FDI-SCREENING
+  name: Screening of foreign investment
+  name_local: Investitionsprüfung
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Check whether foreign buyers of German companies endanger public order or security.
+  eligibility: Buyers from outside the EU and the European Free Trade Association that reach 10, 20 or 25 percent of voting
+    rights, depending on the business. Buyers of certain defence companies are checked wherever they come from abroad.
+  geographic_scope: domestic_only
+  financial_forms:
+  - investment_screening
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: Purchases in 27 listed fields must be reported. A draft for a separate Investment Screening Act was in consultation
+    in autumn 2026; it is not law.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: No awards. The number of cases was not collected.
+  financial_exposure: No federal money involved.
+  history:
+  - date: '2026-10-14'
+    change: Latest amendment of the Ordinance
+    source_id: de_awv_2013_page
+    location: amendment note
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Screening rules of the Foreign Trade and Payments Ordinance applied.
+    source_id: de_awv_2013_page
+    location: sections 55 to 62
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: Screening rules applied. Changes to the list of reportable fields since 2021 were not checked.
+    source_id: de_awv_2013_page
+    location: section 55a
+  - date: '2026-12-24'
+    status: active
+    change: unknown
+    note: Screening rules apply. The Ordinance was last amended in October 2026.
+    source_id: de_awv_2013_page
+    location: amendment note
+  provenance:
+    sources:
+    - source_id: de_awv_2013_page
+      location: sections 55 to 62
+    - source_id: de_awg_2013_page
+      location: provisions on investment screening
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Earlier versions of the list were not compared with the current text.
+  as_of: '2026-12-24'
+- program_id: DEU-GAS-STORAGE
+  name: Gas storage filling rules and support
+  name_local: Gasspeicher-Füllstandsvorgaben und Befüllungsinstrumente
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-GAS-STORAGE
+  jurisdiction_level: federal
+  objective: Make sure gas storage sites hold enough gas for the winter.
+  eligibility: A duty on storage operators. The market area manager may hold tenders and buy gas if targets are missed.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - procurement
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 3063104000
+    source_id: de_bt_21_7300_text
+    location: title 683 01, outturn 2025
+    note: Budget outturn 2025, title 683 01.
+  implementation_status: active
+  status_note: 'An ordinance of May 2025 lowers the targets: 80 percent on 1 November, 45 percent for six sites, and 30 percent
+    on 1 February, 40 percent for four sites. It ends on 31 March 2027. The levy on gas users ended on 31 December 2025 and
+    the federal budget now pays. A government bill of November 2026 would replace the targets with a gas reserve. It is not
+    law.'
+  effective_date: '2022'
+  expiration_date: '2027-03-31'
+  valid_from: '2022'
+  valid_to: null
+  award_information: No awards recorded. Stores were 51.2 percent full on 26 August 2026.
+  financial_exposure: The Federal Government repays the costs of the market area manager.
+  history:
+  - date: '2025-05-05'
+    change: Ordinance lowers the fill targets
+    source_id: de_gasspf_llstv_2025_page
+    location: title
+  - date: '2025-12-31'
+    change: Gas storage levy ends
+    source_id: de_breg_gas_levy_page
+    location: page text
+  - date: '2026-11-12'
+    change: Bill for a gas reserve sent to the Bundesrat
+    source_id: de_br_652_26_page
+    location: record
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: No fill targets in law yet.
+    source_id: de_enwg_2005_page
+    location: sections 35a to 35h
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Fill targets and levy applied.
+    source_id: de_enwg_2005_page
+    location: sections 35a to 35h
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Lower targets; levy replaced by the federal budget; replacement bill pending.
+    source_id: de_gasspf_llstv_2025_page
+    location: fill targets
+  provenance:
+    sources:
+    - source_id: de_enwg_2005_page
+      location: sections 35a to 35h
+    - source_id: de_gasspf_llstv_2025_page
+      location: whole ordinance
+    - source_id: de_breg_gas_levy_page
+      location: page text
+    - source_id: de_br_652_26_page
+      location: record
+    - source_id: de_hib_1211456_page
+      location: text
+    - source_id: de_bt_21_7300_text
+      location: title 683 01
+    effective_date: '2022'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the approximate start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-GEOTHERMAL-ACCELERATION
+  name: Faster permits and drilling risk cover for geothermal energy
+  name_local: Geothermie-Beschleunigungsgesetz und KfW-Förderkredit Geothermie
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-GEOTHERMAL-ACCELERATION
+  jurisdiction_level: federal
+  objective: Speed up permits for geothermal plants, heat pumps, heat stores and heat pipelines, and cover part of the risk
+    that a deep well fails.
+  eligibility: Permit rules apply to all covered plants. The KfW loan is for deep geothermal drilling projects, up to EUR
+    25 million each.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - direct_loan
+  - loan_guarantee
+  funding_type: annual_appropriation
+  funding: []
+  implementation_status: active
+  status_note: The Act gives these plants overriding public interest until 2045. The KfW loan waives part of the debt if drilling
+    fails. The reinsurer Munich Re carries 30 to 70 percent of the risk and the Federal Government guarantees the rest.
+  effective_date: '2025-12-22'
+  expiration_date: null
+  valid_from: '2025-12-22'
+  valid_to: null
+  award_information: 'First project under the loan: Pullach near Munich, announced on 18 November 2026, total volume EUR 47
+    million.'
+  financial_exposure: The federal guarantee covers the risk not carried by the reinsurer. No total ceiling was found.
+  history:
+  - date: '2025-12-22'
+    change: Act signed
+    source_id: de_geobg_page
+    location: title
+  - date: '2026-11-18'
+    change: First project under the KfW loan announced
+    source_id: de_kfw_geothermal_first_page
+    location: press release
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: Neither the Act nor the loan existed.
+    source_id: de_geobg_page
+    location: title
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: Neither the Act nor the loan existed.
+    source_id: de_geobg_page
+    location: title
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Act in force; first loan project announced.
+    source_id: de_kfw_geothermal_first_page
+    location: press release
+  provenance:
+    sources:
+    - source_id: de_geobg_page
+      location: sections 2, 4
+    - source_id: de_kfw_572_page
+      location: page text
+    - source_id: de_kfw_geothermal_first_page
+      location: press release
+    - source_id: de_bt_21_7300_text
+      location: titles 671 03 and 893 51
+    effective_date: '2025-12-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the loan was not confirmed in a page that could be opened. The start date shown is the
+      day the act or guideline was signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-GRID-EXPANSION
+  name: Expansion of the transmission grid
+  name_local: Ausbau der Übertragungsnetze (BBPlG, NABEG, EnLAG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-GRID-EXPANSION
+  jurisdiction_level: federal
+  objective: Set in law which high-voltage lines are needed and speed up their planning and approval.
+  eligibility: Transmission system operators whose projects are listed in the annexes of the acts.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: levy_funded
+  funding: []
+  implementation_status: active
+  status_note: A second act amending the Federal Requirements Plan Act was published on 21 December 2026 and updates the list
+    of projects. A separate act on grid connection starts on 1 January 2027.
+  effective_date: '2009-08-26'
+  expiration_date: null
+  valid_from: '2009-08-26'
+  valid_to: null
+  award_information: No awards. Listed projects are built by the transmission system operators.
+  financial_exposure: Grid investment is recovered through network charges.
+  history:
+  - date: '2009-08-21'
+    change: Power Grid Expansion Act adopted
+    source_id: de_enlag_page
+    location: title
+  - date: '2011-07-28'
+    change: Grid Expansion Acceleration Act adopted
+    source_id: de_nabeg_page
+    location: title
+  - date: '2013-07-23'
+    change: Federal Requirements Plan Act adopted
+    source_id: de_bbplg_page
+    location: title
+  - date: '2026-12-21'
+    change: Project list updated
+    source_id: de_bgbl_2026_399_text
+    location: Article 1
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: All three acts applied.
+    source_id: de_nabeg_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: All three acts applied.
+    source_id: de_bbplg_page
+    location: title
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Project list amended with effect from 22 December 2026.
+    source_id: de_bgbl_2026_399_text
+    location: entry into force
+  provenance:
+    sources:
+    - source_id: de_bbplg_page
+      location: sections 1, 2 and annex
+    - source_id: de_nabeg_page
+      location: whole act
+    - source_id: de_enlag_page
+      location: whole act
+    - source_id: de_bgbl_2026_399_text
+      location: Article 1
+    - source_id: de_bgbl_2026_425_text
+      location: entry into force
+    effective_date: '2009-08-26'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amendments between 2021 and 2024 were not traced one by one.
+  as_of: '2026-12-24'
+- program_id: DEU-GRID-FEE-SUBSIDY
+  name: Federal subsidy to transmission grid charges
+  name_local: Bundeszuschuss zu den Übertragungsnetzkosten
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Lower the charges that power users pay for the transmission grid.
+  eligibility: Paid to the four transmission system operators, which must pass it on through lower charges. All grid users
+    benefit.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2023'
+    period: '2023'
+    fiscal_measure: authorized
+    amount_eur: 12840000000
+    source_id: de_enwg_2005_page
+    location: section 24b
+    note: Set in law for 2023.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: authorized
+    amount_eur: 6500000000
+    source_id: de_enwg_2005_page
+    location: section 24c
+    note: Set in law for 2026.
+  - fiscal_year: '2027'
+    period: 2027-2029
+    fiscal_measure: authorized
+    amount_eur: 16575000000
+    source_id: de_enwg_2005_page
+    location: section 24d
+    note: EUR 5.525 billion in each of three years.
+  implementation_status: active
+  status_note: EUR 6.5 billion is paid for 2026 in ten instalments. A further act sets EUR 5.525 billion a year for 2027 to
+    2029.
+  effective_date: '2025-12-11'
+  expiration_date: null
+  valid_from: '2025-12-11'
+  valid_to: null
+  award_information: Paid by contract between the federal economics ministry and the transmission system operators.
+  financial_exposure: EUR 6.5 billion for 2026 and EUR 16.575 billion for 2027 to 2029 are set in law.
+  history:
+  - date: '2023'
+    change: A subsidy of EUR 12.84 billion for 2023 paid from the electricity price brake account
+    source_id: de_enwg_2005_page
+    location: section 24b
+  - date: 2025-12
+    change: Act on the 2026 subsidy published
+    source_id: de_br_666_25_page
+    location: record
+  - date: '2026-12-02'
+    change: Act on the 2027 to 2029 subsidy published
+    source_id: de_br_656_26_page
+    location: record
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: No subsidy of this kind in the current text.
+    source_id: de_enwg_2005_page
+    location: sections 24a to 24d
+  - date: '2024-01-01'
+    status: expired
+    change: discontinued
+    note: The 2023 subsidy had ended; none is set in law for 2024.
+    source_id: de_enwg_2005_page
+    location: section 24b
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Subsidy for 2026 being paid; 2027 to 2029 set in law.
+    source_id: de_enwg_2005_page
+    location: sections 24c, 24d
+  provenance:
+    sources:
+    - source_id: de_enwg_2005_page
+      location: sections 24b, 24c, 24d
+    - source_id: de_br_656_26_page
+      location: record
+    - source_id: de_bt_21_7300_text
+      location: title 683 09
+    effective_date: '2025-12-11'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date shown is the day the act or guideline was signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-H2-CORE-NETWORK
+  name: Hydrogen core network
+  name_local: Wasserstoff-Kernnetz
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-H2-CORE-NETWORK
+  jurisdiction_level: federal
+  objective: Build a national hydrogen pipeline network by 2032, paid for by network charges with a federal backstop.
+  eligibility: Pipeline operators whose lines are part of the network approved by the Federal Network Agency.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - direct_loan
+  - loan_guarantee
+  funding_type: levy_funded
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: loan_principal
+    amount_eur: 138188204
+    source_id: neis_deu_subsidy_ledger
+    location: records DEU-070 to DEU-074
+    note: Loans to five operators through the balancing account; sum of the records.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: loan_principal
+    amount_eur: 138650009
+    source_id: neis_deu_subsidy_ledger
+    location: records DEU-075 to DEU-079
+    note: Loans to five operators through the balancing account; sum of the records.
+  implementation_status: active
+  status_note: Approved on 22 October 2024 with 9,040 kilometres, about 60 percent of it converted gas lines. The ramp-up
+    charge is EUR 25 per kilowatt-hour per hour and year. The Hydrogen Acceleration Act of 2026 speeds up permits.
+  effective_date: '2024-10-22'
+  expiration_date: null
+  valid_from: '2024-10-22'
+  valid_to: null
+  award_information: Network lines are fixed in the 2024 approval. NEIS records list ten yearly loan amounts to five operators.
+  financial_exposure: Early losses are held on an account that must be balanced by 2055. KfW lends the account up to EUR 24
+    billion under a contract of 26 November 2024. The Federal Government carries the risk of this loan. If the account is
+    not balanced, the operators bear up to 24 percent of the gap.
+  history:
+  - date: '2024-10-22'
+    change: Core network approved
+    source_id: de_bnetza_h2_core_page
+    location: page text
+  - date: '2024-11-26'
+    change: KfW and the company that runs the account sign the loan contract
+    source_id: de_brh_hydrogen_2025_text
+    location: section on the financing of the core network
+  - date: '2025-07-14'
+    change: Ramp-up charge set at EUR 25
+    source_id: de_bnetza_h2_charge_page
+    location: press release
+  - date: '2026-04-01'
+    change: Hydrogen Acceleration Act published
+    source_id: de_br_128_26_page
+    location: record
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: No hydrogen core network rules yet.
+    source_id: de_enwg_2005_page
+    location: sections 28q to 28s
+  - date: '2024-01-01'
+    status: authorized_not_funded
+    change: not_yet_in_force
+    note: The first legal rules existed; the network was not approved.
+    source_id: de_enwg_2005_page
+    location: section 28q
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Network approved and being built.
+    source_id: de_bnetza_h2_core_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_bnetza_h2_core_page
+      location: page text
+    - source_id: de_enwg_2005_page
+      location: sections 28q to 28s
+    - source_id: de_bnetza_h2_charge_page
+      location: press release
+    - source_id: de_brh_hydrogen_2025_text
+      location: section on the financing of the core network
+    effective_date: '2024-10-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The loan amounts cover five operators only. The Federal Court of Audit reports a first payout of EUR 172
+      million to operators in March 2025; the records list EUR 138 million for five operators under 2024.
+  as_of: '2026-12-24'
+- program_id: DEU-H2-FLAGSHIPS
+  name: Hydrogen flagship research projects
+  name_local: Wasserstoff-Leitprojekte (H2Giga, H2Mare, TransHyDE)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-H2-FLAGSHIPS
+  jurisdiction_level: federal
+  objective: Prepare series production of electrolysers (H2Giga), hydrogen production at sea (H2Mare) and hydrogen transport
+    (TransHyDE).
+  eligibility: Research groups and companies in the three selected projects.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 146069000
+    source_id: de_bt_21_600_text
+    location: title 685 02, outturn 2024
+    note: Budget outturn 2024, title 685 02.
+  implementation_status: closed_to_new_awards
+  status_note: The project site describes the work in the past tense and reports closing conferences. The separate budget
+    line ended after 2025; hydrogen research is now part of a wider energy research line.
+  effective_date: '2021'
+  expiration_date: null
+  valid_from: '2021'
+  valid_to: null
+  award_information: Three projects selected. Awards to single partners were not recorded here.
+  financial_exposure: No open envelope found.
+  history:
+  - date: '2021'
+    change: Projects start
+    source_id: de_h2_flagships_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: funded_not_launched
+    change: not_yet_in_force
+    note: Projects started during 2021.
+    source_id: de_h2_flagships_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: All three projects running.
+    source_id: de_h2_flagships_page
+    location: page text
+  - date: '2026-12-24'
+    status: closed_to_new_awards
+    change: discontinued
+    note: Closing conferences held; no separate budget line from 2026.
+    source_id: de_h2_flagships_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_h2_flagships_page
+      location: page text
+    - source_id: de_bt_21_600_text
+      location: title 685 02
+    effective_date: '2021'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: End dates of single grants were not checked. The state in January 2021 is inferred from the start year. Only
+      the approximate start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-H2GLOBAL
+  name: H2Global double auctions and international hydrogen support
+  name_local: H2Global und internationale Wasserstoffprojekte
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-H2GLOBAL
+  jurisdiction_level: federal
+  objective: Buy renewable hydrogen products under long contracts and sell them on in short contracts, with public money covering
+    the price gap.
+  eligibility: Producers of renewable hydrogen products that bid in a Hintco tender. The second tender has four regional lots
+    and one global lot. A separate guideline gives investment grants for projects abroad.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - procurement
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 36310000
+    source_id: de_bt_21_7300_text
+    location: title 896 01, outturn 2025
+    note: Budget outturn 2025, title 896 01, all uses of the line.
+  implementation_status: active
+  status_note: The second tender has been launched. Hintco gives its total as EUR 2.5 billion, which may rise to almost EUR
+    3 billion if the budget allows. This is a tender volume, not a payment. The result was not found. The budget line also
+    pays for studies and for investment grants abroad.
+  effective_date: '2021'
+  expiration_date: null
+  valid_from: '2021'
+  valid_to: null
+  award_information: The pilot lot for renewable ammonia was won by Fertiglobe with a project in Egypt, for up to 397,000
+    tonnes from 2027 to 2033.
+  financial_exposure: The 2027 budget allows future commitments of EUR 650 million for the whole line, spread to 2039.
+  history:
+  - date: '2021'
+    change: First funding window for Hintco
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-217
+  - date: '2024'
+    change: Pilot contract for renewable ammonia
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-218
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: Not started.
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-217
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: First funding window; pilot tenders under way.
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-217
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Second tender launched.
+    source_id: de_hintco_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_hintco_page
+      location: page text
+    - source_id: de_bt_21_7300_text
+      location: title 896 01
+    - source_id: neis_deu_subsidy_ledger
+      location: records DEU-217, DEU-218
+    effective_date: '2021'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The contract facts of the pilot lot come from NEIS records. The dates of the second tender were not found.
+      Only the approximate start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-HEAT-NETWORKS
+  name: Federal Funding for Efficient Heat Networks
+  name_local: Bundesförderung für effiziente Wärmenetze (BEW)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Build new heat networks and convert existing ones to renewable energy and waste heat.
+  eligibility: Networks for more than 16 buildings or more than 100 homes. New networks must use at least 75 percent renewable
+    energy and waste heat.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 127393000
+    source_id: de_bt_21_600_text
+    location: title 893 03, outturn 2024
+    note: Budget outturn 2024, title 893 03.
+  implementation_status: active
+  status_note: Studies are supported at 50 percent and investment at 40 percent of eligible costs. Conversion plans are no
+    longer supported since 1 April 2026. The Bundestag and Bundesrat passed changes to the Heat Planning Act in December 2026;
+    their publication was not found.
+  effective_date: '2022-08-01'
+  expiration_date: null
+  valid_from: '2022-08-01'
+  valid_to: null
+  award_information: Single awards were not recorded here.
+  financial_exposure: The money moved from the Climate and Transformation Fund to the infrastructure fund in 2026.
+  history:
+  - date: '2022-08-01'
+    change: Funding guideline
+    source_id: de_bafa_heat_networks_page
+    location: page text
+  - date: '2026-04-01'
+    change: Conversion plans no longer supported
+    source_id: de_bafa_heat_networks_page
+    location: page text
+  - date: '2026-12-18'
+    change: Bundesrat lets the change of the Heat Planning Act pass
+    source_id: de_br_731_26_page
+    location: session 1071, item 54
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The current program did not exist. Earlier support was not checked.
+    source_id: de_bafa_heat_networks_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Program open. The Heat Planning Act had just been adopted.
+    source_id: de_wpg_page
+    location: title
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Larger budget; conversion plans excluded.
+    source_id: de_bafa_heat_networks_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_bafa_heat_networks_page
+      location: page text
+    - source_id: de_wpg_page
+      location: network targets
+    - source_id: de_bt_21_7300_text
+      location: title 893 32
+    effective_date: '2022-08-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date shown is the day the act or guideline was signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-INDUSTRIAL-POWER-PRICE
+  name: Industrial electricity price
+  name_local: Industriestrompreis
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Ease electricity costs for energy- and trade-intensive companies for a limited time and keep production in Germany.
+  eligibility: Companies with sites in sectors at high risk of moving abroad under the EU energy aid guidelines. At least
+    half of the basic aid must go into measures that cut emissions. Companies in difficulty are excluded.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding: []
+  implementation_status: funded_not_launched
+  status_note: The guideline covers 2026 to 2028 and pays after the year has ended. For 2026 the relief is 3.744 cents per
+    kilowatt-hour, the gap between a reference price of 8.744 cents and a target of 5 cents. Applications for 2026 are due
+    by 31 March 2027, or by 15 July 2027 for companies that also claim electricity price compensation.
+  effective_date: '2026-01-01'
+  expiration_date: '2028-12-31'
+  valid_from: '2026-01-01'
+  valid_to: '2028-12-31'
+  award_information: No payments yet. The first applications concern the year 2026.
+  financial_exposure: Payments from the Climate and Transformation Fund, planned at EUR 2.445 billion for 2027.
+  history:
+  - date: '2026-04-16'
+    change: Commission approval reported
+    source_id: de_bafa_industrial_power_price_page
+    location: legal basis
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bafa_industrial_power_price_page
+    location: introduction
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bafa_industrial_power_price_page
+    location: introduction
+  - date: '2026-12-24'
+    status: funded_not_launched
+    change: new
+    note: The guideline applies and first payments follow in 2027.
+    source_id: de_bafa_industrial_power_price_page
+    location: introduction
+  provenance:
+    sources:
+    - source_id: de_bafa_industrial_power_price_page
+      location: whole page
+    - source_id: de_bt_21_7300_text
+      location: title 683 06
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date of the Commission approval comes from press reports, not from the page cited.
+  as_of: '2026-12-24'
+- program_id: DEU-INDUSTRY-DECARBONISATION
+  name: Federal grants for decarbonising industry
+  name_local: 'Dekarbonisierung der Industrie: Bundesförderung Industrie und Klimaschutz (BIK), Vorgängerprogramm und Einzelförderung
+    Stahl'
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal_state
+  objective: Cut greenhouse gas emissions from industrial production, including large steel projects that replace blast furnaces.
+  eligibility: The current scheme is open to companies with industrial plants in Germany. Investment projects must cost at
+    least EUR 1 million, or EUR 500,000 for small and medium-sized firms. A second part supports capturing, using and storing
+    carbon dioxide. The older scheme was for sectors in the EU emissions trading system that have process emissions. The steel
+    grants went to companies chosen in the 2021 call for hydrogen projects.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2023'
+    period: steel project tkH2Steel
+    fiscal_measure: obligated
+    amount_eur: 2000000000
+    source_id: de_bt_21_7837_text
+    location: answer to question 58, page 45
+    note: Just under EUR 2 billion, rounded here. North Rhine-Westphalia pays 30 percent. Up to EUR 1.45 billion of it depends
+      on the cost of renewable hydrogen.
+  - fiscal_year: '2023'
+    period: steel project Power4Steel
+    fiscal_measure: obligated
+    amount_eur: 2600000000
+    source_id: de_bt_21_6228_text
+    location: answer to question 43
+    note: About EUR 2.6 billion from the Federation and the Land, approved by the Commission in December 2023. The Land pays
+      30 percent.
+  - fiscal_year: '2026'
+    period: steel project SALCOS
+    fiscal_measure: obligated
+    amount_eur: 1321527360.71
+    source_id: de_bt_21_6228_text
+    location: answer to question 42
+    note: Total grant from the Federation and the Land, including an increase of about EUR 322 million in February 2026.
+  - fiscal_year: '2025'
+    period: first competition of the current scheme
+    fiscal_measure: obligated
+    amount_eur: 476000000
+    source_id: de_ptj_bik_2026_page
+    location: results of the first competition
+    note: About EUR 476 million for 38 projects, of which about EUR 106 million comes from the Länder.
+  - fiscal_year: '2023'
+    period: budget year 2023
+    fiscal_measure: outlaid
+    amount_eur: 36219000
+    source_id: de_bt_21_500_text
+    location: title 892 01, page 3374, column for 2023
+    note: Outturn of the line for decarbonisation of industry. Steel grants are paid from another line.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 40559000
+    source_id: de_bt_21_600_text
+    location: title 892 01, page 3388, column for 2024
+    note: Outturn of the line for decarbonisation of industry. Steel grants are paid from another line.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 27139000
+    source_id: de_bt_21_7300_text
+    location: titles 892 01 and 892 14, column for 2025
+    note: The line paid out EUR 39,668,000. The sum here leaves out EUR 12,529,000 that went to carbon contracts for difference.
+  implementation_status: active
+  status_note: The third call of the current scheme, for research projects, closed on 6 December 2026. Awards from the second
+    call were planned by the end of 2026. The steel projects in Salzgitter, Duisburg and Saarland continue. The Government
+    withdrew the grant for ArcelorMittal in October 2025. Starting 1 January 2027, carbon contracts for difference have a
+    budget line of their own.
+  effective_date: '2021-01-01'
+  expiration_date: '2030-12-31'
+  valid_from: '2021-01-01'
+  valid_to: '2030-12-31'
+  award_information: 'Three steel grants are running: about EUR 1.32 billion for Salzgitter, just under EUR 2 billion for
+    thyssenkrupp Steel and about EUR 2.6 billion for Stahl-Holding-Saar. These sums include the share of the Länder. A fourth
+    grant of about EUR 1.3 billion for ArcelorMittal was withdrawn after the company gave up the project. The first competition
+    of the current scheme chose 38 projects.'
+  financial_exposure: Most aid is a grant that does not have to be paid back. For thyssenkrupp Steel, part of the money depends
+    on the price of renewable hydrogen over ten years. The steel grants come from the budget line for hydrogen use in industry.
+    The budget lists that line as hydrogen projects of common European interest, and its amounts are recorded under that program.
+    They are not repeated here.
+  history:
+  - date: '2021-01-01'
+    change: First funding guideline for decarbonising industry enters into force
+    source_id: de_banz_ddi_2021_text
+    location: section 10
+  - date: '2022-10-04'
+    change: Commission approves EUR 1 billion for Salzgitter
+    source_id: eu_ip_22_5968_text
+    location: whole item
+  - date: '2023-07-20'
+    change: Commission approves a grant of up to EUR 550 million and hydrogen payments of up to EUR 1.45 billion for thyssenkrupp
+      Steel
+    source_id: eu_ip_23_3928_text
+    location: whole item
+  - date: '2023-12-19'
+    change: Commission approves EUR 2.6 billion for Stahl-Holding-Saar
+    source_id: eu_ip_23_6647_text
+    location: whole item
+  - date: '2023-12-31'
+    change: First funding guideline ends
+    source_id: de_kei_ddi_page
+    location: about the program
+  - date: '2024-02-23'
+    change: Commission approves EUR 1.3 billion for ArcelorMittal
+    source_id: eu_ip_24_1009_text
+    location: whole item
+  - date: '2024-08-30'
+    change: Successor scheme for industry and climate protection enters into force
+    source_id: de_bt_21_1600_text
+    location: sheet 87
+  - date: 2025-06
+    change: ArcelorMittal decides not to go on with its project
+    source_id: de_bt_21_6228_text
+    location: answer to question 44
+  - date: 2025-10
+    change: Grant decision for ArcelorMittal is withdrawn
+    source_id: de_bt_21_6228_text
+    location: answer to question 44
+  - date: '2026-01-06'
+    change: Second call of the current scheme is published
+    source_id: de_banz_bik_call_2026_text
+    location: whole notice
+  - date: '2026-02-23'
+    change: Grant for Salzgitter is raised by about EUR 322 million
+    source_id: de_bt_21_9504_text
+    location: introduction
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: The first funding guideline entered into force on this day.
+    source_id: de_banz_ddi_2021_text
+    location: section 10
+  - date: '2024-01-01'
+    status: active_legacy_only
+    change: restricted
+    note: The first guideline had ended the day before and its successor came in August 2024. Grants already given kept running,
+      among them grants for steel plants.
+    source_id: de_kei_ddi_page
+    location: about the program
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: The successor scheme has held three calls. It also covers carbon dioxide capture. One of four steel grants was withdrawn.
+    source_id: de_kei_bik_calls_page
+    location: calls
+  provenance:
+    sources:
+    - source_id: de_kei_bik_page
+      location: whole page
+    - source_id: de_kei_bik_calls_page
+      location: calls
+    - source_id: de_bt_21_1600_text
+      location: sheet 87
+    - source_id: de_bt_21_6228_text
+      location: answers to questions 42 to 44
+    - source_id: de_bt_21_7300_text
+      location: titles 892 01, 892 02 and 892 14
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The end date is that of the current scheme; single projects run on other dates. How much has been paid to
+      each steel project is not public. No official source was found that says whether ArcelorMittal received any money before
+      the withdrawal. The link between the steel grants and the budget line for hydrogen use is read from the text of the
+      budget, which names steel projects from the 2021 call but no companies.
+  as_of: '2026-12-24'
+- program_id: DEU-INDUSTRY-EFFICIENCY
+  name: Energy and resource efficiency support for companies
+  name_local: Bundesförderung für Energie- und Ressourceneffizienz in der Wirtschaft (EEW)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Cut energy and resource use in companies and raise the use of renewable process heat.
+  eligibility: Companies of all sizes, with special regard for small and medium-sized ones. Covered are efficient standard
+    technologies, renewable process heat, controls and energy management, plant improvements, transformation plans and electrification
+    of small companies.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - direct_loan
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2023'
+    period: budget year 2023
+    fiscal_measure: outlaid
+    amount_eur: 449498000
+    source_id: de_bt_20_12400_text
+    location: title 686 08, outturn 2023
+    note: Energy efficiency in industry and trade.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 554542000
+    source_id: de_bt_21_600_text
+    location: title 686 08, outturn 2024
+    note: Energy efficiency in industry and trade.
+  implementation_status: active
+  status_note: Support is given as grants or loans and through a competition open to all technologies.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: Spending is known by budget line, not by project.
+  financial_exposure: Grants and loans with a grant part.
+  history: []
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: A budget line was in place.
+    source_id: de_bt_20_1000_text
+    location: title 686 08
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: A budget line was in place.
+    source_id: de_bt_20_12400_text
+    location: title 686 08
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: The line has a new number since 2026.
+    source_id: de_bt_21_7300_text
+    location: title 892 13
+  provenance:
+    sources:
+    - source_id: de_bt_21_7300_text
+      location: title 892 13, explanations
+    - source_id: de_bt_21_1600_text
+      location: sheet 28
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date and the history of the guidelines were not checked.
+  as_of: '2026-12-24'
+- program_id: DEU-INVESTMENT-BOOSTER
+  name: 'Investment booster: faster write-off'
+  name_local: Investitionsbooster (steuerliches Investitionssofortprogramm)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal_state
+  objective: Bring forward business investment through faster write-off of new equipment.
+  eligibility: All businesses that buy movable equipment after 30 June 2025 and before 1 January 2028. The yearly rate can
+    reach three times the straight-line rate, and at most 30 percent.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  funding_type: tax_expenditure
+  funding: []
+  implementation_status: active
+  status_note: The same law lowers the corporate tax rate in steps from 2028, raises the base of the research allowance and
+    adds a faster write-off for electric vehicles.
+  effective_date: '2025-07-01'
+  expiration_date: '2027-12-31'
+  valid_from: '2025-07-01'
+  valid_to: '2027-12-31'
+  award_information: No awards.
+  financial_exposure: Tax revenue is delayed or lost, shared by the Federation, the Länder and the municipalities. The estimated
+    amount was not collected.
+  history:
+  - date: '2025-06-25'
+    change: Finance Committee recommends the bill with changes
+    source_id: de_bt_21_629_text
+    location: whole document
+  - date: '2025-07-01'
+    change: Faster write-off applies to equipment bought after 30 June 2025
+    source_id: de_estg_page
+    location: section 7(2)
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bt_21_629_text
+    location: whole document
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bt_21_629_text
+    location: whole document
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: The faster write-off applies.
+    source_id: de_estg_page
+    location: section 7(2)
+  provenance:
+    sources:
+    - source_id: de_estg_page
+      location: section 7(2)
+    - source_id: de_bt_21_629_text
+      location: whole document
+    effective_date: '2025-07-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The estimated revenue loss is not recorded here.
+  as_of: '2026-12-24'
+- program_id: DEU-IPCEI
+  name: German part of Important Projects of Common European Interest
+  name_local: Wichtige Vorhaben von gemeinsamem europäischem Interesse (IPCEI)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal_state
+  objective: Support research, first industrial use and infrastructure in joint European projects on batteries, hydrogen and
+    microelectronics.
+  eligibility: Companies chosen in a national call that take part in a joint project. The aid needs approval by the European
+    Commission before it is granted.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2019'
+    period: first battery project
+    fiscal_measure: authorized
+    amount_eur: 1250000000
+    source_id: eu_ip_19_6705_text
+    location: aid by member state
+    note: Highest German aid approved by the Commission. Not an award total.
+  - fiscal_year: '2020'
+    period: award years 2020 to 2021
+    fiscal_measure: obligated
+    amount_eur: 587200000
+    source_id: neis_deu_subsidy_ledger
+    location: project of 2019 on batteries, SA.54801
+    note: Sum of 6 identified awards.
+  - fiscal_year: '2021'
+    period: award year 2021
+    fiscal_measure: obligated
+    amount_eur: 163100000
+    source_id: neis_deu_subsidy_ledger
+    location: second battery project, SA.55831
+    note: Sum of 5 identified awards.
+  - fiscal_year: '2023'
+    period: project approved in June 2023
+    fiscal_measure: obligated
+    amount_eur: 3843500000
+    source_id: neis_deu_subsidy_ledger
+    location: microelectronics and communication technologies, SA.101129
+    note: Aid for German participants, recorded as one entry.
+  - fiscal_year: '2024'
+    period: award year 2024
+    fiscal_measure: obligated
+    amount_eur: 3210400000
+    source_id: neis_deu_subsidy_ledger
+    location: hydrogen infrastructure, SA.102825
+    note: Sum of 31 identified awards. Partly paid by the EU recovery fund.
+  implementation_status: active
+  status_note: Projects on batteries, hydrogen and microelectronics are being carried out. A new project on advanced semiconductor
+    technologies has closed its national call and still needed Commission approval on the date of this record. In the budget,
+    the separate hydrogen line for German-French projects ends after 2026. The 2027 draft pays the hydrogen projects from
+    the line for hydrogen use in industry.
+  effective_date: '2018-12-18'
+  expiration_date: null
+  valid_from: '2018-12-18'
+  valid_to: null
+  award_information: 'Identified awards: batteries about EUR 750 million, four hydrogen projects about EUR 3.8 billion, microelectronics
+    about EUR 4.6 billion. The list is not complete.'
+  financial_exposure: Grants. Some projects must pay back part of the aid if they earn more than expected.
+  history:
+  - date: '2019-12-09'
+    change: Commission approves the first battery project with Germany
+    source_id: eu_ip_19_6705_text
+    location: whole item
+  - date: '2021-01-26'
+    change: Commission approves the second battery project
+    source_id: eu_ip_21_226_text
+    location: whole item
+  - date: '2022-07-15'
+    change: Commission approves the hydrogen technology project
+    source_id: eu_ip_22_4544_text
+    location: whole item
+  - date: '2023-06-08'
+    change: Commission approves the second microelectronics project
+    source_id: eu_ip_23_3087_text
+    location: whole item
+  - date: '2024-02-15'
+    change: Commission approves the hydrogen infrastructure project
+    source_id: eu_ip_24_789_text
+    location: whole item
+  - date: '2024-05-28'
+    change: Commission approves the hydrogen mobility project
+    source_id: eu_ip_24_2851_text
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: One microelectronics and one battery project were approved; a second battery project followed in January 2021.
+    source_id: eu_ip_19_6705_text
+    location: whole item
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: A second battery, two hydrogen and a second microelectronics project had been added.
+    source_id: eu_ip_23_3087_text
+    location: whole item
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Hydrogen infrastructure and mobility projects were added in 2024; a semiconductor project awaits approval.
+    source_id: de_foerderdatenbank_ipcei_ast_page
+    location: whole page
+  provenance:
+    sources:
+    - source_id: eu_ip_24_789_text
+      location: whole item
+    - source_id: neis_deu_subsidy_ledger
+      location: rows for the joint European projects
+    - source_id: de_foerderdatenbank_ipcei_ast_page
+      location: whole page
+    - source_id: de_bt_21_7300_text
+      location: title 892 02, explanations; list of dropped titles
+    effective_date: '2018-12-18'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Award sums come from the subsidy ledger and are partial. Payments can be lower than the approved aid.
+  as_of: '2026-12-24'
+- program_id: DEU-KTF
+  name: Climate and Transformation Fund
+  name_local: Klima- und Transformationsfonds
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Pay for measures that support the energy transition, climate action and the change of industry, outside the core
+    budget.
+  eligibility: No direct applications. Money reaches companies and households through the programs named in the yearly economic
+    plan. The Act lists the purposes, among them energy efficiency, electric mobility, battery production, hydrogen and electricity
+    price compensation for energy-intensive companies.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 35193883000
+    source_id: de_bt_21_7300_text
+    location: chapter 6092, outturn 2025
+    note: Total spending of the Fund. The programs paid from it are included.
+  - fiscal_year: '2026'
+    period: budget year 2026
+    fiscal_measure: appropriated
+    amount_eur: 34803623000
+    source_id: de_bt_21_7300_text
+    location: chapter 6092, column for 2026
+    note: Total of the adopted economic plan. The lines of single programs are parts of it.
+  - fiscal_year: '2027'
+    period: budget year 2027
+    fiscal_measure: appropriated
+    amount_eur: 39328599000
+    source_id: de_br_687_26_text
+    location: section 1, special funds
+    note: Total of the plan adopted for 2027. It takes effect on 1 January 2027.
+  implementation_status: active
+  status_note: The Fund receives money from emissions trading and national carbon pricing, and since 2025 a yearly transfer
+    of EUR 10 billion from the infrastructure special fund. It may not borrow on the market. The 2027 Budget Act was published
+    on 21 December 2026 and applies from 1 January 2027.
+  effective_date: '2010-12-08'
+  expiration_date: null
+  valid_from: '2010-12-08'
+  valid_to: null
+  award_information: The Fund makes no awards itself.
+  financial_exposure: Spending and commitment authorisations of a federal special fund. It cannot borrow on the market.
+  history:
+  - date: '2010-12-08'
+    change: Act creating the Energy and Climate Fund, the predecessor
+    source_id: de_ekfg_page
+    location: date of the Act
+  - date: 2022-07
+    change: Renamed Climate and Transformation Fund and given wider purposes
+    source_id: de_ekfg_page
+    location: sections 1 and 2
+  - date: '2025-09-30'
+    change: Law on the infrastructure special fund provides EUR 100 billion for the Fund in yearly parts
+    source_id: de_svikg_page
+    location: section 5 and related provisions
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Operated as the Energy and Climate Fund.
+    source_id: de_ekfg_page
+    location: whole act
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Renamed in 2022 with wider purposes.
+    source_id: de_ekfg_page
+    location: section 2
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Receives a yearly transfer from the infrastructure special fund.
+    source_id: de_svikg_page
+    location: provisions on the transfer to the Fund
+  provenance:
+    sources:
+    - source_id: de_ekfg_page
+      location: sections 1 to 8
+    - source_id: de_bt_21_7300_text
+      location: chapter 6092
+    effective_date: '2010-12-08'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Totals are plan or outturn figures of the whole Fund and must not be added to the amounts of single programs.
+  as_of: '2026-12-24'
+- program_id: DEU-LNG-TERMINALS
+  name: Liquefied natural gas terminals
+  name_local: LNG-Terminals und LNG-Beschleunigungsgesetz (LNGG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-LNG-TERMINALS
+  jurisdiction_level: federal
+  objective: Create import capacity for liquefied natural gas to replace Russian pipeline gas.
+  eligibility: Projects listed in the annex of the Act. The state company Deutsche Energy Terminal runs the floating terminals.
+  geographic_scope: domestic_only
+  financial_forms:
+  - procurement
+  - equity
+  - regulatory
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 370868000
+    source_id: de_bt_21_7300_text
+    location: title 682 31, outturn 2025
+    note: Budget outturn 2025, title 682 31.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 5632000
+    source_id: de_bt_21_7300_text
+    location: title 671 23, outturn 2025
+    note: Budget outturn 2025, title 671 23.
+  implementation_status: active
+  status_note: 'Most of the faster permit rules ended on 30 June 2025, with exceptions. Four state floating terminals operate:
+    two in Wilhelmshaven, one in Brunsbüttel and one in Stade, which started in November 2026.'
+  effective_date: '2022-05-24'
+  expiration_date: null
+  valid_from: '2022-05-24'
+  valid_to: null
+  award_information: 'Terminal vessels: Höegh Esperanza, Excelsior, Höegh Gannet and Energos Force.'
+  financial_exposure: The federal budget pays the operating company and holds a stake in German LNG GmbH, the company for
+    a fixed terminal.
+  history:
+  - date: '2022-05-24'
+    change: Act signed
+    source_id: de_lngg_page
+    location: title
+  - date: 2022-12
+    change: First terminal starts in Wilhelmshaven
+    source_id: de_det_terminals_page
+    location: page text
+  - date: '2025-06-30'
+    change: Most permit rules expire
+    source_id: de_lngg_page
+    location: expiry rules
+  - date: 2026-11
+    change: Terminal in Stade starts
+    source_id: de_det_terminals_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: Neither the Act nor the terminals existed.
+    source_id: de_lngg_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Terminals in Wilhelmshaven and Brunsbüttel operating.
+    source_id: de_det_terminals_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Four terminals operating; most permit rules expired.
+    source_id: de_det_terminals_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_lngg_page
+      location: whole act and expiry rules
+    - source_id: de_det_terminals_page
+      location: page text
+    - source_id: de_bt_21_7300_text
+      location: titles 682 31 and 671 23
+    effective_date: '2022-05-24'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date shown is the day the act or guideline was signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-NATIONAL-ETS
+  name: National emissions trading for fuels
+  name_local: Nationaler Brennstoffemissionshandel (nEHS)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Put a price on carbon dioxide from heating and transport fuels.
+  eligibility: A duty on companies that sell fuels. Firms at risk of moving abroad can apply for compensation.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 107019000
+    source_id: de_bt_21_600_text
+    location: title 697 02, outturn 2024
+    note: Budget outturn 2024, title 697 02, compensation.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 125763000
+    source_id: de_bt_21_7300_text
+    location: title 697 02, outturn 2025
+    note: Budget outturn 2025, title 697 02, compensation.
+  implementation_status: active
+  status_note: Allowances cost EUR 55 in 2025. They are auctioned from 2026 within a range of EUR 55 to 65, and an act of
+    November 2026 keeps this range for 2027. The duty ends for fuel emissions from 1 January 2028 that fall under the new
+    EU trading system.
+  effective_date: '2021-01-01'
+  expiration_date: null
+  valid_from: '2021-01-01'
+  valid_to: null
+  award_information: About 294 million allowances were sold in 2025.
+  financial_exposure: Revenue of about EUR 16 billion in 2025 goes to the Climate and Transformation Fund. Revenue is income,
+    not support.
+  history:
+  - date: '2019-12-12'
+    change: Act adopted
+    source_id: de_behg_page
+    location: title
+  - date: '2021'
+    change: Trading starts
+    source_id: de_uba_ets_revenue_2025_page
+    location: page text
+  - date: '2026-12-02'
+    change: Third amending act published
+    source_id: de_bgbl_2026_359_text
+    location: title
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: First year, price of EUR 25.
+    source_id: de_behg_page
+    location: price rule
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Price of EUR 45; waste added in 2024.
+    source_id: de_uba_ets_revenue_2025_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Auctions within EUR 55 to 65.
+    source_id: de_bgbl_2026_359_text
+    location: price range
+  provenance:
+    sources:
+    - source_id: de_behg_page
+      location: sections 10, 11
+    - source_id: de_bgbl_2026_359_text
+      location: price range and end of the duty
+    - source_id: de_uba_ets_revenue_2025_page
+      location: page text
+    - source_id: de_bt_21_7300_text
+      location: title 697 02
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-24'
+- program_id: DEU-NIP-HYDROGEN
+  name: National Innovation Programme Hydrogen and Fuel Cell Technology
+  name_local: Nationales Innovationsprogramm Wasserstoff- und Brennstoffzellentechnologie (NIP)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-NIP-HYDROGEN
+  jurisdiction_level: federal
+  objective: Develop hydrogen and fuel cell technology for transport and bring it to market.
+  eligibility: Applicants under two guidelines, one for research and one for market activation. The second covers vehicles,
+    refuelling stations and electrolysers that run on renewable power for transport use.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 85911000
+    source_id: de_bt_21_600_text
+    location: title 892 05, outturn 2024
+    note: Budget outturn 2024, title 892 05.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 172134000
+    source_id: de_bt_21_7300_text
+    location: title 892 05, outturn 2025
+    note: Budget outturn 2025, title 892 05.
+  implementation_status: active
+  status_note: The current program phase runs from 2016 to 2026. New guidelines were published on 5 December 2025. The call
+    for refuelling stations with trucks closed on 30 June 2026. No rule for the time after 2026 was found, although the 2027
+    budget has money for the line.
+  effective_date: '2016'
+  expiration_date: null
+  valid_from: '2016'
+  valid_to: null
+  award_information: The number and value of awards from the 2026 call were not found.
+  financial_exposure: Set by yearly budget lines.
+  history:
+  - date: '2007'
+    change: First phase starts
+    source_id: de_ptj_nip_page
+    location: page text
+  - date: 2016-09
+    change: Government adopts the second phase, 2016 to 2026
+    source_id: de_now_nip_page
+    location: page text
+  - date: '2025-12-05'
+    change: New market activation guideline published
+    source_id: de_nip_guideline_2025_text
+    location: title
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Second phase running.
+    source_id: de_now_nip_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Second phase running.
+    source_id: de_now_nip_page
+    location: page text
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Second phase in its last year; 2026 call closed.
+    source_id: de_ptj_nip_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: de_ptj_nip_page
+      location: page text
+    - source_id: de_now_nip_page
+      location: page text
+    - source_id: de_nip_guideline_2025_text
+      location: sections 1, 2
+    - source_id: de_bt_21_7300_text
+      location: title 892 05
+    effective_date: '2016'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The program end in 2026 is the planned period. Whether it is extended is not known. Only the approximate
+      start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-NORTHVOLT-BOND
+  name: KfW convertible bond for Northvolt
+  name_local: Wandelanleihe der KfW für Northvolt
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-NORTHVOLT-BOND
+  jurisdiction_level: federal_state
+  objective: Help build a battery cell factory at Heide in Schleswig-Holstein.
+  eligibility: 'One company: Northvolt AB. The money had to be passed on in full to its German project company.'
+  geographic_scope: domestic_only
+  financial_forms:
+  - direct_loan
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2023'
+    period: October 2023
+    fiscal_measure: loan_principal
+    amount_eur: 600000000
+    source_id: de_bt_21_4927_text
+    location: answer to question 13
+    note: Convertible bond bought by KfW for the Federation. The Federation covers KfW against loss, and Schleswig-Holstein
+      covers part of the federal risk.
+  implementation_status: closed_to_new_awards
+  status_note: A single deal. The bond was signed on 30 October 2023 and the cover agreement between the Federation and KfW
+    on 12 December 2023. Northvolt went into insolvency in 2025.
+  effective_date: '2023-10-30'
+  expiration_date: null
+  valid_from: '2023-10-30'
+  valid_to: null
+  award_information: One bond of EUR 600 million. The Government treated it as free of State aid because it was given on market
+    terms.
+  financial_exposure: The Federation carries the risk of loss for KfW. The amount recovered was not found.
+  history:
+  - date: '2023-10-30'
+    change: KfW signs the investment agreement
+    source_id: de_bt_21_4927_text
+    location: answers to questions 2 and 13
+  - date: '2023-12-12'
+    change: Cover agreement between the Federation and KfW
+    source_id: de_bt_21_4927_text
+    location: answer to question 2
+  - date: 2026-03
+    change: Government answers questions on the deal
+    source_id: de_bt_21_4927_text
+    location: whole document
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bt_21_4927_text
+    location: answer to question 2
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The bond had been signed two months earlier.
+    source_id: de_bt_21_4927_text
+    location: answer to question 13
+  - date: '2026-12-24'
+    status: closed_to_new_awards
+    change: discontinued
+    note: A single deal; the issuer became insolvent in 2025.
+    source_id: neis_ips_deu
+    location: record on the Northvolt bond
+  provenance:
+    sources:
+    - source_id: de_bt_21_4927_text
+      location: answers to questions 1 to 13
+    - source_id: neis_ips_deu
+      location: record on the Northvolt bond
+    effective_date: '2023-10-30'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The insolvency and the share of Schleswig-Holstein come from repository records.
+  as_of: '2026-12-24'
+- program_id: DEU-NUCLEAR-PHASEOUT
+  name: End of nuclear power
+  name_local: Atomausstieg
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-NUCLEAR-PHASEOUT
+  jurisdiction_level: federal
+  objective: End the commercial use of nuclear energy for electricity and manage dismantling and waste.
+  eligibility: Applies to all nuclear power plants. No new licences may be given for commercial power reactors.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The last three plants, Isar 2, Emsland and Neckarwestheim 2, lost the right to run on 15 April 2023. The ban
+    on new licences is still in the Act, which was last amended on 22 July 2026.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: No awards.
+  financial_exposure: No amount recorded here.
+  history:
+  - date: '2017-05-05'
+    change: Repository Site Selection Act adopted
+    source_id: de_standag_2017_page
+    location: title
+  - date: '2023-04-15'
+    change: Last three plants lose the right to run
+    source_id: de_atg_page
+    location: section 7(1e)
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Phase-out under way with fixed end dates.
+    source_id: de_atg_page
+    location: section 7
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: All power reactors shut since 15 April 2023.
+    source_id: de_atg_page
+    location: section 7(1e)
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Ban on new licences in force.
+    source_id: de_atg_page
+    location: section 7(1)
+  provenance:
+    sources:
+    - source_id: de_atg_page
+      location: section 7
+    - source_id: de_standag_2017_page
+      location: title
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The first date of the phase-out rule was not checked.
+  as_of: '2026-12-24'
+- program_id: DEU-OIL-STOCKS
+  name: Oil stockholding
+  name_local: Erdölbevorratung
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Hold stocks of crude oil and oil products equal to 90 days of net imports for use in a supply crisis.
+  eligibility: Companies that import or make petrol, diesel, heating oil or jet fuel must be members of the Petroleum Stockholding
+    Association and pay its fees.
+  geographic_scope: domestic_only
+  financial_forms:
+  - stockpile_purchase
+  - regulatory
+  funding_type: levy_funded
+  funding: []
+  implementation_status: active
+  status_note: An ordinance of 16 October 2026 allows the Petroleum Stockholding Association to lower its stock duty from
+    90 to 82 days for a time. It carries out a decision of the G7 on 2 October 2026. The ordinance gives no end date.
+  effective_date: '2012-01-16'
+  expiration_date: null
+  valid_from: '2012-01-16'
+  valid_to: null
+  award_information: 'Stocks were about 20 million tonnes on 1 October 2026. Released since March 2026: 0.27 million tonnes
+    of crude oil, 0.15 million of diesel and 0.05 million of jet fuel.'
+  financial_exposure: Paid for by member fees and loans of the association, not by the federal budget.
+  history:
+  - date: '2012-01-16'
+    change: Current Act adopted
+    source_id: de_erd_lbevg_2012_page
+    location: title
+  - date: '2026-03-11'
+    change: International Energy Agency agrees a joint release of oil stocks
+    source_id: de_br_583_26_text
+    location: explanation, general part
+  - date: '2026-10-16'
+    change: Seventh release ordinance allows a lower duty of 82 days for a time
+    source_id: de_erd_lfrv_7_page
+    location: section 1
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Duty of 90 days.
+    source_id: de_erd_lbevg_2012_page
+    location: section 3
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Duty of 90 days.
+    source_id: de_erd_lbevg_2012_page
+    location: section 3
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: The association may lower its stocks to 82 days for a time; some stocks were released.
+    source_id: de_erd_lfrv_7_page
+    location: section 1
+  provenance:
+    sources:
+    - source_id: de_erd_lbevg_2012_page
+      location: sections 3, 12
+    - source_id: de_br_583_26_text
+      location: ordinance and explanation
+    - source_id: de_hib_1232538_page
+      location: text
+    - source_id: de_erd_lfrv_7_page
+      location: sections 1 and 2
+    effective_date: '2012-01-16'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date shown is the day the act or guideline was signed or published. How far the association has
+      used the lower limit was not found.
+  as_of: '2026-12-24'
+- program_id: DEU-ONSHORE-WIND-LAND
+  name: Land targets and faster permits for onshore wind
+  name_local: Flächenziele nach dem Windenergieflächenbedarfsgesetz (WindBG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-ONSHORE-WIND-LAND
+  jurisdiction_level: federal_state
+  objective: Oblige each state to set aside a fixed share of its land for onshore wind and speed up permits in those areas.
+  eligibility: A duty on the Länder, with a separate land share for each in the annex. In acceleration areas wind projects
+    need no environmental impact assessment.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The first land shares are due by 31 December 2027 and the second by 31 December 2032. Mecklenburg-Vorpommern
+    proposed an amendment in the Bundesrat in September 2026; it is not law.
+  effective_date: '2022-07-20'
+  expiration_date: null
+  valid_from: '2022-07-20'
+  valid_to: null
+  award_information: No awards. Permits are given by state authorities.
+  financial_exposure: No federal money.
+  history:
+  - date: '2022-07-20'
+    change: Act adopted
+    source_id: de_windbg_page
+    location: title
+  - date: '2025-08-12'
+    change: Act last amended; faster checks in acceleration areas
+    source_id: de_windbg_page
+    location: status line and section 6b
+  - date: '2026-09-25'
+    change: Bundesrat refers a state bill to its committees
+    source_id: de_br_531_26_page
+    location: session 1068, item 91
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The Act did not exist yet.
+    source_id: de_windbg_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Land shares in force.
+    source_id: de_windbg_page
+    location: section 3 and annex
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Land shares unchanged; acceleration areas with short checks added in 2025.
+    source_id: de_windbg_page
+    location: section 6b
+  provenance:
+    sources:
+    - source_id: de_windbg_page
+      location: sections 3, 6b and annex
+    - source_id: de_br_531_26_page
+      location: record
+    effective_date: '2022-07-20'
+    date_accessed: '2026-12-24'
+    geography: Germany (Länder and municipalities)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-24'
+- program_id: DEU-POWER-PLANT-STRATEGY
+  name: Tenders for new power plant and storage capacity
+  name_local: Kraftwerksstrategie und Strom-Versorgungssicherheits- und Kapazitätengesetz (StromVKG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-POWER-PLANT-STRATEGY
+  jurisdiction_level: federal
+  objective: Secure electricity supply by paying for new controllable capacity awarded in tenders.
+  eligibility: New plants, storage and controllable load that meet the tender rules. Emissions may not exceed 550 grams of
+    carbon dioxide per kilowatt-hour. New gas plants with a 15-year duty must be ready for hydrogen. In the long-term tenders,
+    the main parts of listed products must be made in the European Union or in a country that has a free trade agreement or
+    customs union with it.
+  geographic_scope: domestic_only
+  financial_forms:
+  - capacity_contract
+  - regulatory
+  - domestic_preference
+  funding_type: levy_funded
+  funding: []
+  implementation_status: active
+  status_note: The Act of 21 July 2026 is the legal basis; the earlier strategy papers were announcements. The European Commission
+    approved the aid on 2 September 2026. The second long-term tender closes on 29 December 2026. A generation tender for
+    2 gigawatts follows on 18 May 2027.
+  effective_date: '2026-07-21'
+  expiration_date: null
+  valid_from: '2026-07-21'
+  valid_to: null
+  award_information: 'First tender for long-term capacity, results of 3 November 2026: 11 bids for about 5,160 megawatts of
+    reduced capacity accepted out of 41 bids, average EUR 155,296 per megawatt and year. The press release does not split
+    awards by technology.'
+  financial_exposure: Payments are made by the transmission system operators for the contract period. A total cost figure
+    from an official source was not found.
+  history:
+  - date: '2026-07-21'
+    change: Act signed
+    source_id: de_stromvkg_page
+    location: title
+  - date: '2026-09-02'
+    change: European Commission approves the aid
+    source_id: de_stromvkg_87satz2bek_page
+    location: notice
+  - date: '2026-11-03'
+    change: Results of the first long-term tender
+    source_id: de_bnetza_stromvkg_result_page
+    location: press release
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: Only the capacity reserve of 2019 existed.
+    source_id: de_kapresv_page
+    location: title
+  - date: '2024-01-01'
+    status: proposed
+    change: not_yet_in_force
+    note: A power plant strategy was under discussion; no act applied.
+    source_id: de_stromvkg_page
+    location: title
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Act in force, first tender awarded, second open.
+    source_id: de_bnetza_stromvkg_result_page
+    location: press release
+  provenance:
+    sources:
+    - source_id: de_stromvkg_page
+      location: sections 4, 5, 9, 15, 17, 73, 74
+    - source_id: de_stromvkg_87satz2bek_page
+      location: notice
+    - source_id: de_bnetza_stromvkg_result_page
+      location: press release
+    effective_date: '2026-07-21'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The state of the strategy on 1 January 2024 was not checked in a source of that date. The start date shown
+      is the day the act or guideline was signed or published.
+  as_of: '2026-12-24'
+- program_id: DEU-RAW-MATERIALS-FUND
+  name: Raw Materials Fund
+  name_local: Rohstofffonds
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-RAW-MATERIALS-FUND
+  jurisdiction_level: federal
+  objective: Secure long-term supply of critical raw materials for industry in Germany and the EU.
+  eligibility: Projects at home and abroad for mining, processing or recycling of critical raw materials. KfW usually invests
+    EUR 50 million to EUR 150 million per project and takes only minority stakes. Supply contracts of at least five years
+    for sites in Germany or the EU are expected.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - equity
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: December 2025
+    fiscal_measure: equity_exposure
+    amount_eur: 150000000
+    source_id: de_kfw_deutschlandfonds_half_year_page
+    location: industry, item 1
+    note: Lithium project of Vulcan Energy, upper limit.
+  - fiscal_year: '2026'
+    period: April 2026
+    fiscal_measure: equity_exposure
+    amount_eur: 50000000
+    source_id: de_kfw_arafura_page
+    location: whole item
+    note: Rare earths project of Arafura in Australia, upper limit.
+  implementation_status: active
+  status_note: The fund is a module of the Germany Fund. Two investments have been signed. An increase to EUR 1.5 billion
+    by 2030 was announced in July 2026 and tied to the 2027 budget; the size of the fund after that budget was not checked.
+  effective_date: '2024'
+  expiration_date: null
+  valid_from: '2024'
+  valid_to: null
+  award_information: Vulcan Energy, Germany, up to EUR 150 million; Arafura Nolans project, Australia, up to EUR 50 million.
+  financial_exposure: KfW holds the stakes for the Federation, which covers the risk.
+  history:
+  - date: 2025-12
+    change: First investment, in the lithium project of Vulcan Energy
+    source_id: de_kfw_raw_materials_fund_page
+    location: news list
+  - date: '2026-04-01'
+    change: Second investment, in the Australian Nolans project
+    source_id: de_kfw_arafura_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bt_20_12400_text
+    location: chapter 0904, title 671 01
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The fund was being set up; its first budget line is for 2024.
+    source_id: de_bt_20_12400_text
+    location: chapter 0904, title 671 01
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Two investments signed.
+    source_id: de_bt_hib_767_2026_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: de_kfw_raw_materials_fund_page
+      location: criteria
+    - source_id: de_kfw_arafura_page
+      location: whole item
+    - source_id: de_bt_hib_767_2026_page
+      location: whole item
+    effective_date: '2024'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The exact start date was not found. Budget lines show costs, not the money invested.
+  as_of: '2026-12-24'
+- program_id: DEU-REALLABORE
+  name: Living Labs of the Energy Transition
+  name_local: Reallabore der Energiewende
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-REALLABORE
+  jurisdiction_level: federal
+  objective: Test new energy technologies at industrial scale under real conditions.
+  eligibility: Consortia with projects that fit the missions of the 8th Energy Research Programme.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: outlaid
+    amount_eur: 80220000
+    source_id: de_bt_21_600_text
+    location: title 686 08, outturn 2024
+    note: Budget outturn 2024, title 686 08.
+  - fiscal_year: '2025'
+    period: '2025'
+    fiscal_measure: outlaid
+    amount_eur: 86227000
+    source_id: de_bt_21_7300_text
+    location: title 686 08, outturn 2025
+    note: Budget outturn 2025, title 686 08.
+  implementation_status: active
+  status_note: Proposals can be sent at any time. For the period to 28 February 2027 the ministry asks above all for proposals
+    on robust power grids and on waste heat.
+  effective_date: '2019'
+  expiration_date: null
+  valid_from: '2019'
+  valid_to: null
+  award_information: Single awards were not recorded here.
+  financial_exposure: Set by yearly budget lines.
+  history:
+  - date: '2026'
+    change: Budget moves from the ministry budget to the Climate and Transformation Fund
+    source_id: de_bt_21_7300_text
+    location: titles 0903 686 08 and 686 10
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: First projects funded; payments recorded for 2021.
+    source_id: neis_deu_subsidy_ledger
+    location: program records 2021
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Payments recorded for 2023 and 2024.
+    source_id: neis_deu_subsidy_ledger
+    location: program records 2023, 2024
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Open for proposals.
+    source_id: de_energy_research_page
+    location: news text
+  provenance:
+    sources:
+    - source_id: de_energy_research_page
+      location: news text
+    - source_id: de_bt_21_7300_text
+      location: titles 686 08 and 686 10
+    effective_date: '2019'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Only the approximate start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-REGIONAL-AID-GRW
+  name: Joint task for regional economic structure
+  name_local: Gemeinschaftsaufgabe Verbesserung der regionalen Wirtschaftsstruktur (GRW)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal_state
+  objective: Strengthen the economy of regions with serious structural problems.
+  eligibility: Businesses that invest in the supported regions, and municipalities that build business infrastructure there.
+    Recipients must pay a fair share themselves. Grants, loans and guarantees are possible.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - direct_loan
+  - loan_guarantee
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2023'
+    period: budget year 2023
+    fiscal_measure: outlaid
+    amount_eur: 646935000
+    source_id: de_bt_20_12400_text
+    location: chapter 0902, title 882 01, outturn 2023
+    note: Federal half.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 718451000
+    source_id: de_bt_21_600_text
+    location: chapter 0902, title 882 01, outturn 2024
+    note: Federal half.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 662239000
+    source_id: de_bt_21_7300_text
+    location: chapter 0902, title 882 01, outturn 2025
+    note: Federal half.
+  implementation_status: active
+  status_note: The Federation and the Länder agree on common rules in a coordination committee, and the Länder carry them
+    out. The Federation pays half of the spending in each Land.
+  effective_date: '1970-01-01'
+  expiration_date: null
+  valid_from: '1970-01-01'
+  valid_to: null
+  award_information: Awards are made by the Länder and were not collected.
+  financial_exposure: Mainly grants.
+  history:
+  - date: '1969-10-06'
+    change: Joint Task Act
+    source_id: de_wistruktg_page
+    location: date of the Act
+  - date: '2021-04-13'
+    change: Latest amendment
+    source_id: de_wistruktg_page
+    location: amendment note
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The Act and the common rules applied.
+    source_id: de_wistruktg_page
+    location: whole act
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The Act and the common rules applied.
+    source_id: de_wistruktg_page
+    location: whole act
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: The Act and the common rules apply.
+    source_id: de_wistruktg_page
+    location: whole act
+  provenance:
+    sources:
+    - source_id: de_wistruktg_page
+      location: sections 1 to 7
+    - source_id: de_bt_21_7300_text
+      location: chapter 0902, title 882 01
+    effective_date: '1970-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Changes to the common rules between the dates shown were not checked.
+  as_of: '2026-12-24'
+- program_id: DEU-RESEARCH-ALLOWANCE
+  name: Research allowance
+  name_local: Forschungszulage
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal_state
+  objective: Support research and development in companies through the tax system.
+  eligibility: All companies that pay income or corporate tax in Germany and carry out qualifying research, including research
+    contracted out. The allowance is also paid when no tax is due.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_credit
+  funding_type: tax_expenditure
+  funding:
+  - fiscal_year: '2024'
+    period: '2024'
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_eur: 1100000000
+    source_id: de_bt_20_8300_text
+    location: annex, number 108
+    note: Estimate of 2023 for all levels of government. The next report no longer counts the allowance as a subsidy.
+  implementation_status: active
+  status_note: The allowance is 25 percent of eligible costs. Small and medium-sized companies can ask for 10 points more.
+    The base is limited to EUR 12 million a year for costs since 1 January 2026, and a flat 20 percent for overheads is added
+    for projects begun after 2025. Changes adopted on 21 December 2026 are not yet in the text read.
+  effective_date: '2020-01-01'
+  expiration_date: null
+  valid_from: '2020-01-01'
+  valid_to: null
+  award_information: No awards by the Government. A certification office confirms that a project counts as research.
+  financial_exposure: Tax credits, paid out when they exceed the tax due.
+  history:
+  - date: '2019-12-14'
+    change: Research Allowance Act
+    source_id: de_fzulg_page
+    location: date of the Act
+  - date: '2024-03-28'
+    change: Base limit raised to EUR 10 million
+    source_id: de_fzulg_page
+    location: section 3(5)
+  - date: '2026-01-01'
+    change: Base limit raised to EUR 12 million
+    source_id: de_fzulg_page
+    location: section 3(5)
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: Base limit of EUR 4 million.
+    source_id: de_fzulg_page
+    location: section 3(5)
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Base limit of EUR 4 million, raised in March 2024.
+    source_id: de_fzulg_page
+    location: section 3(5)
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Base limit of EUR 12 million.
+    source_id: de_fzulg_page
+    location: section 3(5)
+  provenance:
+    sources:
+    - source_id: de_fzulg_page
+      location: sections 1 to 10
+    - source_id: de_bt_20_8300_text
+      location: annex, number 108
+    effective_date: '2020-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The revenue estimate is from 2023 and does not reflect later changes.
+  as_of: '2026-12-24'
+- program_id: DEU-SEFE-RECAPITALISATION
+  name: Rescue and state ownership of SEFE
+  name_local: Stabilisierung und Bundesbeteiligung SEFE (früher Gazprom Germania)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Keep the gas trader, storage and transport company in business after Russia cut off its deliveries.
+  eligibility: One company.
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  - direct_loan
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2022'
+    period: '2022'
+    fiscal_measure: equity_exposure
+    amount_eur: 6300000000
+    source_id: de_sefe_credit_line_2026_text
+    location: second paragraph
+    note: Loans from the public bank KfW that were turned into equity. The Commission approved the amount on 20 December 2022.
+  - fiscal_year: '2022'
+    period: '2022'
+    fiscal_measure: authorized
+    amount_eur: 225600000
+    source_id: eu_ip_22_6823_text
+    location: the German measure
+    note: New share capital when the Federation took over the company in November 2022.
+  - fiscal_year: '2022'
+    period: '2022'
+    fiscal_measure: loan_authority
+    amount_eur: 13800000000
+    source_id: de_sefe_credit_line_2026_text
+    location: second paragraph
+    note: Highest credit line from KfW. It fell to EUR 7.5 billion after the change into equity and ended on 2 April 2026.
+  implementation_status: active_legacy_only
+  status_note: The Federation owns the whole company through a holding company. It must cut its stake to at most 25 percent
+    plus one share by the end of 2028. Gas networks and storage in Germany are exempt from this duty. The Government started
+    the sale process in April 2026, together with a planned capital increase. No completed sale was found.
+  effective_date: '2022-04-04'
+  expiration_date: null
+  valid_from: '2022-04-04'
+  valid_to: null
+  award_information: SEFE, formerly Gazprom Germania, is the only recipient.
+  financial_exposure: 'The Federation put in EUR 6.3 billion of equity. SEFE has paid back nearly EUR 1 billion since 2024:
+    more than EUR 700 million by 30 April 2025 and just under EUR 300 million on 19 May 2026. It has no state-backed credit
+    line since April 2026.'
+  history:
+  - date: '2022-04-04'
+    change: Company is placed under federal trusteeship
+    source_id: eu_ip_22_6823_text
+    location: the German measure
+  - date: '2022-11-14'
+    change: Federation becomes the sole owner
+    source_id: de_sefe_ownership_2022_page
+    location: whole item
+  - date: '2022-12-20'
+    change: Commission approves the recapitalisation of EUR 6.3 billion
+    source_id: eu_ip_22_7828_text
+    location: whole text
+  - date: '2024-03-26'
+    change: Commission changes the decision and adds a further repayment rule
+    source_id: de_bundestag_uniper_study_2026_text
+    location: section 1.1
+  - date: '2025-04-30'
+    change: SEFE pays back about EUR 450 million
+    source_id: de_sefe_repayment_2025_text
+    location: whole text
+  - date: '2026-04-02'
+    change: Last state-backed credit line is replaced by bank loans
+    source_id: de_sefe_credit_line_2026_text
+    location: whole text
+  - date: 2026-04
+    change: Government starts the sale process
+    source_id: de_bundestag_uniper_study_2026_text
+    location: section 3
+  - date: '2026-05-19'
+    change: SEFE pays back just under EUR 300 million
+    source_id: de_sefe_repayment_2026_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist. The company belonged to a Russian group.
+    source_id: eu_ip_22_6823_text
+    location: the German measure
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Full federal ownership after the 2022 recapitalisation.
+    source_id: eu_ip_22_7828_text
+    location: whole text
+  - date: '2026-12-24'
+    status: active_legacy_only
+    change: unchanged
+    note: The stake is still held and a sale is being prepared.
+    source_id: de_hib_1217954_page
+    location: text
+  provenance:
+    sources:
+    - source_id: eu_ip_22_7828_text
+      location: whole text
+    - source_id: eu_ip_22_6823_text
+      location: whole text
+    - source_id: de_bundestag_uniper_study_2026_text
+      location: sections 1.1, 2 and 3
+    - source_id: de_drs_21_3012_text
+      location: answer to question 1
+    - source_id: de_sefe_repayment_2026_page
+      location: whole item
+    - source_id: de_sefe_credit_line_2026_text
+      location: whole text
+    effective_date: '2022-04-04'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Repayments and the end of the credit line come from the company. The day on which the loans became equity
+      is not confirmed. The full decision of the European Commission was not opened; its press release and a research paper
+      of the Bundestag were read.
+  as_of: '2026-12-24'
+- program_id: DEU-SEMICONDUCTOR-AID
+  name: Aid for semiconductor factories
+  name_local: Förderung der Mikroelektronik
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal_state
+  objective: Build chip production in Germany and strengthen technological independence.
+  eligibility: Companies that invest along the semiconductor value chain in research, development, pilot lines and production.
+    Large factories need a separate Commission approval.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2024'
+    period: August 2024
+    fiscal_measure: authorized
+    amount_eur: 5000000000
+    source_id: eu_ip_24_4287_text
+    location: whole item
+    note: Aid approved for the ESMC factory in Dresden. A ceiling, not an appropriation.
+  - fiscal_year: '2025'
+    period: December 2025
+    fiscal_measure: authorized
+    amount_eur: 495000000
+    source_id: de_ec_rep_chips_2025_page
+    location: whole item
+    note: Aid approved for GlobalFoundries in Dresden.
+  - fiscal_year: '2025'
+    period: December 2025
+    fiscal_measure: authorized
+    amount_eur: 128000000
+    source_id: de_ec_rep_chips_2025_page
+    location: whole item
+    note: Aid approved for X-FAB in Erfurt.
+  - fiscal_year: '2024'
+    period: budget year 2024
+    fiscal_measure: outlaid
+    amount_eur: 587278000
+    source_id: de_bt_21_600_text
+    location: title 892 10, outturn 2024
+    note: Whole microelectronics line, including joint European projects.
+  implementation_status: active
+  status_note: The money moved from the Climate and Transformation Fund to the infrastructure special fund in 2026. ESMC in
+    Dresden is planned to run at full capacity by 2029.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: 'Approved aid: ESMC EUR 5 billion, GlobalFoundries EUR 495 million, X-FAB EUR 128 million. Other approvals
+    may exist.'
+  financial_exposure: Grants, partly shared with the Länder.
+  history:
+  - date: '2024-08-20'
+    change: Commission approves aid for ESMC in Dresden
+    source_id: eu_ip_24_4287_text
+    location: whole item
+  - date: '2025-12-11'
+    change: Commission approves aid for GlobalFoundries and X-FAB
+    source_id: de_ec_rep_chips_2025_page
+    location: whole item
+  - date: '2026-01-01'
+    change: Budget line moves to the infrastructure special fund
+    source_id: de_bt_21_7300_text
+    location: title 892 62
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: A microelectronics line was in the core budget.
+    source_id: de_bt_20_1000_text
+    location: title 892 21
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: The line moved to the Climate and Transformation Fund and grew.
+    source_id: de_bt_20_12400_text
+    location: title 892 10
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: The line is now in the infrastructure special fund.
+    source_id: de_bt_21_7300_text
+    location: title 892 62
+  provenance:
+    sources:
+    - source_id: eu_ip_24_4287_text
+      location: whole item
+    - source_id: de_ec_rep_chips_2025_page
+      location: whole item
+    - source_id: de_bt_21_7300_text
+      location: title 892 62, explanations
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Chips are outside the technology grid of the Atlas and are recorded by sector only. Paid amounts by factory
+      were not found.
+  as_of: '2026-12-24'
+- program_id: DEU-SIEMENS-ENERGY-GUARANTEE
+  name: Federal guarantee for Siemens Energy
+  name_local: Rückbürgschaft des Bundes für Siemens Energy
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-SIEMENS-ENERGY-GUARANTEE
+  jurisdiction_level: federal
+  objective: Secure the bank guarantees that Siemens Energy needed for large energy projects.
+  eligibility: 'One company: Siemens Energy.'
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - loan_guarantee
+  funding_type: none
+  funding:
+  - fiscal_year: '2023'
+    period: 2023 to June 2025
+    fiscal_measure: guarantee_exposure
+    amount_eur: 7500000000
+    source_id: de_siemens_energy_guarantee_2025_page
+    location: background
+    note: Federal counter-guarantee within a bank facility of EUR 11 billion. Exposure, not spending.
+  implementation_status: terminated
+  status_note: Siemens Energy replaced the facility with a private one of EUR 9 billion on 5 June 2025. The federal guarantee
+    ended at that point.
+  effective_date: '2023-11-14'
+  expiration_date: '2025-06-05'
+  valid_from: '2023-11-14'
+  valid_to: '2025-06-05'
+  award_information: One guarantee. The company paid a yearly fee and says no federal money was paid out.
+  financial_exposure: No remaining federal exposure according to the company.
+  history:
+  - date: '2023-11-14'
+    change: Federal Government announces the guarantee
+    source_id: neis_ips_deu
+    location: record on the Siemens Energy guarantee
+  - date: '2025-06-05'
+    change: Company replaces the guaranteed facility
+    source_id: de_siemens_energy_guarantee_2025_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_siemens_energy_guarantee_2025_page
+    location: background
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Agreed in late 2023.
+    source_id: de_siemens_energy_guarantee_2025_page
+    location: background
+  - date: '2026-12-24'
+    status: terminated
+    change: discontinued
+    note: Replaced by a private facility in June 2025.
+    source_id: de_siemens_energy_guarantee_2025_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: de_siemens_energy_guarantee_2025_page
+      location: whole item
+    - source_id: neis_ips_deu
+      location: record on the Siemens Energy guarantee
+    effective_date: '2023-11-14'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The details come from the company, not from the Government. The repository record also names a KfW guarantee
+      line for Enercon, which was not confirmed.
+  as_of: '2026-12-24'
+- program_id: DEU-SVIK
+  name: Special Fund for Infrastructure and Climate Neutrality
+  name_local: Sondervermögen Infrastruktur und Klimaneutralität
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal_state
+  objective: Pay for additional investment in infrastructure and for reaching climate neutrality by 2045.
+  eligibility: No direct applications. Federal money goes to fields named in the Act, such as transport, energy infrastructure,
+    digitalisation, and research and development. The Länder and municipalities receive up to EUR 100 billion, and the Climate
+    and Transformation Fund receives EUR 100 billion.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2025'
+    period: 2025 to 2036
+    fiscal_measure: loan_authority
+    amount_eur: 500000000000
+    source_id: de_svikg_page
+    location: section 6
+    note: Borrowing authority of the special fund. It is a ceiling, not spending.
+  - fiscal_year: '2025'
+    period: budget year 2025
+    fiscal_measure: outlaid
+    amount_eur: 23992105000
+    source_id: de_bt_21_7300_text
+    location: chapter 6093, outturn 2025
+    note: Total spending, including the transfer to the Climate and Transformation Fund.
+  - fiscal_year: '2026'
+    period: budget year 2026
+    fiscal_measure: appropriated
+    amount_eur: 58067704000
+    source_id: de_bt_21_7300_text
+    location: chapter 6093, column for 2026
+    note: Total of the adopted economic plan, including EUR 10 billion for the Climate and Transformation Fund.
+  - fiscal_year: '2027'
+    period: budget year 2027
+    fiscal_measure: appropriated
+    amount_eur: 57838578000
+    source_id: de_br_687_26_text
+    location: section 1, special funds
+    note: Total of the plan adopted for 2027. It takes effect on 1 January 2027.
+  implementation_status: active
+  status_note: Measures can be approved until 31 December 2036. The transfer to the Climate and Transformation Fund runs in
+    ten yearly parts of EUR 10 billion until 2034.
+  effective_date: '2025-01-01'
+  expiration_date: null
+  valid_from: '2025-01-01'
+  valid_to: null
+  award_information: The special fund makes no awards itself. Microelectronics support has been paid from it since 2026.
+  financial_exposure: Federal borrowing of up to EUR 500 billion, to be repaid from 2044 at the latest.
+  history:
+  - date: '2025-09-30'
+    change: Act on the special fund, effective from 1 January 2025
+    source_id: de_svikg_page
+    location: date and entry into force
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The special fund did not exist.
+    source_id: de_svikg_page
+    location: date of the Act
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The special fund did not exist.
+    source_id: de_svikg_page
+    location: date of the Act
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: In force since 2025.
+    source_id: de_svikg_page
+    location: whole act
+  provenance:
+    sources:
+    - source_id: de_svikg_page
+      location: whole act
+    - source_id: de_bt_21_7300_text
+      location: chapter 6093
+    - source_id: de_bt_21_1578_text
+      location: recommendation
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Totals must not be added to the amounts of single programs or to the Climate and Transformation Fund.
+  as_of: '2026-12-24'
+- program_id: DEU-TCTF-NET-ZERO-SCHEME
+  name: Grants for battery and net-zero technology factories
+  name_local: Bundesregelung Netto-Null-Technologien; Resilienz und Nachhaltigkeit des Ökosystems der Batteriezellfertigung
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-TCTF-NET-ZERO-SCHEME
+  jurisdiction_level: federal
+  objective: Build production capacity for battery cells, other net-zero technologies, their main parts and the critical raw
+    materials they need.
+  eligibility: The guideline of 25 September 2023 covers the battery cell supply chain. The follow-up scheme covers factories
+    for net-zero technologies, their main specific components and related critical raw materials anywhere in Germany. Nuclear
+    fission technologies are left out.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - direct_loan
+  - loan_guarantee
+  - tax_other
+  funding_type: special_account
+  funding:
+  - fiscal_year: '2024'
+    period: award years 2024 to 2025
+    fiscal_measure: obligated
+    amount_eur: 339200000
+    source_id: neis_deu_subsidy_ledger
+    location: temporary framework scheme, SA.108068
+    note: Sum of 8 identified awards under the battery guideline.
+  - fiscal_year: '2026'
+    period: 2026 to 2030
+    fiscal_measure: authorized
+    amount_eur: 3000000000
+    source_id: eu_ip_26_322_text
+    location: whole item
+    note: Budget of the follow-up scheme as approved by the Commission. It is a ceiling, not an appropriation.
+  implementation_status: active
+  status_note: The follow-up scheme was approved under the Clean Industrial Deal framework on 5 February 2026. Aid can be
+    granted until 31 December 2030. New awards under the battery guideline were found for 2024 and 2025.
+  effective_date: '2023-09-25'
+  expiration_date: '2030-12-31'
+  valid_from: '2023-09-25'
+  valid_to: '2030-12-31'
+  award_information: 'Identified awards under the battery guideline: 8 awards, EUR 339.2 million. They include cell, battery
+    material, recycling and lithium projects.'
+  financial_exposure: Grants, and from 2026 also tax advantages and support for loans and guarantees.
+  history:
+  - date: '2023-09-25'
+    change: Guideline on the battery cell supply chain published
+    source_id: de_bt_21_1600_text
+    location: sheet 31
+  - date: '2026-02-05'
+    change: Commission approves the follow-up scheme of EUR 3 billion
+    source_id: eu_ip_26_322_text
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: de_bt_21_1600_text
+    location: sheet 31
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The battery guideline had applied since September 2023.
+    source_id: de_bt_21_1600_text
+    location: sheet 31
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: A wider scheme for net-zero technologies was approved in 2026.
+    source_id: eu_ip_26_322_text
+    location: whole item
+  provenance:
+    sources:
+    - source_id: eu_ip_26_322_text
+      location: whole item
+    - source_id: de_bt_21_1600_text
+      location: sheet 31
+    - source_id: de_bt_21_7300_text
+      location: title 893 04, explanations
+    effective_date: '2023-09-25'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Award sums come from the subsidy ledger and are partial.
+  as_of: '2026-12-24'
+- program_id: DEU-TSO-STAKES
+  name: Federal stakes in transmission system operators
+  name_local: Bundesbeteiligungen an Übertragungsnetzbetreibern
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Hold minority stakes in transmission system operators through KfW on behalf of the Federal Government.
+  eligibility: Not open to applications. The Federal Government instructs KfW to buy and hold each stake.
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2018'
+    period: '2018'
+    fiscal_measure: equity_exposure
+    amount_eur: 976000000
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-220
+    note: Purchase of 20 percent of 50Hertz.
+  - fiscal_year: '2023'
+    period: '2023'
+    fiscal_measure: equity_exposure
+    amount_eur: 1000000000
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-221
+    note: Purchase of 24.95 percent of TransnetBW; rounded amount.
+  - fiscal_year: '2026'
+    period: '2026'
+    fiscal_measure: equity_exposure
+    amount_eur: 5762000000
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-222
+    note: Stake of 25.1 percent in TenneT Germany plus a promise of further equity. This is more than the purchase price.
+  implementation_status: active
+  status_note: KfW holds 20 percent of 50Hertz and 24.95 percent of TransnetBW. On 3 February 2026 it announced a contract
+    for 25.1 percent of TenneT Germany.
+  effective_date: '2018'
+  expiration_date: null
+  valid_from: '2018'
+  valid_to: null
+  award_information: 'Three stakes: 50Hertz (2018), TransnetBW (2023), TenneT Germany (contract 2026).'
+  financial_exposure: The stakes are held at federal risk. The budget pays the cost of buying and holding them.
+  history:
+  - date: '2018'
+    change: KfW buys 20 percent of 50Hertz
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-220
+  - date: '2023'
+    change: KfW buys 24.95 percent of TransnetBW
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-221
+  - date: '2026-02-03'
+    change: Contract for 25.1 percent of TenneT Germany announced
+    source_id: de_kfw_tennet_2026_page
+    location: news text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: One stake, in 50Hertz.
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-220
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Stake in TransnetBW added in 2023.
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-221
+  - date: '2026-12-24'
+    status: active
+    change: expanded
+    note: Contract for a stake in TenneT Germany.
+    source_id: de_kfw_tennet_2026_page
+    location: news text
+  provenance:
+    sources:
+    - source_id: de_kfw_tennet_2026_page
+      location: news text
+    - source_id: neis_deu_subsidy_ledger
+      location: records DEU-220 to DEU-222
+    - source_id: de_bt_21_9061_text
+      location: titles 671 04, 671 21, 671 22
+    effective_date: '2018'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The closing date and price of the TenneT stake were not confirmed in an official page that could be opened.
+      Only the approximate start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-UNIPER-RESCUE
+  name: Rescue and state ownership of Uniper
+  name_local: Stabilisierung und Bundesbeteiligung Uniper
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-UNIPER-RESCUE
+  jurisdiction_level: federal
+  objective: Keep the gas importer Uniper in business after the loss of Russian gas deliveries.
+  eligibility: One company.
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  - direct_loan
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2022'
+    period: '2022'
+    fiscal_measure: authorized
+    amount_eur: 34500000000
+    source_id: de_rte_uniper_2022_page
+    location: article text
+    note: Highest amount approved by the European Commission; not the amount paid.
+  - fiscal_year: '2022'
+    period: '2022'
+    fiscal_measure: equity_exposure
+    amount_eur: 13500000000
+    source_id: neis_deu_subsidy_ledger
+    location: record DEU-111
+    note: Equity paid in, as recorded by NEIS.
+  implementation_status: active_legacy_only
+  status_note: The Federal Government owns about 99 percent. Under commitments to the European Commission the stake must fall
+    to at most 25 percent plus one share by the end of 2028. In December 2025 the Government called the capital market its
+    central option for the sale. Press reports speak of a sale process in 2026; no completed sale was found.
+  effective_date: 2022-12
+  expiration_date: null
+  valid_from: 2022-12
+  valid_to: null
+  award_information: Uniper is the only recipient.
+  financial_exposure: The European Commission approved up to EUR 34.5 billion. NEIS records show EUR 13.5 billion of equity.
+  history:
+  - date: 2022-12
+    change: European Commission approves the recapitalisation
+    source_id: de_rte_uniper_2022_page
+    location: article text
+  - date: '2025-12-10'
+    change: Government names the capital market as the central option for the stake
+    source_id: de_hib_1132026_page
+    location: text
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: No state aid to Uniper of this kind.
+    source_id: de_rte_uniper_2022_page
+    location: article text
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: State ownership after the 2022 recapitalisation.
+    source_id: de_rte_uniper_2022_page
+    location: article text
+  - date: '2026-12-24'
+    status: active_legacy_only
+    change: unchanged
+    note: Stake still held; sale being prepared.
+    source_id: de_hib_1217954_page
+    location: text
+  provenance:
+    sources:
+    - source_id: de_rte_uniper_2022_page
+      location: article text
+    - source_id: de_hib_1132026_page
+      location: text
+    - source_id: de_hib_1217954_page
+      location: text
+    - source_id: neis_deu_subsidy_ledger
+      location: record DEU-111
+    effective_date: 2022-12
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The decision of the European Commission could not be opened. The EU facts come from a press report found
+      by search. The approved ceiling is not the amount paid. Only the approximate start is known.
+  as_of: '2026-12-24'
+- program_id: DEU-UNTIED-LOAN-GUARANTEES
+  name: Guarantees for untied loans
+  name_local: Garantien für Ungebundene Finanzkredite (UFK)
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Secure raw material supply and support climate-friendly projects abroad by covering loans that are not tied to
+    German exports.
+  eligibility: Lenders to raw material projects abroad with long-term supply contracts for German buyers. Since November 2023
+    also projects abroad for sustainable energy carriers, batteries and other climate-friendly products.
+  geographic_scope: foreign_only
+  financial_forms:
+  - loan_guarantee
+  funding_type: none
+  funding:
+  - fiscal_year: '2025'
+    period: end of 2025
+    fiscal_measure: guarantee_exposure
+    amount_eur: 9400000000
+    source_id: de_export_guarantees_report_2025_text
+    location: chapter on untied loans
+    note: 'Highest liability from 12 guarantees: about EUR 8.0 billion for raw materials and EUR 1.4 billion for transformation
+      projects.'
+  - fiscal_year: '2024'
+    period: end of 2024
+    fiscal_measure: guarantee_exposure
+    amount_eur: 10900000000
+    source_id: de_bt_21_2154_text
+    location: introduction
+    note: Highest liability from 13 guarantees.
+  - fiscal_year: '2026'
+    period: budget year 2026
+    fiscal_measure: authorized
+    amount_eur: 70000000000
+    source_id: de_hg_2026_page
+    location: section 3(1) no 2
+    note: Shared ceiling with guarantees for direct investment abroad. Not spending.
+  implementation_status: active
+  status_note: In 2025 the Federation gave two commitments in principle for copper deals and found two lithium projects eligible.
+  effective_date: '1961'
+  expiration_date: null
+  valid_from: '1961'
+  valid_to: null
+  award_information: One battery cell project was covered in 2024. In 2025 there were 29 inquiries for raw material projects
+    and 16 for transformation projects.
+  financial_exposure: Federal guarantees within a legal ceiling.
+  history:
+  - date: '1961'
+    change: Guarantees start to support access to raw materials abroad
+    source_id: de_bt_21_2154_text
+    location: introduction
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: In use since 1961.
+    source_id: de_bt_21_2154_text
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: A climate variant had been added in November 2023.
+    source_id: de_export_guarantees_report_2025_text
+    location: chapter on untied loans
+  - date: '2026-12-24'
+    status: active
+    change: unchanged
+    note: Twelve guarantees at the end of 2025.
+    source_id: de_export_guarantees_report_2025_text
+    location: chapter on untied loans
+  provenance:
+    sources:
+    - source_id: de_export_guarantees_report_2025_text
+      location: chapter on untied loans
+    - source_id: de_bt_21_2154_text
+      location: introduction
+    - source_id: de_hg_2026_page
+      location: section 3(1) no 2
+    effective_date: '1961'
+    date_accessed: '2026-12-24'
+    geography: Germany and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The month in which the climate variant began comes from a search result for the ministry page, which could
+      not be opened.
+  as_of: '2026-12-24'
+- program_id: DEU-VULCAN-LITHIUM
+  name: Public finance for the Lionheart lithium project
+  name_local: Lithiumprojekt Lionheart (Vulcan Energy)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-VULCAN-LITHIUM
+  jurisdiction_level: federal_state
+  objective: Produce battery-grade lithium together with heat and power from deep hot water in the Upper Rhine Valley.
+  eligibility: 'One project of one company: Vulcan Energy, with sites at Landau and Frankfurt-Höchst.'
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  - grant
+  - direct_loan
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: December 2025
+    fiscal_measure: equity_exposure
+    amount_eur: 150000000
+    source_id: de_kfw_deutschlandfonds_half_year_page
+    location: industry, item 1
+    note: Stake of the Raw Materials Fund, also shown there.
+  - fiscal_year: '2025'
+    period: December 2025
+    fiscal_measure: loan_principal
+    amount_eur: 250000000
+    source_id: de_eib_vulcan_2025_page
+    location: whole item
+    note: Loan of the European Investment Bank. EU-level money, not German.
+  - fiscal_year: '2025'
+    period: award year 2025
+    fiscal_measure: obligated
+    amount_eur: 103600000
+    source_id: neis_ips_deu
+    location: record on the lithium project
+    note: Grant from the Federation and Länder under the temporary aid framework, also part of the battery scheme total.
+  implementation_status: active
+  status_note: Financing was completed in December 2025. Work on the lithium plant in Frankfurt-Höchst began in April 2026.
+    Press reports put the start of production in 2028.
+  effective_date: '2025-12-03'
+  expiration_date: null
+  valid_from: '2025-12-03'
+  valid_to: null
+  award_information: Raw Materials Fund up to EUR 150 million, European Investment Bank EUR 250 million, and a grant of EUR
+    103.6 million.
+  financial_exposure: The Federation holds a stake through KfW and shares the project risk.
+  history:
+  - date: 2025-12
+    change: Raw Materials Fund and European Investment Bank financing announced
+    source_id: de_eib_vulcan_2025_page
+    location: whole item
+  - date: '2026-04-22'
+    change: Ground broken for the lithium plant in Frankfurt-Höchst
+    source_id: de_kfw_raw_materials_fund_page
+    location: news list
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: No public finance was in place.
+    source_id: de_eib_vulcan_2025_page
+    location: whole item
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: No public finance for the full project was in place.
+    source_id: de_eib_vulcan_2025_page
+    location: whole item
+  - date: '2026-12-24'
+    status: active
+    change: new
+    note: Financed and under construction.
+    source_id: de_kfw_deutschlandfonds_half_year_page
+    location: industry, item 1
+  provenance:
+    sources:
+    - source_id: de_kfw_raw_materials_fund_page
+      location: whole page
+    - source_id: de_eib_vulcan_2025_page
+      location: whole item
+    - source_id: neis_ips_deu
+      location: record on the lithium project
+    effective_date: '2025-12-03'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The grant amount comes from repository records. Other public support for the geothermal part was reported
+      in the press but not checked.
+  as_of: '2026-12-24'
+- program_id: DEU-WINDSEEG
+  name: Offshore wind site planning and auctions
+  name_local: Ausschreibungen nach dem Windenergie-auf-See-Gesetz (WindSeeG)
+  program_origin: ips_record
+  ips_policy_ids:
+  - DEU-WINDSEEG
+  jurisdiction_level: federal
+  objective: Reach at least 30 gigawatts of offshore wind by 2030, 40 gigawatts by 2035 and 70 gigawatts by 2045 through central
+    site planning, auctions and grid links.
+  eligibility: Companies that bid for sites named in the Site Development Plan. Some sites are examined by the state before
+    the auction, others are not.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The Act is in force, but all offshore auctions planned for 2026 were moved to 2027. Two sites offered in August
+    2025 drew no bids. A government bill for a two-sided contract for difference had its first reading on 8 October 2026 and
+    a hearing on 2 November 2026. It is not law.
+  effective_date: '2016-10-13'
+  expiration_date: null
+  valid_from: '2016-10-13'
+  valid_to: null
+  award_information: No offshore site was auctioned in 2026.
+  financial_exposure: The Act carries no budget line of its own. Grid links are paid through network charges.
+  history:
+  - date: '2016-10-13'
+    change: Act adopted
+    source_id: de_windseeg_page
+    location: title
+  - date: '2026-01-30'
+    change: Site Development Plan amended; the 2026 auctions move to 2027
+    source_id: de_bnetza_offshore_page
+    location: notice
+  - date: '2026-10-08'
+    change: First reading of the reform bill in the Bundestag
+    source_id: de_bt_windsee_reading_page
+    location: article text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Auctions under the Act of 2016.
+    source_id: de_windseeg_page
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Goals of 30, 40 and 70 gigawatts applied.
+    source_id: de_windseeg_page
+    location: section 1
+  - date: '2026-12-24'
+    status: active
+    change: restricted
+    note: Act in force; auctions of 2026 moved to 2027. Reform bill pending.
+    source_id: de_bnetza_offshore_page
+    location: notice
+  provenance:
+    sources:
+    - source_id: de_windseeg_page
+      location: sections 1, 2a, 16 to 24, 50 to 59
+    - source_id: de_bnetza_offshore_page
+      location: notice of 30 January 2026
+    - source_id: de_bt_windsee_reading_page
+      location: article text
+    - source_id: de_bgbl_2026_426_text
+      location: Article 7
+    - source_id: de_bt_windsee_hearing_page
+      location: article text
+    - source_id: de_br_508_26_page
+      location: record
+    effective_date: '2016-10-13'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date shown is the day the act or guideline was signed or published.
+  as_of: '2026-12-24'

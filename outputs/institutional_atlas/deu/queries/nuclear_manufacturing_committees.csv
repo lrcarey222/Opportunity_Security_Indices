@@ -1,0 +1,4 @@
+"committee_id","committee","chamber","bases","instruments","authorities","programs"
+"de_br_wirtschaft","Economic Affairs Committee (Bundesrat)","Bundesrat","inferred","export_investment_controls","de_awg_awv","DEU-FDI-SCREENING"
+"de_bt_auswaertiges","Foreign Affairs Committee","Bundestag","inferred","export_investment_controls","de_awg_awv","DEU-FDI-SCREENING"
+"de_bt_wirtschaft_energie","Committee on Economic Affairs and Energy","Bundestag","inferred","export_investment_controls","de_awg_awv","DEU-FDI-SCREENING"
