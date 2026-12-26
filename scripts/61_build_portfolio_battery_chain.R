@@ -11,7 +11,7 @@
 #          [--case=<settings case>] [--override=<draw.yml>] [--tag=<suffix>] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
 # AIB Explorer labels (stage, strategic choice) and the last year each legal power can be used come from the integration links
 # (outputs/neis_integration/usa_batteries/links/, written by scripts/neis_integration/01_build_links.R): run that first if they change.
-# --case=precursor_twice gives PAM as it was until 2026-12-23, with partner precursor counted twice (settings_cases).
+# --case=before_2026_12_23 gives PAM as it was until then; precursor_twice and stockpile_undiscounted undo one correction each (settings_cases).
 # Writes config/portfolio/pilot_battery_chain[_demand-<x>][_dy<n>][_slip][_nolinks][_<settings case>]/ (GENERATED),
 #        config/portfolio/scenarios_<that name>.yml (GENERATED from pilot_us/battery_chain_scenarios.yml) and
 #        outputs/portfolio/pilot_us/battery_chain/chain_packages_<name>.csv
@@ -201,10 +201,10 @@ for (id in names(bc$allied)) {
   }
 }
 for (id in names(bc$stockpiles)) {
-  s <- bc$stockpiles[[id]]; val <- s$tranche * s$value_per_unit / 1e6   # $m per tranche
+  s <- bc$stockpiles[[id]]; net <- pm_stockpile_net_share(s$resale_share, s$hold_years, bc$trade$pv$discount); val <- s$tranche * s$value_per_unit / 1e6   # $m per tranche
   rows[[length(rows) + 1]] <- pm_row(id, sprintf("%s; covers a %s-year disruption", s$label, dy),
-    pm_fixed_numbers(s$tranche / as.numeric(dy), annual = val * s$carry_rate, res = val * (s$net_cost_share + s$carry_rate * 15)), list(capability_id = s$capability),
-    c(list(delivery = "stockpile", instruments = "stockpile", equity_gross = val, equity_recovery_rate = 1 - s$net_cost_share, lead_time_years = 1, ramp_years = 1,
+    pm_fixed_numbers(s$tranche / as.numeric(dy), annual = val * s$carry_rate, res = val * (net + s$carry_rate * 15)), list(capability_id = s$capability),
+    c(list(delivery = "stockpile", instruments = "stockpile", equity_gross = val, equity_recovery_rate = 1 - net, lead_time_years = 1, ramp_years = 1,
            life_years = 25, support_years = 25, n_tranches = s$max_tranches, learning = FALSE, param_status = "illustrative"), auth("stockpile")))
 }
 # Committed 2031-35 additions from the pipeline (zero additional cost; online from 2031, so 2030 runs cannot use them).

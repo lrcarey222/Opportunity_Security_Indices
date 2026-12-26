@@ -23,7 +23,7 @@ Information moves forward only. The feedback is a read-only export. No module ma
 | 4. Assessment | `scripts/neis_integration/03_assess.R` | `assessment/`: the tables behind the six answers |
 | 5. Feedback | `scripts/neis_integration/04_feedback.R` | `feedback/`: `current.json` and every past release. Also the short file the Explorer shows beside a battery cell |
 | 6. Page | `scripts/neis_integration/06_build_page.py` | `docs/integration/us_battery_assessment/index.html` |
-| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the known model faults. Four were removed in every order, two were tested alone. Rerun it when PAM's engine changes |
+| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the known model faults. Six cost terms were removed in every order, two faults were tested alone. Rerun it when PAM's engine changes |
 
 Rebuild everything:
 
@@ -54,9 +54,13 @@ Until 23 December 2026 PAM let US cathode plants use 110 kt of Korean and Japane
 
 The old treatment is a named case in PAM's settings (`settings_cases` in `battery_chain.yml`, `scripts/61 --case=precursor_twice`). Four portfolios are run under it to show what the correction moved: the cost of keeping half of cells is unchanged, and the cost of protecting car output is about ten times higher. [`BATTERY_CHAIN.md`](../portfolio/BATTERY_CHAIN.md) has the full before-and-after table.
 
+## Stockpile resale and the value of a lost car
+
+PAM used to take 90% of a stockpile's price back on the day it was bought. It now takes half back after 19 years, so a stockpile costs 71% of its price. The value of a lost car stays at $19,100, with a range of $10,000 to $21,000. [`STOCKPILE_AND_CAR_VALUE.md`](../portfolio/STOCKPILE_AND_CAR_VALUE.md) gives the evidence and what moved.
+
 ## What changed inside PAM
 
-Apart from the precursor correction above, defaults are the same and the central dataset's numbers are identical. The additions are switches.
+Apart from the precursor and stockpile corrections above, defaults are the same and the central dataset's numbers are identical. The additions are switches.
 
 - `learning$by_capability` lets a step have its own learning rate.
 - `contract$years` sets contract length. The default is 15.

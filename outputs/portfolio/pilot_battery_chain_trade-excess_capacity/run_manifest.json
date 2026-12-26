@@ -1,11 +1,11 @@
 {
   "dataset": "pilot_battery_chain_trade-excess_capacity",
   "data_status": "pilot",
-  "inputs_checksum": "07240ced02cc9257000acf1c017aa9970002a3bf0003b767000dcfc83f0c0cdd3e626ac60004f35000017a4d0001764043e23455",
-  "git_commit": "6effd515",
+  "inputs_checksum": "071619dc02cc9257000acf1c017aa9970002a3bf0003b767000dcfc85a43483941d64ac30004f35000017a4d0001764047b26df0",
+  "git_commit": "f2b209f8",
   "solver": "HiGHS via highs 1.15.1.2",
   "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
-  "quick": true,
-  "runtime_seconds": 395.2,
+  "quick": false,
+  "runtime_seconds": 23630.7,
   "note": "Pilot: see data_gaps.csv"
 }

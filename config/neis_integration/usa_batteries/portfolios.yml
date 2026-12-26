@@ -75,4 +75,4 @@ value_test:
   base_year: 2027
   protection_years: {long: [2034, 2052], short: [2034, 2043]}   # purchases lapse after ten years
   pam_cutoff_odds: 0.05          # battery_chain.yml, cutoff_probability_annual, a judgement (tested to agree)
-  car_value_usd: {used: 19100, low: 12000}   # battery_chain.yml, vehicles.value_added_usd (tested to agree) and the low end its note gives. PAM uses the top of its range
+  car_value_usd: {used: 19100, low: 10000}   # battery_chain.yml, vehicles.value_added_usd (tested to agree) and the low end its note gives (range 10,000 to 21,000)

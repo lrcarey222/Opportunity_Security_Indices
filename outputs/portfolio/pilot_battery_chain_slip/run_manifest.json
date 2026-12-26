@@ -1,11 +1,11 @@
 {
   "dataset": "pilot_battery_chain_slip",
   "data_status": "pilot",
-  "inputs_checksum": "0719e85302cc9257000acf1c017aa9970002a3bf0003b767000dcfc87d9704a215518ecb0004f35000017a4d00017640426f6ecd",
-  "git_commit": "6effd515",
+  "inputs_checksum": "070c062902cc9257000acf1c017aa9970002a3bf0003b767000dcfc85c9bd94f175065c60004f35000017a4d00017640463c128c",
+  "git_commit": "f2b209f8",
   "solver": "HiGHS via highs 1.15.1.2",
   "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
   "quick": false,
-  "runtime_seconds": 2547.5,
+  "runtime_seconds": 6096.6,
   "note": "Pilot: see data_gaps.csv"
 }

@@ -75,10 +75,10 @@ gaps:
      effect: "If it is the signing, building time uses up two to four of the ten years and the guaranteed price must be higher.",
      closes_with: "The legal opinion above, or past contract terms."}
   - {id: EG-19, topic: "Value of a lost car, and the odds of a cutoff", owner: pam, questions: [5], capabilities: [US_GRAPHITE, US_CAM_NMC, US_CELLS_NMC], priority: high,
-     gap: "PAM values a lost US car at $19,100, the top of its own range of $12,000 to $19,000. Its 5% yearly chance of a cutoff is a judgment.",
-     effect: "At $12,000 every break-even chance is 59% higher. Protecting car output is borderline at $19,100 and nearly fails at $12,000.",
+     gap: "PAM values a lost US car at $19,100, built up from US input-output tables, in a range of $10,000 to $21,000. Its 5% yearly chance of a cutoff is a judgment.",
+     effect: "At $10,000 every break-even chance is 91% higher. Protecting car output is borderline at $19,100 and fails at $10,000.",
      closes_with: "Carmakers' losses in past stoppages, and a stated basis for the cutoff odds."}
   - {id: EG-20, topic: "What a stockpile can be sold for", owner: pam, questions: [5, 6], capabilities: [US_GRAPHITE], priority: medium,
-     gap: "PAM charges a graphite stockpile 10% of its purchase price plus 3% a year to hold it. The other 90% is assumed to come back on resale. No source is given for either share.",
-     effect: "If nothing came back, protecting car output would cost $2.9bn, not $2.6bn, and break even at 3.4% to 5.7%. Half of cells would cost $3.4bn, not $3.1bn. The full price must also be appropriated when the graphite is bought.",
+     gap: "PAM assumes half of a graphite stockpile's price comes back when it is sold after 19 years. In today's money the stockpile then costs 71% of its price, plus 3% a year to hold it. The half is a judgment; no record of past stockpile sales was found.",
+     effect: "If nothing came back, protecting car output would cost $2.9bn, not $2.8bn, and break even at 3.4% to 5.7%. Half of cells would cost $3.4bn, not $3.3bn. The full price must also be appropriated when the graphite is bought.",
      closes_with: "Prices from past stockpile sales, and how long anode graphite keeps in storage."}

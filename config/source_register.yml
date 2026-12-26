@@ -288,6 +288,7 @@ sources:
       (use/make before and after redefinitions, direct requirements CxI, total requirements
       CxC/IxC/IxI, import matrix, SUT use and supply).
     consumers:
+      - script:68_build_io_multipliers.R
       - script:capability_space/fetch_bea_io_mne.R
       - script:66_build_capability_space.R
       - script:67_capability_space_diagnostics.R
@@ -343,6 +344,7 @@ sources:
       nothing is spliced. The motor-vehicle line maps across editions only partially:
       see data/capability_space/concordances/bea_industry_sic_naics_motor_vehicles.csv.'
     consumers:
+      - script:68_build_io_multipliers.R
       - script:capability_space/fetch_bea_industry.R
       - script:66_build_capability_space.R
       - script:67_capability_space_diagnostics.R
@@ -851,8 +853,25 @@ sources:
       - script:capability_space/fetch_commuting_zones.R
       - script:capability_space/diag_anchor_regions.R
       - script:capability_space/diag_anchor_events.R
+      - script:82_portfolio_macro_scenarios.R
     location:
       - data/raw/capability_space/usda_ers_commuting_zones
+      - data/raw/labour/2020-commuting-zones.csv
+    status: integrated
+
+  - source_id: usda_ers_county_unemployment
+    name: USDA ERS county-level unemployment and median household income, 2000-2023
+    publisher: USDA Economic Research Service (from BLS Local Area Unemployment Statistics)
+    url: https://www.ers.usda.gov/data-products/county-level-data-sets/county-level-data-sets-download-data
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-22'
+    coverage: Labour force, employed, unemployed and unemployment rate for US counties, 2000-2023; 3,212 of the 3,222 counties in the commuting-zone file.
+    limitations: Unemployment, not the employment rate that Bartik uses to define distress; 2023 is the latest year.
+    consumers:
+      - script:82_portfolio_macro_scenarios.R
+    location:
+      - data/raw/labour/ers_unemployment_2000_23.csv
     status: integrated
 
   - source_id: oecd_stan
