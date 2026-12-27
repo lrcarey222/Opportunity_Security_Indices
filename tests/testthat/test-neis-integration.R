@@ -132,9 +132,9 @@ test_that("PAM's stored results and the central case agree with no special case"
   expect_equal(f("car_output"), p("EVLOSS30_2035"), tolerance = 0.02); expect_equal(f("value_led"), p("EVVALUE_EXPECTED_2035"), tolerance = 0.02)   # PAM may buy part of a precursor plant, this integration only whole ones
 })
 
-test_that("the five faults explain the whole move from commit 11afa2d9", {
+test_that("the six faults explain the whole move from commit 11afa2d9", {
   a <- C(O, "pam_faults/attribution.csv"); for (s in unique(a$scenario)) { d <- a[a$scenario == s, ]; expect_equal(sum(d$effect_average), d$corrected[1] - d$all_faults[1], tolerance = 1e-6) }
-  expect_equal(a$all_faults[a$scenario == "CELLS80_2035"][1], 12823.84, tolerance = 1e-4); expect_equal(sum(a$scenario == "CELLS80_2035"), 5)
+  expect_equal(a$all_faults[a$scenario == "CELLS80_2035"][1], 12823.84, tolerance = 1e-4); expect_equal(sum(a$scenario == "CELLS80_2035"), 6)
 })
 
 test_that("each reading of the law binds: nothing signed after its power or money ends, no family it leaves out, and a wider reach never does worse", {

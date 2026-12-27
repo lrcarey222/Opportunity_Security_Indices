@@ -1,27 +1,27 @@
 {
   "legacy_commit": "11afa2d9",
-  "solves": 106,
+  "solves": 202,
   "tables": [
     {
       "file": "states.csv",
-      "md5": "md5:309b73ea01401a113799e4245a7f578a"
+      "md5": "md5:462a8b723f310bde4af223fbb2cc107f"
     },
     {
       "file": "attribution.csv",
-      "md5": "md5:8c85be2a9fd9fce52f5eafd369e3f368"
+      "md5": "md5:e7011980b27740d0675397c3d325b020"
     },
     {
       "file": "timing.csv",
-      "md5": "md5:527d4a14aaf64bf2186528a6527110a0"
+      "md5": "md5:aec1a01b15996a6277c6ecf6a92b96c4"
     },
     {
       "file": "market.csv",
-      "md5": "md5:4a243b410a18b6d382aaf031ad0340b0"
+      "md5": "md5:81466fe6e52cfa55c2a6b06a5bd68f08"
     }
   ],
   "engine": {
     "R/portfolio/pm_analysis.R": "md5:b1bd6cc1d98b5554e4c90567ae86dee3",
-    "R/portfolio/pm_build.R": "md5:134f5399f99ca5c33a65e2e89f9ebc6d",
+    "R/portfolio/pm_build.R": "md5:0b84be63d860787545e2e9bfb0c934e2",
     "R/portfolio/pm_charts.R": "md5:bfcc08f0bf9a45421a98f02a23756018",
     "R/portfolio/pm_data.R": "md5:d23f2111004ecaa0cc2c0cbc81e07bdc",
     "R/portfolio/pm_econ.R": "md5:becf147d1d7f4c8177e951f7fd223c1c",
@@ -34,7 +34,7 @@
     "R/portfolio/pm_solve.R": "md5:316b0836e69ae3f7e6c5cda883cb2a92",
     "R/portfolio/pm_trade.R": "md5:29391141a289a782c6a155b047b1e091",
     "scripts/59_build_portfolio_graphite_dataset.R": "md5:feff85ad79aac65de250cfe14d4c64c6",
-    "scripts/61_build_portfolio_battery_chain.R": "md5:974ad7b600a86495da5db7bbc9412a70",
+    "scripts/61_build_portfolio_battery_chain.R": "md5:efc09a3524ac5089c612009c29c55325",
     "config/portfolio/pilot_us/battery_chain_scenarios.yml": "md5:4b211e12e29af5532826da170e33d3cc",
     "outputs/portfolio/pilot_us/graphite/graphite_demand_paths.csv": "md5:b2d51718b5f6998a7b2e9cd64f92505c",
     "outputs/portfolio/pilot_us/graphite/us_graphite_import_split_2024.csv": "md5:b114340e2d777c6a2ee6e5c4582bfcbd"

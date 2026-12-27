@@ -233,9 +233,14 @@ allied:       # [J] unless stated
   CAMN_ALLY_JV:       {capability: US_CAM_NMC, plant: cathode_us, capex_mult: 0.33, var_cost_mult: 0.97, build_years: 2, max_plants: 4, us_funding_share: 0.5, us_offtake_share: 0.5, partner: KOR,
                        label: "Korean NMC CAM plant, US co-funded"}   # capex_mult [D]: C2ES (2026) US cathode plants cost ~3x Korea
 
+# A stockpile is sold only when it is no longer needed, so the sale is worth resale_share x (1 + discount)^-hold_years of the price
+# today, and the rest is its net cost (pm_stockpile_net_share). hold_years: bought 2033, held to the end of the horizon in 2052.
+# resale_share [J] 0.5, range 0 to 0.9: spherical graphite fell from about $2,500-2,800/t (Jan 2023) to about $1,500-1,600/t (2025),
+# grades go out of date, and 50 USC 98h(c) keeps rotation proceeds for replacement stock. Net cost 0.71, range 0.49 to 1.
+# Until 2026-12-23 this was a flat 0.10 with no source (case stockpile_undiscounted). docs/portfolio/STOCKPILE_AND_CAR_VALUE.md
 stockpiles:   # value per model unit; cover = tranche / disruption_years
-  LI_STOCKPILE:  {capability: US_LI_CHEM, tranche: 5,  value_per_unit: 15000000, net_cost_share: 0.10, carry_rate: 0.03, max_tranches: 12, label: "NDS stockpile of battery-grade lithium chemicals (5 kt LCE tranches)"}
-  GRA_STOCKPILE: {capability: US_GRAPHITE, tranche: 10, value_per_unit: 6000000, net_cost_share: 0.10, carry_rate: 0.03, max_tranches: 15, label: "NDS stockpile of anode graphite (10 kt tranches)"}
+  LI_STOCKPILE:  {capability: US_LI_CHEM, tranche: 5,  value_per_unit: 15000000, resale_share: 0.5, hold_years: 19, carry_rate: 0.03, max_tranches: 12, label: "NDS stockpile of battery-grade lithium chemicals (5 kt LCE tranches)"}
+  GRA_STOCKPILE: {capability: US_GRAPHITE, tranche: 10, value_per_unit: 6000000, resale_share: 0.5, hold_years: 19, carry_rate: 0.03, max_tranches: 15, label: "NDS stockpile of anode graphite (10 kt tranches)"}
 
 response: {theta: 0.05, sigma: 0.1, risk_premium: 0.5}
 learning: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5, follow_on_sizes: [1, 2, 4, 8]}   # follow_on_sizes: first-wave sizes at which a second wave's cost is set; plants started together do not learn from each other (pm_follow_on_rows)
@@ -290,7 +295,7 @@ outcomes:
 # EV share of it; packs are not modelled separately (cheap, captive, not binding; research/ev_packs.md).
 vehicles:
   kwh_per_vehicle: {US_CELLS_NMC: 75, US_CELLS_LFP: 70}   # [D/J] unit-weighted pack per US-assembled EV: central 2035 BEV 80 / PHEV 35 kWh -> LDV average ~73 kWh (research/ev_demand_basis.md); LFP trims smaller. MHDV GWh counted as LDV-equivalents [J]
-  value_added_usd: 19100      # [D] FRED USMVEHMANNGSP 2024 $190.9bn / ~10M US light vehicles; assembly + domestic parts, an upper bound (range 12-19k)
+  value_added_usd: 19100      # [D] central: US value added in one US-built electric car, 2025 prices: $15,700 in 2017 from the BEA input-output tables (assembler, US suppliers and their suppliers, without engine and transmission) x 1.214 (CPI new vehicles) = $19,060. Range 10,000 (assembler and vehicle-parts makers only) to 21,000 (average US car). FRED USMVEHMANNGSP / US output gives $18,500 (2025) to $18,700 (2024). docs/portfolio/STOCKPILE_AND_CAR_VALUE.md
   lost_share: {"1": 0.53, "3": 0.68}     # [J] lost US vehicles per vehicle-equivalent of cell shortfall: 0.75 reaches output (0.6-0.9; chip-shortage reallocation to high-margin trims) x (1 - catch-up 0.3 / 0.1). Catch-up is netted HERE only.
   social_share: {"1": 0.85, "3": 0.5}    # [J] share of the lost vehicles' value added that is a real loss = 1 - share of labour and plant redeployed (taxes, layoffs and multipliers are transfers or secondary). Excludes catch-up, so lost x social = 0.45 / 0.34 matches research/ev_cutoff_value.md's 0.6 / 0.45 (which nets catch-up) x 0.75 reaching output
   # the expected-value weight (EVVALUE_EXPECTED) by period: value kept is tested in `year` and counted over from..to. Offtake
@@ -443,6 +448,12 @@ uncertainty:
 # ---- named settings cases (scripts/61 --case=<name>): dotted config paths -> values, applied before anything else, so the case
 # is the configured world and not a change to it (no market response, unlike --override). The dataset name ends in the case name.
 settings_cases:
-  precursor_twice:   # PAM as it was until 2026-12-23. Reproduces results published before then, such as the first battery memo
+  precursor_twice:   # the partner-precursor treatment used until 2026-12-23, on its own
     label: "Partner precursor counted twice: inside partner cathode, and again as supply for US cathode plants"
     set: {baseline.central.pcam.par.2030: 85, baseline.central.pcam.par.2035: 110, allied.PCAM_ALLY_OFFTAKE.enabled: true}
+  stockpile_undiscounted:   # the stockpile treatment used until 2026-12-23, on its own: 90% of the price back on the day of purchase
+    label: "Stockpile resale counted at 90% of the price, on the day of purchase"
+    set: {stockpiles.LI_STOCKPILE.resale_share: 0.9, stockpiles.LI_STOCKPILE.hold_years: 0, stockpiles.GRA_STOCKPILE.resale_share: 0.9, stockpiles.GRA_STOCKPILE.hold_years: 0}
+  before_2026_12_23:   # both: reproduces results published before then, such as the first battery memo
+    label: "PAM before 23 December 2026: partner precursor counted twice, stockpile resale undiscounted"
+    set: {baseline.central.pcam.par.2030: 85, baseline.central.pcam.par.2035: 110, allied.PCAM_ALLY_OFFTAKE.enabled: true, stockpiles.LI_STOCKPILE.resale_share: 0.9, stockpiles.LI_STOCKPILE.hold_years: 0, stockpiles.GRA_STOCKPILE.resale_share: 0.9, stockpiles.GRA_STOCKPILE.hold_years: 0}

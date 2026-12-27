@@ -349,7 +349,12 @@ scenarios:
       type: weighted
       weights:
         fiscal: 1
-        vehicle_value: 0.7292
+        vehicle_value: 0.5998
+      vehicle_periods:
+      - year: 2035
+        share: 0.595527
+      - year: 2045
+        share: 0.404473
   EVLOSS30_2035:
     fiscal: unconstrained
     institutional: incremental

@@ -43,13 +43,13 @@ sources:
   memo_support:    {module: pam,        step: upstream, path: docs/portfolio/pam_battery_memo/data/economics_minimum_support.csv, vintage: {git: true}, holds: "support that gives one plant even odds, by tool"}
   memo_layers:     {module: pam,        step: upstream, path: docs/portfolio/pam_battery_memo/data/economics_layers.csv, vintage: {git: true}, holds: "chance of building one plant as each policy is added"}
 
-# PAM's settings when it made the four stored results above (23 December 2026, partner precursor counted once). Comments are left out
+# PAM's settings when it made the four stored results above (23 December 2026, stockpile resale and car value settled). Comments are left out
 # of the hash, so a note can be added without a rerun. Step 1 stops if a setting has changed since.
 stored_results_made_with:
-  config/portfolio/pilot_us/battery_chain.yml: "md5:851c7d0007df238478af51b74a1c2310"
+  config/portfolio/pilot_us/battery_chain.yml: "md5:5be21b7b38a7e5b1c52311b0708c5978"
   config/portfolio/pilot_us/graphite_plants.yml: "md5:9845274937d463467fdbaba2b93d5654"
 # PAM's engine when those results were made. Step 1 stops if the engine changes again.
-stored_results_engine: "md5:fabac618a1b290a9cbb908f958d86dbc"
+stored_results_engine: "md5:b862dd381eb53572e060f23c4b966478"
 
 # Things that look like independent evidence and are not. The assessment must not count them twice (tested).
 not_independent:

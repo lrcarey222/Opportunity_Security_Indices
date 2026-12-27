@@ -44,7 +44,7 @@ norm <- function(x) tolower(gsub("[^a-z ]", "", tolower(trimws(gsub("\\(.*\\)", 
 # place a (city, state) in a district: place polygon point-on-surface, else county; NA district if neither matches
 geocode <- function(city, st) {
   st <- toupper(trimws(st)); c0 <- trimws(sub(",.*$", "", city))
-  if (!nzchar(c0) || is.na(c0)) return(list(district = NA_character_, by = "no city"))
+  if (!nzchar(c0) || is.na(c0)) return(list(district = NA_character_, by = "no city", county = NA_character_))
   pt <- NULL; by <- NA_character_
   if (grepl("county", c0, ignore.case = TRUE) && !is.null(county)) {
     hit <- county[county$STUSPS == st & norm(county$NAME) == norm(sub("\\s*county.*$", "", c0, ignore.case = TRUE)), ]
@@ -54,10 +54,13 @@ geocode <- function(city, st) {
     hit <- place[place$STUSPS == st & norm(place$NAME) == norm(c0), ]
     if (nrow(hit)) { pt <- suppressWarnings(sf::st_point_on_surface(sf::st_geometry(hit)[1])); by <- "place" }
   }
-  if (is.null(pt)) return(list(district = NA_character_, by = "unmatched"))
+  if (is.null(pt)) return(list(district = NA_character_, by = "unmatched", county = NA_character_))
   pt <- sf::st_transform(sf::st_sfc(pt, crs = sf::st_crs(place)), sf::st_crs(cd))
   j <- suppressMessages(sf::st_intersects(pt, cd[cd$state == st, ]))[[1]]
-  list(district = if (length(j)) cd$district[cd$state == st][j[1]] else NA_character_, by = by)
+  # county (5-digit FIPS), for local labour-market data (scripts/82)
+  cf <- NA_character_
+  if (!is.null(county)) { cs <- county[county$STUSPS == st, ]; q <- suppressMessages(sf::st_intersects(sf::st_transform(pt, sf::st_crs(cs)), cs))[[1]]; if (length(q)) cf <- as.character(cs$GEOID[q[1]]) }
+  list(district = if (length(j)) cd$district[cd$state == st][j[1]] else NA_character_, by = by, county = cf)
 }
 
 # --- battery plants: split "NC/TN" sites in half; "various" stays state-unknown --------------------------------------
@@ -72,7 +75,7 @@ for (i in seq_len(nrow(pp))) {
     ak <- which(aliases$id == pp$plant_id[i] & aliases$state == st)
     g <- geocode(if (length(ak)) paste(aliases$county[ak[1]], "County") else if (st == "NC" && grepl("Gaston County", pp$city[i])) "Gaston County" else pp$city[i], st)
     rows[[length(rows) + 1]] <- data.frame(plant_id = pp$plant_id[i], stage = pp$stage[i], chem = chem, company = pp$company[i], city = pp$city[i],
-                                           state = st, district = g$district, matched_by = g$by, weight = w / length(sts), status = pp$status[i])
+                                           state = st, district = g$district, county_fips = g$county, matched_by = g$by, weight = w / length(sts), status = pp$status[i])
     if (is.na(g$district)) rep_rows[[length(rep_rows) + 1]] <- data.frame(kind = "battery", id = pp$plant_id[i], city = pp$city[i], state = st, matched_by = g$by)
   }
 }
