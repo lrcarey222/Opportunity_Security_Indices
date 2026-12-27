@@ -74,8 +74,8 @@
       "file": "policy-strength-fra.json",
       "records": 54,
       "cells": 66,
-      "mean_strength": 18.4,
-      "mean_intensity": 34.3,
+      "mean_strength": 18.5,
+      "mean_intensity": 34.5,
       "methodology_version": "0.9.0"
     },
     {
@@ -85,7 +85,7 @@
       "file": "policy-strength-deu.json",
       "records": 62,
       "cells": 66,
-      "mean_strength": 15.6,
+      "mean_strength": 15.3,
       "mean_intensity": 34.8,
       "methodology_version": "0.9.0"
     },

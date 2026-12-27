@@ -1,11 +1,15 @@
-# Recommended corrections to the French IPS records (not applied)
+# Recommended corrections to the French IPS records (partly applied)
 
-Differences found while building the Atlas between the French Industrial Policy Strength (IPS) records and the sources read. The IPS
-records and scoring are unchanged. These are leads found by AI agents and not verified by a researcher.
+Differences found while building the Atlas between the French Industrial Policy Strength (IPS) records and the sources read. These
+are leads found by AI agents and not verified by a researcher.
+
+The points were checked against sources by AI agents, and some of the French records were corrected on 27 December 2026
+(`docs/industrial_policy_strength_deu_fra_corrections.md`, which also lists the points kept as they were and the questions left
+for the NEIS team). The tables below show the state before that. The scoring method is unchanged.
 
 Verdicts: unsupported = no independent evidence found for the mapped cell; reclassified = supported on a different basis or stage;
 too broad = the mapping covers more than the evidence supports; outdated = true earlier but overtaken; not reviewed = no
-document on the cell was opened. 33 of 52 mappings were confirmed.
+document on the cell was opened. 33 of 52 mappings were confirmed before the corrections.
 
 ## Record-level points
 
