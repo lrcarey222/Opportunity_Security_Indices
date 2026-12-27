@@ -1,6 +1,6 @@
 {
   "schema": "neis-pam-feedback/0.2.0",
-  "release_id": "fb-0633d333c080",
+  "release_id": "fb-ee87e2da186a",
   "inputs_id": "ni-d7bf1067af4b",
   "status": "descriptive_unreviewed",
   "country": "USA",
@@ -51,7 +51,7 @@
         "last_signing_year": 2029,
         "legal_review": "none"
       },
-      "evidence_gaps": ["EG-02", "EG-04", "EG-08", "EG-10", "EG-15", "EG-18"]
+      "evidence_gaps": ["EG-02", "EG-04", "EG-08", "EG-10", "EG-18"]
     },
     {
       "pam_capability": "US_PCAM",
@@ -96,7 +96,7 @@
         "last_signing_year": 2029,
         "legal_review": "none"
       },
-      "evidence_gaps": ["EG-02", "EG-04", "EG-05", "EG-08", "EG-10", "EG-15", "EG-17", "EG-18"]
+      "evidence_gaps": ["EG-02", "EG-04", "EG-05", "EG-08", "EG-10", "EG-17", "EG-18"]
     },
     {
       "pam_capability": "US_CAM_NMC",
@@ -141,7 +141,7 @@
         "last_signing_year": 2029,
         "legal_review": "none"
       },
-      "evidence_gaps": ["EG-02", "EG-04", "EG-08", "EG-10", "EG-12", "EG-15", "EG-17", "EG-18", "EG-19"]
+      "evidence_gaps": ["EG-02", "EG-04", "EG-08", "EG-10", "EG-12", "EG-17", "EG-18", "EG-19"]
     },
     {
       "pam_capability": "US_CAM_LFP",
@@ -186,7 +186,7 @@
         "last_signing_year": 2029,
         "legal_review": "none"
       },
-      "evidence_gaps": ["EG-02", "EG-04", "EG-05", "EG-06", "EG-08", "EG-09", "EG-10", "EG-12", "EG-14", "EG-15", "EG-16", "EG-18"]
+      "evidence_gaps": ["EG-02", "EG-04", "EG-05", "EG-06", "EG-08", "EG-09", "EG-10", "EG-12", "EG-14", "EG-16", "EG-18"]
     },
     {
       "pam_capability": "US_GRAPHITE",
@@ -231,7 +231,7 @@
         "last_signing_year": 2029,
         "legal_review": "none"
       },
-      "evidence_gaps": ["EG-01", "EG-02", "EG-04", "EG-05", "EG-08", "EG-09", "EG-10", "EG-13", "EG-14", "EG-15", "EG-16", "EG-18", "EG-19", "EG-20"]
+      "evidence_gaps": ["EG-01", "EG-02", "EG-04", "EG-05", "EG-08", "EG-09", "EG-10", "EG-13", "EG-14", "EG-16", "EG-18", "EG-19", "EG-20"]
     },
     {
       "pam_capability": "US_CELLS_NMC",
@@ -276,7 +276,7 @@
         "last_signing_year": 2029,
         "legal_review": "none"
       },
-      "evidence_gaps": ["EG-03", "EG-04", "EG-07", "EG-09", "EG-10", "EG-12", "EG-15", "EG-18", "EG-19"]
+      "evidence_gaps": ["EG-03", "EG-04", "EG-07", "EG-09", "EG-10", "EG-12", "EG-18", "EG-19"]
     },
     {
       "pam_capability": "US_CELLS_LFP",
@@ -321,7 +321,7 @@
         "last_signing_year": 2029,
         "legal_review": "none"
       },
-      "evidence_gaps": ["EG-03", "EG-04", "EG-06", "EG-07", "EG-09", "EG-10", "EG-11", "EG-12", "EG-15", "EG-16", "EG-18"]
+      "evidence_gaps": ["EG-03", "EG-04", "EG-06", "EG-07", "EG-09", "EG-10", "EG-11", "EG-12", "EG-16", "EG-18"]
     }
   ],
   "policy_effectiveness": [
