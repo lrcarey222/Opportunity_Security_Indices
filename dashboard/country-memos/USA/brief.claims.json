@@ -54,7 +54,7 @@
       "id": "c5",
       "section": 1,
       "sentence_id": "s1.14",
-      "sentence": "Source battery and EV minerals from Australia and Canada, where allied supply covers the need.",
+      "sentence": "Source battery and EV minerals from Australia and Canada; how much of the need they can meet is not measured.",
       "path": "cells.batteries-extraction.partners",
       "filter": null,
       "v": ["Australia", "Canada"],
@@ -726,7 +726,7 @@
       "id": "c61",
       "section": 2,
       "sentence_id": "s2.49",
-      "sentence": "Battery mineral mining and EV mineral mining have high need and no top-quarter position, and allied supply covers the need: source them from Australia and Canada.",
+      "sentence": "Battery mineral mining and EV mineral mining have high need and no top-quarter position: source them from Australia and Canada.",
       "path": "cells.batteries-extraction.name",
       "filter": "cap",
       "v": "battery mineral mining",
@@ -738,7 +738,7 @@
       "id": "c62",
       "section": 2,
       "sentence_id": "s2.49",
-      "sentence": "Battery mineral mining and EV mineral mining have high need and no top-quarter position, and allied supply covers the need: source them from Australia and Canada.",
+      "sentence": "Battery mineral mining and EV mineral mining have high need and no top-quarter position: source them from Australia and Canada.",
       "path": "cells.electric-vehicles-extraction.name",
       "filter": null,
       "v": "EV mineral mining",
@@ -750,7 +750,7 @@
       "id": "c63",
       "section": 2,
       "sentence_id": "s2.49",
-      "sentence": "Battery mineral mining and EV mineral mining have high need and no top-quarter position, and allied supply covers the need: source them from Australia and Canada.",
+      "sentence": "Battery mineral mining and EV mineral mining have high need and no top-quarter position: source them from Australia and Canada.",
       "path": "cells.batteries-extraction.partners",
       "filter": null,
       "v": ["Australia", "Canada"],
@@ -761,7 +761,7 @@
     {
       "id": "c64",
       "section": 2,
-      "sentence_id": "s2.57",
+      "sentence_id": "s2.58",
       "sentence": "Semiconductor manufacturing equipment",
       "path": "shared.semiconductor-manufacturing-equipment.label",
       "filter": "cap",
@@ -773,7 +773,7 @@
     {
       "id": "c65",
       "section": 2,
-      "sentence_id": "s2.58",
+      "sentence_id": "s2.59",
       "sentence": "wafers and PV cells (Watch) and PV modules and inverters (Preserve)",
       "path": "shared.semiconductor-manufacturing-equipment.steps",
       "filter": null,
@@ -785,7 +785,7 @@
     {
       "id": "c66",
       "section": 2,
-      "sentence_id": "s2.59",
+      "sentence_id": "s2.60",
       "sentence": "The choices differ within the same technology with each step's own measures (wafers and PV cells: need 21, value 59, position 91; PV modules and inverters: need 17, value 65, position 96)",
       "path": "shared.semiconductor-manufacturing-equipment.reading",
       "filter": "cap",
@@ -797,7 +797,7 @@
     {
       "id": "c67",
       "section": 2,
-      "sentence_id": "s2.60",
+      "sentence_id": "s2.61",
       "sentence": "Supplier: 15% of world exports or production of semiconductor manufacturing equipment (the AIB measure of the product, not a step's share)",
       "path": "shared.semiconductor-manufacturing-equipment.aib_role",
       "filter": "cap",
@@ -809,7 +809,7 @@
     {
       "id": "c68",
       "section": 2,
-      "sentence_id": "s2.61",
+      "sentence_id": "s2.62",
       "sentence": "Insulators & bushings",
       "path": "shared.insulators-and-bushings.label",
       "filter": "cap",
@@ -821,7 +821,7 @@
     {
       "id": "c69",
       "section": 2,
-      "sentence_id": "s2.62",
+      "sentence_id": "s2.63",
       "sentence": "grid components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve)",
       "path": "shared.insulators-and-bushings.steps",
       "filter": null,
@@ -833,7 +833,7 @@
     {
       "id": "c70",
       "section": 2,
-      "sentence_id": "s2.63",
+      "sentence_id": "s2.64",
       "sentence": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92)",
       "path": "shared.insulators-and-bushings.reading",
       "filter": "cap",
@@ -845,7 +845,7 @@
     {
       "id": "c71",
       "section": 2,
-      "sentence_id": "s2.64",
+      "sentence_id": "s2.65",
       "sentence": "Allies need new capacity here (BUILD); no supplier role",
       "path": "shared.insulators-and-bushings.aib_role",
       "filter": "cap",
@@ -857,7 +857,7 @@
     {
       "id": "c72",
       "section": 2,
-      "sentence_id": "s2.65",
+      "sentence_id": "s2.66",
       "sentence": "Power electronics components",
       "path": "shared.power-electronics-components.label",
       "filter": "cap",
@@ -869,7 +869,7 @@
     {
       "id": "c73",
       "section": 2,
-      "sentence_id": "s2.66",
+      "sentence_id": "s2.67",
       "sentence": "grid components (Preserve); EV drivetrain components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve)",
       "path": "shared.power-electronics-components.steps",
       "filter": null,
@@ -881,7 +881,7 @@
     {
       "id": "c74",
       "section": 2,
-      "sentence_id": "s2.67",
+      "sentence_id": "s2.68",
       "sentence": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; EV drivetrain components: need 58, value 74, position 99; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92)",
       "path": "shared.power-electronics-components.reading",
       "filter": "cap",
@@ -893,7 +893,7 @@
     {
       "id": "c75",
       "section": 2,
-      "sentence_id": "s2.68",
+      "sentence_id": "s2.69",
       "sentence": "Allies need new capacity here (BUILD); no supplier role",
       "path": "shared.power-electronics-components.aib_role",
       "filter": "cap",
@@ -905,7 +905,7 @@
     {
       "id": "c76",
       "section": 2,
-      "sentence_id": "s2.69",
+      "sentence_id": "s2.70",
       "sentence": "Power semiconductors",
       "path": "shared.power-semiconductors.label",
       "filter": "cap",
@@ -917,7 +917,7 @@
     {
       "id": "c77",
       "section": 2,
-      "sentence_id": "s2.70",
+      "sentence_id": "s2.71",
       "sentence": "grid components (Preserve) and wafers and PV cells (Watch)",
       "path": "shared.power-semiconductors.steps",
       "filter": null,
@@ -929,7 +929,7 @@
     {
       "id": "c78",
       "section": 2,
-      "sentence_id": "s2.71",
+      "sentence_id": "s2.72",
       "sentence": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91)",
       "path": "shared.power-semiconductors.reading",
       "filter": "cap",
@@ -941,7 +941,7 @@
     {
       "id": "c79",
       "section": 2,
-      "sentence_id": "s2.72",
+      "sentence_id": "s2.73",
       "sentence": "Allies need new capacity here (BUILD); no supplier role",
       "path": "shared.power-semiconductors.aib_role",
       "filter": "cap",
@@ -953,7 +953,7 @@
     {
       "id": "c80",
       "section": 2,
-      "sentence_id": "s2.74",
+      "sentence_id": "s2.75",
       "sentence": "Dashed lines mark the value bar (60) and the top quarter (75).",
       "path": "meta.bars.prize",
       "filter": null,
@@ -965,7 +965,7 @@
     {
       "id": "c81",
       "section": 2,
-      "sentence_id": "s2.74",
+      "sentence_id": "s2.75",
       "sentence": "Dashed lines mark the value bar (60) and the top quarter (75).",
       "path": "meta.bars.cp",
       "filter": null,
@@ -977,7 +977,7 @@
     {
       "id": "c82",
       "section": 2,
-      "sentence_id": "s2.79",
+      "sentence_id": "s2.80",
       "sentence": "Most of the 14 Watch steps are large, commoditized yards in mining and basic processing, left open even where need is high.",
       "path": "counts.watch",
       "filter": null,
@@ -989,7 +989,7 @@
     {
       "id": "c83",
       "section": 2,
-      "sentence_id": "s2.81",
+      "sentence_id": "s2.82",
       "sentence": "The United States holds 38% of world supply, the largest allied position, and it is a single point of failure for allies.",
       "path": "cells.gas-refining.share",
       "filter": null,
@@ -1001,7 +1001,7 @@
     {
       "id": "c84",
       "section": 2,
-      "sentence_id": "s2.81",
+      "sentence_id": "s2.82",
       "sentence": "The United States holds 38% of world supply, the largest allied position, and it is a single point of failure for allies.",
       "path": "aib.division.gas-refining.single_point",
       "filter": null,
@@ -1013,7 +1013,7 @@
     {
       "id": "c85",
       "section": 2,
-      "sentence_id": "s2.84",
+      "sentence_id": "s2.85",
       "sentence": "Need is high (99, 91 and 88), but these are large, commoditized yards.",
       "path": "cells.nuclear-extraction.need",
       "filter": null,
@@ -1025,7 +1025,7 @@
     {
       "id": "c86",
       "section": 2,
-      "sentence_id": "s2.84",
+      "sentence_id": "s2.85",
       "sentence": "Need is high (99, 91 and 88), but these are large, commoditized yards.",
       "path": "cells.electric-grid-extraction.need",
       "filter": null,
@@ -1037,7 +1037,7 @@
     {
       "id": "c87",
       "section": 2,
-      "sentence_id": "s2.84",
+      "sentence_id": "s2.85",
       "sentence": "Need is high (99, 91 and 88), but these are large, commoditized yards.",
       "path": "cells.solar-extraction.need",
       "filter": null,
@@ -1049,7 +1049,7 @@
     {
       "id": "c88",
       "section": 2,
-      "sentence_id": "s2.88",
+      "sentence_id": "s2.89",
       "sentence": "Wafers and PV cells and polysilicon refining are not Low-fence cases: they read Watch as whole steps, but their cell, wafer and polysilicon layers read Preserve and Catch Up.",
       "path": "cells.solar-components.name",
       "filter": "cap",
@@ -1061,7 +1061,7 @@
     {
       "id": "c89",
       "section": 2,
-      "sentence_id": "s2.88",
+      "sentence_id": "s2.89",
       "sentence": "Wafers and PV cells and polysilicon refining are not Low-fence cases: they read Watch as whole steps, but their cell, wafer and polysilicon layers read Preserve and Catch Up.",
       "path": "cells.solar-refining.name",
       "filter": null,
@@ -4770,11 +4770,11 @@
       "id": "c398",
       "section": 0,
       "sentence_id": "a.2",
-      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.",
+      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis.",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -5010,7 +5010,7 @@
       "id": "c418",
       "section": 0,
       "sentence_id": "a.45",
-      "sentence": "The AIB status 'allied supply covers the need' for rare-earth and battery-metal refining describes the allied model, not ample trusted supply: the Secure call rests on a 4% trusted share of world supply.",
+      "sentence": "In rare-earth and battery-metal refining allied supply falls short: the Secure call rests on a 4% trusted share of world graphite refining.",
       "path": "cells.electric-vehicles-refining.trusted_share",
       "filter": null,
       "v": 0.0404,
@@ -13794,11 +13794,11 @@
       "id": "c1150",
       "section": 0,
       "sentence_id": "a.816",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.batteries-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers battery mineral mining"
     },
@@ -13914,11 +13914,11 @@
       "id": "c1160",
       "section": 0,
       "sentence_id": "a.826",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.electric-vehicles-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers EV mineral mining"
     },
@@ -14646,11 +14646,11 @@
       "id": "c1221",
       "section": 0,
       "sentence_id": "a.897",
-      "sentence": "16 December 2026",
+      "sentence": "23 December 2026",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -14810,7 +14810,7 @@
       "id": "s1.14",
       "section": 1,
       "kind": "choice",
-      "text": "Source battery and EV minerals from Australia and Canada, where allied supply covers the need."
+      "text": "Source battery and EV minerals from Australia and Canada; how much of the need they can meet is not measured."
     },
     {
       "id": "s1.15",
@@ -15182,238 +15182,244 @@
       "id": "s2.49",
       "section": 2,
       "kind": "p",
-      "text": "Battery mineral mining and EV mineral mining have high need and no top-quarter position, and allied supply covers the need: source them from Australia and Canada."
+      "text": "Battery mineral mining and EV mineral mining have high need and no top-quarter position: source them from Australia and Canada."
     },
     {
       "id": "s2.50",
       "section": 2,
       "kind": "p",
-      "text": "Shared capabilities."
+      "text": "How much of the need these partners can meet is not measured."
     },
     {
       "id": "s2.51",
       "section": 2,
       "kind": "p",
-      "text": "Some physical capabilities sit in several technology chains, and their calls differ because supply-chain need or evidence differs by technology."
+      "text": "Shared capabilities."
     },
     {
       "id": "s2.52",
       "section": 2,
       "kind": "p",
-      "text": "The table keeps the national reading apart from what allies rely on the United States for."
+      "text": "Some physical capabilities sit in several technology chains, and their calls differ because supply-chain need or evidence differs by technology."
     },
     {
       "id": "s2.53",
       "section": 2,
-      "kind": "th",
-      "text": "Shared capability"
+      "kind": "p",
+      "text": "The table keeps the national reading apart from what allies rely on the United States for."
     },
     {
       "id": "s2.54",
       "section": 2,
       "kind": "th",
-      "text": "Steps and their choices"
+      "text": "Shared capability"
     },
     {
       "id": "s2.55",
       "section": 2,
       "kind": "th",
-      "text": "National reading"
+      "text": "Steps and their choices"
     },
     {
       "id": "s2.56",
       "section": 2,
       "kind": "th",
-      "text": "AIB role"
+      "text": "National reading"
     },
     {
       "id": "s2.57",
       "section": 2,
-      "kind": "gtd",
-      "text": "Semiconductor manufacturing equipment"
+      "kind": "th",
+      "text": "AIB role"
     },
     {
       "id": "s2.58",
       "section": 2,
       "kind": "gtd",
-      "text": "wafers and PV cells (Watch) and PV modules and inverters (Preserve)"
+      "text": "Semiconductor manufacturing equipment"
     },
     {
       "id": "s2.59",
       "section": 2,
       "kind": "gtd",
-      "text": "The choices differ within the same technology with each step's own measures (wafers and PV cells: need 21, value 59, position 91; PV modules and inverters: need 17, value 65, position 96)"
+      "text": "wafers and PV cells (Watch) and PV modules and inverters (Preserve)"
     },
     {
       "id": "s2.60",
       "section": 2,
       "kind": "gtd",
-      "text": "Supplier: 15% of world exports or production of semiconductor manufacturing equipment (the AIB measure of the product, not a step's share)"
+      "text": "The choices differ within the same technology with each step's own measures (wafers and PV cells: need 21, value 59, position 91; PV modules and inverters: need 17, value 65, position 96)"
     },
     {
       "id": "s2.61",
       "section": 2,
       "kind": "gtd",
-      "text": "Insulators & bushings"
+      "text": "Supplier: 15% of world exports or production of semiconductor manufacturing equipment (the AIB measure of the product, not a step's share)"
     },
     {
       "id": "s2.62",
       "section": 2,
       "kind": "gtd",
-      "text": "grid components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve)"
+      "text": "Insulators & bushings"
     },
     {
       "id": "s2.63",
       "section": 2,
       "kind": "gtd",
-      "text": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92)"
+      "text": "grid components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve)"
     },
     {
       "id": "s2.64",
       "section": 2,
       "kind": "gtd",
-      "text": "Allies need new capacity here (BUILD); no supplier role"
+      "text": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92)"
     },
     {
       "id": "s2.65",
       "section": 2,
       "kind": "gtd",
-      "text": "Power electronics components"
+      "text": "Allies need new capacity here (BUILD); no supplier role"
     },
     {
       "id": "s2.66",
       "section": 2,
       "kind": "gtd",
-      "text": "grid components (Preserve); EV drivetrain components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve)"
+      "text": "Power electronics components"
     },
     {
       "id": "s2.67",
       "section": 2,
       "kind": "gtd",
-      "text": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; EV drivetrain components: need 58, value 74, position 99; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92)"
+      "text": "grid components (Preserve); EV drivetrain components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve)"
     },
     {
       "id": "s2.68",
       "section": 2,
       "kind": "gtd",
-      "text": "Allies need new capacity here (BUILD); no supplier role"
+      "text": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; EV drivetrain components: need 58, value 74, position 99; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92)"
     },
     {
       "id": "s2.69",
       "section": 2,
       "kind": "gtd",
-      "text": "Power semiconductors"
+      "text": "Allies need new capacity here (BUILD); no supplier role"
     },
     {
       "id": "s2.70",
       "section": 2,
       "kind": "gtd",
-      "text": "grid components (Preserve) and wafers and PV cells (Watch)"
+      "text": "Power semiconductors"
     },
     {
       "id": "s2.71",
       "section": 2,
       "kind": "gtd",
-      "text": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91)"
+      "text": "grid components (Preserve) and wafers and PV cells (Watch)"
     },
     {
       "id": "s2.72",
       "section": 2,
       "kind": "gtd",
-      "text": "Allies need new capacity here (BUILD); no supplier role"
+      "text": "The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91)"
     },
     {
       "id": "s2.73",
       "section": 2,
-      "kind": "caption",
-      "text": "Producing steps with both measures (recovery has no position measure)."
+      "kind": "gtd",
+      "text": "Allies need new capacity here (BUILD); no supplier role"
     },
     {
       "id": "s2.74",
       "section": 2,
       "kind": "caption",
-      "text": "Dashed lines mark the value bar (60) and the top quarter (75)."
+      "text": "Producing steps with both measures (recovery has no position measure)."
     },
     {
       "id": "s2.75",
       "section": 2,
       "kind": "caption",
-      "text": "The Preserve steps cluster at the top right."
+      "text": "Dashed lines mark the value bar (60) and the top quarter (75)."
     },
     {
       "id": "s2.76",
       "section": 2,
       "kind": "caption",
-      "text": "Gas turbines and oil equipment sit above the top-quarter line, and wafers and PV cells just left of the value bar, where its value is capped because it rests on market size alone."
+      "text": "The Preserve steps cluster at the top right."
     },
     {
       "id": "s2.77",
+      "section": 2,
+      "kind": "caption",
+      "text": "Gas turbines and oil equipment sit above the top-quarter line, and wafers and PV cells just left of the value bar, where its value is capped because it rests on market size alone."
+    },
+    {
+      "id": "s2.78",
       "section": 2,
       "kind": "h3",
       "text": "Low fence — what not to prioritize"
     },
     {
-      "id": "s2.78",
+      "id": "s2.79",
       "section": 2,
       "kind": "p",
       "text": "Watch is not a failure: it means affordable, diversified access matters more than domestic production."
     },
     {
-      "id": "s2.79",
+      "id": "s2.80",
       "section": 2,
       "kind": "p",
       "text": "Most of the 14 Watch steps are large, commoditized yards in mining and basic processing, left open even where need is high."
     },
     {
-      "id": "s2.80",
+      "id": "s2.81",
       "section": 2,
       "kind": "li",
       "text": "Gas liquids processing."
     },
     {
-      "id": "s2.81",
+      "id": "s2.82",
       "section": 2,
       "kind": "li",
       "text": "The United States holds 38% of world supply, the largest allied position, and it is a single point of failure for allies."
     },
     {
-      "id": "s2.82",
+      "id": "s2.83",
       "section": 2,
       "kind": "li",
       "text": "Keep it open: the obligation is reliable supply to allies, not a domestic fence."
     },
     {
-      "id": "s2.83",
+      "id": "s2.84",
       "section": 2,
       "kind": "li",
       "text": "Uranium, copper and bauxite, and PV mineral mining."
     },
     {
-      "id": "s2.84",
+      "id": "s2.85",
       "section": 2,
       "kind": "li",
       "text": "Need is high (99, 91 and 88), but these are large, commoditized yards."
     },
     {
-      "id": "s2.85",
+      "id": "s2.86",
       "section": 2,
       "kind": "li",
       "text": "The configured answer is diversified trusted imports and at most a limited, stated capability floor."
     },
     {
-      "id": "s2.86",
+      "id": "s2.87",
       "section": 2,
       "kind": "li",
       "text": "Drilling and pump components and coal-plant components."
     },
     {
-      "id": "s2.87",
+      "id": "s2.88",
       "section": 2,
       "kind": "li",
       "text": "Supply-chain need and value are low, even where the position is in the top quarter: buy competitively."
     },
     {
-      "id": "s2.88",
+      "id": "s2.89",
       "section": 2,
       "kind": "p",
       "text": "Wafers and PV cells and polysilicon refining are not Low-fence cases: they read Watch as whole steps, but their cell, wafer and polysilicon layers read Preserve and Catch Up."
@@ -17084,7 +17090,7 @@
       "id": "a.2",
       "section": 0,
       "kind": "p",
-      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis."
+      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis."
     },
     {
       "id": "a.3",
@@ -17342,7 +17348,7 @@
       "id": "a.45",
       "section": 0,
       "kind": "p",
-      "text": "The AIB status 'allied supply covers the need' for rare-earth and battery-metal refining describes the allied model, not ample trusted supply: the Secure call rests on a 4% trusted share of world supply."
+      "text": "In rare-earth and battery-metal refining allied supply falls short: the Secure call rests on a 4% trusted share of world graphite refining."
     },
     {
       "id": "a.46",
@@ -21968,7 +21974,7 @@
       "id": "a.816",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.817",
@@ -22028,7 +22034,7 @@
       "id": "a.826",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.827",
@@ -22454,7 +22460,7 @@
       "id": "a.897",
       "section": 0,
       "kind": "gtd",
-      "text": "16 December 2026"
+      "text": "23 December 2026"
     },
     {
       "id": "a.898",

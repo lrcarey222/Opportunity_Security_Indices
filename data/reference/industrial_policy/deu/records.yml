@@ -34,14 +34,14 @@ records:
 
   - policy_id: EU-HYBRID-SAFEGUARD
     country: DEU
-    policy_name: "EU provisional safeguard measure on imports of certain new hybrid vehicles (in force 1 Dec 2026; duty or quota and regulation to verify)"
+    policy_name: "EU provisional safeguard: import quotas on certain new hybrid cars (1 December 2026 to 18 June 2027)"
     source_database: gta_nipo
-    source_ids: ["GTA NIPO entry 161984 (January 2027 extract)"]
+    source_ids: ["Commission Implementing Regulation (EU) 2026/2614", "GTA NIPO entry 161984 (January 2027 extract)"]
     eu_nipo_ids: [161984]
     announcement_date: 2026-10-30
     implementation_date: 2026-12-01
     status: in_force
-    instrument_type_raw: "safeguard"
+    instrument_type_raw: "provisional safeguard (import quota)"
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
     mappings:
@@ -49,26 +49,25 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: medium, source: "GTA NIPO entry 161984 (January 2027 extract)"}
       targeted_constraints: {value: [import_price_competition], confidence: medium, source: "GTA NIPO entry 161984 (January 2027 extract)"}
-      legal_form: {value: regulation, confidence: medium, source: "GTA NIPO entry 161984 (January 2027 extract)"}
+      legal_form: {value: regulation, confidence: high, source: "Commission Implementing Regulation (EU) 2026/2614"}
       coverage_band: {value: segment, confidence: low, source: "GTA NIPO entry 161984 (January 2027 extract)"}
       owner: {value: "European Commission (DG TRADE)", confidence: high, source: "GTA NIPO entry 161984 (January 2027 extract)"}
-      exit_logic: {value: sunset_or_review, confidence: medium, source: "WTO Agreement on Safeguards: provisional measures last at most 200 days"}
+      exit_logic: {value: sunset_or_review, confidence: high, source: "Commission Implementing Regulation (EU) 2026/2614, art. 1(1)", evidence: "Applies for 200 calendar days from 1 December 2026."}
     spillovers:
       - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises prices of imported hybrid vehicles for buyers.", source: analyst}
-    analyst_notes: "EU-level instrument. Added 2026-12-18 from the GTA NIPO January 2027 extract (verify the implementing regulation, the measure's form and the product scope). Shares the trade-remedy mechanism with EU-BEV-CVD on the same cell, so it adds evidence but not coverage."
-    record_status: pilot_unreviewed
+    analyst_notes: "EU-level instrument. A quota, not an added duty: imports inside the quota pay the normal customs duty, and imports beyond it are not allowed (art. 1). Quotas are managed by quarter. Iceland, Liechtenstein, Norway, Ukraine, Kenya and listed developing countries are exempt, except China, Türkiye, Mexico and Morocco, which have their own quotas. Shares the trade-remedy mechanism with EU-BEV-CVD on the same cell, so it adds evidence but not coverage."
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SOLAR-GLASS
     country: DEU
-    policy_name: "EU AD/CVD on solar glass from China"
+    policy_name: "EU AD/CVD on solar glass from China (repealed 22 October 2026)"
     source_database: gta_nipo
-    source_ids: ["EU trade defence"]
-    status: in_force
+    source_ids: ["Commission Implementing Regulation (EU) 2026/2314", "Commission Implementing Regulation (EU) 2026/2310"]
+    status: repealed
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
-    mappings:
-      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+    mappings: []
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
@@ -77,7 +76,7 @@ records:
       owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
-    analyst_notes: "EU-level instrument."
+    analyst_notes: "EU-level instrument. Both duties were repealed from 22 October 2026 (Implementing Regulations (EU) 2026/2314 and 2026/2310) because EU producers had stopped making solar glass. Kept as a record with no mappings, so it is not scored. It covered Solar Components until then."
     record_status: source_checked
 
   - policy_id: EU-ADCVD-SILICON
@@ -105,9 +104,9 @@ records:
 
   - policy_id: EU-ADCVD-GOES
     country: DEU
-    policy_name: "EU anti-dumping duty on grain-oriented electrical steel (China, Japan, Korea, Russia, US)"
+    policy_name: "EU anti-dumping duty on grain-oriented electrical steel (China, Japan, Korea, Russia, US), with a provisional safeguard on most origins from 25 September 2026"
     source_database: gta_nipo
-    source_ids: ["EU trade defence"]
+    source_ids: ["Commission Implementing Regulation (EU) 2022/58", "Commission Implementing Regulation (EU) 2026/2133"]
     eu_nipo_ids: [18927, 154058]
     status: in_force
     instrument_type_raw: "trade remedy"
@@ -124,7 +123,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers:
       - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises electrical-steel costs for transformer makers.", source: analyst}
-    analyst_notes: "EU-level instrument."
+    analyst_notes: "EU-level instrument. A provisional safeguard (tariff quotas, then a duty) applies for 155 days from 25 September 2026. The anti-dumping duty is not collected in that time because it is lower. The safeguard also covers steel laminations and cores, alone or inside transformers; those cells are not mapped here and need a decision."
     record_status: source_checked
 
   - policy_id: EU-ADCVD-WIND-TOWERS
@@ -152,9 +151,9 @@ records:
 
   - policy_id: EU-ADCVD-SEAMLESS-PIPES
     country: DEU
-    policy_name: "EU anti-dumping duties on seamless pipes and tubes (China, Russia, Ukraine; stainless from China)"
+    policy_name: "EU anti-dumping duties on seamless pipes and tubes (large pipes and stainless pipes from China; smaller pipes from Russia)"
     source_database: gta_nipo
-    source_ids: ["EU trade defence"]
+    source_ids: ["Commission Implementing Regulation (EU) 2023/1450", "Commission Implementing Regulation (EU) 2024/1475", "Commission Implementing Regulation (EU) 2024/3193"]
     eu_nipo_ids: [13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748]
     status: in_force
     instrument_type_raw: "trade remedy"
@@ -171,7 +170,7 @@ records:
       owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
-    analyst_notes: "EU-level instrument."
+    analyst_notes: "EU-level instrument. China: carbon-steel pipes above 406.4 mm and stainless pipes. Russia: pipes up to 406.4 mm. The duty on smaller Chinese pipes was repealed by Regulation (EU) 2021/1053. The 2024 renewal covers Russia only; the duty on Ukraine expired on 3 October 2023 (German trade agency GTAI, citing the Official Journal of 2 October 2023; the notice itself was not opened)."
     record_status: source_checked
 
   - policy_id: EU-ADCVD-ALUMINIUM-FOIL
@@ -695,7 +694,6 @@ records:
     instrument_archetype: concessional_loan
     stated_objectives: [competitiveness, deployment]
     mappings:
-      - {tech: Solar, stage: Refining, reach: direct, confidence: high, note: "Wacker polysilicon."}
       - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "BASF P-CAM demo plant."}
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
@@ -713,7 +711,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "European Investment Bank"}
       owner: {value: "EIB / EIF", confidence: high, source: "European Investment Bank"}
     spillovers: []
-    analyst_notes: "EU-level lender; country-specific loans folded from GTA NIPO."
+    analyst_notes: "EU-level lender; country-specific loans folded from GTA NIPO. Solar Refining was removed on 2026-12-23: the Wacker loan (EIB project 20230306, EUR 150m, signed 1 December 2023) is for semiconductor-grade polysilicon and the project page does not mention solar."
     record_status: source_checked
 
   - policy_id: EU-BATTERY-BOOSTER

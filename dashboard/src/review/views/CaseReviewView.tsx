@@ -367,7 +367,7 @@ function CaseReview({ c }: { c: ReviewCase }) {
 
   const submit = async () => {
     const at = now();
-    if (stepErrorsV2(s).length) {
+    if (stepErrorsV2(s, prior.differs).length) {
       setTried(true);
       return;
     }
@@ -404,7 +404,7 @@ function CaseReview({ c }: { c: ReviewCase }) {
     dispatch({ type: 'next', at });
   };
 
-  const advance = () => (stepErrorsV2(s).length ? setTried(true) : dispatch({ type: 'next', at: now() }));
+  const advance = () => (stepErrorsV2(s, prior.differs).length ? setTried(true) : dispatch({ type: 'next', at: now() }));
   const nextButton = (label = 'Continue') =>
     s.step === lastBeforeDone ? (
       <button type="button" className="btn btn-primary" disabled={sending} onClick={() => void submit()}>
@@ -420,7 +420,7 @@ function CaseReview({ c }: { c: ReviewCase }) {
       {label}
     </button>
   );
-  const errors = tried ? stepErrorsV2(s) : [];
+  const errors = tried ? stepErrorsV2(s, prior.differs) : [];
   const nextCase = ctx.assignments.find((x) => x.case_id !== c.case_id && ctx.statusOf(x.case_id) !== 'submitted') ?? null;
 
   return (

@@ -102,7 +102,7 @@
       "id": "c9",
       "section": 1,
       "sentence_id": "s1.18",
-      "sentence": "Battery and EV minerals from trusted producers such as Australia, the United States and Canada, and wind materials, where allied supply falls short.",
+      "sentence": "Battery and EV minerals from trusted producers such as Australia, the United States and Canada; how much of the need they can meet is not measured.",
       "path": "cells.batteries-extraction.partners",
       "filter": null,
       "v": ["Australia", "the United States", "Canada"],
@@ -113,7 +113,7 @@
     {
       "id": "c10",
       "section": 1,
-      "sentence_id": "s1.28",
+      "sentence_id": "s1.29",
       "sentence": "A corner flag marks a mixed step whose named parts sit behind a different fence: in PV modules and inverters, the inverter firmware is Secure, the step Catch Up and conventional modules Watch.",
       "path": "cells.solar-assembly.name",
       "filter": null,
@@ -918,7 +918,7 @@
       "id": "c77",
       "section": 2,
       "sentence_id": "s2.59",
-      "sentence": "So dependence should be deliberate and spread across trusted producers such as Australia, the United States and Canada; allied supply covers the need.",
+      "sentence": "So dependence should be deliberate and spread across trusted producers such as Australia, the United States and Canada; how much of the need they can meet is not measured.",
       "path": "cells.batteries-extraction.partners",
       "filter": null,
       "v": ["Australia", "the United States", "Canada"],
@@ -3798,11 +3798,11 @@
       "id": "c317",
       "section": 0,
       "sentence_id": "a.2",
-      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.",
+      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis.",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -13050,11 +13050,11 @@
       "id": "c1088",
       "section": 0,
       "sentence_id": "a.833",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.batteries-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers battery mineral mining"
     },
@@ -13290,11 +13290,11 @@
       "id": "c1108",
       "section": 0,
       "sentence_id": "a.853",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.electric-vehicles-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers EV mineral mining"
     },
@@ -14094,11 +14094,11 @@
       "id": "c1175",
       "section": 0,
       "sentence_id": "a.930",
-      "sentence": "16 December 2026",
+      "sentence": "23 December 2026",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -14282,82 +14282,88 @@
       "id": "s1.18",
       "section": 1,
       "kind": "choice",
-      "text": "Battery and EV minerals from trusted producers such as Australia, the United States and Canada, and wind materials, where allied supply falls short."
+      "text": "Battery and EV minerals from trusted producers such as Australia, the United States and Canada; how much of the need they can meet is not measured."
     },
     {
       "id": "s1.19",
       "section": 1,
       "kind": "choice",
-      "text": "With developing partners, add trusted battery and wind capacity through development finance and offtake."
+      "text": "Wind materials, where allied supply falls short."
     },
     {
       "id": "s1.20",
       "section": 1,
       "kind": "choice",
-      "text": "Deploy / stay open."
+      "text": "With developing partners, add trusted battery and wind capacity through development finance and offtake."
     },
     {
       "id": "s1.21",
       "section": 1,
       "kind": "choice",
-      "text": "Push nuclear and solar power and EV adoption, a High deployment priority, and deploy more wind, geothermal, storage and grid networks, a Medium one, buying commodity hardware competitively from trusted suppliers, with security conditions on connected equipment."
+      "text": "Deploy / stay open."
     },
     {
       "id": "s1.22",
       "section": 1,
       "kind": "choice",
-      "text": "Leave open wafers and PV cells, polysilicon refining and gas-plant equipment."
+      "text": "Push nuclear and solar power and EV adoption, a High deployment priority, and deploy more wind, geothermal, storage and grid networks, a Medium one, buying commodity hardware competitively from trusted suppliers, with security conditions on connected equipment."
     },
     {
       "id": "s1.23",
       "section": 1,
-      "kind": "p",
-      "text": "In Figure 1, Secure and Partner in the first column mark the fuels and minerals Japan must import."
+      "kind": "choice",
+      "text": "Leave open wafers and PV cells, polysilicon refining and gas-plant equipment."
     },
     {
       "id": "s1.24",
       "section": 1,
       "kind": "p",
-      "text": "The middle columns hold its Preserve and most of its Catch Up cases, and deployment its High and Medium deployment priorities."
+      "text": "In Figure 1, Secure and Partner in the first column mark the fuels and minerals Japan must import."
     },
     {
       "id": "s1.25",
       "section": 1,
       "kind": "p",
-      "text": "The orange corner flags mark High-fence parts inside other steps, from control software and reactor controls to rare-earth magnets and separation."
+      "text": "The middle columns hold its Preserve and most of its Catch Up cases, and deployment its High and Medium deployment priorities."
     },
     {
       "id": "s1.26",
       "section": 1,
       "kind": "p",
-      "text": "Violet flags mark Catch Up layers inside Watch steps, such as solar-grade polysilicon and grain-oriented electrical steel; they inherit their steps' anchors."
+      "text": "The orange corner flags mark High-fence parts inside other steps, from control software and reactor controls to rare-earth magnets and separation."
     },
     {
       "id": "s1.27",
       "section": 1,
-      "kind": "caption",
-      "text": "Each cell is a supply-chain step of a technology, colored by its strategic choice."
+      "kind": "p",
+      "text": "Violet flags mark Catch Up layers inside Watch steps, such as solar-grade polysilicon and grain-oriented electrical steel; they inherit their steps' anchors."
     },
     {
       "id": "s1.28",
       "section": 1,
       "kind": "caption",
-      "text": "A corner flag marks a mixed step whose named parts sit behind a different fence: in PV modules and inverters, the inverter firmware is Secure, the step Catch Up and conventional modules Watch."
+      "text": "Each cell is a supply-chain step of a technology, colored by its strategic choice."
     },
     {
       "id": "s1.29",
       "section": 1,
       "kind": "caption",
-      "text": "A dotted outline marks a review case, a call resting on low confidence, a review flag, a thin anchor or a known data artifact."
+      "text": "A corner flag marks a mixed step whose named parts sit behind a different fence: in PV modules and inverters, the inverter firmware is Secure, the step Catch Up and conventional modules Watch."
     },
     {
       "id": "s1.30",
       "section": 1,
       "kind": "caption",
-      "text": "Steps marked n.a."
+      "text": "A dotted outline marks a review case, a call resting on low confidence, a review flag, a thin anchor or a known data artifact."
     },
     {
       "id": "s1.31",
+      "section": 1,
+      "kind": "caption",
+      "text": "Steps marked n.a."
+    },
+    {
+      "id": "s1.32",
       "section": 1,
       "kind": "caption",
       "text": "lack the data for a call."
@@ -14714,7 +14720,7 @@
       "id": "s2.59",
       "section": 2,
       "kind": "p",
-      "text": "So dependence should be deliberate and spread across trusted producers such as Australia, the United States and Canada; allied supply covers the need."
+      "text": "So dependence should be deliberate and spread across trusted producers such as Australia, the United States and Canada; how much of the need they can meet is not measured."
     },
     {
       "id": "s2.60",
@@ -16178,7 +16184,7 @@
       "id": "a.2",
       "section": 0,
       "kind": "p",
-      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis."
+      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis."
     },
     {
       "id": "a.3",
@@ -21164,7 +21170,7 @@
       "id": "a.833",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.834",
@@ -21284,7 +21290,7 @@
       "id": "a.853",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.854",
@@ -21746,7 +21752,7 @@
       "id": "a.930",
       "section": 0,
       "kind": "gtd",
-      "text": "16 December 2026"
+      "text": "23 December 2026"
     },
     {
       "id": "a.931",

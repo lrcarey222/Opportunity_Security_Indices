@@ -93,7 +93,8 @@ ia_explorer_bundle <- function(comp, views, queries, coverage, as_of, raw = NULL
   # `raw`: the registries as read from YAML (nested fields intact), so the page can render enacting laws,
   # funding lines and histories as text instead of flattened strings. Falls back to the flat tables.
   pick <- function(n) if (!is.null(raw[[n]]) && length(raw[[n]])) raw[[n]] else df_rows(comp$registries[[n]])
-  list(
+  eul <- comp$xw$eu_program_link   # member state Atlases only
+  c(list(
     meta = list(schema = "neis-institutional-atlas-explorer/0.1.0", as_of = as_of,
                 status = "AI-provisional: not researcher-verified", baseline_congress = comp$vocab$baseline_congress,
                 country = { cc <- ia_country(comp$vocab); c(list(iso3 = cc$iso3, name = cc$name, atlas_title = cc$atlas_title,
@@ -112,5 +113,5 @@ ia_explorer_bundle <- function(comp, views, queries, coverage, as_of, raw = NULL
     views = lapply(views[c("institution_x_instrument", "institution_x_sector", "instrument_x_node", "authority_x_sector",
                            "committee_x_instrument", "committee_x_sector")], df_rows),
     queries = queries, coverage = coverage
-  )
+  ), if (!is.null(eul) && nrow(eul)) list(eu_links = eul[c("program_id", "eu_program_id", "eu_program_name", "relation", "note", "verification_status")]))
 }

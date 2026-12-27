@@ -39,7 +39,7 @@
 "trade_revenue_2035_cells_nmc","*",149.298116274165,"trade regime cells_only (research/price_deployment_parameters.csv) [D/J]"
 "trade_revenue_2035_cam_lfp","*",37.3143632776147,"trade regime cells_only (research/price_deployment_parameters.csv) [D/J]"
 "trade_revenue_2035_aam","*",20.0315431878107,"trade regime cells_only (research/price_deployment_parameters.csv) [D/J]"
-"trade_foreign_rent_pv_usd_m","*",3918.89500612521,"trade regime cells_only (research/price_deployment_parameters.csv) [D/J]"
+"trade_foreign_rent_pv_usd_m","*",3761.41825100704,"trade regime cells_only (research/price_deployment_parameters.csv) [D/J]"
 "trade_deployment_emissions_mt_2035","*",4.3201750451851,"trade regime cells_only (research/price_deployment_parameters.csv) [D/J]"
 "trade_deployment_emissions_mt_cum","*",97.790973548274,"trade regime cells_only (research/price_deployment_parameters.csv) [D/J]"
 "cutoff_probability_annual","*",0.05,"annual probability of the cutoff, for transition potential per year [J]"

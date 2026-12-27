@@ -156,7 +156,7 @@ Programs per priority sector by coverage basis (independently sourced rows only)
 | Solar | 14 |  6 | 2 |
 | Wind | 13 |  5 | 1 |
 
-Of 103 inherited Industrial Policy Strength mappings, 86 independently supported, 5 indirect or potential only, 12 no independent evidence. Verdicts of the AI mapping review: 85 confirmed, 2 not reviewed, 1 outdated, 4 reclassified, 9 too broad, 2 unsupported. Suggested corrections to the inventory are listed in docs/institutional_atlas/eu/IPS_CORRECTIONS_RECOMMENDED.md; its scoring method is unchanged.
+Of 101 inherited Industrial Policy Strength mappings, 85 independently supported, 5 indirect or potential only, 11 no independent evidence. Verdicts of the AI mapping review: 85 confirmed, 2 not reviewed, 4 reclassified, 9 too broad, 1 unsupported. Suggested corrections to the inventory are listed in docs/institutional_atlas/eu/IPS_CORRECTIONS_RECOMMENDED.md; its scoring method is unchanged.
 
 **Exhibit 5a. Sector coverage: formal eligibility and explicit targeting**
 

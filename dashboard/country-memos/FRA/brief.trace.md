@@ -21,7 +21,7 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 
 - `cells.nuclear-refining.export_share` = 38% | posture detail cells[] (need components and trade) | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate
 
-**s1.20** Battery and EV minerals from trusted producers such as Canada, the United States and Australia; allied supply covers the need.
+**s1.20** Battery and EV minerals from trusted producers such as Canada, the United States and Australia; how much of the need they can meet is not measured.
 
 - `cells.batteries-extraction.partners` = Canada, the United States and Australia | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate; partner evidence moderate
 
@@ -57,7 +57,7 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 - `cells.electric-vehicles-refining.trusted_share` = 4% | posture detail cells[] (need components and trade) | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate
 - `cells.electric-vehicles-refining.reconstitution` = more than three years | posture detail cells[] (need components and trade) | Yards & Fences node attributes: standardization, learning, industrial commons and control layers, curated by the authors from public sources | evidence: position evidence strong; choice confidence moderate
 
-**s2.17** Offtake and co-investment with allies such as Australia, the United States and Japan, where allied supply covers the need; stockpiles; adversary-source limits, phased in as trusted supply qualifies.
+**s2.17** Offtake and co-investment with allies such as Australia, the United States and Japan, where allied supply falls short; stockpiles; adversary-source limits, phased in as trusted supply qualifies.
 
 - `cells.electric-vehicles-refining.partners` = Australia, the United States and Japan | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate; partner evidence moderate
 
@@ -186,110 +186,110 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 - `cells.electric-grid-assembly.name` = transformers, switchgear and cables | posture core meta.phrases / meta.stage_display | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: position evidence moderate; choice confidence low
 - `cells.electric-grid-assembly.review` = low confidence | derived: country_brief_review() over core cells.conf, fl, detail pathway_basis, dn_confidence and config review_cells | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: position evidence moderate; choice confidence low
 
-**s2.57** France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia; allied supply covers the need.
+**s2.57** France holds 0% of world supply in battery and EV minerals and no pathway to scale it, so it should depend deliberately on trusted producers such as Canada, the United States and Australia.
 
 - `cells.batteries-extraction.share` = 0% | posture detail cells[].home_share | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate
 - `cells.batteries-extraction.partners` = Canada, the United States and Australia | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate; partner evidence moderate
 
-**s2.58** Its largest supplier today, Gabon, a member of the trusted network, is not among them.
+**s2.59** France's largest supplier today, Gabon, a member of the trusted network, is not among them.
 
 - `cells.batteries-extraction.top_supplier` = Gabon | posture detail cells[] (need components and trade) | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate
 
-**s2.59** Waste-oil recovery reads Partner on low confidence, a review case.
+**s2.60** Waste-oil recovery reads Partner on low confidence, a review case.
 
 - `cells.oil-recovery.name` = Waste-oil recovery | posture core meta.phrases / meta.stage_display | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: choice confidence low
 - `cells.oil-recovery.review` = low confidence | derived: country_brief_review() over core cells.conf, fl, detail pathway_basis, dn_confidence and config review_cells | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: choice confidence low
 
-**s2.66** Uranium conversion & enrichment
+**s2.67** Uranium conversion & enrichment
 
 - `shared.uranium-conversion-and-enrichment.label` = Uranium conversion & enrichment | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.67** uranium mining (Watch) and uranium conversion and enrichment (Preserve)
+**s2.68** uranium mining (Watch) and uranium conversion and enrichment (Preserve)
 
 - `shared.uranium-conversion-and-enrichment.steps` = uranium mining (Watch) and uranium conversion and enrichment (Preserve) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.68** The choices differ within the same technology with each step's own measures (uranium mining: need 99, value 43, position 0; uranium conversion and enrichment: need 61, value 64, position 95)
+**s2.69** The choices differ within the same technology with each step's own measures (uranium mining: need 99, value 43, position 0; uranium conversion and enrichment: need 61, value 64, position 95)
 
 - `shared.uranium-conversion-and-enrichment.reading` = The choices differ within the same technology with each step's own measures (uranium mining: need 99, value 43, position 0; uranium conversion and enrichment: need 61, value 64, position 95) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.69** Supplier: 12% of world exports or production of uranium conversion & enrichment (the AIB measure of the product, not a step's share)
+**s2.70** Supplier: 12% of world exports or production of uranium conversion & enrichment (the AIB measure of the product, not a step's share)
 
 - `shared.uranium-conversion-and-enrichment.aib_role` = Supplier: 12% of world exports or production of uranium conversion & enrichment (the AIB measure of the product, not a step's share) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.70** AC generators
+**s2.71** AC generators
 
 - `shared.ac-generators.label` = AC generators | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.71** drilling rigs, tankers and oil equipment (Watch) and blades, towers and nacelle parts (Preserve)
+**s2.72** drilling rigs, tankers and oil equipment (Watch) and blades, towers and nacelle parts (Preserve)
 
 - `shared.ac-generators.steps` = drilling rigs, tankers and oil equipment (Watch) and blades, towers and nacelle parts (Preserve) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.72** The choices differ across technologies with each step's own measures (drilling rigs, tankers and oil equipment: need 42, value 54, position 46; blades, towers and nacelle parts: need 33, value 71, position 86)
+**s2.73** The choices differ across technologies with each step's own measures (drilling rigs, tankers and oil equipment: need 42, value 54, position 46; blades, towers and nacelle parts: need 33, value 71, position 86)
 
 - `shared.ac-generators.reading` = The choices differ across technologies with each step's own measures (drilling rigs, tankers and oil equipment: need 42, value 54, position 46; blades, towers and nacelle parts: need 33, value 71, position 86) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.73** Allies need new capacity here (BUILD); supplier: 6% of world exports or production of AC generators (the product behind its lead role in Permanent Magnets & Drive Systems)
+**s2.74** Allies need new capacity here (BUILD); supplier: 6% of world exports or production of AC generators (the product behind its lead role in Permanent Magnets & Drive Systems)
 
 - `shared.ac-generators.aib_role` = Allies need new capacity here (BUILD); supplier: 6% of world exports or production of AC generators (the product behind its lead role in Permanent Magnets & Drive Systems) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.74** Accumulator parts & separators
+**s2.75** Accumulator parts & separators
 
 - `shared.accumulator-parts-and-separators.label` = Accumulator parts & separators | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.75** battery components (Preserve, review: low confidence) and EV drivetrain components (Catch Up)
+**s2.76** battery components (Preserve, review: low confidence) and EV drivetrain components (Catch Up)
 
 - `shared.accumulator-parts-and-separators.steps` = battery components (Preserve, review: low confidence) and EV drivetrain components (Catch Up) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.76** Catch Up; the Preserve call is a review case
+**s2.77** Catch Up; the Preserve call is a review case
 
 - `shared.accumulator-parts-and-separators.reading` = Catch Up; the Preserve call is a review case | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.77** Allies need new capacity here (BUILD); no supplier role
+**s2.78** Allies need new capacity here (BUILD); no supplier role
 
 - `shared.accumulator-parts-and-separators.aib_role` = Allies need new capacity here (BUILD); no supplier role | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.78** Electricity meters
+**s2.79** Electricity meters
 
 - `shared.electricity-meters.label` = Electricity meters | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.79** transformers, switchgear and cables (Catch Up, review: low confidence); PV modules and inverters (Catch Up, review: low confidence); and wind turbines (Preserve)
+**s2.80** transformers, switchgear and cables (Catch Up, review: low confidence); PV modules and inverters (Catch Up, review: low confidence); and wind turbines (Preserve)
 
 - `shared.electricity-meters.steps` = transformers, switchgear and cables (Catch Up, review: low confidence); PV modules and inverters (Catch Up, review: low confidence); and wind turbines (Preserve) | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.80** Preserve; the Catch Up calls are a review case
+**s2.81** Preserve; the Catch Up calls are a review case
 
 - `shared.electricity-meters.reading` = Preserve; the Catch Up calls are a review case | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.81** Allies need new capacity here (BUILD); no supplier role
+**s2.82** Allies need new capacity here (BUILD); no supplier role
 
 - `shared.electricity-meters.aib_role` = Allies need new capacity here (BUILD); no supplier role | derived: AIB nodes[].yfCells shared by several steps, with the steps' choices (country_brief_shared_capabilities()) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: derived
 
-**s2.83** Dashed lines mark the value bar (60) and the top quarter (75).
+**s2.84** Dashed lines mark the value bar (60) and the top quarter (75).
 
 - `meta.bars.prize` = 60 | posture core meta.thresholds | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: derived
 - `meta.bars.cp` = 75 | posture core meta.thresholds | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: derived
 
-**s2.85** Wafers and PV cells hold a top-quarter position (85) but read Watch on low need and a value just under the bar.
+**s2.86** Wafers and PV cells hold a top-quarter position (85) but read Watch on low need and a value just under the bar.
 
 - `cells.solar-components.name` = Wafers and PV cells | posture core meta.phrases / meta.stage_display | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: position evidence moderate; choice confidence high
 - `cells.solar-components.cp` = 85 | posture core cells.cp (Competitive Position among contenders) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence moderate; choice confidence high
 
-**s2.91** Need for wafers and cells is low (18), their trade codes include chip-industry codes, and their cell layers read Preserve only on the step's position (85), which those codes inflate.
+**s2.92** Need for wafers and cells is low (18), their trade codes include chip-industry codes, and their cell layers read Preserve only on the step's position (85), which those codes inflate.
 
 - `cells.solar-components.need` = 18 | posture core cells.need (supply-chain need) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence moderate; choice confidence high
 - `cells.solar-components.cp` = 85 | posture core cells.cp (Competitive Position among contenders) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence moderate; choice confidence high
 
-**s2.92** France has no measurable position in polysilicon refining (0), and its solar-grade layer's Catch Up rests on the step's export share alone.
+**s2.93** France has no measurable position in polysilicon refining (0), and its solar-grade layer's Catch Up rests on the step's export share alone.
 
 - `cells.solar-refining.cp` = 0 | posture core cells.cp (Competitive Position among contenders) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence high
 
-**s2.95** Yet 7 economies count France as their best-placed trusted partner for coal-plant equipment, where it holds 9% of world supply: a supplier role to keep reliable through competition, not a fence.
+**s2.96** Yet 7 economies count France as their best-placed trusted partner for coal-plant equipment, where it holds 9% of world supply: a supplier role to keep reliable through competition, not a fence.
 
 - `aib.recommended_by.coal-assembly.n` = 7 | posture core cells.p1 (best-placed trusted partner of every economy) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: AIB model run
 - `cells.coal-assembly.name` = coal-plant equipment | posture core meta.phrases / meta.stage_display | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: position evidence moderate; choice confidence high
 - `cells.coal-assembly.share` = 9% | posture detail cells[].home_share | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence moderate; choice confidence high
 
-**s2.97** Need is very high (99), and Kazakhstan, the largest potentially coercive supplier, provides 34% of imports.
+**s2.98** Need is very high (99), and Kazakhstan, the largest potentially coercive supplier, provides 34% of imports.
 
 - `cells.nuclear-extraction.need` = 99 | posture core cells.need (supply-chain need) | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate
 - `cells.nuclear-extraction.top_supplier` = Kazakhstan | posture detail cells[] (need components and trade) | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate
@@ -402,7 +402,7 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 - `aib.compacts.SC-MAGNETS.core_makers` = Germany, Japan, the United States and Mexico | AIB strategic.compactRoles and strategic.compacts[].core | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: AIB model run
 - `cells.electric-vehicles-refining.partners` = Australia, the United States and Japan | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate; partner evidence moderate
 
-**s3.43** France relies on partners in battery minerals and in magnets, and in both the AIB finds that allied supply covers the need, for magnets from Australia, the United States and Japan.
+**s3.43** France relies on partners in battery minerals, where allied supply is not measured, and in magnets, where it falls short and comes from Australia, the United States and Japan.
 
 - `cells.electric-vehicles-refining.partners` = Australia, the United States and Japan | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate; partner evidence moderate
 
@@ -856,9 +856,9 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 - `dev.rows.r3.partner` = Viet Nam | devpart-<ISO3> file (scripts/93; country_devpart.R): pairs, steps and aid comparison | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | OECD Creditor Reporting System: official development assistance by donor, recipient and purpose code, gross disbursements at constant prices, energy, industry and mining purpose codes only, mapped to supply-chain steps by the authors (Components and Assembly share purpose codes; no code funds recycling) | evidence: derived
 - `dev.rows.r3.capability` = EV and charger manufacturing | devpart-<ISO3> file (scripts/93; country_devpart.R): pairs, steps and aid comparison | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | OECD Creditor Reporting System: official development assistance by donor, recipient and purpose code, gross disbursements at constant prices, energy, industry and mining purpose codes only, mapped to supply-chain steps by the authors (Components and Assembly share purpose codes; no code funds recycling) | evidence: derived
 
-**a.2** Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.
+**a.2** Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis.
 
-- `meta.as_of_label` = 16 December 2026 | Country manifest as_of_label | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: derived
+- `meta.as_of_label` = 23 December 2026 | Country manifest as_of_label | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: derived
 
 **a.7** Preserve where Competitive Position is in the top quarter (75) and either Strategic Industrial Value (bar 60) or supply-chain need (bar 67) is high;
 
@@ -3928,9 +3928,9 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 
 - `cells.batteries-extraction.partners` = Canada, the United States and Australia | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate; partner evidence moderate
 
-**a.834** Allied supply covers the need
+**a.834** Allied supply not measured
 
-- `cells.batteries-extraction.aib_status` = Allied supply covers the need | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: position evidence strong; choice confidence moderate
+- `cells.batteries-extraction.aib_status` = Allied supply not measured | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: position evidence strong; choice confidence moderate
 
 **a.835** moderate
 
@@ -3968,9 +3968,9 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 
 - `cells.electric-vehicles-extraction.partners` = Canada, the United States and Australia | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors | evidence: position evidence strong; choice confidence moderate; partner evidence moderate
 
-**a.844** Allied supply covers the need
+**a.844** Allied supply not measured
 
-- `cells.electric-vehicles-extraction.aib_status` = Allied supply covers the need | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: position evidence strong; choice confidence moderate
+- `cells.electric-vehicles-extraction.aib_status` = Allied supply not measured | posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: position evidence strong; choice confidence moderate
 
 **a.845** moderate
 
@@ -4208,9 +4208,9 @@ Each claim of the brief with the dashboard field it comes from, the source datas
 
 - `aib.compacts.SC-HEAT.core` = the United States, Thailand, Germany, Mexico, Japan and Italy | AIB strategic.compactRoles and strategic.compacts[].core | Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors | evidence: AIB model run
 
-**a.914** 16 December 2026
+**a.914** 23 December 2026
 
-- `meta.as_of_label` = 16 December 2026 | Country manifest as_of_label | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: derived
+- `meta.as_of_label` = 23 December 2026 | Country manifest as_of_label | Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors | evidence: derived
 
 **a.916** 48
 

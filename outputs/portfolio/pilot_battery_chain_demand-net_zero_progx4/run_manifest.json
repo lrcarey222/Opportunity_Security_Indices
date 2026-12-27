@@ -1,11 +1,11 @@
 {
   "dataset": "pilot_battery_chain_demand-net_zero_progx4",
   "data_status": "pilot",
-  "inputs_checksum": "072aff8202cc9257000acf1c017aa9970002a3bf0003b767000dcfc84c8f4996154e64300004f35000017a4d0001764043f70449",
-  "git_commit": "6effd515",
+  "inputs_checksum": "071d029302cc9257000acf1c017aa9970002a3bf0003b767000dcfc8659d13d8174d11740004f35000017a4d0001764047c770e2",
+  "git_commit": "f2b209f8",
   "solver": "HiGHS via highs 1.15.1.2",
   "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
-  "quick": true,
-  "runtime_seconds": 1415.5,
+  "quick": false,
+  "runtime_seconds": 6607.6,
   "note": "Pilot: see data_gaps.csv"
 }

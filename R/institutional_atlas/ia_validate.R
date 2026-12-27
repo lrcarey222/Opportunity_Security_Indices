@@ -368,6 +368,14 @@ ia_validate <- function(comp, inp, refs) {
     b <- which(sn$basis %in% "observed_use" & is.na(sn$source_location))
     if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "source_location", "observed use without a source location"))
   }
+  eul <- xw$eu_program_link
+  if (!is.null(eul) && nrow(eul)) {
+    ref("eu_program_link", "program_id", ids$program, "program")
+    b <- which(is.na(eul$eu_program_name))
+    if (length(b)) add(ia_issue("error", "referential_integrity", "eu_program_link", paste0("row ", b + 1), "eu_program_id", paste0("not in the EU Atlas: ", eul$eu_program_id[b])))
+    b <- which(!eul$relation %in% IA_EU_LINK_RELATIONS)
+    if (length(b)) add(ia_issue("error", "invalid_vocabulary", "eu_program_link", paste0("row ", b + 1), "relation", paste0("not in vocab: ", eul$relation[b])))
+  }
   rvw <- xw$ips_mapping_review
   if (!is.null(rvw) && nrow(rvw)) {
     b <- which(!rvw$verdict %in% v$ips_review_verdicts)

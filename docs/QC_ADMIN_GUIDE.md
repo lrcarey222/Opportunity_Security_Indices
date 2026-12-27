@@ -327,6 +327,11 @@ reasoning are most of the cases file.
 and the case file's `data_release`. Rebuilding against new bundles mid-campaign changes snapshots, so
 reviewers would be judging different numbers. Rebuild during a campaign only to fix an error, and note it.
 
+**Rebuilds during round 1.** 2026-12-23, `rel-9872ea79c1a0` to `rel-3f6993ff9bbe`: fixed the label "allied supply
+covers the need", shown where no capacity figure exists. No question, figure or model answer in the 22 cases changed.
+Cases 001 to 013 show a newer "data rebuilt" date, so their `case_snapshot_sha256` changed and reviews made before the
+rebuild read as recorded against an earlier version.
+
 ## 8. Run the automated QC
 
 ### Bundle layer (from `dashboard/`)

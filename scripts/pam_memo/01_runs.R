@@ -70,8 +70,9 @@ if (part == "strategies") {
   for (s in c("all", "us_plus_stock")) for (f in c(0.3, 0.4, 0.6, 0.7, 0.9, 0.95)) jobs[[length(jobs) + 1]] <- list(kind = "strategy", strategy = s, target = paste0("floor:", f))
 } else if (part == "loo") {
   iv <- utils::read.csv(file.path(cfg_dir, "pilot_battery_chain", "interventions.csv"))
-  for (sc in c("B500_2035", "CELLS80_2035")) for (g in c("NONE", "CAML_DOM_CFD", "CAML_ALLY_OFFTAKE", "CELLL_DOM_CFD", "CELLL_ALLY_OFFTAKE", "GRA_STOCKPILE", "GRA_ALLY", "GRA_DOM", "PCAM_ALLY_OFFTAKE"))
+  for (sc in c("B500_2035", "CELLS80_2035")) for (g in c("NONE", "CAML_DOM_CFD", "CAML_ALLY_OFFTAKE", "CELLL_DOM_CFD", "CELLL_ALLY_OFFTAKE", "GRA_STOCKPILE", "GRA_ALLY", "GRA_DOM", "PCAM_DOM_CFD"))
     jobs[[length(jobs) + 1]] <- list(kind = "loo", scenario = sc, removed = g)
+  jobs[[length(jobs) + 1]] <- list(kind = "loo", scenario = "EVVALUE_EXPECTED_2035", removed = "ALL_BUT_STOCKPILES")   # is a stockpile worth having on its own?
 } else {
   P <- bc$plants; pl <- names(P); path <- function(p, f) sprintf("plants.%s.%s", p, f)
   setp <- function(f, fun, which = pl) stats::setNames(lapply(which, function(p) fun(P[[p]][[f]])), path(which, f))
@@ -110,10 +111,10 @@ job <- function(j) {
   }
   if (j$kind == "loo") {
     ds <- load_ds("pilot_battery_chain"); id <- ds$data$interventions$intervention_id
-    rm <- switch(j$removed, NONE = character(0), GRA_ALLY = grep("^GRA_ALLY", id, value = TRUE), GRA_DOM = grep("^GRA_(SYN|NAT)_", id, value = TRUE), with_waves(j$removed, id))
+    rm <- switch(j$removed, NONE = character(0), ALL_BUT_STOCKPILES = id[!is_committed(id) & ds$data$interventions$delivery != "stockpile"], GRA_ALLY = grep("^GRA_ALLY", id, value = TRUE), GRA_DOM = grep("^GRA_(SYN|NAT)_", id, value = TRUE), with_waves(j$removed, id))
     return(one(drop_iv(ds$data, rm), pm_compose_scenario(ds$cfg, j$scenario), list(scenario = j$scenario, removed = j$removed)))
   }
-  tag <- paste0("memo-", gsub("_", "-", j$case)); a <- c(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R"), j$args, paste0("--tag=", tag))
+  tag <- paste0("memo-", gsub("_", "-", j$case)); a <- c(shQuote(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R")), j$args, paste0("--tag=", tag))
   if (length(j$ov)) { tf <- tempfile(fileext = ".yml"); yaml::write_yaml(lapply(j$ov, function(x) if (is.numeric(x)) as.numeric(x) else x), tf, precision = 15)
     tx <- readLines(tf); writeLines(sub("(: *)(-?[0-9]+)\\.0$", "\\1\\2.0", tx), tf); a <- c(a, paste0("--override=", normalizePath(tf, winslash = "/"))) }
   st <- system2(rscript, a, stdout = FALSE, stderr = FALSE)

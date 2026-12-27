@@ -1,0 +1,13 @@
+"committee_id","advanced_manufacturing","batteries","critical_minerals","evs","fossil","geothermal","grid_equipment","hydrogen","industrial_infrastructure","nuclear","research_testing","semiconductors","solar","wind"
+"fr_an_affaires_culturelles",0,0,0,0,0,0,0,0,0,1,1,0,0,0
+"fr_an_affaires_economiques",2,3,3,2,4,1,1,1,1,7,1,2,3,3
+"fr_an_defense",0,0,0,0,0,0,0,0,0,1,0,1,0,0
+"fr_an_developpement_durable",1,0,1,1,1,3,0,0,1,3,0,0,2,1
+"fr_an_finances",1,3,2,2,0,0,0,1,1,0,1,2,1,2
+"fr_an_lois",1,0,1,0,0,1,0,0,0,0,0,0,0,0
+"fr_se_affaires_economiques",2,3,2,2,4,1,1,1,1,4,0,1,3,3
+"fr_se_affaires_etrangeres_defense",0,0,0,0,0,0,0,0,0,1,0,1,0,0
+"fr_se_culture_education",0,0,0,0,0,0,0,0,0,1,1,0,0,0
+"fr_se_developpement_durable",1,0,1,1,1,3,0,0,1,1,0,0,2,1
+"fr_se_finances",1,3,2,2,0,0,0,1,1,0,1,2,1,2
+"fr_se_lois",1,0,1,0,0,1,0,0,0,0,0,0,0,0

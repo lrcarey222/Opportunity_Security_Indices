@@ -195,7 +195,7 @@ words:
   partner_evidence: {high: "strong", moderate: "moderate", low: "weak", none: "none"}
   # the matrix levels of Figure 3
   matrix_level: {essential: "essential", role: "holds a role, substitutable", relies: "relies on partners", gap: "relies on partners; allied supply falls short"}
-  aib_status: {covered: "allied supply covers the need", gap: "allied supply falls short"}
+  aib_status: {covered: "allied supply covers the need", gap: "allied supply falls short", not_measured: "allied supply not measured"}
   anchor:
     direct_supply_share: "a share of world supply"
     direct_export_share: "a share of world exports"

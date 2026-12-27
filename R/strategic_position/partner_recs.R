@@ -130,7 +130,8 @@ sp_hhi_drop <- function(shares, coercive, cand, step = 0.1) {
 # (Competitive Position percentile), _relationship (Friendshore) and _diversification (HHI drop);
 # partner_n_credible, partner_gap, partner_capability_source, partner_evidence_quality, partner_reason,
 # partner_trusted_capacity (credible trusted partners' combined share of world supply),
-# partner_gap_reasons (";"-list of PARTNER_GAP_REASONS) and partner_aib_status (covered | gap).
+# partner_gap_reasons (";"-list of PARTNER_GAP_REASONS) and partner_aib_status (covered | gap | not_measured,
+# sp_partner_aib_status()).
 sp_partner_recs <- function(cells, capability, pairs, compat, cp, imports = NULL, aib_cells = NULL, members = character(), cfg = list()) {
   presence <- cfg$presence_min %||% 0.02
   step <- cfg$diversification_step %||% 0.1
@@ -240,8 +241,22 @@ sp_partner_recs <- function(cells, capability, pairs, compat, cp, imports = NULL
     excessive_concentration = !is.na(conc) & conc >= conc_min
   )
   out$partner_gap_reasons <- apply(r, 1, function(z) if (any(z)) paste(colnames(r)[z], collapse = ";") else NA_character_)
-  out$partner_aib_status <- ifelse(r[, "no_trusted_supplier"] | r[, "single_credible_supplier"] | r[, "insufficient_allied_capacity"], "gap", "covered")
+  out$partner_aib_status <- sp_partner_aib_status(out$partner_n_credible, out$partner_trusted_capacity, cap_min)
   dplyr::select(out, -"aib_high_quality_share", -"aib_stage_mixed")
+}
+
+# Whether credible trusted partners cover a cell. n_credible: how many there are. trusted_capacity: their combined
+# share of world supply, NA where no share is measured. gap: none, only one, or a measured share below capacity_min.
+# not_measured: two or more, but no share is known, so cover cannot be claimed. covered: a measured share of at least
+# capacity_min. Weak evidence and excessive concentration are notes: they never set the status.
+PARTNER_AIB_STATUSES <- c("covered", "gap", "not_measured")
+sp_partner_aib_status <- function(n_credible, trusted_capacity, capacity_min = 0.3) {
+  dplyr::case_when(
+    n_credible %in% c(0, 1) ~ "gap",
+    is.na(trusted_capacity) ~ "not_measured",
+    trusted_capacity < capacity_min ~ "gap",
+    TRUE ~ "covered"
+  )
 }
 
 PARTNER_GAP_REASONS <- c("no_trusted_supplier", "single_credible_supplier", "weak_evidence", "insufficient_allied_capacity",

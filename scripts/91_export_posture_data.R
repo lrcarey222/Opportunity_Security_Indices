@@ -28,6 +28,9 @@ source(local({
 # document carry created and git_commit.
 #   --out-dir DIR   default dashboard/public/data/posture
 #   --no-vintages   skip the change layer (scripts/45), which otherwise runs after an export to the default dir
+#   --created TIME  reuse a release time (YYYY-MM-DDTHH:MM:SSZ) instead of now: for re-exporting an engine run that
+#                   main already published (this branch adds the change-layer columns and stamps), so the country
+#                   briefs built on main's release still name this release (the NEIS integration checks they match)
 
 library(dplyr)
 for (f in c("R/utils/supply_chain_stages.R", "R/dashboard/posture/posture_export.R", "R/dashboard/posture/posture_signals.R",
@@ -59,7 +62,8 @@ stopifnot(setequal(names(stage_display), SUPPLY_CHAIN_STAGES))
 division <- readRDS(file.path(outputs_dir, "strategic_aib_division_tbl.rds"))
 coalition <- readRDS(file.path(processed_dir, "coalition_tbl.rds"))
 countries <- data.frame(iso3 = coalition$iso3, name = coalition$country, tier = coalition$tier, stringsAsFactors = FALSE)
-created <- format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
+created <- arg_value("--created", format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"))
+if (!grepl("^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$", created)) stop("--created must look like 2026-12-16T14:41:38Z, not ", created)
 # The commit that wrote the bundle; "-dirty" where R/, scripts/ or config/ have uncommitted changes.
 git_sha <- tryCatch(system2("git", c("-C", shQuote(repo_root), "rev-parse", "--short", "HEAD"), stdout = TRUE, stderr = FALSE)[1],
                     error = function(e) NA_character_)

@@ -30,7 +30,7 @@ od <- file.path(repo_root, "outputs", "portfolio", "pilot_us", "battery_chain")
 job <- function(regime, dummy) {
   for (f in sort(list.files(file.path(repo_root, "R", "portfolio"), "\\.R$", full.names = TRUE))) source(f)
   options(pm.solver = Sys.getenv("OPSI_PM_SOLVER", "auto"))
-  st <- system2(rscript, c(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R"), paste0("--trade=", regime)), stdout = FALSE, stderr = FALSE)
+  st <- system2(rscript, c(shQuote(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R")), paste0("--trade=", regime)), stdout = FALSE, stderr = FALSE)
   name <- paste0("pilot_battery_chain_trade-", regime)
   if (st != 0) return(data.frame(regime = regime, scenario = NA, status = "build_failed"))
   in_dir <- file.path(cfg_dir, name)

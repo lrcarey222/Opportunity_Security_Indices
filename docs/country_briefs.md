@@ -41,6 +41,15 @@ AIB hosts are screened by the AIB host screen, not the 64, so the briefs now say
 - USA: reactors, nuclear parts, transformers, gas and oil equipment Preserve (Catch Up 8 -> 3); EV drivetrains no
   longer an own-need development step; AC generators BUILD with the US as first host.
 
+**2026-12-23: allied supply "not measured".** All nine briefs were rebuilt on posture bundle 95851d89, which is the
+16 December engine run with one label corrected: a Partner step with no allied capacity figure now reads "allied
+supply not measured" instead of "allied supply covers the need" (153 steps in 78 economies, all in battery and EV
+mineral mining and battery recycling). No choice, score or partner list changed. Sentences that said allied supply
+covered the need in battery and EV minerals, or in rare-earth and battery-metal refining (where the data say "falls
+short"), were corrected in seven briefs; Australia and South Korea changed in their tables only. In a step made of
+several minerals the trusted and coercive shares are those of its most concentrated mineral (graphite, in battery and
+EV minerals), not of the whole step, so quote them for that mineral only.
+
 The legacy memos stay hidden. The pilot report has the implementation notes and open questions:
 [country_briefs_pilot_report.md](country_briefs_pilot_report.md).
 
@@ -118,6 +127,11 @@ Rscript scripts/92_export_country_briefs.R --iso3 AUS                  # verify,
 Run it after scripts/84, 88, 91 and 93. Its inputs are the published bundles: `dashboard/public/data/posture`,
 `dashboard/public/data/aib`, the Country manifest and the economy's development-partnership file
 (`devpart-<ISO3>`, scripts/93). A brief therefore says what the dashboard shows.
+
+The policy section reads the policy-strength slices and records of the checkout. To keep a brief on an earlier
+policy edition, pass `--policy-dir` and `--policy-records-dir` with both folders from the same earlier commit. The
+briefs rebuilt on 23 December 2026 use this: they stay on the December 2026 extract (commit b0cd96b3^), because the
+January 2027 extract is held back from the posture data, the Country page and the briefs until review round 1 closes.
 
 The script writes these files into `dashboard/country-memos/<ISO3>/`:
 - `brief.facts.json`: every citable fact, as `{v, d, src, m}` (value, display, sources, meaning).

@@ -103,3 +103,23 @@ test_that("competitive_by_tranche: missing (NA) values count as not set", {
   d <- pm_coerce(list(interventions = data.frame(intervention_id = c("a", "b"), competitive_by_tranche = c(NA, "1;0"), stringsAsFactors = FALSE)))
   expect_equal(d$interventions$competitive_by_tranche, c("", "1;0"))
 })
+
+test_that("a named settings case changes settings that exist, and the dataset holds no option that is switched off", {
+  bc <- yaml::read_yaml(file.path(root, "config", "portfolio", "pilot_us", "battery_chain.yml")); expect_true("precursor_twice" %in% names(bc$settings_cases))
+  for (cs in names(bc$settings_cases)) for (pth in names(bc$settings_cases[[cs]]$set)) {
+    x <- bc; for (k in strsplit(pth, ".", fixed = TRUE)[[1]]) x <- x[[k, exact = TRUE]]   # pm_set_path() would create a misspelt path without a word
+    expect_false(is.null(x), info = paste(cs, pth)); expect_false(identical(x, bc$settings_cases[[cs]]$set[[pth]]), info = paste(cs, pth, "changes nothing"))
+  }
+  off <- names(Filter(function(a) identical(a$enabled, FALSE), bc$allied)); iv <- utils::read.csv(file.path(root, "config", "portfolio", "pilot_battery_chain", "interventions.csv"))
+  expect_false(any(off %in% iv$intervention_id)); expect_true(all(setdiff(names(bc$allied), off) %in% sub("_[FU][0-9]+$", "", iv$intervention_id)))
+})
+
+test_that("a stockpile's resale money is worth less the later it comes", {
+  expect_equal(pm_stockpile_net_share(0.9, 0, 0.03), 0.1); expect_equal(pm_stockpile_net_share(0, 19, 0.03), 1)
+  expect_equal(pm_stockpile_net_share(0.5, 19, 0.03), 1 - 0.5 / 1.03^19); expect_equal(round(pm_stockpile_net_share(0.5, 19, 0.03), 2), 0.71)
+  expect_error(pm_stockpile_net_share(NULL, 19, 0.03)); expect_error(pm_stockpile_net_share(0.5, NA, 0.03))
+  root <- normalizePath(file.path(testthat::test_path(), "..", "..")); iv <- utils::read.csv(file.path(root, "config", "portfolio", "pilot_battery_chain", "interventions.csv"))
+  bc <- yaml::read_yaml(file.path(root, "config", "portfolio", "pilot_us", "battery_chain.yml"))
+  for (id in names(bc$stockpiles)) { s <- bc$stockpiles[[id]]
+    expect_equal(1 - iv$equity_recovery_rate[iv$intervention_id == id], pm_stockpile_net_share(s$resale_share, s$hold_years, bc$trade$pv$discount), tolerance = 1e-4) }
+})

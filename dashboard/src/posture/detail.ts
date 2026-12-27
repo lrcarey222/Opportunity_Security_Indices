@@ -361,8 +361,8 @@ export interface NodeDetail {
   partnerGap: boolean | null;
   /** the economy's own gap reasons for this node (R partner_gap_reasons: no_trusted_supplier, single_credible_supplier, weak_evidence, insufficient_allied_capacity, excessive_concentration) */
   partnerGapReasons: string[];
-  /** the economy's AIB status for this node (R partner_aib_status): covered or gap; null when not written */
-  aibStatus: 'covered' | 'gap' | null;
+  /** the economy's AIB status for this node (R partner_aib_status): covered, gap, or not_measured (no figure for what its trusted suppliers hold); null when not written */
+  aibStatus: 'covered' | 'gap' | 'not_measured' | null;
   partnerReason: string | null;
   partnerEvidence: string | null;
   partnerSource: string | null;
@@ -584,7 +584,7 @@ export function nodeDetail(r: Raw): NodeDetail {
     partnerGapReasons: listOf(r.partner_gap_reasons),
     aibStatus: (() => {
       const a = strOf(r, 'partner_aib_status', 'aib_status');
-      return a === 'covered' || a === 'gap' ? a : null;
+      return a === 'covered' || a === 'gap' || a === 'not_measured' ? a : null;
     })(),
     partnerReason: strOf(r, 'partner_reason'),
     partnerEvidence: strOf(r, 'partner_evidence'),

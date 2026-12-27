@@ -357,7 +357,10 @@ export interface AlliedPartner {
   why: string[];
 }
 
-export type AlliedStatus = 'covered' | 'gap' | 'not_mapped';
+/** Why a node's allied supply reads "Not measured": the engine names trusted suppliers but has no figure for their share of world supply. */
+export const NO_CAPACITY_FIGURE = 'no figure for how much trusted suppliers hold';
+
+export type AlliedStatus = 'covered' | 'gap' | 'not_measured' | 'not_mapped';
 
 export interface AlliedRow {
   key: string;
@@ -374,7 +377,7 @@ export interface AlliedRow {
   outside: AlliedPartner[];
   /** the engine named partners but none is in the trusted network (known only once the detail is in) */
   noEligible: boolean;
-  /** covered: the allied division has a credible trusted holder and backups; gap: it has a gap; not_mapped: no division node */
+  /** covered: the allied division has a credible trusted holder and backups; gap: it has a gap; not_measured: trusted holders, but no figure for what they hold; not_mapped: no division node */
   status: AlliedStatus;
   /** the gap logic in words (spec XVI.1), worst first */
   gaps: string[];
@@ -413,7 +416,8 @@ function gapWords(node: DivisionNode | undefined): string[] {
 /**
  * The Allied Strategy rows (country need -> recommended partners -> why -> AIB status): every Partner node,
  * and every Secure node whose delivery leans on trusted foreign capacity (allied or mixed, from the detail
- * document). The AIB status is the allied division's: covered when its node has no gap, gap otherwise; a
+ * document). The AIB status is the economy's own where the detail writes it, else the allied division's: covered when
+ * its node has no gap, gap otherwise, and never covered where the share trusted suppliers hold is not measured; a
  * Partner node with the economy's partner gap says "no credible allied solution yet". Partners are split by the
  * trusted network (`net`, partnerEligibility.ts): members are the recommended partners, the others are listed
  * as suppliers outside the network.
@@ -442,7 +446,7 @@ export function alliedRows(cells: readonly PostureCell[], detail: PostureDetail 
     const noEligible = !noSolution && !!det?.partners.length && !partners.length;
     const status: AlliedStatus = det?.aibStatus
       ? noSolution ? 'gap' : det.aibStatus
-      : noSolution || (node && node.gap !== 'none') ? 'gap' : node ? 'covered' : 'not_mapped';
+      : noSolution || (node && node.gap !== 'none') ? 'gap' : !node ? 'not_mapped' : node.alliedWorldShare === null ? 'not_measured' : 'covered';
     rows.push({ key, tech: c.tech, stage: c.stage, verb: v, need: c.need, rationale: c.rationale, delivery, partners, outside, noEligible, status, gaps, noSolution });
   }
   return rows.sort((a, b) => Number(a.verb === 'secure') - Number(b.verb === 'secure') || (b.need ?? -1) - (a.need ?? -1) || stageRank(a.stage) - stageRank(b.stage));

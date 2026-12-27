@@ -1,0 +1,117 @@
+program_id,authority_id,relation,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+DEU-INDUSTRY-DECARBONISATION,de_bho_funding_guidelines,governs,de_banz_ddi_2021_text,legal basis,2021-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRY-DECARBONISATION,de_ktfg,funds,de_bt_21_7300_text,titles 892 01 and 892 02,2021-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRY-DECARBONISATION,eu_tfeu_state_aid,conditions,eu_ip_22_5968_text,assessment,2021-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRY-DECARBONISATION,eu_tctf_2023,conditions,de_kei_bik_page,part 2 of module 1,2021-01-01,2026-12-24,Germany (national),ai_extracted,It covered one part of the scheme. Grants under that part were possible until 31 December 2025. The type of link between the law and the program is an analyst reading.
+DEU-SEFE-RECAPITALISATION,de_ensig,establishes,de_bundestag_uniper_study_2026_text,section 1.1,2022-04-04,2026-12-24,Germany (national),source_checked,Trusteeship under section 17 and capital measure under section 17a.
+DEU-SEFE-RECAPITALISATION,de_awg_awv,establishes,de_bundestag_uniper_study_2026_text,section 1.1,2022-04-04,2026-12-24,Germany (national),ai_extracted,First legal basis of the trusteeship in April 2022 (section 6 of the Foreign Trade and Payments Act). The type of link between the law and the program is an analyst reading.
+DEU-SEFE-RECAPITALISATION,eu_tfeu_state_aid,conditions,eu_ip_22_7828_text,the Commission's assessment,2022-04-04,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EEG,de_eeg,establishes,de_eeg_2014_page,"sections 1, 19, 22",2014-07-21,2026-12-24,Germany (national),source_checked,
+DEU-EEG,de_enwg,conditions,de_enwg_2005_page,grid connection and system rules,2014-07-21,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-WINDSEEG,de_windseeg,establishes,de_windseeg_page,"sections 1, 16 to 24, 50 to 59",2016-10-13,2026-12-24,Germany (national),source_checked,
+DEU-WINDSEEG,de_enwg,conditions,de_enwg_2005_page,offshore grid connection rules,2016-10-13,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-ONSHORE-WIND-LAND,de_windbg,establishes,de_windbg_page,"sections 1, 3, 6b",2022-07-20,2026-12-24,Germany (Länder and municipalities),source_checked,
+DEU-ONSHORE-WIND-LAND,de_bimschg,governs,de_windbg_page,section 6b,2022-07-20,2026-12-24,Germany (Länder and municipalities),ai_extracted,Relation classified from the subject of the act.
+DEU-POWER-PLANT-STRATEGY,de_power_plant_act,establishes,de_stromvkg_page,whole act,2026-07-21,2026-12-24,Germany (national),source_checked,
+DEU-POWER-PLANT-STRATEGY,de_enwg,governs,de_kapresv_page,legal basis of the capacity reserve,2026-07-21,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-GRID-EXPANSION,de_grid_expansion_acts,establishes,de_bbplg_page,section 1 and annex,2009-08-26,2026-12-24,Germany (national),source_checked,
+DEU-GRID-EXPANSION,de_enwg,governs,de_enwg_2005_page,network development plan rules,2009-08-26,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-TSO-STAKES,de_kfw_act,governs,de_kfw_tennet_2026_page,KfW acts for the Federal Government,2018,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-GRID-FEE-SUBSIDY,de_enwg,establishes,de_enwg_2005_page,sections 24b to 24d,2025-12-11,2026-12-24,Germany (national),source_checked,
+DEU-GRID-FEE-SUBSIDY,de_ktfg,funds,de_bt_21_7300_text,title 683 09,2025-12-11,2026-12-24,Germany (national),source_checked,
+DEU-H2-CORE-NETWORK,de_enwg,establishes,de_enwg_2005_page,sections 28q to 28s,2024-10-22,2026-12-24,Germany (national),source_checked,
+DEU-H2-CORE-NETWORK,de_wasserstoffbg,governs,de_wasserstoffbg_page,whole act,2024-10-22,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-H2GLOBAL,de_ktfg,funds,de_bt_21_7300_text,title 896 01,2021,2026-12-24,Germany and partners (international),source_checked,
+DEU-H2GLOBAL,de_bho_funding_guidelines,governs,de_bt_21_7300_text,"title 896 01, funding guideline",2021,2026-12-24,Germany and partners (international),ai_extracted,Relation classified from the subject of the act.
+DEU-H2-FLAGSHIPS,de_ktfg,funds,de_bt_21_600_text,title 685 02,2021,2026-12-24,Germany (national),source_checked,
+DEU-H2-FLAGSHIPS,de_bho_funding_guidelines,governs,de_bt_21_600_text,title 685 02,2021,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-NIP-HYDROGEN,de_bho_funding_guidelines,governs,de_nip_guideline_2025_text,section 1.2,2016,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-NIP-HYDROGEN,de_ktfg,funds,de_bt_21_7300_text,title 892 05,2016,2026-12-24,Germany (national),source_checked,
+DEU-REALLABORE,de_bho_funding_guidelines,governs,de_energy_research_page,funding notice,2019,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-REALLABORE,de_ktfg,funds,de_bt_21_7300_text,title 686 10,2019,2026-12-24,Germany (national),source_checked,
+DEU-REALLABORE,de_coal_regions_act,governs,de_invkg_page,section 16,2019,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-ENERGY-RESEARCH,de_bho_funding_guidelines,governs,de_energy_research_page,funding notice,,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-ENERGY-RESEARCH,de_ktfg,funds,de_bt_21_7300_text,titles 683 02 and 685 04,,2026-12-24,Germany (national),source_checked,
+DEU-GEOTHERMAL-ACCELERATION,de_geobg,establishes,de_geobg_page,"sections 2, 4",2025-12-22,2026-12-24,Germany (national),source_checked,
+DEU-GEOTHERMAL-ACCELERATION,de_bbergg,governs,de_geobg_page,rules on mining permits,2025-12-22,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-GEOTHERMAL-ACCELERATION,de_svikg,funds,de_bt_21_7300_text,title 893 51,2025-12-22,2026-12-24,Germany (national),source_checked,
+DEU-NUCLEAR-PHASEOUT,de_atg,establishes,de_atg_page,section 7,,2026-12-24,Germany (national),source_checked,
+DEU-NUCLEAR-PHASEOUT,de_standag,governs,de_standag_2017_page,whole act,,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-COAL-EXIT,de_kvbg,establishes,de_kvbg_page,"sections 2, 4, 44",2020-08-08,2026-12-24,Germany (national),source_checked,
+DEU-COAL-EXIT,de_ktfg,funds,de_bt_21_7300_text,title 697 01,2020-08-08,2026-12-24,Germany (national),source_checked,
+DEU-COAL-REGIONS,de_coal_regions_act,establishes,de_invkg_page,"sections 1, 3, 4, 15, 27",2020-08-08,2026-12-24,Germany (Länder and municipalities),source_checked,
+DEU-COAL-REGIONS,de_gg,conditions,de_invkg_page,"section 1, naming Article 104b of the Basic Law",2020-08-08,2026-12-24,Germany (Länder and municipalities),ai_extracted,Relation classified from the subject of the act.
+DEU-GAS-STORAGE,de_enwg,establishes,de_enwg_2005_page,sections 35a to 35h,2022,2026-12-24,Germany (national),source_checked,
+DEU-GAS-STORAGE,de_ktfg,funds,de_bt_21_7300_text,title 683 01,2022,2026-12-24,Germany (national),source_checked,
+DEU-LNG-TERMINALS,de_lngg,establishes,de_lngg_page,whole act,2022-05-24,2026-12-24,Germany (national),source_checked,
+DEU-LNG-TERMINALS,de_svikg,funds,de_bt_21_7300_text,title 682 31,2022-05-24,2026-12-24,Germany (national),source_checked,
+DEU-UNIPER-RESCUE,de_stabfondsg,governs,de_fmstfg_page,rules on stabilisation measures,2022-12,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-UNIPER-RESCUE,de_ensig,establishes,de_ensig_1975_page,section 29,2022-12,2026-12-24,Germany (national),source_checked,
+DEU-OIL-STOCKS,de_erdoelbevg,establishes,de_erd_lbevg_2012_page,"sections 3, 12",2012-01-16,2026-12-24,Germany (national),source_checked,
+DEU-NATIONAL-ETS,de_behg,establishes,de_behg_page,whole act,2021-01-01,2026-12-24,Germany (national),source_checked,
+DEU-NATIONAL-ETS,de_tehg,conditions,de_bgbl_2026_359_text,link to the EU trading system,2021-01-01,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-NATIONAL-ETS,de_ktfg,funds,de_bt_21_7300_text,title 697 02,2021-01-01,2026-12-24,Germany (national),source_checked,
+DEU-CO2-STORAGE,de_ksptg,establishes,de_kspg_page,section 2,2025-11-25,2026-12-24,Germany (national),source_checked,
+DEU-CO2-STORAGE,de_ktfg,funds,de_bt_21_7300_text,title 686 16,2025-11-25,2026-12-24,Germany (national),source_checked,
+DEU-BUILDING-EFFICIENCY-SUPPORT,de_geg,governs,de_geg_page,whole act,2021,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-BUILDING-EFFICIENCY-SUPPORT,de_bho_funding_guidelines,governs,de_breg_building_act_page,funding terms,2021,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-BUILDING-EFFICIENCY-SUPPORT,de_ktfg,funds,de_bt_21_9301_text,title 893 10,2021,2026-12-24,Germany (national),source_checked,
+DEU-HEAT-NETWORKS,de_bho_funding_guidelines,governs,de_bafa_heat_networks_page,funding guideline,2022-08-01,2026-12-24,Germany (national),ai_extracted,Relation classified from the subject of the act.
+DEU-HEAT-NETWORKS,de_svikg,funds,de_bt_21_7300_text,title 893 32,2022-08-01,2026-12-24,Germany (national),source_checked,
+DEU-COMBINED-HEAT-POWER,de_kwkg,establishes,de_kwkg_2016_page,"sections 6, 8a",2015-12-21,2026-12-24,Germany (national),source_checked,
+DEU-KTF,de_ktfg,establishes,de_ekfg_page,section 1,2010-12-08,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-SVIK,de_svikg,establishes,de_svikg_page,section 1,2025-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-SVIK,de_gg,conditions,de_bt_21_1578_text,reference to article 143h of the Basic Law,2025-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-DEUTSCHLANDFONDS,de_kfw_act,governs,de_kfw_deutschlandfonds_factsheet_text,section 4,2025-12-18,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-DEUTSCHLANDFONDS,de_budget_act_guarantees,funds,de_hg_2026_page,section 3(1) no 5,2025-12-18,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-IPCEI,de_bho_funding_guidelines,governs,de_foerderdatenbank_ipcei_ast_page,legal conditions,2018-12-18,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-IPCEI,eu_ipcei_communication_2021,conditions,de_foerderdatenbank_ipcei_ast_page,legal conditions,2018-12-18,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-IPCEI,eu_tfeu_state_aid,conditions,de_foerderdatenbank_ipcei_ast_page,legal conditions,2018-12-18,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-IPCEI,de_ktfg,funds,de_bt_21_7300_text,title 892 07,2018-12-18,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-TCTF-NET-ZERO-SCHEME,de_bho_funding_guidelines,governs,de_bt_21_1600_text,sheet 31,2023-09-25,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-TCTF-NET-ZERO-SCHEME,eu_tctf_2023,conditions,de_bt_21_1600_text,sheet 31,2023-09-25,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-TCTF-NET-ZERO-SCHEME,eu_cisaf_2025,conditions,eu_ip_26_322_text,whole item,2023-09-25,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-TCTF-NET-ZERO-SCHEME,de_ktfg,funds,de_bt_21_7300_text,title 893 04,2023-09-25,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-CCFD,de_bho_funding_guidelines,governs,de_bt_21_1600_text,sheet 87,2024-03-11,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-CCFD,eu_tfeu_state_aid,conditions,eu_ip_24_845_text,assessment,2024-03-11,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-CCFD,de_ktfg,funds,de_bt_21_7300_text,title 892 14,2024-03-11,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-NORTHVOLT-BOND,de_kfw_act,governs,de_bt_21_4927_text,answers to questions 9 and 13,2023-10-30,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-NORTHVOLT-BOND,de_bho_funding_guidelines,conditions,de_bt_21_4927_text,answer to question 11,2023-10-30,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EMOBILITY-BATTERY-RD,de_bho_funding_guidelines,governs,de_bt_21_600_text,"title 683 04, explanations",,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EMOBILITY-BATTERY-RD,de_ktfg,funds,de_bt_21_7300_text,titles 683 04 and 683 12,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-CHARGING,de_charging_rules,establishes,de_schnelllg_page,section 3,2017-02-13,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-CHARGING,de_bho_funding_guidelines,governs,de_bt_21_1600_text,sheet 116,2017-02-13,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-CHARGING,de_ktfg,funds,de_bt_21_7300_text,title 893 02,2017-02-13,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-PROCUREMENT,de_bho_funding_guidelines,governs,de_bt_21_1600_text,sheets 123 and 124,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-PROCUREMENT,de_saubfahrzeugbeschg,governs,de_saubfahrzeugbeschg_page,sections 3 to 6,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-PROCUREMENT,de_ktfg,funds,de_bt_21_7300_text,titles 893 08 and 893 09,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-COMPANY-CAR-TAX,de_ev_tax_provisions,establishes,de_estg_page,sections 6(1) no 4 and 7(2a),2019-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-COMPANY-CAR-TAX,de_investment_booster_2025,amends,de_bt_21_629_text,recommendation,2019-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-PURCHASE-2026,de_bho_funding_guidelines,governs,de_bmukn_ev_100k_page,further information,2026-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EV-PURCHASE-2026,de_ktfg,funds,de_bt_21_7300_text,title 893 18,2026-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-SIEMENS-ENERGY-GUARANTEE,de_budget_act_guarantees,governs,de_hg_2026_page,section 3(1) no 5,2023-11-14,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EXPORT-CREDIT-ENERGY,de_budget_act_guarantees,establishes,de_hg_2026_page,section 3(1) no 1,,2026-12-24,Germany and partners (international),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-VULCAN-LITHIUM,de_kfw_act,governs,de_kfw_deutschlandfonds_half_year_page,"industry, item 1",2025-12-03,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-VULCAN-LITHIUM,eu_tctf_2023,conditions,neis_deu_subsidy_ledger,awards under SA.108068,2025-12-03,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-RAW-MATERIALS-FUND,de_kfw_act,governs,de_kfw_arafura_page,role of KfW,2024,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-RAW-MATERIALS-FUND,de_budget_act_guarantees,funds,de_hg_2026_page,section 3(1) no 5,2024,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRY-EFFICIENCY,de_bho_funding_guidelines,governs,de_bt_21_1600_text,sheet 28,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRY-EFFICIENCY,de_ktfg,funds,de_bt_21_7300_text,title 892 13,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-UNTIED-LOAN-GUARANTEES,de_budget_act_guarantees,establishes,de_hg_2026_page,section 3(1) no 2,1961,2026-12-24,Germany and partners (international),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-FDI-SCREENING,de_awg_awv,establishes,de_awv_2013_page,sections 55 to 62,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-EXPORT-CONTROLS,de_awg_awv,establishes,de_awv_2013_page,sections 8 and 9,,2026-12-24,Germany and partners (international),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRIAL-POWER-PRICE,de_bho_funding_guidelines,governs,de_bafa_industrial_power_price_page,legal basis,2026-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRIAL-POWER-PRICE,eu_cisaf_2025,conditions,de_bafa_industrial_power_price_page,legal basis,2026-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INDUSTRIAL-POWER-PRICE,de_ktfg,funds,de_bt_21_7300_text,title 683 06,2026-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-ELECTRICITY-PRICE-COMPENSATION,de_bho_funding_guidelines,governs,de_bt_20_7800_text,"title 683 03, explanations",2021-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-ELECTRICITY-PRICE-COMPENSATION,eu_ets_directive,conditions,de_bt_20_7800_text,"title 683 03, explanations",2021-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-ELECTRICITY-PRICE-COMPENSATION,eu_tfeu_state_aid,conditions,eu_ip_22_4925_text,assessment,2021-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-ELECTRICITY-PRICE-COMPENSATION,de_ktfg,funds,de_bt_21_7300_text,title 683 03,2021-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-ELECTRICITY-TAX-RELIEF,de_electricity_tax_act,establishes,de_stromstg_page,section 9b,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-INVESTMENT-BOOSTER,de_investment_booster_2025,establishes,de_estg_page,section 7(2),2025-07-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-RESEARCH-ALLOWANCE,de_fzulg,establishes,de_fzulg_page,sections 1 to 4,2020-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-REGIONAL-AID-GRW,de_grw_act,establishes,de_wistruktg_page,section 1,1970-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-REGIONAL-AID-GRW,de_gg,conditions,de_wistruktg_page,section 7(1),1970-01-01,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-SEMICONDUCTOR-AID,de_bho_funding_guidelines,governs,de_bt_21_7300_text,"title 892 62, explanations",,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-SEMICONDUCTOR-AID,de_svikg,funds,de_bt_21_7300_text,title 892 62,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.
+DEU-SEMICONDUCTOR-AID,eu_tfeu_state_aid,conditions,eu_ip_24_4287_text,assessment,,2026-12-24,Germany (national),ai_extracted,The type of link between the law and the program is an analyst reading.

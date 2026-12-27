@@ -2,8 +2,8 @@
   "schema": "osi-country-brief-lint",
   "iso3": "AUS",
   "src_sha256": "3b3336a5ae990daf7c7fe56bb3c774a9d83303e10cabfd992a32987335fcb619",
-  "facts_sha256": "9b5f3d4a68590dc5b23a92a6b18a433e47de851ebe2ce0c3e9fdbbd032f39c0b",
-  "claims_sha256": "55bac43739e3cb1b26d60f3ae8e5d8503ff4362f7416db8197437bd62cd641d8",
+  "facts_sha256": "63b40894e897daf6aacefac549fae4718e4873a95737fe87f53c1ab557b3b09f",
+  "claims_sha256": "44aaa16f1ef4e747c926b90293eeb762e8c5f54d86f21a16b6a254a67009feed",
   "words": 2695,
   "words_tables": 1800,
   "words_sections": {

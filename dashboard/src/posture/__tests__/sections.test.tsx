@@ -423,6 +423,24 @@ describe('Allied Strategy (spec XVI)', () => {
     expect(within(item).getByTestId('allied-status').textContent).toBe('Gap · no credible allied solution yet');
     expect(item.textContent).toContain('only one credible supplier exists');
   });
+
+  it('says "Not measured" where there is no figure for allied capacity, in the section and in the Partner card', () => {
+    const doc = fixtureDetail();
+    Object.assign((doc.cells as Record<string, unknown>[])[0], { partner_aib_status: 'not_measured' });
+    const blank = checkPostureDetail(doc);
+    inRouter(
+      <>
+        <AlliedStrategy core={core} cells={cells} detail={blank} name="Aland" onOpen={() => undefined} />
+        <StrategicChoices core={core} cells={cells} detail={blank} name="Aland" onOpen={() => undefined} />
+      </>,
+    );
+    const item = within(screen.getByTestId('allied-strategy')).getAllByRole('listitem').find((li) => li.getAttribute('data-key') === 'Batteries|Extraction') as HTMLElement;
+    expect(item.getAttribute('data-status')).toBe('not_measured');
+    expect(within(item).getByTestId('allied-status').textContent).toBe('Not measured');
+    expect(item.textContent).toContain('no figure for how much trusted suppliers hold');
+    expect(screen.getByText('not measured: no figure for how much trusted suppliers hold')).toBeTruthy();
+    expect(screen.queryByText('covered')).toBeNull();
+  });
 });
 
 describe('one drawer for every entry point (spec XIX, design D8)', () => {

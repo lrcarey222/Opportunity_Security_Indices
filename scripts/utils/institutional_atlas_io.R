@@ -104,14 +104,25 @@ ia_read_yaml_list <- function(path, key) {
 
 # IPS records and contexts. A country normally has its own IPS set. The EU has none: EU-level records sit inside the member
 # state sets, so vocab country$ips_member_sets lists those sets and country$ips_id_prefix keeps the EU-level records, merged
-# by policy_id with the union of their technology x stage mappings.
+# by policy_id with the union of their technology x stage mappings. A member state Atlas (deu, fra) uses the same two settings to
+# read its own set without the EU-level records, which belong to the EU Atlas.
 ia_read_ips <- function(repo_root, p, vocab) {
   rd <- function(dir) { y <- yaml::read_yaml(file.path(dir, "records.yml")); if (!is.null(y$records)) y$records else y }
   sets <- unlist(vocab$country$ips_member_sets)
   if (is.null(sets)) return(list(records = rd(p$ips_us), contexts = ia_read_csv(file.path(p$ips_us, "contexts.csv"))))
   dirs <- file.path(repo_root, "data", "reference", "industrial_policy", sets)
   ctx <- do.call(rbind, lapply(dirs, function(d) ia_read_csv(file.path(d, "contexts.csv"))))
-  list(records = ia_merge_member_ips(lapply(dirs, rd), vocab$country$ips_id_prefix), contexts = ctx)
+  list(records = ia_merge_member_ips(lapply(dirs, rd), vocab$country$ips_id_prefix, vocab$country$iso3), contexts = ctx)
+}
+
+# Links from member state programs to programs of the EU Atlas, with the EU program name read from the EU registry.
+ia_read_eu_links <- function(repo_root, path) {
+  if (!file.exists(path)) return(NULL)
+  d <- ia_read_csv(path)
+  eu <- ia_read_yaml_list(file.path(repo_root, "data", "institutional_atlas", "eu", "programs.yml"), "programs")
+  nm <- stats::setNames(vapply(eu, function(r) as.character(r$name), ""), vapply(eu, function(r) as.character(r$program_id), ""))
+  d$eu_program_name <- unname(nm[d$eu_program_id])
+  d
 }
 
 # Everything the compiler needs, read from disk. The compiler (ia_compile) is pure.
@@ -154,7 +165,8 @@ ia_read_inputs <- function(repo_root) {
       program_evidence = cw("program_evidence"),
       institution_evidence = cw("institution_evidence"),
       arrangement_institution = cw("arrangement_institution"),
-      ips_mapping_review = opt(file.path(p$crosswalks, "ips_mapping_review.csv"))
+      ips_mapping_review = opt(file.path(p$crosswalks, "ips_mapping_review.csv")),
+      eu_program_link = ia_read_eu_links(repo_root, file.path(p$crosswalks, "eu_program_link.csv"))
     ),
     baseline_v01 = opt(file.path(p$data, "baselines", "v0.1_program_sector_node_all.csv")),
     baseline_v01_programs = opt(file.path(p$data, "baselines", "v0.1_programs.csv")),

@@ -3858,11 +3858,11 @@
       "id": "c322",
       "section": 0,
       "sentence_id": "a.2",
-      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis.",
+      "sentence": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis.",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -13038,11 +13038,11 @@
       "id": "c1087",
       "section": 0,
       "sentence_id": "a.826",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.batteries-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers battery mineral mining"
     },
@@ -13218,11 +13218,11 @@
       "id": "c1102",
       "section": 0,
       "sentence_id": "a.841",
-      "sentence": "Allied supply covers the need",
+      "sentence": "Allied supply not measured",
       "path": "cells.electric-vehicles-extraction.aib_status",
       "filter": "cap",
-      "v": "covered",
-      "d": "Allied supply covers the need",
+      "v": "not_measured",
+      "d": "Allied supply not measured",
       "source": ["neis_strategy", "neis_aib"],
       "meaning": "whether allied supply covers EV mineral mining"
     },
@@ -14118,11 +14118,11 @@
       "id": "c1177",
       "section": 0,
       "sentence_id": "a.926",
-      "sentence": "16 December 2026",
+      "sentence": "23 December 2026",
       "path": "meta.as_of_label",
       "filter": null,
-      "v": "16 December 2026",
-      "d": "16 December 2026",
+      "v": "23 December 2026",
+      "d": "23 December 2026",
       "source": ["neis_strategy"],
       "meaning": "the date of the data release"
     },
@@ -16298,7 +16298,7 @@
       "id": "a.2",
       "section": 0,
       "kind": "p",
-      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 16 December 2026) and from the Allied Industrial Base analysis."
+      "text": "Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 23 December 2026) and from the Allied Industrial Base analysis."
     },
     {
       "id": "a.3",
@@ -21242,7 +21242,7 @@
       "id": "a.826",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.827",
@@ -21332,7 +21332,7 @@
       "id": "a.841",
       "section": 0,
       "kind": "gtd",
-      "text": "Allied supply covers the need"
+      "text": "Allied supply not measured"
     },
     {
       "id": "a.842",
@@ -21842,7 +21842,7 @@
       "id": "a.926",
       "section": 0,
       "kind": "gtd",
-      "text": "16 December 2026"
+      "text": "23 December 2026"
     },
     {
       "id": "a.927",

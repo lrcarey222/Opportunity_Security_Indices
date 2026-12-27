@@ -7,6 +7,7 @@
 "forgone_share","US_CELLS_LFP",0.35,"lost + deferred x delay / life, 1-year cutoff [J]"
 "disruption_years","*",1,"cutoff length of this dataset"
 "construction_job_years_per_usd_m","*",2,"research/jobs.md [D/J]"
+"credit_change_pv_usd_m","*",0,"extra 45X on pipeline and market-built plants against the configured law; not in fiscal_pv [D/J]"
 "local_multiplier","*",1.5,"Bartik job accounting (research/bartik_jobs.md) [S/J]"
 "local_multiplier_low","*",1.3,"Bartik job accounting (research/bartik_jobs.md) [S/J]"
 "local_multiplier_high","*",2,"Bartik job accounting (research/bartik_jobs.md) [S/J]"

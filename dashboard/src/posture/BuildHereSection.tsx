@@ -40,9 +40,7 @@ function Row({ k, v, more }: { k: string; v: string; more?: ReactNode }) {
 }
 
 function Step({ s }: { s: FeedbackStep }) {
-  const other = (v: number | null) => (s.kept_in_cutoff !== null && v !== null && pct(v) !== pct(s.kept_in_cutoff) ? pct(v) : null);
-  const low = other(s.kept_in_cutoff_low);
-  const once = other(s.kept_in_cutoff_once);
+  const { kept_in_cutoff: kept, kept_in_cutoff_low: low } = s;
   return (
     <li className="border-t border-white/10 py-2" data-testid="build-here-step" data-step={s.id} data-layer={s.layer}>
       <h5 className="text-sm font-medium text-paper">{stepName(s.label)}</h5>
@@ -73,8 +71,8 @@ function Step({ s }: { s: FeedbackStep }) {
         />
         <Row
           k="Need still met in 2035 if Chinese supply is cut off for a year, with no new policy"
-          v={s.kept_in_cutoff === null ? 'not assessed' : `At most ${pct(s.kept_in_cutoff)}`}
-          more={[low && `${low} if little allied graphite proves usable`, once && `${once} if allied precursor already used in allied cathode is not counted again`].filter(Boolean).join('. ') || undefined}
+          v={kept === null ? 'not assessed' : `At most ${pct(kept)}`}
+          more={kept !== null && low !== null && pct(low) !== pct(kept) && `${pct(low)} if little allied graphite proves usable`}
         />
       </dl>
     </li>

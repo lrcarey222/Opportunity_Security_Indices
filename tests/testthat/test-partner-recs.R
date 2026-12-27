@@ -147,6 +147,38 @@ test_that("the AIB status names the gap reasons the data support (spec XVI.1)", 
                                                    conc$partner_gap_reasons)), ";")) %in% PARTNER_GAP_REASONS))
 })
 
+test_that("a blank allied capacity is not measured, never covered", {
+  expect_equal(sp_partner_aib_status(c(0, 1, 2, 2, 2, 5), c(0, NA, NA, 0.29, 0.30, 0.9), 0.3),
+               c("gap", "gap", "not_measured", "gap", "covered", "covered"))
+  # three credible partners by their AIB position, none with a share of world supply (as in battery minerals)
+  blank <- function(cells = pr_cells, keep = c("JPN", "KOR", "DEU")) {
+    cap <- sp_cell_capability(pr_supply)
+    cap <- cap[cap$iso3 %in% c("CHN", keep), ]
+    cap$world_share <- NA_real_
+    sp_partner_recs(cells, cap, pr_pairs, pr_compat, pr_cp, imports = pr_imports, members = keep)
+  }
+  r <- blank()
+  expect_equal(r$partner_n_credible, 3)
+  expect_true(is.na(r$partner_trusted_capacity))
+  expect_equal(r$partner_aib_status, "not_measured")
+  expect_false(grepl("insufficient_allied_capacity", r$partner_gap_reasons))
+  # the recommendation itself does not depend on the status
+  expect_equal(r$recommended_partner_1, pr_recs()$recommended_partner_1)
+  # a concentration note does not turn it into a gap or into cover
+  conc <- blank(transform(pr_cells, coercive_top_share = 0.6))
+  expect_match(conc$partner_gap_reasons, "excessive_concentration")
+  expect_equal(conc$partner_aib_status, "not_measured")
+  # a single supplier is a gap whatever its share
+  expect_equal(blank(keep = "JPN")$partner_aib_status, "gap")
+  expect_true(all(c(r$partner_aib_status, conc$partner_aib_status, pr_recs()$partner_aib_status) %in% PARTNER_AIB_STATUSES))
+})
+
+test_that("the country briefs have words for every allied-supply status", {
+  words <- yaml::read_yaml(file.path(pr_repo_root(), "config", "country_brief.yml"))$words$aib_status
+  expect_setequal(names(words), PARTNER_AIB_STATUSES)
+  expect_equal(words$not_measured, "allied supply not measured")
+})
+
 test_that("the division matrix adds the capacity and concentration gaps after the original four", {
   cap <- sp_cell_capability(rbind(pr_supply, data.frame(iso3 = c("CHN", "AUS"), tech = "Solar", supply_chain = "Refining", home_share = c(0.9, 0.03)),
                                   data.frame(iso3 = c("CHN", "JPN"), tech = "Wind", supply_chain = "Refining", home_share = c(0.9, 0.0))))

@@ -42,7 +42,7 @@ job <- function(k, regime) {
   for (f in sort(list.files(file.path(repo_root, "R", "portfolio"), "\\.R$", full.names = TRUE))) source(f)
   options(pm.solver = Sys.getenv("OPSI_PM_SOLVER", "auto"))
   tag <- sprintf("mc%03d", k)
-  st <- system2(rscript, c(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R"), paste0("--trade=", regime),
+  st <- system2(rscript, c(shQuote(file.path(repo_root, "scripts", "61_build_portfolio_battery_chain.R")), paste0("--trade=", regime),
                            paste0("--override=", file.path(work, sprintf("draw_%03d.yml", k))), paste0("--tag=", tag)), stdout = FALSE, stderr = FALSE)
   name <- paste0("pilot_battery_chain_trade-", regime, "_", tag)
   on.exit(if (!keep) {

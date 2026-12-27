@@ -38,11 +38,9 @@ export interface FeedbackStep {
   tool_legal: string | null;
   /** last year support of this kind can be signed under today's law and money */
   last_signing_year: number | null;
-  /** share of 2035 need kept in a one-year cutoff of Chinese supply with no new policy; _low: little allied graphite is usable;
-      _once: allied precursor already inside allied cathode is not counted again */
+  /** share of 2035 need kept in a one-year cutoff of Chinese supply with no new policy; _low: little allied graphite is usable */
   kept_in_cutoff: number | null;
   kept_in_cutoff_low: number | null;
-  kept_in_cutoff_once: number | null;
 }
 
 export interface PortfolioFeedback {
@@ -55,7 +53,7 @@ export interface PortfolioFeedback {
 
 const TEXT = ['id', 'label', 'cell', 'layer', 'unit', 'after_support', 'after_support_with_learning'] as const;
 const NUMBER = ['market_price', 'full_cost', 'gap_share', 'chance_running'] as const;
-const NUMBER_OR_NULL = ['tool_cost_usd_m', 'last_signing_year', 'kept_in_cutoff', 'kept_in_cutoff_low', 'kept_in_cutoff_once'] as const;
+const NUMBER_OR_NULL = ['tool_cost_usd_m', 'last_signing_year', 'kept_in_cutoff', 'kept_in_cutoff_low'] as const;
 const TEXT_OR_NULL = ['tool', 'tool_legal'] as const;
 const isRecord = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 

@@ -341,7 +341,7 @@ sp_choice_cards_md <- function(tbl, countries, phrases = list(), n = 3) {
         extra <- c(if (!is.na(e$security_rationale[i])) paste0("rationale ", gsub("_", " ", e$security_rationale[i])),
                    if (!is.na(e$delivery_mode[i])) paste0("delivery ", gsub("_", " ", e$delivery_mode[i])),
                    if ("recommended_partner_1" %in% names(e) && !is.na(e$recommended_partner_1[i])) paste0("partner ", e$recommended_partner_1[i]),
-                   if ("partner_aib_status" %in% names(e) && !is.na(e$partner_aib_status[i])) paste0("AIB ", e$partner_aib_status[i]),
+                   if ("partner_aib_status" %in% names(e) && !is.na(e$partner_aib_status[i])) paste0("AIB ", gsub("_", " ", e$partner_aib_status[i])),
                    if (!is.na(e$policy_alignment[i])) paste0("policy ", gsub("_", " ", e$policy_alignment[i])),
                    if (!is.na(e$posture_confidence[i])) paste0("confidence ", e$posture_confidence[i]))
         out <- c(out, paste0("- ", ph, " (", e$tech[i], ", ", e$supply_chain[i], "): ", dplyr::coalesce(e$choice_reason[i], ""),

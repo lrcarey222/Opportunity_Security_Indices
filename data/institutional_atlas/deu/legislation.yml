@@ -1,0 +1,4769 @@
+# German Industrial Policy Institutional Atlas: legislation, provisions. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+legislation:
+- legislation_id: de-atomic-act-18-amendment-2021
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/28682; 19/29587
+  title: Eighteenth Act amending the Atomic Energy Act
+  title_local: Achtzehntes Gesetz zur Änderung des Atomgesetzes
+  short_title: Atomic Energy Act Amendment 2021
+  public_law: Federal Law Gazette 2021 I No. 53
+  enactment_date: '2021-08-10'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Settles payments to power companies for the early nuclear phase-out.
+  status_note: 'Adopted by the Bundestag on 10 June 2021 (committee report: printed paper 19/30045). Bundesrat on 25 June
+    2021: no call for the mediation committee. Signed on 10 August 2021. Published on 17 August 2021.'
+  provenance:
+    sources:
+    - source_id: de_br_528_21_page
+      location: steps of the procedure and publication
+    - source_id: de_br_528_21_text
+      location: first page
+    - source_id: de_atg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The date of signature is not confirmed in the gazette. The gazette reference comes from the parliamentary record.
+- legislation_id: de-atomic-act-19-amendment-2022
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/4217
+  title: Nineteenth Act amending the Atomic Energy Act
+  title_local: Neunzehntes Gesetz zur Änderung des Atomgesetzes
+  short_title: Atomic Energy Act Amendment 2022
+  public_law: Federal Law Gazette 2022 I No. 48, p. 2153
+  enactment_date: '2022-12-04'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Lets the last three nuclear power plants run until 15 April 2023.
+  status_note: 'Adopted by the Bundestag on 11 November 2022 (committee report: printed paper 20/4357). Bundesrat on 25 November
+    2022: no call for the mediation committee. Signed on 4 December 2022. Published on 8 December 2022.'
+  provenance:
+    sources:
+    - source_id: de_br_579_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_579_22_text
+      location: first page
+    - source_id: de_atg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-basic-law-amendment-2025
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/15096
+  title: Act amending the Basic Law (Articles 109, 115 and 143h)
+  title_local: Gesetz zur Änderung des Grundgesetzes (Artikel 109, 115 und 143h)
+  short_title: Basic Law Amendment 2025
+  public_law: Federal Law Gazette 2025 I No. 94
+  enactment_date: '2025-03-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Changes the borrowing limits and allows a special fund of up to EUR 500 billion.
+  status_note: 'Adopted by the Bundestag on 18 March 2025 (committee report: printed paper 20/15117). Bundesrat on 21 March
+    2025: consent given. Signed on 22 March 2025. Published on 24 March 2025. In force from 25 March 2025. Passed by the outgoing
+    Bundestag. A change of the Basic Law needs two thirds of the votes in both chambers.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_94_text
+      location: title, final article and signature
+    - source_id: de_br_115_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_115_25_text
+      location: first page
+    effective_date: '2025-03-25'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-battery-law-act-2025
+  congress: 21
+  bill_type: parliamentary_group_bill
+  bill_number: 21/570
+  title: Act adapting battery law to Regulation (EU) 2023/1542
+  title_local: Batterierecht-EU-Anpassungsgesetz
+  short_title: Battery Law Adaptation Act 2025
+  public_law: Federal Law Gazette 2025 I No. 233
+  enactment_date: '2025-09-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Replaces the old battery act with rules that carry out the EU regulation.
+  status_note: 'Adopted by the Bundestag on 11 September 2025 (committee report: printed paper 21/1587). Bundesrat on 26 September
+    2025: no call for the mediation committee. Signed on 30 September 2025. Published on 6 October 2025. The act takes effect
+    in steps between October 2025 and February 2027.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_233_text
+      location: title, final article and signature
+    - source_id: de_br_475_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_475_25_text
+      location: first page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-budget-2021
+  congress: 19
+  bill_type: budget
+  bill_number: 19/22600; 19/22602
+  title: Budget Act 2021
+  title_local: Haushaltsgesetz 2021
+  short_title: Budget 2021
+  public_law: Federal Law Gazette 2020 I No. 66, p. 3208
+  enactment_date: '2020-12-21'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Sets the federal budget for 2021. It is recorded because some programs show a 2021 budget line.
+  status_note: 'Adopted by the Bundestag on 11 December 2020 (committee report: printed paper 19/23325). Bundesrat on 18 December
+    2020: no call for the mediation committee. Signed on 21 December 2020. Published on 29 December 2020. In force from 1
+    January 2021. A first supplementary act of 3 June 2021 raised the borrowing right to EUR 240,175,714,000. A second one
+    was declared void.'
+  provenance:
+    sources:
+    - source_id: de_br_744_20_page
+      location: steps of the procedure and publication
+    - source_id: de_br_744_20_text
+      location: first page
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-budget-2023
+  congress: 20
+  bill_type: budget
+  bill_number: 20/3100; 20/3102
+  title: Budget Act 2023
+  title_local: Haushaltsgesetz 2023
+  short_title: Budget 2023
+  public_law: Federal Law Gazette 2022 I No. 54, p. 2485
+  enactment_date: '2022-12-19'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Sets the federal budget for 2023 at EUR 476,290,763,000, with separate plans for the special funds.
+  status_note: 'Adopted by the Bundestag on 25 November 2022 (committee report: printed paper 20/3527). Bundesrat on 16 December
+    2022: no call for the mediation committee. Signed on 19 December 2022. Published on 23 December 2022. In force from 1
+    January 2023. The Supplementary Budget Act 2023 later lowered the total to EUR 461,211,782,000.'
+  provenance:
+    sources:
+    - source_id: de_br_603_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_603_22_text
+      location: first page
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-budget-2024
+  congress: 20
+  bill_type: budget
+  bill_number: 20/7800; 20/7802
+  title: Budget Act 2024
+  title_local: Haushaltsgesetz 2024
+  short_title: Budget 2024
+  public_law: Federal Law Gazette 2024 I No. 38
+  enactment_date: '2024-02-10'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Sets the federal budget for 2024 at EUR 476,807,656,000 and the plan of the Climate and Transformation Fund at
+    EUR 49,454,354,000.
+  status_note: 'Adopted by the Bundestag on 2 February 2024 (committee report: printed paper 20/8662). Bundesrat on 2 February
+    2024: no call for the mediation committee. Signed on 10 February 2024. Published on 12 February 2024. In force from 1
+    January 2024. The government also proposed a supplementary budget for 2024. No act on it was found in the Federal Law
+    Gazette.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_38_text
+      location: title, final article and signature
+    - source_id: de_br_54_24_page
+      location: steps of the procedure and publication
+    - source_id: de_br_54_24_text
+      location: first page
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The amounts per line come from later printed
+      papers.
+- legislation_id: de-budget-2025
+  congress: 21
+  bill_type: budget
+  bill_number: 21/500; 21/501
+  title: Budget Act 2025
+  title_local: Haushaltsgesetz 2025
+  short_title: Budget 2025
+  public_law: Federal Law Gazette 2025 I No. 232
+  enactment_date: '2025-09-30'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Sets the federal budget for 2025 at EUR 502,546,135,000, the plan of the Climate and Transformation Fund at EUR
+    36,703,305,000 and the first plan of the Special Fund for Infrastructure and Climate Neutrality at EUR 37,245,173,000.
+  status_note: 'Adopted by the Bundestag on 18 September 2025 (committee report: printed paper 21/1061). Bundesrat on 26 September
+    2025: no call for the mediation committee. Signed on 30 September 2025. Published on 2 October 2025. In force from 1 January
+    2025. The act took effect with retroactive force.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_232_text
+      location: title, final article and signature
+    - source_id: de_br_492_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_492_25_text
+      location: first page
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-budget-2026
+  congress: 21
+  bill_type: budget
+  bill_number: 21/600; 21/602
+  title: Budget Act 2026
+  title_local: Haushaltsgesetz 2026
+  short_title: Budget 2026
+  public_law: Federal Law Gazette 2025 I No. 343
+  enactment_date: '2025-12-22'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Sets the federal budget for 2026 at EUR 524,540,138,000, the plan of the Climate and Transformation Fund at EUR
+    34,803,623,000 and the plan of the Special Fund for Infrastructure and Climate Neutrality at EUR 58,067,704,000.
+  status_note: 'Adopted by the Bundestag on 28 November 2025 (committee report: printed paper 21/2062). Bundesrat on 19 December
+    2025: no call for the mediation committee. Signed on 22 December 2025. Published on 22 December 2025. In force from 1
+    January 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_343_text
+      location: title, final article and signature
+    - source_id: de_br_687_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_687_25_text
+      location: first page
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-budget-2027
+  congress: 21
+  bill_type: budget
+  bill_number: 21/7300; 21/7302
+  title: Budget Act 2027
+  title_local: Haushaltsgesetz 2027
+  short_title: Budget 2027
+  public_law: Federal Law Gazette 2026 I No. 394
+  enactment_date: '2026-12-21'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Sets the federal budget for 2027 at EUR 555,936,860,000, the plan of the Climate and Transformation Fund at EUR
+    39,328,599,000 and the plan of the Special Fund for Infrastructure and Climate Neutrality at EUR 57,838,578,000.
+  status_note: 'Adopted by the Bundestag on 27 November 2026 (committee report: printed paper 21/9062). Bundesrat on 18 December
+    2026: no call for the mediation committee. Signed on 21 December 2026. Published on 21 December 2026. In force from 1
+    January 2027.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_394_text
+      location: title, final article and signature
+    - source_id: de_br_687_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_687_26_text
+      location: first page
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-budget-accompanying-act-2025
+  congress: 21
+  bill_type: parliamentary_group_bill
+  bill_number: 21/778
+  title: Budget Accompanying Act 2025
+  title_local: Haushaltsbegleitgesetz 2025
+  short_title: Budget Accompanying Act 2025
+  public_law: Federal Law Gazette 2025 I No. 231
+  enactment_date: '2025-09-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Changes the Climate and Transformation Fund Act and other laws to match the 2025 budget.
+  status_note: 'Adopted by the Bundestag on 18 September 2025 (committee report: printed paper 21/1579). Bundesrat on 26 September
+    2025: no call for the mediation committee. Signed on 30 September 2025. Published on 2 October 2025. In force from 1 January
+    2025. The act took effect with retroactive force.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_231_text
+      location: title, final article and signature
+    - source_id: de_br_493_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_493_25_text
+      location: first page
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-budget-accompanying-act-2027
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/7860; 21/8534
+  title: Budget Accompanying Act 2027
+  title_local: Haushaltsbegleitgesetz 2027
+  short_title: Budget Accompanying Act 2027
+  public_law: Federal Law Gazette 2026 I No. 393
+  enactment_date: '2026-12-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Changes tax and fund laws to match the 2027 budget.
+  status_note: 'Adopted by the Bundestag on 27 November 2026 (committee report: printed paper 21/9408). Bundesrat on 18 December
+    2026: no call for the mediation committee. Signed on 21 December 2026. Published on 21 December 2026. In force from 1
+    January 2027. Some parts take effect on other dates. The Bundesrat also adopted a resolution.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_393_text
+      location: title, final article and signature
+    - source_id: de_br_688_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_688_26_text
+      location: first page
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-budget-financing-act-2024
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/8298; 20/8765
+  title: Budget Financing Act 2024
+  title_local: Haushaltsfinanzierungsgesetz 2024
+  short_title: Budget Financing Act 2024
+  public_law: Federal Law Gazette 2023 I No. 412
+  enactment_date: '2023-12-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Puts savings and new income into law after the Constitutional Court ruling of 15 November 2023.
+  status_note: 'Adopted by the Bundestag on 15 December 2023 (committee report: printed paper 20/9792). Bundesrat on 15 December
+    2023: no call for the mediation committee. Signed on 22 December 2023. Published on 29 December 2023. In force from 1
+    January 2024. Several parts took effect on other dates.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_412_text
+      location: title, final article and signature
+    - source_id: de_br_655_23_page
+      location: steps of the procedure and publication
+    - source_id: de_br_655_23_text
+      location: first page
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-buildings-energy-act-2020
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/16716; 19/17037
+  title: Act to unify energy saving law for buildings
+  title_local: Gesetz zur Vereinheitlichung des Energieeinsparrechts für Gebäude und zur Änderung weiterer Gesetze
+  short_title: Buildings Energy Act 2020
+  public_law: Federal Law Gazette 2020 I No. 37, p. 1728
+  enactment_date: '2020-08-08'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Merges the earlier energy rules for buildings into one act.
+  status_note: 'Adopted by the Bundestag on 18 June 2020 (committee report: printed paper 19/20148). Bundesrat on 3 July 2020:
+    no call for the mediation committee. Signed on 8 August 2020. Published on 13 August 2020.'
+  provenance:
+    sources:
+    - source_id: de_br_343_20_page
+      location: steps of the procedure and publication
+    - source_id: de_br_343_20_text
+      location: first page
+    - source_id: de_geg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-buildings-energy-act-2023
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/6875
+  title: Act amending the Buildings Energy Act, the Heating Costs Ordinance and the Chimney Sweeping Ordinance
+  title_local: Gesetz zur Änderung des Gebäudeenergiegesetzes, zur Änderung der Heizkostenverordnung und zur Änderung der
+    Kehr- und Überprüfungsordnung
+  short_title: Buildings Energy Act Amendment 2023
+  public_law: Federal Law Gazette 2023 I No. 280
+  enactment_date: '2023-10-16'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Requires new heating systems to run on at least 65 percent renewable energy, in steps.
+  status_note: 'Adopted by the Bundestag on 8 September 2023 (committee report: printed paper 20/7619). Bundesrat on 29 September
+    2023: no call for the mediation committee. Signed on 16 October 2023. Published on 19 October 2023. In force from 1 January
+    2024. The 65 percent rule was repealed by the Buildings Modernisation Act 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_280_text
+      location: title, final article and signature
+    - source_id: de_br_415_23_page
+      location: steps of the procedure and publication
+    - source_id: de_br_415_23_text
+      location: first page
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-buildings-modernisation-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/6278; 21/6565
+  title: Act amending the Buildings Energy Act and further rules
+  title_local: Gebäudemodernisierungsgesetz
+  short_title: Buildings Modernisation Act 2026
+  public_law: Federal Law Gazette 2026 I No. 226
+  enactment_date: '2026-07-23'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Replaces the 65 percent rule for new heating systems with a list of options and rising shares of renewable fuels.
+  status_note: 'Adopted by the Bundestag on 10 July 2026 (committee report: printed paper 21/7009). Bundesrat on 10 July 2026:
+    no call for the mediation committee. Signed on 23 July 2026. Published on 28 July 2026. In force from 29 July 2026. Further
+    parts take effect at the start of 2027, 2028 and 2030.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_226_text
+      location: title, final article and signature
+    - source_id: de_br_409_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_409_26_text
+      location: first page
+    effective_date: '2026-07-29'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-carbon-storage-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1494; 21/2077
+  title: Act amending the Carbon Dioxide Storage Act
+  title_local: Gesetz zur Änderung des Kohlendioxid-Speicherungsgesetzes
+  short_title: Carbon Dioxide Storage Reform 2025
+  public_law: Federal Law Gazette 2025 I No. 282
+  enactment_date: '2025-11-25'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Allows commercial carbon dioxide storage under the seabed and carbon dioxide pipelines.
+  status_note: 'Adopted by the Bundestag on 6 November 2025 (committee report: printed paper 21/2594). Bundesrat on 21 November
+    2025: consent given. Signed on 25 November 2025. Published on 27 November 2025. In force from 28 November 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_282_text
+      location: title, final article and signature
+    - source_id: de_br_633_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_633_25_text
+      location: first page
+    effective_date: '2025-11-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-chp-act-amendment-2025
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/13615
+  title: Act amending the Combined Heat and Power Act and the related tender ordinance
+  title_local: Gesetz zur Änderung des Kraft-Wärme-Kopplungsgesetzes und der KWK-Ausschreibungsverordnung
+  short_title: Combined Heat and Power Act Amendment 2025
+  public_law: Federal Law Gazette 2025 I No. 54
+  enactment_date: '2025-02-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Extends support for plants and heat networks that start after 2026 if key steps were taken by then.
+  status_note: 'Adopted by the Bundestag on 31 January 2025 (committee report: printed paper 20/14776). Bundesrat on 14 February
+    2025: no call for the mediation committee. Signed on 21 February 2025. Published on 25 February 2025. In force from 1
+    April 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_54_text
+      location: title, final article and signature
+    - source_id: de_br_45_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_45_25_text
+      location: first page
+    effective_date: '2025-04-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-chp-act-bill-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: Bundesrat 761/26
+  title: Bill to amend the Combined Heat and Power Act and further energy rules
+  title_local: Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung weiterer energierechtlicher
+    Vorschriften
+  short_title: Combined Heat and Power Bill 2026
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would change support for combined heat and power towards flexible use and heat networks.
+  status_note: Sent to the Bundesrat on 18 December 2026 as urgent. No opinion had been given by 24 December 2026.
+  provenance:
+    sources:
+    - source_id: de_br_761_26_page
+      location: steps of the procedure
+    - source_id: de_br_761_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This is a bill. It has no legal effect unless adopted. The number of the Bundestag paper is not known.
+- legislation_id: de-clean-vehicles-act-2021
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/27657
+  title: Act implementing the EU rules on clean road vehicles in public procurement
+  title_local: Gesetz zur Umsetzung der Richtlinie (EU) 2019/1161 sowie zur Änderung vergaberechtlicher Vorschriften
+  short_title: Clean Vehicles Act 2021
+  public_law: Federal Law Gazette 2021 I No. 31, p. 1691
+  enactment_date: '2021-06-09'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets minimum shares of clean vehicles in public purchases.
+  status_note: 'Adopted by the Bundestag on 5 May 2021 (committee report: printed paper 19/29196). Bundesrat on 28 May 2021:
+    no call for the mediation committee. Signed on 9 June 2021. Published on 14 June 2021.'
+  provenance:
+    sources:
+    - source_id: de_br_368_21_page
+      location: steps of the procedure and publication
+    - source_id: de_br_368_21_text
+      location: first page
+    - source_id: de_saubfahrzeugbeschg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-climate-act-amendment-2021
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/30230
+  title: First Act amending the Federal Climate Protection Act
+  title_local: Erstes Gesetz zur Änderung des Bundes-Klimaschutzgesetzes
+  short_title: Climate Protection Act Amendment 2021
+  public_law: Federal Law Gazette 2021 I No. 59, p. 3905
+  enactment_date: '2021-08-18'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Raises the climate targets and sets greenhouse gas neutrality for 2045.
+  status_note: 'Adopted by the Bundestag on 24 June 2021 (committee report: printed paper 19/30949). Bundesrat on 25 June
+    2021: no call for the mediation committee. Signed on 18 August 2021. Published on 30 August 2021.'
+  provenance:
+    sources:
+    - source_id: de_br_576_21_page
+      location: steps of the procedure and publication
+    - source_id: de_br_576_21_text
+      location: first page
+    - source_id: de_ksg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-climate-act-amendment-2024
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/8290; 20/8670
+  title: Second Act amending the Federal Climate Protection Act
+  title_local: Zweites Gesetz zur Änderung des Bundes-Klimaschutzgesetzes
+  short_title: Climate Protection Act Amendment 2024
+  public_law: Federal Law Gazette 2024 I No. 235
+  enactment_date: '2024-07-15'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Moves from yearly sector limits to a joint account over several years.
+  status_note: 'Adopted by the Bundestag on 26 April 2024 (committee report: printed paper 20/11183). Bundesrat on 17 May
+    2024: no call for the mediation committee. Signed on 15 July 2024. Published on 16 July 2024. In force from 17 July 2024.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_235_text
+      location: title, final article and signature
+    - source_id: de_br_199_24_page
+      location: steps of the procedure and publication
+    - source_id: de_br_199_24_text
+      location: first page
+    effective_date: '2024-07-17'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-coal-phase-out-act-2020
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/17342; 19/18472
+  title: Act to reduce and end coal-fired power generation and to amend further laws
+  title_local: Kohleausstiegsgesetz
+  short_title: Coal Phase-Out Act 2020
+  public_law: Federal Law Gazette 2020 I No. 37, p. 1818
+  enactment_date: '2020-08-08'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets the path and final date for ending coal-fired power and the payments to operators.
+  status_note: 'Adopted by the Bundestag on 3 July 2020 (committee report: printed paper 19/20714 (new version)). Bundesrat
+    on 3 July 2020: no call for the mediation committee. Signed on 8 August 2020. Published on 13 August 2020. In force from
+    14 August 2020.'
+  provenance:
+    sources:
+    - source_id: de_br_392_20_page
+      location: steps of the procedure and publication
+    - source_id: de_br_392_20_text
+      location: first page
+    - source_id: de_kvbg_page
+      location: consolidated text of the act changed or created
+    effective_date: '2020-08-14'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-coal-regions-act-2020
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/13398; 19/14623
+  title: Structural Strengthening Act for Coal Regions
+  title_local: Strukturstärkungsgesetz Kohleregionen
+  short_title: Coal Regions Act 2020
+  public_law: Federal Law Gazette 2020 I No. 37, p. 1795
+  enactment_date: '2020-08-08'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets federal aid for the regions that lose coal mining and coal power.
+  status_note: 'Adopted by the Bundestag on 3 July 2020 (committee report: printed paper 19/20714 (new version)). Bundesrat
+    on 3 July 2020: consent given. Signed on 8 August 2020. Published on 13 August 2020.'
+  provenance:
+    sources:
+    - source_id: de_br_393_20_page
+      location: steps of the procedure and publication
+    - source_id: de_br_393_20_text
+      location: first page
+    - source_id: de_invkg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-eeg-reform-2020
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/23482; 19/24234
+  title: Act amending the Renewable Energy Sources Act and further energy laws
+  title_local: Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer energierechtlicher Vorschriften
+  short_title: Renewable Energy Reform 2021
+  public_law: Federal Law Gazette 2020 I No. 65, p. 3138
+  enactment_date: '2020-12-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Rewrites the Renewable Energy Sources Act with a goal of 65 percent renewable power in 2030.
+  status_note: 'Adopted by the Bundestag on 17 December 2020 (committee report: printed paper 19/25302). Bundesrat on 18 December
+    2020: no call for the mediation committee. Signed on 21 December 2020. Published on 28 December 2020. In force from 1
+    January 2021.'
+  provenance:
+    sources:
+    - source_id: de_br_763_20_page
+      location: steps of the procedure and publication
+    - source_id: de_br_763_20_text
+      location: first page
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-eeg-reform-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/7867; 21/8298
+  title: Act for a plannable, cost-efficient, grid-compatible and market-oriented expansion of renewable energy in the electricity
+    sector
+  title_local: Gesetz für einen planbaren, kosteneffizienten, netzverträglichen und marktorientierten Ausbau der erneuerbaren
+    Energien im Stromsektor
+  short_title: Renewable Energy Reform 2027
+  public_law: Federal Law Gazette 2026 I No. 426
+  enactment_date: '2026-12-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Rewrites renewable power support with new tender volumes and a payment back to the state when prices are high.
+  status_note: 'Adopted by the Bundestag on 10 December 2026 (committee report: printed paper 21/9691). Bundesrat on 18 December
+    2026: no call for the mediation committee. Signed on 21 December 2026. Published on 23 December 2026. In force from 1
+    January 2027. One rule takes effect on 1 August 2027. The new support applies only after State aid approval by the European
+    Commission. The Bundesrat also adopted a resolution.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_426_text
+      location: title, final article and signature
+    - source_id: de_br_735_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_735_26_text
+      location: first page
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-emissions-trading-act-2025
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/13585; 20/13962
+  title: Act adapting the Greenhouse Gas Emissions Trading Act to the amended EU directive
+  title_local: TEHG-Europarechtsanpassungsgesetz 2024
+  short_title: Emissions Trading Reform 2025
+  public_law: Federal Law Gazette 2025 I No. 70
+  enactment_date: '2025-02-27'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Puts the amended EU emissions trading rules into German law.
+  status_note: 'Adopted by the Bundestag on 31 January 2025 (committee report: printed paper 20/14775). Bundesrat on 14 February
+    2025: no call for the mediation committee. Signed on 27 February 2025. Published on 5 March 2025. In force from 6 March
+    2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_70_text
+      location: title, final article and signature
+    - source_id: de_br_44_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_44_25_text
+      location: first page
+    effective_date: '2025-03-06'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-energy-act-hydrogen-2021
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/27453; 19/28407
+  title: Act implementing EU requirements and regulating pure hydrogen networks in energy law
+  title_local: Gesetz zur Umsetzung unionsrechtlicher Vorgaben und zur Regelung reiner Wasserstoffnetze im Energiewirtschaftsrecht
+  short_title: Energy Industry Act Amendment 2021
+  public_law: Federal Law Gazette 2021 I No. 47, p. 3026
+  enactment_date: '2021-07-16'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Adds first rules for pure hydrogen networks to the Energy Industry Act.
+  status_note: 'Adopted by the Bundestag on 24 June 2021 (committee report: printed paper 19/30899). Bundesrat on 25 June
+    2021: no call for the mediation committee. Signed on 16 July 2021. Published on 26 July 2021.'
+  provenance:
+    sources:
+    - source_id: de_br_578_21_page
+      location: steps of the procedure and publication
+    - source_id: de_br_578_21_text
+      location: first page
+    - source_id: de_enwg_2005_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-energy-efficiency-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/8027
+  title: Act to speed up the implementation of the Energy Efficiency Directive
+  title_local: Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie
+  short_title: Energy Efficiency Directive Act 2026
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_both_chambers
+  category: proposal
+  summary: Would put further rules of the EU Energy Efficiency Directive into German law.
+  status_note: 'Adopted by the Bundestag on 10 December 2026 (committee report: printed paper 21/9668). Bundesrat on 18 December
+    2026: no call for the mediation committee. Not found in the Federal Law Gazette by 24 December 2026, so it is not yet
+    law.'
+  provenance:
+    sources:
+    - source_id: de_br_733_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_733_26_text
+      location: first page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-energy-electricity-tax-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1866; 21/2469
+  title: Third Act amending the Energy Tax Act and the Electricity Tax Act
+  title_local: Drittes Gesetz zur Änderung des Energiesteuer- und des Stromsteuergesetzes
+  short_title: Energy and Electricity Tax Amendment 2025
+  public_law: Federal Law Gazette 2025 I No. 340
+  enactment_date: '2025-12-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Makes the lower electricity tax for manufacturing and farming permanent.
+  status_note: 'Adopted by the Bundestag on 13 November 2025 (committee report: printed paper 21/2753). Bundesrat on 19 December
+    2025: no call for the mediation committee. Signed on 22 December 2025. Published on 22 December 2025. In force from 1
+    January 2026. Some parts take effect on 1 January 2027.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_340_text
+      location: title, final article and signature
+    - source_id: de_br_694_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_694_25_text
+      location: first page
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-energy-security-act-2022
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/1501
+  title: Act amending the Energy Security Act of 1975 and other energy rules
+  title_local: Gesetz zur Änderung des Energiesicherungsgesetzes 1975 und anderer energiewirtschaftlicher Vorschriften
+  short_title: Energy Security Act Amendment 2022
+  public_law: Federal Law Gazette 2022 I No. 16
+  enactment_date: '2022-05-20'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Allows trusteeship and, as a last step, expropriation of critical energy companies.
+  status_note: 'Adopted by the Bundestag on 12 May 2022 (committee report: printed paper 20/1766). Bundesrat on 20 May 2022:
+    consent given. Signed on 20 May 2022. Published on 21 May 2022.'
+  provenance:
+    sources:
+    - source_id: de_br_208_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_208_22_text
+      location: first page
+    - source_id: de_ensig_1975_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The date of signature is not confirmed in the gazette. The gazette reference comes from the parliamentary record.
+- legislation_id: de-fast-charging-act-2021
+  congress: 19
+  bill_type: government_bill
+  bill_number: 19/28184
+  title: Act on the provision of a nationwide fast-charging network for battery electric vehicles
+  title_local: Schnellladegesetz
+  short_title: Fast Charging Act 2021
+  public_law: Federal Law Gazette 2021 I No. 37, p. 2141
+  enactment_date: '2021-06-25'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Makes the federal transport ministry responsible for a nationwide fast-charging network.
+  status_note: 'Adopted by the Bundestag on 20 May 2021 (committee report: printed paper 19/29840). Bundesrat on 28 May 2021:
+    no call for the mediation committee. Signed on 25 June 2021. Published on 30 June 2021.'
+  provenance:
+    sources:
+    - source_id: de_br_431_21_page
+      location: steps of the procedure and publication
+    - source_id: de_br_431_21_text
+      location: first page
+    - source_id: de_schnelllg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-federal-requirements-plan-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/6128; 21/6564
+  title: Second Act amending the Federal Requirements Plan Act and further rules
+  title_local: Zweites Gesetz zur Änderung des Bundesbedarfsplangesetzes und weiterer Vorschriften
+  short_title: Federal Requirements Plan Amendment 2026
+  public_law: Federal Law Gazette 2026 I No. 399
+  enactment_date: '2026-12-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Updates the list of transmission lines that are needed by law.
+  status_note: 'Adopted by the Bundestag on 10 December 2026 (committee report: printed paper 21/9684). Bundesrat on 18 December
+    2026: no call for the mediation committee. Signed on 21 December 2026. Published on 21 December 2026. In force from 22
+    December 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_399_text
+      location: title, final article and signature
+    - source_id: de_br_730_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_730_26_text
+      location: first page
+    effective_date: '2026-12-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-flexibility-planning-bill-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: Bundesrat 472/26
+  title: Bill to speed up planning and permits for more flexibility in the power system
+  title_local: Entwurf eines Gesetzes zur Beschleunigung von Planungs- und Genehmigungsverfahren für mehr Flexibilität im
+    Stromsystem und zur Gewährleistung der Versorgungssicherheit
+  short_title: Power System Flexibility Bill
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would shorten permits for power plants and storage that win the new capacity tenders, for pumped storage and for
+    port works for offshore wind.
+  status_note: Sent to the Bundesrat on 14 August 2026. The Bundesrat gave its opinion on 25 September 2026. The stage in
+    the Bundestag is not known.
+  provenance:
+    sources:
+    - source_id: de_br_472_26_page
+      location: steps of the procedure
+    - source_id: de_br_472_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This is a bill. It has no legal effect unless adopted. The number of the Bundestag paper is not known.
+- legislation_id: de-fuel-emissions-trading-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/7869; 21/8252
+  title: Third Act amending the Fuel Emissions Trading Act
+  title_local: Drittes Gesetz zur Änderung des Brennstoffemissionshandelsgesetzes
+  short_title: Fuel Emissions Trading Amendment 2026
+  public_law: Federal Law Gazette 2026 I No. 359
+  enactment_date: '2026-11-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Keeps the national carbon price in a fixed corridor for 2026 and 2027.
+  status_note: 'Adopted by the Bundestag on 15 October 2026 (committee report: printed paper 21/8626). Bundesrat on 20 November
+    2026: no call for the mediation committee. Signed on 30 November 2026. Published on 2 December 2026. In force from 3 December
+    2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_359_text
+      location: title, final article and signature
+    - source_id: de_br_624_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_624_26_text
+      location: first page
+    effective_date: '2026-12-03'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-gas-hydrogen-package-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/5440
+  title: Act implementing the European gas and hydrogen market package
+  title_local: Gesetz zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets
+  short_title: Gas and Hydrogen Market Act
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_both_chambers
+  category: proposal
+  summary: Would put the EU rules for gas and hydrogen markets into the Energy Industry Act.
+  status_note: 'Adopted by the Bundestag on 10 December 2026 (committee report: printed paper 21/9667). Bundesrat on 18 December
+    2026: no call for the mediation committee. Not found in the Federal Law Gazette by 24 December 2026, so it is not yet
+    law.'
+  provenance:
+    sources:
+    - source_id: de_br_729_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_729_26_text
+      location: first page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-gas-levy-coal-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1496; 21/2078
+  title: Act amending the Energy Industry Act and the Coal Phase-Out Act
+  title_local: Gesetz zur Änderung des Energiewirtschaftsgesetzes sowie zur Änderung des Kohleverstromungsbeendigungsgesetzes
+  short_title: Gas Storage Levy Act 2025
+  public_law: Federal Law Gazette 2025 I No. 283
+  enactment_date: '2025-11-25'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Ends the gas storage levy and rewrites the compensation for lignite operators.
+  status_note: 'Adopted by the Bundestag on 6 November 2025 (committee report: printed paper 21/2597). Bundesrat on 21 November
+    2025: no call for the mediation committee. Signed on 25 November 2025. Published on 27 November 2025. In force from 28
+    November 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_283_text
+      location: title, final article and signature
+    - source_id: de_br_634_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_634_25_text
+      location: first page
+    effective_date: '2025-11-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-gas-reserve-bill-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: Bundesrat 652/26
+  title: Bill to introduce a gas reserve for crisis preparedness
+  title_local: Entwurf eines Gesetzes zur Einführung einer Gasreserve zur Krisenvorsorge
+  short_title: Gas Reserve Bill
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would set up a gas reserve for use only in the emergency stage. It would replace the storage filling levels of
+    2022.
+  status_note: Sent to the Bundesrat on 12 November 2026 as urgent. The Bundesrat gave its opinion on 18 December 2026. The
+    stage in the Bundestag is not known.
+  provenance:
+    sources:
+    - source_id: de_br_652_26_page
+      location: steps of the procedure
+    - source_id: de_br_652_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This is a bill. It has no legal effect unless adopted. The number of the Bundestag paper is not known.
+- legislation_id: de-gas-storage-act-2022
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/1024
+  title: Act amending the Energy Industry Act to introduce filling levels for gas storage
+  title_local: Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Einführung von Füllstandsvorgaben für Gasspeicheranlagen
+  short_title: Gas Storage Act 2022
+  public_law: Federal Law Gazette 2022 I No. 14, p. 674
+  enactment_date: '2022-04-26'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Requires minimum gas storage levels on fixed dates.
+  status_note: 'Adopted by the Bundestag on 25 March 2022 (committee report: printed paper 20/1144). Bundesrat on 8 April
+    2022: no call for the mediation committee. Signed on 26 April 2022. Published on 29 April 2022.'
+  provenance:
+    sources:
+    - source_id: de_br_132_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_132_22_text
+      location: first page
+    - source_id: de_enwg_2005_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-geothermal-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1928
+  title: Act to speed up the expansion of geothermal plants, heat pumps and heat storage
+  title_local: Gesetz zur Beschleunigung des Ausbaus von Geothermieanlagen, Wärmepumpen und Wärmespeichern sowie zur Änderung
+    weiterer rechtlicher Rahmenbedingungen
+  short_title: Geothermal and Heat Acceleration Act 2025
+  public_law: Federal Law Gazette 2025 I No. 348
+  enactment_date: '2025-12-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Shortens permits for geothermal plants, heat pumps, heat storage and heat pipes.
+  status_note: 'Adopted by the Bundestag on 4 December 2025 (committee report: printed paper 21/3101). Bundesrat on 19 December
+    2025: no call for the mediation committee. Signed on 22 December 2025. Published on 22 December 2025. In force from 23
+    December 2025. Some parts took effect in 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_348_text
+      location: title, final article and signature
+    - source_id: de_br_732_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_732_25_text
+      location: first page
+    effective_date: '2025-12-23'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-grid-connection-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/7866; 21/8299
+  title: Act amending energy law to align new plants with grid expansion and improve grid connection
+  title_local: Gesetz zur Änderung des Energiewirtschaftsrechts zur Synchronisierung des Anlagenzubaus mit dem Netzausbau
+    sowie zur Verbesserung des Netzanschlussverfahrens
+  short_title: Grid Connection Act 2026
+  public_law: Federal Law Gazette 2026 I No. 425
+  enactment_date: '2026-12-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Lets grid operators set priorities for new connections and mark areas with limited capacity.
+  status_note: 'Adopted by the Bundestag on 10 December 2026 (committee report: printed paper 21/9679). Bundesrat on 18 December
+    2026: no call for the mediation committee. Signed on 21 December 2026. Published on 23 December 2026. In force from 1
+    January 2027.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_425_text
+      location: title, final article and signature
+    - source_id: de_br_736_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_736_26_text
+      location: first page
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-grid-cost-grant-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1863; 21/2472
+  title: Act on a grant towards transmission grid costs for 2026
+  title_local: Gesetz für einen Zuschuss zu den Übertragungsnetzkosten für das Jahr 2026
+  short_title: Transmission Grid Grant Act 2026
+  public_law: Federal Law Gazette 2025 I No. 317
+  enactment_date: '2025-12-08'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Gives transmission system operators a claim to a federal grant for 2026.
+  status_note: 'Adopted by the Bundestag on 13 November 2025 (committee report: printed paper 21/2754). Bundesrat on 21 November
+    2025: no call for the mediation committee. Signed on 8 December 2025. Published on 11 December 2025. In force from 12
+    December 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_317_text
+      location: title, final article and signature
+    - source_id: de_br_666_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_666_25_text
+      location: first page
+    effective_date: '2025-12-12'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-grid-cost-grant-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/8236; 21/8826
+  title: Act amending the Energy Industry Act to grant a subsidy towards transmission grid costs for 2027 to 2029
+  title_local: Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten
+    für die Jahre 2027 bis 2029
+  short_title: Transmission Grid Grant Act 2027 to 2029
+  public_law: Federal Law Gazette 2026 I No. 362
+  enactment_date: '2026-11-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Continues the federal grant to transmission system operators for three years.
+  status_note: 'Adopted by the Bundestag on 12 November 2026 (committee report: printed paper 21/9154). Bundesrat on 20 November
+    2026: no call for the mediation committee. Signed on 30 November 2026. Published on 2 December 2026. In force from 3 December
+    2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_362_text
+      location: title, final article and signature
+    - source_id: de_br_656_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_656_26_text
+      location: first page
+    effective_date: '2026-12-03'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-growth-opportunities-act-2024
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/8628; 20/9006
+  title: Growth Opportunities Act
+  title_local: Wachstumschancengesetz
+  short_title: Growth Opportunities Act 2024
+  public_law: Federal Law Gazette 2024 I No. 108
+  enactment_date: '2024-03-27'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Widens the research allowance and brings back faster depreciation for a limited time.
+  status_note: 'Adopted by the Bundestag on 23 February 2024 (mediation committee proposal: printed paper 20/10410). Bundesrat
+    on 22 March 2024: consent given. Signed on 27 March 2024. Published on 27 March 2024. In force from 28 March 2024. Adopted
+    after a mediation procedure. Several parts took effect on other dates.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_108_text
+      location: title, final article and signature
+    - source_id: de_br_87_24_page
+      location: steps of the procedure and publication
+    - source_id: de_br_87_24_text
+      location: first page
+    - source_id: de_br_588_23_text
+      location: first page
+    effective_date: '2024-03-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-heat-planning-act-2023
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/8654
+  title: Act on heat planning and the decarbonisation of heat networks
+  title_local: Gesetz für die Wärmeplanung und zur Dekarbonisierung der Wärmenetze
+  short_title: Heat Planning Act 2023
+  public_law: Federal Law Gazette 2023 I No. 394
+  enactment_date: '2023-12-20'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Requires heat plans for all municipalities and sets goals for heat networks.
+  status_note: 'Adopted by the Bundestag on 17 November 2023 (committee report: printed paper 20/9344). Bundesrat on 15 December
+    2023: no call for the mediation committee. Signed on 20 December 2023. Published on 22 December 2023. In force from 1
+    January 2024.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_394_text
+      location: title, final article and signature
+    - source_id: de_br_614_23_page
+      location: steps of the procedure and publication
+    - source_id: de_br_614_23_text
+      location: first page
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-heat-planning-amendment-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/6587; 21/7821
+  title: Act amending the Heat Planning Act
+  title_local: Gesetz zur Änderung des Wärmeplanungsgesetzes
+  short_title: Heat Planning Act Amendment 2026
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_both_chambers
+  category: proposal
+  summary: Would change the rules on municipal heat planning.
+  status_note: 'Adopted by the Bundestag on 10 December 2026 (committee report: printed paper 21/9669). Bundesrat on 18 December
+    2026: no call for the mediation committee. Not found in the Federal Law Gazette by 24 December 2026, so it is not yet
+    law.'
+  provenance:
+    sources:
+    - source_id: de_br_731_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_731_26_text
+      location: first page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-hydrogen-acceleration-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/2506; 21/3203
+  title: Act to speed up the availability of hydrogen and to amend further rules for hydrogen
+  title_local: Gesetz zur Beschleunigung der Verfügbarkeit von Wasserstoff und zur Änderung weiterer rechtlicher Rahmenbedingungen
+    für den Wasserstoffhochlauf und weiterer energierechtlicher Vorschriften
+  short_title: Hydrogen Acceleration Act 2026
+  public_law: Federal Law Gazette 2026 I No. 84
+  enactment_date: '2026-03-29'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Shortens planning, permits and public purchasing for hydrogen facilities.
+  status_note: 'Adopted by the Bundestag on 26 February 2026 (committee report: printed paper 21/4326). Bundesrat on 27 March
+    2026: no call for the mediation committee. Signed on 29 March 2026. Published on 1 April 2026. In force from 2 April 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_84_text
+      location: title, final article and signature
+    - source_id: de_br_128_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_128_26_text
+      location: first page
+    effective_date: '2026-04-02'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-hydrogen-core-network-act-2023
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/7310; 20/8165
+  title: Act adapting energy law to EU requirements and amending further energy rules
+  title_local: Gesetz zur Anpassung des Energiewirtschaftsrechts an unionsrechtliche Vorgaben und zur Änderung weiterer energierechtlicher
+    Vorschriften
+  short_title: Energy Industry Act Amendment 2023
+  public_law: Federal Law Gazette 2023 I No. 405
+  enactment_date: '2023-12-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Gives a legal basis for planning a national hydrogen core network.
+  status_note: 'Adopted by the Bundestag on 10 November 2023 (committee report: printed paper 20/9187). Bundesrat on 24 November
+    2023: no call for the mediation committee. Signed on 22 December 2023. Published on 28 December 2023. In force from 29
+    December 2023. Some parts took effect on other dates.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_405_text
+      location: title, final article and signature
+    - source_id: de_br_579_23_page
+      location: steps of the procedure and publication
+    - source_id: de_br_579_23_text
+      location: first page
+    effective_date: '2023-12-29'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-hydrogen-network-finance-act-2024
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/10014
+  title: Second Act amending the Energy Industry Act
+  title_local: Zweites Gesetz zur Änderung des Energiewirtschaftsgesetzes
+  short_title: Hydrogen Core Network Finance Act 2024
+  public_law: Federal Law Gazette 2024 I No. 161
+  enactment_date: '2024-05-14'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets how the hydrogen core network is paid for over time.
+  status_note: 'Adopted by the Bundestag on 12 April 2024 (committee report: printed paper 20/11017). Bundesrat on 26 April
+    2024: no call for the mediation committee. Signed on 14 May 2024. Published on 16 May 2024. In force from 17 May 2024.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_161_text
+      location: title, final article and signature
+    - source_id: de_br_168_24_page
+      location: steps of the procedure and publication
+    - source_id: de_br_168_24_text
+      location: first page
+    effective_date: '2024-05-17'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-immission-control-act-2024
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/7502
+  title: Act to improve climate protection in immission control and to speed up permits
+  title_local: Gesetz zur Verbesserung des Klimaschutzes beim Immissionsschutz, zur Beschleunigung immissionsschutzrechtlicher
+    Genehmigungsverfahren und zur Umsetzung von EU-Recht
+  short_title: Immission Control Reform 2024
+  public_law: Federal Law Gazette 2024 I No. 225
+  enactment_date: '2024-07-03'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Shortens permit procedures for industrial plants and wind turbines.
+  status_note: 'Adopted by the Bundestag on 6 June 2024 (committee report: printed paper 20/11657). Bundesrat on 14 June 2024:
+    consent given. Signed on 3 July 2024. Published on 8 July 2024. In force from 9 July 2024.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_225_text
+      location: title, final article and signature
+    - source_id: de_br_277_24_page
+      location: steps of the procedure and publication
+    - source_id: de_br_277_24_text
+      location: first page
+    effective_date: '2024-07-09'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-investment-booster-act-2025
+  congress: 21
+  bill_type: parliamentary_group_bill
+  bill_number: 21/323
+  title: Act for a tax investment program to strengthen Germany as a business location
+  title_local: Gesetz für ein steuerliches Investitionssofortprogramm zur Stärkung des Wirtschaftsstandorts Deutschland
+  short_title: Investment Booster Act
+  public_law: Federal Law Gazette 2025 I No. 161
+  enactment_date: '2025-07-14'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Brings faster depreciation, a special write-off for electric vehicles and a lower corporate tax rate from 2028.
+  status_note: 'Adopted by the Bundestag on 26 June 2025 (committee report: printed paper 21/629). Bundesrat on 11 July 2025:
+    consent given. Signed on 14 July 2025. Published on 18 July 2025. In force from 19 July 2025. The research allowance change
+    took effect on 1 January 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_161_text
+      location: title, final article and signature
+    - source_id: de_br_281_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_281_25_text
+      location: first page
+    effective_date: '2025-07-19'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-ktf-act-2022
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/1598; 20/1989
+  title: Second Act amending the act on the special fund Energy and Climate Fund
+  title_local: Zweites Gesetz zur Änderung des Gesetzes zur Errichtung eines Sondervermögens „Energie- und Klimafonds“
+  short_title: Climate and Transformation Fund Act 2022
+  public_law: Federal Law Gazette 2022 I No. 26, p. 1144
+  enactment_date: '2022-07-12'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Renames the Energy and Climate Fund as the Climate and Transformation Fund and widens its purpose.
+  status_note: 'Adopted by the Bundestag on 23 June 2022 (committee report: printed paper 20/2396). Bundesrat on 8 July 2022:
+    no call for the mediation committee. Signed on 12 July 2022. Published on 21 July 2022. In force from 22 July 2022.'
+  provenance:
+    sources:
+    - source_id: de_br_287_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_287_22_text
+      location: first page
+    - source_id: de_ekfg_page
+      location: consolidated text of the act changed or created
+    effective_date: '2022-07-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-lng-acceleration-act-2022
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/1742
+  title: Act to speed up the use of liquefied natural gas
+  title_local: LNG-Beschleunigungsgesetz
+  short_title: LNG Acceleration Act 2022
+  public_law: Federal Law Gazette 2022 I No. 18, p. 802
+  enactment_date: '2022-05-24'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Shortens permit procedures for named liquefied natural gas projects.
+  status_note: 'Adopted by the Bundestag on 19 May 2022 (committee report: printed paper 20/1889). Bundesrat on 20 May 2022:
+    consent given. Signed on 24 May 2022. Published on 31 May 2022.'
+  provenance:
+    sources:
+    - source_id: de_br_221_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_221_22_text
+      location: first page
+    - source_id: de_lngg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+      The gazette reference comes from the parliamentary record.
+- legislation_id: de-offshore-grid-directive-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1491; 21/2075
+  title: Act implementing the EU renewables directive for offshore wind and power grids
+  title_local: Gesetz zur Umsetzung der EU-Erneuerbaren-Richtlinie in den Bereichen Windenergie auf See und Stromnetze
+  short_title: Offshore Wind and Grid Permit Act 2025
+  public_law: Federal Law Gazette 2025 I No. 351
+  enactment_date: '2025-12-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Creates acceleration areas at sea and infrastructure areas for power grids.
+  status_note: 'Adopted by the Bundestag on 4 December 2025 (committee report: printed paper 21/3078). Bundesrat on 19 December
+    2025: no call for the mediation committee. Signed on 22 December 2025. Published on 22 December 2025. In force from 23
+    December 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_351_text
+      location: title, final article and signature
+    - source_id: de_br_733_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_733_25_text
+      location: first page
+    effective_date: '2025-12-23'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-offshore-wind-act-2022
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/1634; 20/1973
+  title: Second Act amending the Offshore Wind Energy Act and other rules
+  title_local: Zweites Gesetz zur Änderung des Windenergie-auf-See-Gesetzes und anderer Vorschriften
+  short_title: Offshore Wind Reform 2022
+  public_law: Federal Law Gazette 2022 I No. 28, p. 1325
+  enactment_date: '2022-07-20'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Raises the goals for offshore wind and changes the tenders.
+  status_note: 'Adopted by the Bundestag on 7 July 2022 (committee report: printed paper 20/2584). Bundesrat on 8 July 2022:
+    no call for the mediation committee. Signed on 20 July 2022. Published on 28 July 2022. In force from 1 January 2023.
+    Three articles took effect on the day after publication.'
+  provenance:
+    sources:
+    - source_id: de_br_317_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_317_22_text
+      location: first page
+    - source_id: de_windseeg_page
+      location: consolidated text of the act changed or created
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-offshore-wind-bill-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/8238
+  title: Bill to optimise and secure the expansion of offshore wind
+  title_local: Entwurf eines Gesetzes zur Optimierung und Absicherung des Ausbaus der Windenergie auf See
+  short_title: Offshore Wind Bill 2026
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would plan about 3,000 megawatts of offshore wind tenders a year on average and pay support only where the market
+    does not build. Would also set resilience rules for part of the tenders.
+  status_note: Sent to the Bundesrat on 4 September 2026. Sent to the Bundestag on 28 September 2026. The Bundesrat gave its
+    opinion on 16 October 2026. No final vote was found by 24 December 2026.
+  provenance:
+    sources:
+    - source_id: de_br_508_26_page
+      location: steps of the procedure
+    - source_id: de_br_508_26_text
+      location: aim and solution
+    - source_id: de_bt_21_8238_text
+      location: pages 1 and 2
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This is a bill. It has no legal effect unless adopted.
+- legislation_id: de-onshore-wind-land-act-2022
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/2355
+  title: Act to increase and speed up the expansion of onshore wind turbines
+  title_local: Gesetz zur Erhöhung und Beschleunigung des Ausbaus von Windenergieanlagen an Land
+  short_title: Onshore Wind Land Act 2022
+  public_law: Federal Law Gazette 2022 I No. 28, p. 1353
+  enactment_date: '2022-07-20'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Obliges each state to designate a share of its area for onshore wind.
+  status_note: 'Adopted by the Bundestag on 7 July 2022 (committee report: printed paper 20/2583). Bundesrat on 8 July 2022:
+    no call for the mediation committee. Signed on 20 July 2022. Published on 28 July 2022. In force from 1 February 2023.'
+  provenance:
+    sources:
+    - source_id: de_br_318_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_318_22_text
+      location: first page
+    - source_id: de_windbg_page
+      location: consolidated text of the act changed or created
+    effective_date: '2023-02-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-permit-directive-act-2025
+  congress: 21
+  bill_type: parliamentary_group_bill
+  bill_number: 21/568
+  title: Act implementing Directive (EU) 2023/2413 for permits under immission control, water, building and spatial planning
+    law
+  title_local: Gesetz zur Umsetzung von Vorgaben der Richtlinie (EU) 2023/2413 für Zulassungsverfahren nach dem Bundes-Immissionsschutzgesetz
+    und dem Wasserhaushaltsgesetz sowie für Planverfahren nach dem Baugesetzbuch und dem Raumordnungsgesetz
+  short_title: Renewables Permit Act 2025
+  public_law: Federal Law Gazette 2025 I No. 189
+  enactment_date: '2025-08-12'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Puts EU rules on faster renewable energy permits into several German laws.
+  status_note: 'Adopted by the Bundestag on 10 July 2025 (committee report: printed paper 21/797). Bundesrat on 11 July 2025:
+    consent given. Signed on 12 August 2025. Published on 14 August 2025. In force from 15 August 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_189_text
+      location: title, final article and signature
+    - source_id: de_br_329_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_329_25_text
+      location: first page
+    effective_date: '2025-08-15'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-power-plant-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/6279; 21/6563
+  title: Act to secure the electricity supply and provide new capacity
+  title_local: Strom-Versorgungssicherheits- und Kapazitätengesetz
+  short_title: Electricity Supply Security and New Capacity Act 2026
+  public_law: Federal Law Gazette 2026 I No. 210a
+  enactment_date: '2026-07-21'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Orders tenders for new power plants, storage and other secure capacity.
+  status_note: 'Adopted by the Bundestag on 9 July 2026 (committee report: printed paper 21/6998). Bundesrat on 10 July 2026:
+    no call for the mediation committee. Signed on 21 July 2026. Published on 21 July 2026. In force from 22 July 2026. Parts
+    of the act depend on State aid approval by the European Commission.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_210a_text
+      location: title, final article and signature
+    - source_id: de_br_410_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_410_26_text
+      location: first page
+    effective_date: '2026-07-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-procurement-acceleration-act-2026
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1934
+  title: Act to speed up the award of public contracts
+  title_local: Gesetz zur Beschleunigung der Vergabe öffentlicher Aufträge
+  short_title: Procurement Acceleration Act 2026
+  public_law: Federal Law Gazette 2026 I No. 137
+  enactment_date: '2026-05-12'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Simplifies public purchasing procedures.
+  status_note: 'Adopted by the Bundestag on 23 April 2026 (committee report: printed paper 21/5525). Bundesrat on 8 May 2026:
+    consent given. Signed on 12 May 2026. Published on 18 May 2026. In force from 1 July 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_137_text
+      location: title, final article and signature
+    - source_id: de_br_225_26_page
+      location: steps of the procedure and publication
+    - source_id: de_br_225_26_text
+      location: first page
+    effective_date: '2026-07-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-renewables-package-2022
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/1630; 20/1979
+  title: Act on immediate measures for a faster expansion of renewable energy and further measures in the power sector
+  title_local: Gesetz zu Sofortmaßnahmen für einen beschleunigten Ausbau der erneuerbaren Energien und weiteren Maßnahmen
+    im Stromsektor
+  short_title: Renewable Energy Reform 2023
+  public_law: Federal Law Gazette 2022 I No. 28, p. 1237
+  enactment_date: '2022-07-20'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Creates the 2023 version of the Renewable Energy Sources Act.
+  status_note: 'Adopted by the Bundestag on 7 July 2022 (committee report: printed paper 20/2580 (new version)). Bundesrat
+    on 8 July 2022: no call for the mediation committee. Signed on 20 July 2022. Published on 28 July 2022. In force from
+    1 January 2023. Some parts took effect on other dates.'
+  provenance:
+    sources:
+    - source_id: de_br_315_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_315_22_text
+      location: first page
+    - source_id: de_eeg_2014_page
+      location: consolidated text of the act changed or created
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-rhineland-lignite-act-2022
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/4300
+  title: Act to speed up the lignite phase-out in the Rhineland
+  title_local: Gesetz zur Beschleunigung des Braunkohleausstiegs im Rheinischen Revier
+  short_title: Rhineland Lignite Act 2022
+  public_law: Federal Law Gazette 2022 I No. 54, p. 2479
+  enactment_date: '2022-12-19'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Brings the closure of lignite units in the Rhineland forward to 2030.
+  status_note: 'Adopted by the Bundestag on 1 December 2022 (committee report: printed paper 20/4730). Bundesrat on 16 December
+    2022: no call for the mediation committee. Signed on 19 December 2022. Published on 23 December 2022. In force from 24
+    December 2022.'
+  provenance:
+    sources:
+    - source_id: de_br_637_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_637_22_text
+      location: first page
+    - source_id: de_kvbg_page
+      location: consolidated text of the act changed or created
+    effective_date: '2022-12-24'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The gazette reference comes from the parliamentary
+      record.
+- legislation_id: de-solar-package-2024
+  congress: 20
+  bill_type: government_bill
+  bill_number: 20/8657
+  title: Act amending the Renewable Energy Sources Act and further energy rules to increase the expansion of solar power
+  title_local: Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer energiewirtschaftsrechtlicher Vorschriften
+    zur Steigerung des Ausbaus photovoltaischer Energieerzeugung
+  short_title: Solar Package I
+  public_law: Federal Law Gazette 2024 I No. 151
+  enactment_date: '2024-05-08'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Makes rules for solar power simpler, including for balcony solar and building supply.
+  status_note: 'Adopted by the Bundestag on 26 April 2024 (committee report: printed paper 20/11180). Bundesrat on 26 April
+    2024: no call for the mediation committee. Signed on 8 May 2024. Published on 15 May 2024. In force from 16 May 2024.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_151_text
+      location: title, final article and signature
+    - source_id: de_br_193_24_page
+      location: steps of the procedure and publication
+    - source_id: de_br_193_24_text
+      location: first page
+    effective_date: '2024-05-16'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-special-fund-act-2025
+  congress: 21
+  bill_type: parliamentary_group_bill
+  bill_number: 21/779
+  title: Act establishing a Special Fund for Infrastructure and Climate Neutrality
+  title_local: Gesetz zur Errichtung eines Sondervermögens Infrastruktur und Klimaneutralität
+  short_title: Special Fund Act 2025
+  public_law: Federal Law Gazette 2025 I No. 230
+  enactment_date: '2025-09-30'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Creates the special fund that Article 143h of the Basic Law allows.
+  status_note: 'Adopted by the Bundestag on 18 September 2025 (committee report: printed paper 21/1578). Bundesrat on 26 September
+    2025: no call for the mediation committee. Signed on 30 September 2025. Published on 2 October 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_230_text
+      location: title, final article and signature
+    - source_id: de_br_494_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_494_25_text
+      location: first page
+    - source_id: de_svikg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+- legislation_id: de-stabilisation-fund-act-2022
+  congress: 20
+  bill_type: parliamentary_group_bill
+  bill_number: 20/3937
+  title: Act amending the Stabilisation Fund Act to reactivate the Economic Stabilisation Fund
+  title_local: Gesetz zur Änderung des Stabilisierungsfondsgesetzes zur Reaktivierung und Neuausrichtung des Wirtschaftsstabilisierungsfonds
+  short_title: Stabilisation Fund Act Amendment 2022
+  public_law: Federal Law Gazette 2022 I No. 40
+  enactment_date: '2022-10-28'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Reopens the Economic Stabilisation Fund to pay for energy price relief and support for gas companies.
+  status_note: 'Adopted by the Bundestag on 21 October 2022 (committee report: printed paper 20/4094). Bundesrat on 28 October
+    2022: consent given. Signed on 28 October 2022. Published on 3 November 2022. In force from 4 November 2022.'
+  provenance:
+    sources:
+    - source_id: de_br_540_22_page
+      location: steps of the procedure and publication
+    - source_id: de_br_540_22_text
+      location: first page
+    - source_id: de_fmstfg_page
+      location: consolidated text of the act changed or created
+    effective_date: '2022-11-04'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of signature is not confirmed in
+      the gazette. The gazette reference comes from the parliamentary record.
+- legislation_id: de-states-infrastructure-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/1085
+  title: Act on the financing of infrastructure investment by states and municipalities
+  title_local: Länder-und-Kommunal-Infrastrukturfinanzierungsgesetz
+  short_title: States and Municipalities Infrastructure Act 2025
+  public_law: Federal Law Gazette 2025 I No. 246
+  enactment_date: '2025-10-20'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Shares EUR 100 billion of the special fund among the states.
+  status_note: 'Adopted by the Bundestag on 9 October 2025 (committee report: printed paper 21/2105). Bundesrat on 17 October
+    2025: consent given. Signed on 20 October 2025. Published on 23 October 2025.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_246_text
+      location: title, final article and signature
+    - source_id: de_br_542_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_542_25_text
+      location: first page
+    - source_id: de_lukifg_page
+      location: consolidated text of the act changed or created
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official. The date of entry into force is not given.
+- legislation_id: de-supplementary-budget-1-2023
+  congress: 20
+  bill_type: budget
+  bill_number: 20/9500
+  title: Supplementary Budget Act 2023
+  title_local: Nachtragshaushaltsgesetz 2023
+  short_title: Supplementary Budget 2023
+  public_law: Federal Law Gazette 2023 I No. 407
+  enactment_date: '2023-12-22'
+  legislative_status: budget_approved
+  category: appropriations
+  summary: Corrects the 2023 budget after the Constitutional Court ruling of 15 November 2023.
+  status_note: 'Adopted by the Bundestag on 15 December 2023 (committee report: printed paper 20/9600). Bundesrat on 15 December
+    2023: no call for the mediation committee. Signed on 22 December 2023. Published on 28 December 2023. In force from 1
+    January 2023. The act took effect with retroactive force.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_407_text
+      location: title, final article and signature
+    - source_id: de_br_653_23_page
+      location: steps of the procedure and publication
+    - source_id: de_br_653_23_text
+      location: first page
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-supplementary-budget-2-2021
+  congress: 20
+  bill_type: budget
+  bill_number: 20/300
+  title: Act on a second supplement to the federal budget for 2021
+  title_local: Zweites Nachtragshaushaltsgesetz 2021
+  short_title: Second Supplementary Budget 2021
+  public_law: Federal Law Gazette 2022 I p. 194
+  enactment_date: '2022-02-18'
+  legislative_status: enacted
+  category: appropriations
+  summary: Moved EUR 60 billion of unused borrowing rights from 2021 to the Energy and Climate Fund, now the Climate and Transformation
+    Fund. The Federal Constitutional Court declared the act void.
+  status_note: 'Enacted, then declared void by the Federal Constitutional Court on 15 November 2023. Adopted by the Bundestag
+    on 27 January 2022 (committee report: printed paper 20/400). Bundesrat on 11 February 2022: no call for the mediation
+    committee. Signed on 18 February 2022. Published on 25 February 2022. On 15 November 2023 the Federal Constitutional Court
+    declared the act void (case 2 BvF 1/22). The Supplementary Budget Act 2023 then cut the 2023 plan of the fund by EUR 60
+    billion. The Budget Financing Act 2024 changed further laws.'
+  provenance:
+    sources:
+    - source_id: de_bverfg_2bvf_1_22_page
+      location: operative part and paragraphs 1 to 10
+    - source_id: de_br_33_22_page
+      location: steps of the procedure and publication
+    - source_id: de_bt_20_300_text
+      location: first page
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The status is recorded as lapsed because the list of stages has none for an act declared void.
+- legislation_id: de-vehicle-tax-act-2025
+  congress: 21
+  bill_type: government_bill
+  bill_number: 21/2672; 21/2966
+  title: Eighth Act amending the Motor Vehicle Tax Act
+  title_local: Achtes Gesetz zur Änderung des Kraftfahrzeugsteuergesetzes
+  short_title: Motor Vehicle Tax Amendment 2025
+  public_law: Federal Law Gazette 2025 I No. 342
+  enactment_date: '2025-12-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Extends the tax exemption for new electric vehicles.
+  status_note: 'Adopted by the Bundestag on 4 December 2025 (committee report: printed paper 21/3109). Bundesrat on 19 December
+    2025: no call for the mediation committee. Signed on 22 December 2025. Published on 22 December 2025. In force from 1
+    January 2026.'
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_342_text
+      location: title, final article and signature
+    - source_id: de_br_727_25_page
+      location: steps of the procedure and publication
+    - source_id: de_br_727_25_text
+      location: first page
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. The English title is not official.
+- legislation_id: de-wind-land-bill-mv-2026
+  congress: 21
+  bill_type: bundesrat_bill
+  bill_number: Bundesrat 531/26
+  title: Bill of Mecklenburg-Western Pomerania to amend the Wind Energy Land Requirements Act
+  title_local: Entwurf eines Gesetzes zur Änderung des Windenergieflächenbedarfsgesetzes
+  short_title: Onshore Wind Land Bill of Mecklenburg-Western Pomerania
+  public_law: null
+  enactment_date: null
+  legislative_status: proposed_draft
+  category: proposal
+  summary: A state proposes to change the area shares for onshore wind.
+  status_note: Submitted to the Bundesrat on 15 September 2026. Referred to committees on 25 September 2026. The Bundesrat
+    has not decided to send it to the Bundestag.
+  provenance:
+    sources:
+    - source_id: de_br_531_26_page
+      location: steps of the procedure
+    - source_id: de_br_531_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This is a bill. It has no legal effect unless adopted. The number of the Bundestag paper is not known.
+provisions:
+- provision_id: de-atomic-act-18-amendment-2021:settlement
+  legislation_id: de-atomic-act-18-amendment-2021
+  section: ss. 7e to 7g
+  heading: Payments to power companies
+  effect: establishes
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bmukn
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: Puts into law the settlement of claims from the early nuclear phase-out, which followed a Constitutional Court
+    order of 29 September 2020.
+  provenance:
+    sources:
+    - source_id: de_atg_page
+      location: ss. 7e to 7g
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase from the title and subject of the act. The wording of the section is not confirmed.
+- provision_id: de-atomic-act-19-amendment-2022:end-date
+  legislation_id: de-atomic-act-19-amendment-2022
+  section: s. 7
+  heading: Last day of nuclear power
+  effect: phases_out
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmukn
+  - de_base
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: The right to run Isar 2, Emsland and Neckarwestheim 2 ended on 15 April 2023.
+  provenance:
+    sources:
+    - source_id: de_atg_page
+      location: s. 7
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-basic-law-amendment-2025:borrowing-limit
+  legislation_id: de-basic-law-amendment-2025
+  section: Arts 109 and 115
+  heading: Changed borrowing limits
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  institutions_affected:
+  - de_bmf
+  - de_sub_laender
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2025-03-25'
+  summary: Changes the borrowing rules for defence spending and lets the states take on some new debt.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_94_text
+      location: Arts 109 and 115
+    effective_date: '2025-03-25'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase from the title and subject of the act. The wording of the section is not confirmed.
+- provision_id: de-basic-law-amendment-2025:special-fund
+  legislation_id: de-basic-law-amendment-2025
+  section: Art. 143h
+  heading: Special fund of up to EUR 500 billion
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  financial_forms:
+  - none
+  amount_eur: 500000000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_bmf
+  - de_sub_laender
+  sectors_affected:
+  - industrial_infrastructure
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2025-03-25'
+  summary: Allows a special fund with its own right to borrow, outside the borrowing limit. EUR 100 billion goes to the Climate
+    and Transformation Fund and EUR 100 billion to the states.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_94_text
+      location: Art. 143h
+    effective_date: '2025-03-25'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-battery-law-act-2025:new-act
+  legislation_id: de-battery-law-act-2025
+  section: Art. 1
+  heading: Battery Law Implementation Act
+  effect: establishes
+  instruments:
+  - circularity_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_uba
+  - de_bmukn
+  sectors_affected:
+  - batteries
+  techs_affected:
+  - Batteries
+  effective_date: null
+  summary: Sets the national rules on take-back, producer organisations and authorities for the EU batteries regulation.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_233_text
+      location: Art. 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-budget-2024:plan
+  legislation_id: de-budget-2024
+  section: s. 1(5)
+  heading: Plan of the Climate and Transformation Fund
+  effect: appropriates
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  amount_eur: 49454354000
+  fiscal_measure: appropriated
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2024-01-01'
+  summary: Fixes income and spending of the fund at EUR 49.454 billion for 2024.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_38_text
+      location: s. 1(5)
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is the total
+      of the plan, which includes transfers and reserves.
+- provision_id: de-budget-2025:plan
+  legislation_id: de-budget-2025
+  section: s. 1(3) and (4)
+  heading: Plan of the Climate and Transformation Fund
+  effect: appropriates
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  amount_eur: 36703305000
+  fiscal_measure: appropriated
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2025-01-01'
+  summary: Fixes income and spending of the fund at EUR 36.703 billion for 2025.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_232_text
+      location: s. 1(3) and (4)
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is the total
+      of the plan, which includes transfers and reserves.
+- provision_id: de-budget-2026:plan
+  legislation_id: de-budget-2026
+  section: s. 1(3) and (4)
+  heading: Plan of the Climate and Transformation Fund
+  effect: appropriates
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  amount_eur: 34803623000
+  fiscal_measure: appropriated
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2026-01-01'
+  summary: Fixes income and spending of the fund at EUR 34.804 billion for 2026.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_343_text
+      location: s. 1(3) and (4)
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is the total
+      of the plan, which includes transfers and reserves.
+- provision_id: de-budget-2027:guarantees
+  legislation_id: de-budget-2027
+  section: s. 3
+  heading: Guarantee ceilings
+  effect: establishes
+  instruments:
+  - loan_guarantee
+  - export_finance_promotion
+  financial_forms:
+  - loan_guarantee
+  - insurance
+  amount_eur: 1014710000000
+  fiscal_measure: guarantee_exposure
+  institutions_affected:
+  - de_bmf
+  - de_export_mandatary
+  - de_kfw
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2027-01-01'
+  summary: The finance ministry can give guarantees of up to EUR 1,014.71 billion in total. Of this, up to EUR 140 billion
+    is for exports and up to EUR 70 billion for untied loans and investment abroad. These are ceilings, not spending.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_394_text
+      location: s. 3
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-budget-2027:plan
+  legislation_id: de-budget-2027
+  section: s. 1(3) and (4)
+  heading: Plan of the Climate and Transformation Fund
+  effect: appropriates
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  amount_eur: 39328599000
+  fiscal_measure: appropriated
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2027-01-01'
+  summary: Fixes income and spending of the fund at EUR 39.329 billion for 2027.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_394_text
+      location: s. 1(3) and (4)
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is the total
+      of the plan, which includes transfers and reserves.
+- provision_id: de-budget-accompanying-act-2025:fund-changes
+  legislation_id: de-budget-accompanying-act-2025
+  section: Art. 3
+  heading: Changes to the Climate and Transformation Fund
+  effect: amends
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2025-01-01'
+  summary: The fund can pay for relief on power and gas prices, and it receives transfers from the special fund.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_231_text
+      location: Art. 3
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-budget-accompanying-act-2027:electricity-tax
+  legislation_id: de-budget-accompanying-act-2027
+  section: Art. on the Electricity Tax Act, s. 16
+  heading: Lower electricity tax in 2027
+  effect: amends
+  instruments:
+  - production_incentive
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  - de_zoll
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2027-01-01'
+  summary: The tax for all users falls to EUR 1.00 per megawatt-hour for the year 2027.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_393_text
+      location: Art. on the Electricity Tax Act, s. 16
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-budget-accompanying-act-2027:fund-income
+  legislation_id: de-budget-accompanying-act-2027
+  section: Art. on the Climate and Transformation Fund Act, s. 4
+  heading: Income of the fund
+  effect: amends
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - none
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2027-01-01'
+  summary: Income from EU emissions trading goes to the fund only above the share that the federal budget keeps. Income from
+    EU fuel emissions trading is added.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_393_text
+      location: Art. on the Climate and Transformation Fund Act, s. 4
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-budget-financing-act-2024:carbon-price
+  legislation_id: de-budget-financing-act-2024
+  section: Art. on the Fuel Emissions Trading Act
+  heading: Higher national carbon price
+  effect: amends
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_uba
+  - de_bmukn
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2024-01-01'
+  summary: Raised the fixed national carbon price to EUR 45 per tonne for 2024 and EUR 55 per tonne for 2025.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_412_text
+      location: Art. on the Fuel Emissions Trading Act
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-budget-financing-act-2024:electricity-tax
+  legislation_id: de-budget-financing-act-2024
+  section: Art. on the Electricity Tax Act
+  heading: Lower electricity tax for manufacturing
+  effect: amends
+  instruments:
+  - production_incentive
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  - de_zoll
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected:
+  - All
+  effective_date: '2024-01-01'
+  summary: Manufacturing and farming got EUR 20 per megawatt-hour of tax back for 2024 and 2025.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_412_text
+      location: Art. on the Electricity Tax Act
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-budget-financing-act-2024:fund-purpose
+  legislation_id: de-budget-financing-act-2024
+  section: Art. on the Climate and Transformation Fund Act
+  heading: Changes to the fund
+  effect: amends
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2024-01-01'
+  summary: Changes the purposes that the Climate and Transformation Fund can pay for.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_412_text
+      location: Art. on the Climate and Transformation Fund Act
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-buildings-energy-act-2020:single-act
+  legislation_id: de-buildings-energy-act-2020
+  section: Art. 1
+  heading: One energy act for buildings
+  effect: establishes
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_sub_laender
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Replaces three earlier sets of rules on energy use in buildings with one act.
+  provenance:
+    sources:
+    - source_id: de_geg_page
+      location: Art. 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase from the title and subject of the act. The wording of the section is not confirmed.
+- provision_id: de-buildings-energy-act-2023:heating-rule
+  legislation_id: de-buildings-energy-act-2023
+  section: s. 71
+  heading: 65 percent rule for heating
+  effect: amends
+  instruments:
+  - performance_standard
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_sub_municipalities
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2024-01-01'
+  summary: New heating systems had to supply at least 65 percent of their heat from renewable energy or waste heat. The 2026
+    act repealed this rule.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_280_text
+      location: s. 71
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-buildings-modernisation-act-2026:fuel-shares
+  legislation_id: de-buildings-modernisation-act-2026
+  section: s. 43
+  heading: Rising renewable fuel shares
+  effect: establishes
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_sub_laender
+  sectors_affected:
+  - industrial_infrastructure
+  - hydrogen
+  techs_affected:
+  - Gas
+  - Green Hydrogen
+  effective_date: '2026-07-29'
+  summary: New gas and oil heating in existing buildings must use 10 percent renewable fuels from 2029, 15 percent from 2030,
+    30 percent from 2035 and 60 percent from 2040.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_226_text
+      location: s. 43
+    effective_date: '2026-07-29'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-buildings-modernisation-act-2026:repeal
+  legislation_id: de-buildings-modernisation-act-2026
+  section: s. 71
+  heading: End of the 65 percent rule
+  effect: repeals
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2026-07-29'
+  summary: The rule on 65 percent renewable heat for new heating systems is removed. Owners choose from a list of options.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_226_text
+      location: s. 71
+    effective_date: '2026-07-29'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-carbon-storage-act-2025:offshore-storage
+  legislation_id: de-carbon-storage-act-2025
+  section: s. 2
+  heading: Storage under the seabed
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_bgr
+  - de_sub_laender
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2025-11-28'
+  summary: Storage sites can be approved in the exclusive economic zone and on the continental shelf. Injection in coastal
+    waters is excluded. States can allow storage on their land.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_282_text
+      location: s. 2
+    effective_date: '2025-11-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-carbon-storage-act-2025:pipelines
+  legislation_id: de-carbon-storage-act-2025
+  section: s. 4
+  heading: Permits for carbon dioxide pipelines
+  effect: amends
+  instruments:
+  - permitting_reform
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2025-11-28'
+  summary: Sets one permit path for carbon dioxide pipelines.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_282_text
+      location: s. 4
+    effective_date: '2025-11-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-chp-act-amendment-2025:extension
+  legislation_id: de-chp-act-amendment-2025
+  section: ss. 6 and 18
+  heading: Support beyond 2026
+  effect: extends
+  instruments:
+  - production_incentive
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bafa
+  - de_bnetza
+  sectors_affected:
+  - industrial_infrastructure
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: '2025-04-01'
+  summary: Plants that start after 2026 can get support if they had a permit or a binding order by the end of 2026.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_54_text
+      location: ss. 6 and 18
+    effective_date: '2025-04-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-chp-act-bill-2026:flexible-plants
+  legislation_id: de-chp-act-bill-2026
+  section: whole bill
+  heading: Combined Heat and Power Bill 2026
+  effect: proposed_amendment
+  instruments:
+  - production_incentive
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bafa
+  - de_bnetza
+  sectors_affected:
+  - fossil
+  - industrial_infrastructure
+  techs_affected:
+  - Gas
+  effective_date: null
+  summary: Would change support for combined heat and power towards flexible use and heat networks.
+  provenance:
+    sources:
+    - source_id: de_br_761_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposal only. It has no legal effect unless adopted.
+- provision_id: de-clean-vehicles-act-2021:quotas
+  legislation_id: de-clean-vehicles-act-2021
+  section: ss. 5 and 6
+  heading: Minimum shares of clean vehicles
+  effect: establishes
+  instruments:
+  - demand_mandate
+  - government_procurement
+  financial_forms:
+  - procurement
+  - regulatory
+  institutions_affected:
+  - de_bmv
+  - de_sub_laender
+  - de_sub_municipalities
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: At least 38.5 percent of light vehicles bought by public bodies must be clean in both reference periods.
+  provenance:
+    sources:
+    - source_id: de_saubfahrzeugbeschg_page
+      location: ss. 5 and 6
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-climate-act-amendment-2021:targets
+  legislation_id: de-climate-act-amendment-2021
+  section: s. 3
+  heading: Higher climate targets
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_federal_government
+  - de_expertenrat_klima
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Emissions must fall by at least 65 percent by 2030 and 88 percent by 2040 compared with 1990. Greenhouse gas neutrality
+    is set for 2045.
+  provenance:
+    sources:
+    - source_id: de_ksg_page
+      location: s. 3
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-climate-act-amendment-2024:joint-account
+  legislation_id: de-climate-act-amendment-2024
+  section: ss. 4 to 8
+  heading: Joint account across sectors
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_federal_government
+  - de_expertenrat_klima
+  - de_uba
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2024-07-17'
+  summary: Yearly total limits are checked in a joint account over all sectors and several years.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_235_text
+      location: ss. 4 to 8
+    effective_date: '2024-07-17'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-coal-phase-out-act-2020:end-date
+  legislation_id: de-coal-phase-out-act-2020
+  section: s. 2
+  heading: End of coal-fired power
+  effect: phases_out
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: '2020-08-14'
+  summary: Capacity on the market falls in steps and reaches zero by the end of 2038 at the latest.
+  provenance:
+    sources:
+    - source_id: de_br_392_20_text
+      location: s. 2
+    effective_date: '2020-08-14'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-coal-phase-out-act-2020:lignite-compensation
+  legislation_id: de-coal-phase-out-act-2020
+  section: s. 44
+  heading: Compensation for lignite operators
+  effect: establishes
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  amount_eur: 4350000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_bmwe
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: '2020-08-14'
+  summary: RWE Power AG gets EUR 2.6 billion and Lausitz Energie Kraftwerk AG gets EUR 1.75 billion for closing lignite units.
+    The 2025 act later changed the second amount to an upper limit.
+  provenance:
+    sources:
+    - source_id: de_br_392_20_text
+      location: s. 44
+    effective_date: '2020-08-14'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-coal-regions-act-2020:federal-measures
+  legislation_id: de-coal-regions-act-2020
+  section: Art. 1, chapters 3 and 4
+  heading: Federal measures in coal regions
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  financial_forms:
+  - grant
+  amount_eur: 26000000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_bmwe
+  - de_bmv
+  sectors_affected:
+  - industrial_infrastructure
+  - research_testing
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Federal projects of up to EUR 26 billion are to be carried out until 2038.
+  provenance:
+    sources:
+    - source_id: de_invkg_page
+      location: Art. 1, chapters 3 and 4
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-coal-regions-act-2020:state-aid-to-regions
+  legislation_id: de-coal-regions-act-2020
+  section: Art. 1, s. 1
+  heading: Financial aid for the states
+  effect: establishes
+  instruments:
+  - capital_grant
+  - enabling_infrastructure
+  financial_forms:
+  - grant
+  amount_eur: 14000000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_bmf
+  - de_bmwe
+  - de_sub_laender
+  sectors_affected:
+  - industrial_infrastructure
+  - workforce
+  techs_affected:
+  - All
+  effective_date: null
+  summary: The federal government can give the coal states up to EUR 14 billion until 2038.
+  provenance:
+    sources:
+    - source_id: de_invkg_page
+      location: Art. 1, s. 1
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-eeg-reform-2020:target
+  legislation_id: de-eeg-reform-2020
+  section: s. 1
+  heading: Goal for 2030
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  sectors_affected:
+  - solar
+  - wind
+  techs_affected:
+  - Solar
+  - Wind
+  effective_date: '2021-01-01'
+  summary: The share of renewable power is to rise to 65 percent in 2030. The 2022 reform later raised this goal.
+  provenance:
+    sources:
+    - source_id: de_br_763_20_text
+      location: s. 1
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-eeg-reform-2020:wind-tenders
+  legislation_id: de-eeg-reform-2020
+  section: s. 28
+  heading: Onshore wind tenders
+  effect: amends
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - wind
+  techs_affected:
+  - Wind
+  effective_date: '2021-01-01'
+  summary: Sets tender volumes for onshore wind, starting with 4,500 megawatts in 2021.
+  provenance:
+    sources:
+    - source_id: de_br_763_20_text
+      location: s. 28
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-eeg-reform-2026:refinancing
+  legislation_id: de-eeg-reform-2026
+  section: s. 21d
+  heading: Payment back to the state
+  effect: establishes
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - none
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - wind
+  - solar
+  techs_affected:
+  - Wind
+  - Solar
+  effective_date: '2027-01-01'
+  summary: Supported plants from 200 kilowatts pay a contribution when market prices are high.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_426_text
+      location: s. 21d
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-eeg-reform-2026:resilience
+  legislation_id: de-eeg-reform-2026
+  section: s. 39n
+  heading: Resilience tenders
+  effect: establishes
+  instruments:
+  - domestic_content_rule
+  financial_forms:
+  - domestic_preference
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - wind
+  - solar
+  techs_affected:
+  - Wind
+  - Solar
+  effective_date: '2027-01-01'
+  summary: The Federal Network Agency holds separate resilience tenders for onshore wind and solar on open land. An ordinance
+    sets the details.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_426_text
+      location: s. 39n
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-eeg-reform-2026:tender-volumes
+  legislation_id: de-eeg-reform-2026
+  section: ss. 28 to 28b
+  heading: New tender volumes
+  effect: amends
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - wind
+  - solar
+  techs_affected:
+  - Wind
+  - Solar
+  effective_date: '2027-01-01'
+  summary: Onshore wind tenders are 15,000 megawatts a year in 2027 and 2028. Tenders for solar on open land are 14,000 megawatts
+    a year and tenders for solar on buildings are 1,500 megawatts a year until 2032.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_426_text
+      location: ss. 28 to 28b
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-emissions-trading-act-2025:new-act
+  legislation_id: de-emissions-trading-act-2025
+  section: Art. 1
+  heading: New emissions trading act
+  effect: establishes
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_uba
+  - de_bmukn
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2025-03-06'
+  summary: Replaces the earlier act and carries out the amended EU emissions trading directive.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_70_text
+      location: Art. 1
+    effective_date: '2025-03-06'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-energy-act-hydrogen-2021:network-rules
+  legislation_id: de-energy-act-hydrogen-2021
+  section: ss. 28j and following
+  heading: Rules for hydrogen networks
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: null
+  summary: Creates a separate set of rules for operators of hydrogen networks.
+  provenance:
+    sources:
+    - source_id: de_enwg_2005_page
+      location: ss. 28j and following
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase from the title and subject of the act. The wording of the section is not confirmed.
+- provision_id: de-energy-electricity-tax-act-2025:manufacturing
+  legislation_id: de-energy-electricity-tax-act-2025
+  section: Art. on the Electricity Tax Act, s. 9b
+  heading: Permanent tax relief
+  effect: extends
+  instruments:
+  - production_incentive
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  - de_zoll
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected:
+  - All
+  effective_date: '2026-01-01'
+  summary: Manufacturing and farming get EUR 20 per megawatt-hour back, above a yearly amount of EUR 250.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_340_text
+      location: Art. on the Electricity Tax Act, s. 9b
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-energy-security-act-2022:expropriation
+  legislation_id: de-energy-security-act-2022
+  section: s. 18
+  heading: Expropriation to secure supply
+  effect: establishes
+  instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  institutions_affected:
+  - de_bmwe
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  - Oil
+  effective_date: null
+  summary: Company shares can be expropriated to secure the energy supply. Compensation is due.
+  provenance:
+    sources:
+    - source_id: de_ensig_1975_page
+      location: s. 18
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-energy-security-act-2022:trusteeship
+  legislation_id: de-energy-security-act-2022
+  section: s. 17
+  heading: Trusteeship of critical energy companies
+  effect: establishes
+  instruments:
+  - public_equity
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  - de_sefe
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  - Oil
+  effective_date: null
+  summary: The government can place a critical energy company under trusteeship when supply is at risk, for up to six months
+    at a time.
+  provenance:
+    sources:
+    - source_id: de_ensig_1975_page
+      location: s. 17
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-fast-charging-act-2021:federal-task
+  legislation_id: de-fast-charging-act-2021
+  section: s. 3
+  heading: Federal task for fast charging
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  - government_procurement
+  financial_forms:
+  - procurement
+  institutions_affected:
+  - de_bmv
+  sectors_affected:
+  - evs
+  - industrial_infrastructure
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: The transport ministry ensures a nationwide fast-charging network and finds out how many sites are needed. Nobody
+    has a legal claim to it.
+  provenance:
+    sources:
+    - source_id: de_schnelllg_page
+      location: s. 3
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-federal-requirements-plan-act-2026:project-list
+  legislation_id: de-federal-requirements-plan-act-2026
+  section: annex
+  heading: Updated list of lines
+  effect: amends
+  instruments:
+  - enabling_infrastructure
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: '2026-12-22'
+  summary: Confirms the need for the lines in the annex and changes when lines are built as cables or overhead lines.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_399_text
+      location: annex
+    effective_date: '2026-12-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-flexibility-planning-bill-2026:permits
+  legislation_id: de-flexibility-planning-bill-2026
+  section: whole bill
+  heading: Power System Flexibility Bill
+  effect: proposed_amendment
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  - de_sub_laender
+  sectors_affected:
+  - batteries
+  - fossil
+  - grid_equipment
+  techs_affected:
+  - Gas
+  - Batteries
+  effective_date: null
+  summary: Would shorten permits for power plants and storage that win the new capacity tenders, for pumped storage and for
+    port works for offshore wind.
+  provenance:
+    sources:
+    - source_id: de_br_472_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposal only. It has no legal effect unless adopted.
+- provision_id: de-fuel-emissions-trading-act-2026:corridor
+  legislation_id: de-fuel-emissions-trading-act-2026
+  section: s. 10
+  heading: Price corridor
+  effect: amends
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_uba
+  - de_bmukn
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2026-12-03'
+  summary: Certificates cost between EUR 55 and EUR 65 per tonne in 2026 and 2027.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_359_text
+      location: s. 10
+    effective_date: '2026-12-03'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-gas-hydrogen-package-act-2026:market-rules
+  legislation_id: de-gas-hydrogen-package-act-2026
+  section: whole act
+  heading: Gas and hydrogen market rules
+  effect: proposed_amendment
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  - de_bmwe
+  sectors_affected:
+  - hydrogen
+  - fossil
+  techs_affected:
+  - Gas
+  - Green Hydrogen
+  effective_date: null
+  summary: Would carry the EU gas and hydrogen market package into German law.
+  provenance:
+    sources:
+    - source_id: de_br_729_26_text
+      location: whole act
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase from the title and subject of the act. The wording of the section is not confirmed.
+- provision_id: de-gas-levy-coal-act-2025:gas-levy
+  legislation_id: de-gas-levy-coal-act-2025
+  section: ss. 35e to 35g
+  heading: End of the gas storage levy
+  effect: terminates
+  instruments:
+  - strategic_stockpile
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: '2025-11-28'
+  summary: Gas users stop paying the levy after 2025. The federal government pays the remaining costs.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_283_text
+      location: ss. 35e to 35g
+    effective_date: '2025-11-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-gas-levy-coal-act-2025:lignite
+  legislation_id: de-gas-levy-coal-act-2025
+  section: Art. on the Coal Phase-Out Act, s. 44
+  heading: Compensation for the Lausitz operator
+  effect: amends
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bmwe
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: '2025-11-28'
+  summary: The payment to Lausitz Energie Kraftwerk AG becomes an amount of up to EUR 1.75 billion, with a fixed part and
+    parts set later.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_283_text
+      location: Art. on the Coal Phase-Out Act, s. 44
+    effective_date: '2025-11-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-gas-reserve-bill-2026:reserve
+  legislation_id: de-gas-reserve-bill-2026
+  section: whole bill
+  heading: Gas Reserve Bill
+  effect: proposed_amendment
+  instruments:
+  - strategic_stockpile
+  financial_forms:
+  - stockpile_purchase
+  institutions_affected:
+  - de_bnetza
+  - de_bmwe
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: null
+  summary: Would set up a gas reserve for use only in the emergency stage. It would replace the storage filling levels of
+    2022.
+  provenance:
+    sources:
+    - source_id: de_br_652_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposal only. It has no legal effect unless adopted.
+- provision_id: de-gas-storage-act-2022:filling-levels
+  legislation_id: de-gas-storage-act-2022
+  section: s. 35b
+  heading: Minimum gas storage levels
+  effect: establishes
+  instruments:
+  - strategic_stockpile
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: null
+  summary: Storage must be 80 percent full on 1 October, 90 percent on 1 November and 40 percent on 1 February.
+  provenance:
+    sources:
+    - source_id: de_br_132_22_text
+      location: s. 35b
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-geothermal-act-2025:public-interest
+  legislation_id: de-geothermal-act-2025
+  section: Art. 1
+  heading: Overriding public interest
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  sectors_affected:
+  - geothermal
+  techs_affected:
+  - Geothermal
+  effective_date: '2025-12-23'
+  summary: Geothermal plants, heat pumps, heat storage and heat pipes count as a priority in permit decisions. An exception
+    covers defence.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_348_text
+      location: Art. 1
+    effective_date: '2025-12-23'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-grid-connection-act-2026:limited-areas
+  legislation_id: de-grid-connection-act-2026
+  section: s. 14
+  heading: Areas with limited capacity
+  effect: establishes
+  instruments:
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - grid_equipment
+  - wind
+  - solar
+  techs_affected:
+  - Electric Grid
+  - Wind
+  - Solar
+  effective_date: '2027-01-01'
+  summary: Grid sections can be marked as limited when more than 8 percent of output was cut on average over three years.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_425_text
+      location: s. 14
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-grid-connection-act-2026:priorities
+  legislation_id: de-grid-connection-act-2026
+  section: s. 17b
+  heading: Order of grid connections
+  effect: establishes
+  instruments:
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - grid_equipment
+  - batteries
+  techs_affected:
+  - Electric Grid
+  - Batteries
+  effective_date: '2027-01-01'
+  summary: Grid operators can rank requests. Projects of outstanding importance for industrial policy can get priority.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_425_text
+      location: s. 17b
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-grid-cost-grant-act-2025:grant
+  legislation_id: de-grid-cost-grant-act-2025
+  section: s. 24c
+  heading: Grant for 2026
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - grant
+  amount_eur: 6500000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: '2025-12-12'
+  summary: The four operators share EUR 6.5 billion in ten equal payments in 2026.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_317_text
+      location: s. 24c
+    effective_date: '2025-12-12'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-grid-cost-grant-act-2026:grant
+  legislation_id: de-grid-cost-grant-act-2026
+  section: s. 24d
+  heading: Grant for 2027 to 2029
+  effect: extends
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - grant
+  amount_eur: 5525000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: '2026-12-03'
+  summary: The operators get EUR 5.525 billion a year. The amount recorded here is for one year.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_362_text
+      location: s. 24d
+    effective_date: '2026-12-03'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-growth-opportunities-act-2024:depreciation
+  legislation_id: de-growth-opportunities-act-2024
+  section: Art. on section 7 of the Income Tax Act
+  heading: Faster depreciation
+  effect: extends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected:
+  - All
+  effective_date: '2024-03-28'
+  summary: Firms could use declining-balance depreciation for movable goods bought between April and December 2024.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_108_text
+      location: Art. on section 7 of the Income Tax Act
+    effective_date: '2024-03-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-growth-opportunities-act-2024:research-allowance
+  legislation_id: de-growth-opportunities-act-2024
+  section: Art. on the Research Allowance Act
+  heading: Wider research allowance
+  effect: amends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  institutions_affected:
+  - de_bmf
+  - de_bmftr
+  sectors_affected:
+  - research_testing
+  - advanced_manufacturing
+  techs_affected:
+  - All
+  effective_date: '2024-03-28'
+  summary: Raised the yearly base for eligible research costs to EUR 10 million. Small and medium firms can ask for a higher
+    rate.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_108_text
+      location: Art. on the Research Allowance Act
+    effective_date: '2024-03-28'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-heat-planning-act-2023:plans
+  legislation_id: de-heat-planning-act-2023
+  section: Art. 1, s. 4
+  heading: Deadlines for heat plans
+  effect: establishes
+  instruments:
+  - permitting_reform
+  - public_data_information
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  - de_sub_municipalities
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2024-01-01'
+  summary: Areas with more than 100,000 people needed a heat plan by 30 June 2026. All other areas need one by 30 June 2028.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_394_text
+      location: Art. 1, s. 4
+    effective_date: '2024-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-hydrogen-acceleration-act-2026:public-interest
+  legislation_id: de-hydrogen-acceleration-act-2026
+  section: Art. 1, s. 4
+  heading: Overriding public interest
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  - de_bnetza
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: '2026-04-02'
+  summary: Hydrogen facilities are in the overriding public interest until 2045.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_84_text
+      location: Art. 1, s. 4
+    effective_date: '2026-04-02'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-hydrogen-core-network-act-2023:core-network
+  legislation_id: de-hydrogen-core-network-act-2023
+  section: s. 28r
+  heading: Planning of the core network
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  - de_bmwe
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: '2023-12-29'
+  summary: The Federal Network Agency approves a nationwide hydrogen core network on the request of the network companies.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_405_text
+      location: s. 28r
+    effective_date: '2023-12-29'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-hydrogen-network-finance-act-2024:amortisation
+  legislation_id: de-hydrogen-network-finance-act-2024
+  section: ss. 28r and 28s
+  heading: Payment account for the core network
+  effect: establishes
+  instruments:
+  - loan_guarantee
+  - enabling_infrastructure
+  financial_forms:
+  - loan_guarantee
+  institutions_affected:
+  - de_bnetza
+  - de_kfw
+  - de_federal_government
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: '2024-05-17'
+  summary: A payment account spreads network costs until the end of 2055. The state covers a remaining gap. Network companies
+    bear up to 24 percent of it.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_161_text
+      location: ss. 28r and 28s
+    effective_date: '2024-05-17'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-immission-control-act-2024:permits
+  legislation_id: de-immission-control-act-2024
+  section: Art. 1
+  heading: Faster permits
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  - de_uba
+  sectors_affected:
+  - wind
+  - advanced_manufacturing
+  techs_affected:
+  - Wind
+  effective_date: '2024-07-09'
+  summary: Changes the permit rules, including those for replacing old wind turbines with new ones.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_225_text
+      location: Art. 1
+    effective_date: '2024-07-09'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-investment-booster-act-2025:corporate-tax
+  legislation_id: de-investment-booster-act-2025
+  section: Art. 2, s. 23
+  heading: Lower corporate tax rate
+  effect: amends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected:
+  - All
+  effective_date: '2025-07-19'
+  summary: The rate falls by one point a year from 15 percent in 2027 to 10 percent from 2032.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_161_text
+      location: Art. 2, s. 23
+    effective_date: '2025-07-19'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-investment-booster-act-2025:depreciation
+  legislation_id: de-investment-booster-act-2025
+  section: Art. 1, s. 7(2)
+  heading: Faster depreciation
+  effect: establishes
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected:
+  - All
+  effective_date: '2025-07-19'
+  summary: Up to 30 percent a year can be written off for movable goods bought between July 2025 and the end of 2027.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_161_text
+      location: Art. 1, s. 7(2)
+    effective_date: '2025-07-19'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-investment-booster-act-2025:electric-vehicles
+  legislation_id: de-investment-booster-act-2025
+  section: Art. 1, s. 7(2a)
+  heading: Write-off for electric company vehicles
+  effect: establishes
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2025-07-19'
+  summary: Firms can write off 75 percent of the cost of an electric vehicle in the first year.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_161_text
+      location: Art. 1, s. 7(2a)
+    effective_date: '2025-07-19'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-investment-booster-act-2025:research-allowance
+  legislation_id: de-investment-booster-act-2025
+  section: Art. 3
+  heading: Higher research allowance base
+  effect: amends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  institutions_affected:
+  - de_bmf
+  - de_bmftr
+  sectors_affected:
+  - research_testing
+  techs_affected:
+  - All
+  effective_date: '2025-07-19'
+  summary: The yearly base for eligible research costs is EUR 12 million for costs after 2025.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_161_text
+      location: Art. 3
+    effective_date: '2025-07-19'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-ktf-act-2022:purpose
+  legislation_id: de-ktf-act-2022
+  section: ss. 1 and 2
+  heading: New name and wider purpose
+  effect: amends
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - de_bmf
+  - de_bmwe
+  sectors_affected:
+  - industrial_infrastructure
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2022-07-22'
+  summary: The fund carries its new name from 22 July 2022 and can pay for measures that serve the climate targets.
+  provenance:
+    sources:
+    - source_id: de_ekfg_page
+      location: ss. 1 and 2
+    effective_date: '2022-07-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-lng-acceleration-act-2022:permits
+  legislation_id: de-lng-acceleration-act-2022
+  section: whole act
+  heading: Faster permits for terminals
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  - de_bnetza
+  sectors_affected:
+  - fossil
+  - industrial_infrastructure
+  techs_affected:
+  - Gas
+  effective_date: null
+  summary: Permit authorities can skip or shorten certain steps for the terminals and pipes named in the annex.
+  provenance:
+    sources:
+    - source_id: de_lngg_page
+      location: whole act
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase from the title and subject of the act. The wording of the section is not confirmed.
+- provision_id: de-offshore-grid-directive-act-2025:areas
+  legislation_id: de-offshore-grid-directive-act-2025
+  section: Art. on the Offshore Wind Energy Act
+  heading: Acceleration areas at sea
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bsh
+  - de_bnetza
+  sectors_affected:
+  - wind
+  - grid_equipment
+  techs_affected:
+  - Wind
+  - Electric Grid
+  effective_date: '2025-12-23'
+  summary: The Site Development Plan can mark acceleration areas where permits are faster.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_351_text
+      location: Art. on the Offshore Wind Energy Act
+    effective_date: '2025-12-23'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-offshore-wind-act-2022:goals
+  legislation_id: de-offshore-wind-act-2022
+  section: s. 1
+  heading: Offshore wind goals
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bsh
+  - de_bnetza
+  sectors_affected:
+  - wind
+  techs_affected:
+  - Wind
+  effective_date: '2023-01-01'
+  summary: At least 30 gigawatts are to be connected by 2030, 40 gigawatts by 2035 and 70 gigawatts by 2045.
+  provenance:
+    sources:
+    - source_id: de_br_317_22_text
+      location: s. 1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-offshore-wind-bill-2026:support-and-tenders
+  legislation_id: de-offshore-wind-bill-2026
+  section: whole bill
+  heading: Offshore Wind Bill 2026
+  effect: proposed_amendment
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bsh
+  - de_bnetza
+  sectors_affected:
+  - wind
+  techs_affected:
+  - Wind
+  effective_date: null
+  summary: Would plan about 3,000 megawatts of offshore wind tenders a year on average and pay support only where the market
+    does not build. Would also set resilience rules for part of the tenders.
+  provenance:
+    sources:
+    - source_id: de_br_508_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposal only. It has no legal effect unless adopted.
+- provision_id: de-onshore-wind-land-act-2022:area-values
+  legislation_id: de-onshore-wind-land-act-2022
+  section: Art. 1, s. 3
+  heading: Area share for each state
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  - de_sub_municipalities
+  sectors_affected:
+  - wind
+  techs_affected:
+  - Wind
+  effective_date: '2023-02-01'
+  summary: 'Each state must designate a set share of its area for onshore wind, in two steps: by the end of 2027 and by the
+    end of 2032.'
+  provenance:
+    sources:
+    - source_id: de_br_318_22_text
+      location: Art. 1, s. 3
+    effective_date: '2023-02-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-permit-directive-act-2025:permits
+  legislation_id: de-permit-directive-act-2025
+  section: Arts 1 to 7
+  heading: Faster renewable energy permits
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  - de_sub_municipalities
+  sectors_affected:
+  - wind
+  - solar
+  techs_affected:
+  - Wind
+  - Solar
+  effective_date: '2025-08-15'
+  summary: Changes permit and planning rules for renewable energy plants to match EU law.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_189_text
+      location: Arts 1 to 7
+    effective_date: '2025-08-15'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-power-plant-act-2026:hydrogen-ready
+  legislation_id: de-power-plant-act-2026
+  section: s. 17
+  heading: Ready for hydrogen
+  effect: conditions
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - hydrogen
+  - fossil
+  techs_affected:
+  - Gas
+  - Green Hydrogen
+  effective_date: '2026-07-22'
+  summary: Gas plants with a 15-year contract must be ready to run on hydrogen.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_210a_text
+      location: s. 17
+    effective_date: '2026-07-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-power-plant-act-2026:origin
+  legislation_id: de-power-plant-act-2026
+  section: s. 15
+  heading: Origin of products
+  effect: establishes
+  instruments:
+  - domestic_content_rule
+  financial_forms:
+  - domestic_preference
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - power_electronics
+  - batteries
+  techs_affected:
+  - Gas
+  - Batteries
+  effective_date: '2026-07-22'
+  summary: Sets a rule on the origin of products, based on the EU and countries with a trade agreement.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_210a_text
+      location: s. 15
+    effective_date: '2026-07-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-power-plant-act-2026:tenders
+  legislation_id: de-power-plant-act-2026
+  section: ss. 4 and 5
+  heading: Tenders for new capacity
+  effect: establishes
+  instruments:
+  - long_term_offtake
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - de_bnetza
+  - de_bmwe
+  sectors_affected:
+  - fossil
+  - batteries
+  techs_affected:
+  - Gas
+  - Batteries
+  effective_date: '2026-07-22'
+  summary: Two tenders for long-duration capacity of 4.5 gigawatts each were set for 8 September and 29 December 2026. A tender
+    for 2 gigawatts of generation follows on 18 May 2027.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_210a_text
+      location: ss. 4 and 5
+    effective_date: '2026-07-22'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-procurement-acceleration-act-2026:procedures
+  legislation_id: de-procurement-acceleration-act-2026
+  section: whole act
+  heading: Simpler purchasing procedures
+  effect: amends
+  instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  institutions_affected:
+  - de_bmwe
+  - de_bkarta
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: '2026-07-01'
+  summary: Changes the general rules for public contracts from 1 July 2026.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2026_137_text
+      location: whole act
+    effective_date: '2026-07-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-renewables-package-2022:public-interest
+  legislation_id: de-renewables-package-2022
+  section: s. 2
+  heading: Overriding public interest
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  sectors_affected:
+  - solar
+  - wind
+  techs_affected:
+  - Solar
+  - Wind
+  effective_date: '2023-01-01'
+  summary: Renewable power plants are in the overriding public interest and serve public security. They count as a priority
+    in permit decisions.
+  provenance:
+    sources:
+    - source_id: de_br_315_22_text
+      location: s. 2
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-renewables-package-2022:target
+  legislation_id: de-renewables-package-2022
+  section: s. 1
+  heading: Goal of 80 percent renewable power
+  effect: amends
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  - de_bnetza
+  sectors_affected:
+  - solar
+  - wind
+  techs_affected:
+  - Solar
+  - Wind
+  effective_date: '2023-01-01'
+  summary: At least 80 percent of gross power use is to come from renewable energy in 2030.
+  provenance:
+    sources:
+    - source_id: de_eeg_2014_page
+      location: s. 1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-rhineland-lignite-act-2022:early-closure
+  legislation_id: de-rhineland-lignite-act-2022
+  section: annex 2
+  heading: Earlier closure in the Rhineland
+  effect: amends
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bmwe
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: '2022-12-24'
+  summary: The last lignite units in the Rhineland close by 31 March 2030. The government reviews by August 2026 if some should
+    move into a reserve until the end of 2033.
+  provenance:
+    sources:
+    - source_id: de_br_637_22_text
+      location: annex 2
+    effective_date: '2022-12-24'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-solar-package-2024:solar-rules
+  legislation_id: de-solar-package-2024
+  section: Art. 1
+  heading: Simpler solar rules
+  effect: amends
+  instruments:
+  - permitting_reform
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_bnetza
+  sectors_affected:
+  - solar
+  techs_affected:
+  - Solar
+  effective_date: '2024-05-16'
+  summary: Adds rules for plug-in solar devices and rights to lay cables and cross land.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2024_151_text
+      location: Art. 1
+    effective_date: '2024-05-16'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-special-fund-act-2025:areas
+  legislation_id: de-special-fund-act-2025
+  section: s. 4(1)
+  heading: Areas of federal investment
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  financial_forms:
+  - none
+  institutions_affected:
+  - de_bmf
+  - de_bmwe
+  - de_bmv
+  - de_bmftr
+  sectors_affected:
+  - industrial_infrastructure
+  - research_testing
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Federal money can go to nine areas, including transport, energy, research and digital networks.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_230_text
+      location: s. 4(1)
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-special-fund-act-2025:climate-transfer
+  legislation_id: de-special-fund-act-2025
+  section: s. 4(2)
+  heading: Transfer to the Climate and Transformation Fund
+  effect: establishes
+  instruments:
+  - capital_grant
+  financial_forms:
+  - none
+  amount_eur: 100000000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: null
+  summary: The special fund pays EUR 100 billion to the Climate and Transformation Fund in ten equal yearly parts until 2034.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_230_text
+      location: s. 4(2)
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-stabilisation-fund-act-2022:energy-crisis
+  legislation_id: de-stabilisation-fund-act-2022
+  section: ss. 26a to 26g
+  heading: Loans for energy price relief
+  effect: establishes
+  instruments:
+  - concessional_loan
+  - public_equity
+  financial_forms:
+  - grant
+  - direct_loan
+  - equity
+  institutions_affected:
+  - de_bmf
+  - de_finanzagentur
+  - de_uniper
+  - de_sefe
+  sectors_affected:
+  - fossil
+  - capital_mobilization
+  techs_affected:
+  - Gas
+  effective_date: '2022-11-04'
+  summary: Allowed the fund to borrow for energy price relief and for support to gas importers. For 2023, the borrowing right
+    was set again at EUR 43.2 billion after the ruling of 15 November 2023.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_406_text
+      location: Art. 1
+    effective_date: '2022-11-04'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-states-infrastructure-act-2025:shares
+  legislation_id: de-states-infrastructure-act-2025
+  section: ss. 1 and 2
+  heading: Shares of the states
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  financial_forms:
+  - grant
+  amount_eur: 100000000000
+  fiscal_measure: authorized
+  institutions_affected:
+  - de_sub_laender
+  - de_sub_municipalities
+  - de_bmf
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Splits EUR 100 billion among the states by fixed percentages. Energy and heat networks are among the allowed uses.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_246_text
+      location: ss. 1 and 2
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it. The amount is a legal
+      ceiling or claim, not money already paid.
+- provision_id: de-supplementary-budget-1-2023:fund-plans
+  legislation_id: de-supplementary-budget-1-2023
+  section: s. 1
+  heading: Smaller fund plans
+  effect: rescinds
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  institutions_affected:
+  - de_bmf
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: '2023-01-01'
+  summary: The 2023 plan of the Climate and Transformation Fund falls from EUR 100.8 billion to EUR 40.8 billion. The plan
+    of the Economic Stabilisation Fund falls from EUR 164.9 billion to EUR 43.2 billion.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2023_407_text
+      location: s. 1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-vehicle-tax-act-2025:exemption
+  legislation_id: de-vehicle-tax-act-2025
+  section: s. 3d
+  heading: Longer tax exemption
+  effect: extends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - de_bmf
+  - de_zoll
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2026-01-01'
+  summary: Electric vehicles first registered by the end of 2030 pay no vehicle tax for ten years, until the end of 2035 at
+    the latest.
+  provenance:
+    sources:
+    - source_id: de_bgbl_2025_342_text
+      location: s. 3d
+    effective_date: '2026-01-01'
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The act gives the full conditions, and later laws can change it.
+- provision_id: de-wind-land-bill-mv-2026:area-shares
+  legislation_id: de-wind-land-bill-mv-2026
+  section: whole bill
+  heading: Onshore Wind Land Bill of Mecklenburg-Western Pomerania
+  effect: proposed_amendment
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - de_sub_laender
+  sectors_affected:
+  - wind
+  techs_affected:
+  - Wind
+  effective_date: null
+  summary: A state proposes to change the area shares for onshore wind.
+  provenance:
+    sources:
+    - source_id: de_br_531_26_text
+      location: aim and solution
+    effective_date: null
+    date_accessed: '2026-12-24'
+    geography: Germany (national)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposal only. It has no legal effect unless adopted.

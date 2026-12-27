@@ -34,9 +34,10 @@ proposals are left out):
 | Wind | 13 | 5 | 1 |
 | Semiconductors | 3 | 2 | 0 |
 
-Of 103 inherited IPS mappings, 86 are independently supported, 5 only as indirect or potential support and 12 have no
-independent evidence (verdicts: 85 confirmed, 9 too broad, 4 reclassified, 2 unsupported, 2 not reviewed, 1 outdated).
-Suggested IPS corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (not applied).
+Of 101 inherited IPS mappings, 85 are independently supported, 5 only as indirect or potential support and 11 have no
+independent evidence (verdicts: 85 confirmed, 9 too broad, 4 reclassified, 1 unsupported, 2 not reviewed). The first
+release compared 103; two mappings were removed from the IPS records on 2026-12-23 (solar glass duties, repealed; the EIB
+Wacker loan, not for solar). Suggested IPS corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (partly applied).
 
 Fiscal attribution from the NEIS EU subsidy ledger covers 9 programs (412 of 469 ledger records are linked; award years
 2018-2026): €75.5bn of grants and similar awards, €101.3bn of loan principal, €2.5bn of guarantees and €0.5bn of equity.
