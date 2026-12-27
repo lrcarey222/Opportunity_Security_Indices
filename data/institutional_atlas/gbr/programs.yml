@@ -1,0 +1,4739 @@
+# UK Industrial Policy Institutional Atlas: programs. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+programs:
+- program_id: UK-ADCVD-SOLAR-BATTERY-INPUTS
+  name: Anti-dumping duty on aluminium foil from China
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-ADCVD-SOLAR-BATTERY-INPUTS
+  jurisdiction_level: federal
+  objective: Offset dumped imports that harm producers in the United Kingdom.
+  eligibility: Applies to importers of certain aluminium foil in rolls from China.
+  geographic_scope: foreign_only
+  financial_forms:
+  - trade_measure
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The duty of 14.2% to 35.6% was kept in December 2025 and runs to 6 June 2029. It covers thin foil in rolls
+    of up to 10 kg, which is household foil. No measure of the United Kingdom on solar glass was found.
+  effective_date: '2020-12-31'
+  expiration_date: '2029-06-06'
+  valid_from: '2020-12-31'
+  valid_to: '2029-06-06'
+  award_information: Not applicable.
+  financial_exposure: Importers pay the duty.
+  history:
+  - date: '2020-12-31'
+    change: First notice on the duty in the United Kingdom
+    source_id: uk_tr_alu_foil_collection_page
+    location: page history
+  - date: '2025-12-18'
+    change: Duty kept until 6 June 2029
+    source_id: uk_tr_alu_foil_2025_24_text
+    location: whole notice
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: The duty carried on from the European Union measure.
+    source_id: uk_tr_alu_foil_collection_page
+    location: page history
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The duty applied.
+    source_id: uk_tr_alu_foil_collection_page
+    location: page history
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: The duty was kept until 2029.
+    source_id: uk_tr_alu_foil_2025_24_text
+    location: whole notice
+  provenance:
+    sources:
+    - source_id: uk_tr_alu_foil_2025_24_text
+      location: whole notice
+    - source_id: uk_tr_alu_foil_collection_page
+      location: page history
+    effective_date: '2020-12-31'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The NEIS record speaks of solar glass and battery inputs. Official notices show a duty on household foil
+      only. The record name is kept for reference.
+  as_of: '2026-12-27'
+- program_id: UK-BATTERY-RECYCLING
+  name: Producer responsibility and recycling rules for batteries
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Make producers pay for the collection and treatment of waste batteries and keep them out of landfill.
+  eligibility: Producers and distributors of portable, industrial and vehicle batteries, and approved treatment operators
+    and exporters.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The 2009 rules still apply. Newer European Union battery rules apply in Northern Ireland and are enforced there
+    under regulations made in 2026. No equal reform for Great Britain was found.
+  effective_date: '2009-05-05'
+  expiration_date: null
+  valid_from: '2009-05-05'
+  valid_to: null
+  award_information: No funding. Grants for battery recycling plants fall under DRIVE35.
+  financial_exposure: Producers pay for collection and treatment.
+  history:
+  - date: '2009-05-05'
+    change: Regulations in force, with some parts from 2010
+    source_id: uk_auth_batt2009_text
+    location: regulation 1
+  - date: '2026'
+    change: Regulations on placing batteries on the market in Northern Ireland
+    source_id: uk_ni_batteries_page
+    location: whole page
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The 2009 rules applied.
+    source_id: uk_auth_batt2009_text
+    location: whole text
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The 2009 rules applied.
+    source_id: uk_auth_batt2009_text
+    location: whole text
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: The 2009 rules apply. Northern Ireland also has the newer European rules.
+    source_id: uk_ni_batteries_page
+    location: whole page
+  provenance:
+    sources:
+    - source_id: uk_auth_batt2009_text
+      location: whole text
+    - source_id: uk_waste_batteries_guidance_page
+      location: whole page
+    - source_id: uk_ni_batteries_page
+      location: whole page
+    effective_date: '2009-05-05'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Later changes to the regulations were not listed one by one.
+  as_of: '2026-12-27'
+- program_id: UK-BICS
+  name: British Industrial Competitiveness Scheme
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Cut electricity costs of manufacturers with high electricity use that are not covered by the Supercharger.
+  eligibility: More than 10,000 manufacturers in Great Britain in sectors of the Industrial Strategy and foundational industries.
+    Companies must apply and be certified.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2028'
+    period: 2027-28
+    fiscal_measure: score_estimate
+    amount_gbp: 1235000000
+    source_id: uk_budget_2026_page
+    location: costing table
+    note: Cost in the Budget 2026 table. It includes a payment for 2026-27.
+  - fiscal_year: '2029'
+    period: 2028-29
+    fiscal_measure: score_estimate
+    amount_gbp: 65000000
+    source_id: uk_budget_2026_page
+    location: costing table
+    note: Cost in the Budget 2026 table.
+  implementation_status: funded_not_launched
+  status_note: Applications were open from 1 October to 14 December 2026. The relief starts on 1 April 2027 and also covers
+    2026-27 through one payment. Three sets of regulations are in force.
+  effective_date: '2026-11-06'
+  expiration_date: null
+  valid_from: '2026-11-06'
+  valid_to: null
+  award_information: No certificate had been issued by the end of December 2026.
+  financial_exposure: Relief of up to GBP 40 per megawatt hour from the costs of the Renewables Obligation, Feed-in Tariffs
+    and the Capacity Market.
+  history:
+  - date: '2026-07-24'
+    change: Subsidy Advice Unit reports on the plan
+    source_id: uk_sau_bics_page
+    location: whole page
+  - date: '2026-11-06'
+    change: Main regulations in force
+    source_id: uk_leg_bics_regs_2026_text
+    location: regulation 1
+  - date: '2026-12-14'
+    change: Applications close
+    source_id: uk_bics_guidance_text
+    location: application dates
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The scheme did not exist.
+    source_id: uk_bics_collection_page
+    location: page history
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The scheme did not exist.
+    source_id: uk_bics_collection_page
+    location: page history
+  - date: '2026-12-27'
+    status: not_yet_in_force
+    change: new
+    note: Regulations are in force and applications have closed. The relief starts in April 2027.
+    source_id: uk_bics_guidance_text
+    location: application dates
+  provenance:
+    sources:
+    - source_id: uk_bics_collection_page
+      location: whole page
+    - source_id: uk_bics_guidance_text
+      location: whole guide
+    - source_id: uk_leg_bics_regs_2026_text
+      location: whole text
+    - source_id: uk_budget_2026_page
+      location: costing table
+    effective_date: '2026-11-06'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The costs in the Budget table are estimates and not yet voted.
+  as_of: '2026-12-27'
+- program_id: UK-BOILER-UPGRADE
+  name: Boiler Upgrade Scheme
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Help property owners replace fossil fuel heating with heat pumps.
+  eligibility: Property owners in England and Wales who replace a fossil fuel system. Installers apply for them.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2027'
+    period: 2026-27
+    fiscal_measure: authorized
+    amount_gbp: 400000000
+    source_id: uk_bus_budget_april_2026_page
+    location: whole notice
+    note: Scheme budget for the year.
+  - fiscal_year: '2027'
+    period: 2026-27
+    fiscal_measure: authorized
+    amount_gbp: 520000000
+    source_id: uk_bus_allocation_nov_2026_page
+    location: whole notice
+    note: Vouchers may be issued up to this total. Not extra spending.
+  - fiscal_year: '2026'
+    period: to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 2700000000
+    source_id: uk_warm_homes_plan_page
+    location: funding table
+    note: Planned, not voted. Also counted in the Warm Homes Plan.
+  implementation_status: active
+  status_note: The grant is GBP 7,500, and GBP 9,000 since 21 July 2026 for homes that use heating oil.
+  effective_date: '2022-05-23'
+  expiration_date: null
+  valid_from: '2022-05-23'
+  valid_to: null
+  award_information: More than GBP 485 million paid for about 70,100 heat pumps since 2022.
+  financial_exposure: Grants from the department.
+  history:
+  - date: '2022-05-23'
+    change: Regulations come into force
+    source_id: uk_bus_regs_2022_text
+    location: title
+  - date: '2026-07-21'
+    change: Higher grant for homes on heating oil
+    source_id: uk_bus_heating_oil_page
+    location: whole item
+  - date: '2026-11-05'
+    change: Voucher limit raised to GBP 520 million
+    source_id: uk_bus_allocation_nov_2026_page
+    location: whole notice
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The scheme did not exist.
+    source_id: uk_bus_regs_2022_text
+    location: title
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: The scheme was running.
+    source_id: uk_bus_regs_2022_text
+    location: title
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Larger budget and higher grant for some homes.
+    source_id: uk_bus_allocation_nov_2026_page
+    location: whole notice
+  provenance:
+    sources:
+    - source_id: uk_bus_heating_oil_page
+      location: main text
+    - source_id: uk_warm_homes_plan_page
+      location: main text
+    - source_id: uk_bus_regs_2022_text
+      location: title
+    - source_id: uk_bus_allocation_nov_2026_page
+      location: whole notice
+    - source_id: uk_bus_budget_april_2026_page
+      location: whole notice
+    effective_date: '2022-05-23'
+    date_accessed: '2026-12-27'
+    geography: England and Wales
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The scheme covers England and Wales only.
+  as_of: '2026-12-27'
+- program_id: UK-CAPACITY-MARKET
+  name: Capacity Market
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Make sure enough electricity capacity is available at times of high demand.
+  eligibility: Existing and new generators, storage, demand response and interconnectors in Great Britain that win an agreement
+    in an auction.
+  geographic_scope: domestic_only
+  financial_forms:
+  - capacity_contract
+  funding_type: levy_funded
+  funding:
+  - fiscal_year: '2025'
+    period: delivery year 2024/25
+    fiscal_measure: outlaid
+    amount_gbp: 1260000000
+    source_id: uk_cfd_cm_update_2026_page
+    location: capacity payments
+    note: Payments to capacity providers. Paid by electricity suppliers. The delivery year does not match the financial year.
+  - fiscal_year: '2026'
+    period: delivery year 2025/26
+    fiscal_measure: outlaid
+    amount_gbp: 1740000000
+    source_id: uk_cfd_cm_update_2026_page
+    location: capacity payments
+    note: Payments to capacity providers. Two months were still due when this was published.
+  implementation_status: active
+  status_note: Two auctions closed in March 2026. A policy paper of 17 December 2026 sets out options for paying gas plants
+    in future; these are not decided.
+  effective_date: '2014-08-01'
+  expiration_date: null
+  valid_from: '2014-08-01'
+  valid_to: null
+  award_information: 'Auction for 2029/30: 40.1 GW at GBP 27.10 per kW a year, including 23.4 GW of gas, 7.8 GW of interconnectors,
+    2.5 GW of demand response, 1.2 GW of batteries and 0.9 GW of nuclear. Auction for 2026/27: 7.2 GW at GBP 5 per kW a year.'
+  financial_exposure: Electricity suppliers pay a levy and pass the cost to consumers.
+  history:
+  - date: '2014-08-01'
+    change: Electricity Settlements Company starts work
+    source_id: uk_cfd_cm_update_2026_page
+    location: delivery bodies
+  - date: '2026-03-04'
+    change: Auction for 2026/27 closes
+    source_id: uk_cfd_cm_update_2026_page
+    location: auctions
+  - date: '2026-03-10'
+    change: Auction for 2029/30 closes
+    source_id: uk_cfd_cm_update_2026_page
+    location: auctions
+  - date: '2026-12-17'
+    change: Policy paper on future payments to gas plants
+    source_id: uk_gas_market_paper_2026_page
+    location: whole paper
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: The regulations date from 2014; the state on this date was not checked in detail.
+    source_id: uk_ea2013_s27_text
+    location: section 27
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: The scheme was running; delivery year 2024/25 followed.
+    source_id: uk_cfd_cm_update_2026_page
+    location: capacity payments
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: Auctions held in March 2026.
+    source_id: uk_cfd_cm_update_2026_page
+    location: auctions
+  provenance:
+    sources:
+    - source_id: uk_cfd_cm_update_2026_page
+      location: main text
+    - source_id: uk_gas_market_paper_2026_page
+      location: whole paper
+    - source_id: uk_ea2013_s27_text
+      location: section 27
+    effective_date: '2014-08-01'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-CARBON-PRICE-SUPPORT
+  name: Carbon Price Support
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Add a tax on fossil fuels used to make electricity.
+  eligibility: Owners of fossil fuel power stations in Great Britain.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: Rates have been frozen since 1 April 2016. The Budget of October 2026 confirmed the plan to remove the tax
+    from 1 April 2028.
+  effective_date: '2013-04-01'
+  expiration_date: null
+  valid_from: '2013-04-01'
+  valid_to: null
+  award_information: No awards. The Budget puts the tax at GBP 18 per tonne of carbon dioxide.
+  financial_exposure: A tax that brings in revenue.
+  history:
+  - date: '2016-04-01'
+    change: Rates frozen
+    source_id: uk_ccl_rates_page
+    location: carbon price support rates
+  - date: '2026-10-28'
+    change: Budget confirms the end of the tax from April 2028
+    source_id: uk_budget_2026_page
+    location: Carbon Price Support
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Frozen rates applied.
+    source_id: uk_ccl_rates_page
+    location: carbon price support rates
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Frozen rates applied.
+    source_id: uk_ccl_rates_page
+    location: carbon price support rates
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: Frozen rates apply. Removal is planned from 1 April 2028.
+    source_id: uk_budget_2026_page
+    location: Carbon Price Support
+  provenance:
+    sources:
+    - source_id: uk_ccl_rates_page
+      location: main text
+    - source_id: uk_budget_2026_page
+      location: Carbon Price Support
+    effective_date: '2013-04-01'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date was not checked. No enacted law that ends the tax was found, so no end date is recorded.
+  as_of: '2026-12-27'
+- program_id: UK-CBAM
+  name: Carbon border adjustment mechanism
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Put a carbon price on imported goods that is similar to the price paid by domestic producers.
+  eligibility: Importers of aluminium, cement, fertiliser, hydrogen, iron and steel with goods worth GBP 50,000 or more in
+    twelve months.
+  geographic_scope: foreign_only
+  financial_forms:
+  - tax_other
+  - trade_measure
+  funding_type: none
+  funding: []
+  implementation_status: authorized_not_funded
+  status_note: Enacted in the Finance Act 2026. It applies to goods imported on or after 1 January 2027, so it is not in effect
+    yet. The rates for the first quarter were published in December 2026.
+  effective_date: '2027-01-01'
+  expiration_date: null
+  valid_from: '2027-01-01'
+  valid_to: null
+  award_information: Not applicable.
+  financial_exposure: A tax on importers. Rates for the first quarter of 2027 differ by sector, for example GBP 10.33 for
+    iron and steel per tonne of emissions.
+  history:
+  - date: '2026-03-18'
+    change: Finance Act 2026 becomes law
+    source_id: uk_auth_fa2026_text
+    location: Part 5
+  - date: '2026-12-17'
+    change: First rates published
+    source_id: uk_cbam_rates_page
+    location: whole page
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The tax did not exist.
+    source_id: uk_cbam_policy_page
+    location: page history
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The tax had not been enacted.
+    source_id: uk_auth_fa2026_text
+    location: date of Royal Assent
+  - date: '2026-12-27'
+    status: not_yet_in_force
+    change: new
+    note: Enacted. It starts five days later.
+    source_id: uk_auth_fa2026_text
+    location: Part 5
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: Part 5
+    - source_id: uk_cbam_policy_page
+      location: whole page
+    - source_id: uk_cbam_rates_page
+      location: whole page
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The list of statuses has no value for a tax that is enacted but not in force. The nearest value is used.
+      Refined oil products are planned as a later sector and are not enacted.
+  as_of: '2026-12-27'
+- program_id: UK-CCUS
+  name: Carbon capture and storage clusters
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Build networks that capture carbon dioxide from industry and power and store it under the sea.
+  eligibility: Projects chosen by the Government in cluster areas, first in Teesside and in the north west of England and
+    north Wales.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - regulatory
+  - equity
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: 25 years
+    fiscal_measure: authorized
+    amount_gbp: 21700000000
+    source_id: uk_ccus_collection_page
+    location: funding
+    note: Announced for the first clusters over 25 years. An announced total, not a payment or a vote.
+  - fiscal_year: '2026'
+    period: 2025-26 to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 9400000000
+    source_id: uk_spending_review_2025_page
+    location: carbon capture
+    note: Spending review plan. Not voted.
+  implementation_status: active
+  status_note: Both first transport and storage networks have reached financial close. On 20 November 2026 the list of HyNet
+    projects was revised. The Budget of October 2026 cut GBP 200 million of capital grants.
+  effective_date: '2024-10-04'
+  expiration_date: null
+  valid_from: '2024-10-04'
+  valid_to: null
+  award_information: Financial close for the East Coast Cluster network and Net Zero Teesside Power on 10 December 2024 and
+    for the HyNet network on 24 April 2025. The cement plant at Padeswood and the Protos energy recovery plant have also reached
+    a final decision.
+  financial_exposure: Cost is shared between public spending and network users. The shares of each were not confirmed.
+  history:
+  - date: '2024-10-04'
+    change: GBP 21.7 billion announced
+    source_id: uk_ccus_collection_page
+    location: funding
+  - date: '2024-12-10'
+    change: First financial close, Teesside
+    source_id: uk_ccus_collection_page
+    location: funding
+  - date: '2025-04-24'
+    change: Financial close for the HyNet network
+    source_id: uk_ccus_collection_page
+    location: funding
+  - date: '2026-11-20'
+    change: HyNet project list revised
+    source_id: uk_hynet_list_page
+    location: whole page
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: unknown
+    note: Policy work was under way; its state was not checked.
+    source_id: uk_ccus_collection_page
+    location: whole page
+  - date: '2024-01-01'
+    status: authorized_not_funded
+    change: not_yet_in_force
+    note: The law was in place but no project had reached financial close.
+    source_id: uk_ccus_collection_page
+    location: funding
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: First networks and projects under construction.
+    source_id: uk_hynet_list_page
+    location: whole page
+  provenance:
+    sources:
+    - source_id: uk_ccus_collection_page
+      location: main text
+    - source_id: uk_hynet_list_page
+      location: whole page
+    - source_id: uk_spending_review_2025_page
+      location: carbon capture
+    effective_date: '2024-10-04'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-CEIS
+  name: Clean Energy Investment and Scale
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-CEIS
+  jurisdiction_level: federal
+  objective: Take clean energy technology companies from feasibility to commercial operation, according to the NEIS record.
+  eligibility: Not published. The NEIS record says that eligible technologies and stages were not yet known in December 2026.
+  geographic_scope: unknown
+  financial_forms:
+  - grant
+  - technical_assistance
+  funding_type: unknown
+  funding:
+  - fiscal_year: '2027'
+    period: as reported
+    fiscal_measure: score_estimate
+    amount_gbp: 2000000000
+    source_id: neis_ips_gbr
+    location: record for this program
+    note: Amount in the NEIS record. Not confirmed by an official text.
+  implementation_status: proposed
+  status_note: Announced in November 2026 according to the NEIS record. No official page was found.
+  effective_date: '2026-11-17'
+  expiration_date: null
+  valid_from: '2026-11-17'
+  valid_to: null
+  award_information: None found.
+  financial_exposure: Unknown.
+  history:
+  - date: '2026-11-17'
+    change: Announcement according to the NEIS record
+    source_id: neis_ips_gbr
+    location: record for this program
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: neis_ips_gbr
+    location: record for this program
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist.
+    source_id: neis_ips_gbr
+    location: record for this program
+  - date: '2026-12-27'
+    status: proposed
+    change: unknown
+    note: Reported as announced. Not confirmed by an official text.
+    source_id: neis_ips_gbr
+    location: record for this program
+  provenance:
+    sources:
+    - source_id: neis_ips_gbr
+      location: record for this program
+    effective_date: '2026-11-17'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Every value comes from the NEIS record. No official text was found, so the name, the amount and the responsible
+      body need a check.
+  as_of: '2026-12-27'
+- program_id: UK-CFD
+  name: Contracts for Difference
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-CFD
+  jurisdiction_level: federal
+  objective: Give low-carbon electricity projects a stable price so that they can be financed and built.
+  eligibility: 'New low-carbon generators in Great Britain that win a contract in an allocation round. Round 8 has five groups:
+    solar; onshore and remote island wind; offshore wind; floating and deepwater wind; and emerging technologies. Offshore
+    wind bidders must also meet the terms of the Clean Industry Bonus.'
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: levy_funded
+  funding:
+  - fiscal_year: '2026'
+    period: Round 7 bonus
+    fiscal_measure: authorized
+    amount_gbp: 544000000
+    source_id: uk_cib_boost_page
+    location: announcement of 9 May 2025
+    note: Clean Industry Bonus budget for round 7, raised from GBP 200 million. A ceiling, not a payment.
+  - fiscal_year: '2027'
+    period: Round 8 bonus
+    fiscal_measure: authorized
+    amount_gbp: 515000000
+    source_id: uk_ar8_cib_budget_text
+    location: final budget notice
+    note: Clean Industry Bonus budget for round 8. A ceiling, not a payment.
+  implementation_status: active
+  status_note: Round 7 awarded contracts for 14.7 GW in January and February 2026. Round 8 opened for applications in July
+    2026, with results expected in 2027.
+  effective_date: '2014-08-01'
+  expiration_date: null
+  valid_from: '2014-08-01'
+  valid_to: null
+  award_information: 'Round 7: 211 contracts for 14.7 GW, including 8.4 GW of offshore and floating offshore wind, 4.9 GW
+    of solar and 1.3 GW of onshore wind. The scheme has more than 550 contracts for about 50 GW. Hinkley Point C holds a separate
+    35-year contract at GBP 92.50 per MWh in 2012 prices.'
+  financial_exposure: Electricity suppliers pay a levy and pass the cost to consumers. Generators pay money back when the
+    market price is above the contract price. The department does not pay for the contracts from its own budget.
+  history:
+  - date: '2014-08-01'
+    change: Low Carbon Contracts Company starts work
+    source_id: uk_cfd_cm_update_2026_page
+    location: delivery bodies
+  - date: 2016-09
+    change: Government decides to go ahead with the Hinkley Point C contract
+    source_id: uk_hinkley_collection_page
+    location: page text
+  - date: 2024-06
+    change: Law for the Clean Industry Bonus
+    source_id: uk_cfd_cm_update_2026_page
+    location: Clean Industry Bonus
+  - date: '2026-01-14'
+    change: First results of round 7, offshore wind
+    source_id: uk_cfd_cm_update_2026_page
+    location: round 7
+  - date: '2026-02-10'
+    change: Second results of round 7, solar, onshore wind and tidal
+    source_id: uk_cfd_cm_update_2026_page
+    location: round 7
+  - date: '2026-07-20'
+    change: Round 8 opens
+    source_id: uk_cfd_cm_update_2026_page
+    location: round 8
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: Contracts were in place; the state of the scheme on this date was not checked in detail.
+    source_id: uk_cfd_cm_update_2026_page
+    location: delivery bodies
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: The scheme was running. The Clean Industry Bonus did not yet exist.
+    source_id: uk_cfd_cm_update_2026_page
+    location: Clean Industry Bonus
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Round 7 awarded 14.7 GW; round 8 is under way.
+    source_id: uk_cfd_cm_update_2026_page
+    location: rounds 7 and 8
+  provenance:
+    sources:
+    - source_id: uk_cfd_cm_update_2026_page
+      location: main text
+    - source_id: uk_cib_boost_page
+      location: main text
+    - source_id: uk_desnz_ara_performance_2026_page
+      location: main text
+    - source_id: uk_cfd_ar7_terms_page
+      location: main text
+    - source_id: uk_hinkley_collection_page
+      location: page text
+    - source_id: uk_ar8_cib_budget_text
+      location: final budget notice
+    effective_date: '2014-08-01'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The department report gives GBP 204 million as the first bonus budget; the announcement gives GBP 200 million.
+      Both are kept.
+  as_of: '2026-12-27'
+- program_id: UK-COAL-PHASEOUT
+  name: End of coal power
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-COAL-PHASEOUT
+  jurisdiction_level: federal
+  objective: End the use of coal to make electricity.
+  eligibility: Coal power stations in Great Britain.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The last coal power station closed on 30 September 2024. The end date was a government decision. A ban on new
+    coal mining licences is in the Energy Independence Bill and is not yet law.
+  effective_date: '2024-10-01'
+  expiration_date: null
+  valid_from: '2024-10-01'
+  valid_to: null
+  award_information: No money is awarded.
+  financial_exposure: None found.
+  history:
+  - date: '2021-06-30'
+    change: End date brought forward to 1 October 2024
+    source_id: uk_coal_power_end_page
+    location: whole item
+  - date: '2024-09-30'
+    change: Ratcliffe-on-Soar, the last coal power station, closes
+    source_id: uk_dukes_2026_coal_text
+    location: chapter 2
+  - date: '2026-11-04'
+    change: Bill with a ban on new coal licences introduced
+    source_id: uk_bill_coal_factsheet_page
+    location: whole factsheet
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The end date of 1 October 2024 was not yet set.
+    source_id: uk_coal_power_end_page
+    location: whole item
+  - date: '2024-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The end date was set but not reached.
+    source_id: uk_coal_power_end_page
+    location: whole item
+  - date: '2026-12-27'
+    status: active
+    change: new
+    note: No coal power stations are left in Great Britain.
+    source_id: uk_dukes_2026_coal_text
+    location: chapter 2
+  provenance:
+    sources:
+    - source_id: uk_coal_power_end_page
+      location: main text
+    - source_id: uk_dukes_2026_coal_text
+      location: chapter 2
+    - source_id: uk_bill_coal_factsheet_page
+      location: whole factsheet
+    effective_date: '2024-10-01'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The announcement of 2021 said that law would follow. No law that sets the end date was found.
+  as_of: '2026-12-27'
+- program_id: UK-CRITICAL-MINERALS
+  name: Critical Minerals Strategy and Programme
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-CRITICAL-MINERALS
+  jurisdiction_level: federal
+  objective: Make the supply of critical minerals more secure. By 2035 the strategy aims to meet 10% of demand from domestic
+    production and 20% from recycling, with no more than 60% of total demand for critical minerals from any one country.
+  eligibility: Projects in the United Kingdom for minerals on the 2024 criticality list. The Accelerator gives grants of GBP
+    150,000 to GBP 3 million for extraction, processing and recycling. The Magnet Hub is one facility for rare earth magnets.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - coordination
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2027'
+    period: to 2030
+    fiscal_measure: budget_estimate
+    amount_gbp: 50000000
+    source_id: uk_critical_minerals_collection_page
+    location: opening text
+    note: Whole program. GBP 45 million of it is for grants.
+  - fiscal_year: '2027'
+    period: Accelerator
+    fiscal_measure: budget_estimate
+    amount_gbp: 25000000
+    source_id: uk_cm_accelerator_page
+    location: summary
+    note: Grant scheme within the program.
+  - fiscal_year: '2027'
+    period: Magnet Hub
+    fiscal_measure: budget_estimate
+    amount_gbp: 20000000
+    source_id: uk_cm_magnet_hub_page
+    location: summary
+    note: Largest grant for one facility, within the program.
+  - fiscal_year: '2023'
+    period: earlier research program
+    fiscal_measure: budget_estimate
+    amount_gbp: 15000000
+    source_id: uk_climates_2023_page
+    location: body text
+    note: Innovate UK program for rare earth supply chains.
+  implementation_status: active
+  status_note: Vision 2035, the Critical Minerals Strategy, came out in November 2025. The grant program opened in June 2026.
+    No award was found.
+  effective_date: '2023-02-27'
+  expiration_date: null
+  valid_from: '2023-02-27'
+  valid_to: null
+  award_information: No award from the 2026 program was found.
+  financial_exposure: Grants only. Mines and refineries have also had support from the National Wealth Fund and DRIVE35.
+  history:
+  - date: '2023-02-27'
+    change: GBP 15 million for research on rare earth supply chains
+    source_id: uk_climates_2023_page
+    location: body text
+  - date: 2025-11
+    change: Vision 2035 strategy published
+    source_id: uk_critical_minerals_collection_page
+    location: opening text
+  - date: '2026-07-01'
+    change: Magnet Hub competition opens
+    source_id: uk_cm_magnet_hub_page
+    location: page history
+  - date: '2026-08-05'
+    change: Accelerator opens
+    source_id: uk_cm_accelerator_page
+    location: page history
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: No program for critical minerals was found for this date.
+    source_id: uk_critical_minerals_collection_page
+    location: opening text
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: A research program for rare earth supply chains was running.
+    source_id: uk_climates_2023_page
+    location: body text
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: New strategy and a grant program of GBP 50 million.
+    source_id: uk_critical_minerals_collection_page
+    location: opening text
+  provenance:
+    sources:
+    - source_id: uk_critical_minerals_collection_page
+      location: opening text
+    - source_id: uk_cm_accelerator_page
+      location: summary
+    - source_id: uk_cm_magnet_hub_page
+      location: summary
+    effective_date: '2023-02-27'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The targets come from the strategy. They are not set in law.
+  as_of: '2026-12-27'
+- program_id: UK-CROWN-ESTATE-LEASING
+  name: Seabed leasing for offshore wind
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Lease the seabed for offshore wind farms.
+  eligibility: Developers that win a tender or a direct award. The Crown Estate covers England, Wales and Northern Ireland;
+    Crown Estate Scotland covers Scotland.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: own_source
+  funding: []
+  implementation_status: active
+  status_note: Three floating wind sites in the Celtic Sea have been awarded. The next round, for about 6 GW or more, is planned
+    for the first half of 2027.
+  effective_date: 2022-04
+  expiration_date: null
+  valid_from: 2022-04
+  valid_to: null
+  award_information: 'Celtic Sea round: Equinor, Gwynt Glas and Ocean Winds, up to 1.5 GW each. ScotWind: 20 projects with
+    option agreements signed in 2022.'
+  financial_exposure: Developers pay the estates. Income is not a subsidy.
+  history:
+  - date: 2022-04
+    change: First ScotWind option agreements signed
+    source_id: uk_scotwind_page
+    location: page text
+  - date: '2025-03-11'
+    change: Crown Estate Act 2025 becomes law
+    source_id: uk_ukpga_2025_7_text
+    location: Act page
+  - date: '2026-03-26'
+    change: Next leasing round announced for 2027
+    source_id: uk_crown_estate_round6_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: Leasing was under way; earlier rounds were not reviewed.
+    source_id: uk_crown_estate_1961_text
+    location: section 1
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: ScotWind options were in place.
+    source_id: uk_scotwind_page
+    location: page text
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Celtic Sea sites awarded; new round planned.
+    source_id: uk_crown_estate_round5_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: uk_crown_estate_round5_page
+      location: main text
+    - source_id: uk_scotwind_page
+      location: page text
+    - source_id: uk_ukpga_2025_7_text
+      location: Act page
+    - source_id: uk_crown_estate_round6_page
+      location: whole item
+    - source_id: uk_crown_estate_1961_text
+      location: section 1
+    effective_date: 2022-04
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is that of the first ScotWind agreements. Earlier leasing rounds were not reviewed.
+  as_of: '2026-12-27'
+- program_id: UK-DRIVE35-ATF
+  name: DRIVE35 and Automotive Transformation Fund
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-DRIVE35-ATF
+  jurisdiction_level: federal
+  objective: Build a zero emission vehicle supply chain in the United Kingdom, from battery plants and motors to upstream
+    materials and recycling.
+  eligibility: 'Companies in the automotive sector and its supply chain that invest in the United Kingdom. Three strands:
+    Transformation (capital grants), Scale-Up and Innovation (research and development).'
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2027'
+    period: to 2035
+    fiscal_measure: budget_estimate
+    amount_gbp: 4000000000
+    source_id: uk_drive35_collection_page
+    location: opening text
+    note: Capital and research funding for the whole program. Announced envelope.
+  - fiscal_year: '2026'
+    period: 2025-26 to 2029-30
+    fiscal_measure: budget_estimate
+    amount_gbp: 2040000000
+    source_id: uk_drive35_business_case_text
+    location: financial plan
+    note: Capital and research funding in the original business case. About 75% is for capital grants. A further GBP 500 million
+      for research was added, which gave GBP 2.5 billion.
+  - fiscal_year: '2027'
+    period: Agratas grant
+    fiscal_measure: obligated
+    amount_gbp: 380000000
+    source_id: uk_agratas_2026_page
+    location: body text
+    note: Grant for the battery cell plant in Somerset, announced in April 2026.
+  - fiscal_year: '2026'
+    period: AESC grant
+    fiscal_measure: obligated
+    amount_gbp: 150000000
+    source_id: uk_aesc_2025_page
+    location: body text
+    note: Grant for the second cell plant in Sunderland, announced in May 2025.
+  implementation_status: active
+  status_note: DRIVE35 started in July 2025 and takes in the earlier Automotive Transformation Fund. Budget 2025 added GBP
+    1.5 billion and extended the program to 2035.
+  effective_date: '2025-07-14'
+  expiration_date: null
+  valid_from: '2025-07-14'
+  valid_to: null
+  award_information: Grants for the Agratas cell plant (GBP 380 million) and the second AESC cell plant (GBP 150 million).
+    In August 2026 nearly GBP 50 million went to smaller projects for motors, power electronics, batteries, lithium and recycling.
+  financial_exposure: Grants are paid against milestones over several years.
+  history:
+  - date: '2025-05-09'
+    change: Grant of GBP 150 million for the second AESC plant announced
+    source_id: uk_aesc_2025_page
+    location: body text
+  - date: '2025-07-14'
+    change: DRIVE35 opens
+    source_id: uk_drive35_collection_page
+    location: page history
+  - date: '2025-11-26'
+    change: Budget 2025 adds GBP 1.5 billion, for a total of GBP 4 billion to 2035
+    source_id: uk_budget_2025_text
+    location: DRIVE35 entry
+  - date: '2026-04-09'
+    change: Grant of GBP 380 million for Agratas
+    source_id: uk_agratas_2026_page
+    location: body text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Ran as the Automotive Transformation Fund. The state on this day was not found in an official text.
+    source_id: uk_atf_evaluation_page
+    location: summary
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The Automotive Transformation Fund was making awards.
+    source_id: uk_atf_evaluation_page
+    location: summary
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Renamed and widened as DRIVE35, with funding to 2035.
+    source_id: uk_drive35_collection_page
+    location: opening text
+  provenance:
+    sources:
+    - source_id: uk_drive35_collection_page
+      location: opening text
+    - source_id: uk_drive35_business_case_text
+      location: financial plan
+    - source_id: uk_drive35_ao_text
+      location: legal powers
+    - source_id: uk_budget_2025_text
+      location: DRIVE35 entry
+    effective_date: '2025-07-14'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the earlier fund was not found in an official text.
+  as_of: '2026-12-27'
+- program_id: UK-ELECTRIC-CAR-GRANT
+  name: Electric Car Grant
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-ELECTRIC-CAR-GRANT
+  jurisdiction_level: federal
+  objective: Lower the purchase price of new electric cars and favour cars made with less carbon.
+  eligibility: New electric cars with a price of up to GBP 37,000 from makers that meet criteria on science-based climate
+    targets and on emissions in production. The dealer takes the grant off the price.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2026'
+    period: first budget
+    fiscal_measure: budget_estimate
+    amount_gbp: 650000000
+    source_id: uk_ecg_launch_page
+    location: whole statement
+    note: Envelope at the launch in July 2025.
+  - fiscal_year: '2026'
+    period: extra money to 2029-30
+    fiscal_measure: budget_estimate
+    amount_gbp: 1300000000
+    source_id: uk_budget_2025_text
+    location: Electric Car Grant entry
+    note: Added at Budget 2025. Announced envelope.
+  implementation_status: active
+  status_note: 'Two levels: GBP 3,750 and GBP 1,500. Budget 2025 extended the funding to 2029-30.'
+  effective_date: '2025-07-16'
+  expiration_date: null
+  valid_from: '2025-07-16'
+  valid_to: null
+  award_information: More than 160,000 buyers by August 2026.
+  financial_exposure: Paid from the budget of the Department for Transport. It ends when the money is used.
+  history:
+  - date: '2025-07-15'
+    change: Grant announced
+    source_id: uk_ecg_launch_page
+    location: whole statement
+  - date: '2025-11-26'
+    change: GBP 1.3 billion added and term extended to 2029-30
+    source_id: uk_budget_2025_text
+    location: Electric Car Grant entry
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The grant did not exist. An earlier grant for plug-in cars came before it.
+    source_id: uk_ecg_apply_page
+    location: summary
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: There was no general grant for new electric cars.
+    source_id: uk_ecg_apply_page
+    location: summary
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Open, with more money and a longer term.
+    source_id: uk_budget_2025_text
+    location: Electric Car Grant entry
+  provenance:
+    sources:
+    - source_id: uk_ecg_launch_page
+      location: whole statement
+    - source_id: uk_ecg_apply_page
+      location: criteria
+    - source_id: uk_budget_2025_text
+      location: Electric Car Grant entry
+    - source_id: uk_zev_review_2026_page
+      location: body text
+    effective_date: '2025-07-16'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The closing date of the earlier plug-in car grant was not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-ENERGY-PROFITS-LEVY
+  name: Energy Profits Levy
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Tax extra profits of oil and gas producers.
+  eligibility: Companies that produce oil and gas in the United Kingdom and on its continental shelf.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The rate is 38 percent since 1 November 2024, and the levy ends on 31 March 2030 or earlier if prices stay
+    low. A new levy of 35 percent on revenue above set prices is planned from 1 April 2030; it is in a Finance Bill and not
+    yet law.
+  effective_date: '2022-07-14'
+  expiration_date: '2030-03-31'
+  valid_from: '2022-07-14'
+  valid_to: null
+  award_information: No awards. The levy has raised about GBP 12 billion since 2022.
+  financial_exposure: A tax that brings in revenue. An allowance for investment in cutting emissions lowers the tax due.
+  history:
+  - date: '2022-07-14'
+    change: Energy (Oil and Gas) Profits Levy Act 2022 becomes law
+    source_id: uk_epl_act_s1_text
+    location: Act page
+  - date: '2024-11-01'
+    change: Rate rises to 38 percent
+    source_id: uk_epl_act_s1_text
+    location: section 1
+  - date: '2026'
+    change: Follow-on levy proposed
+    source_id: uk_ogrl_page
+    location: whole page
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The levy did not exist.
+    source_id: uk_epl_act_s1_text
+    location: Act page
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The levy applied.
+    source_id: uk_epl_act_s1_text
+    location: section 1
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Rate of 38 percent; end date of 31 March 2030.
+    source_id: uk_epl_act_s1_text
+    location: section 1
+  provenance:
+    sources:
+    - source_id: uk_epl_act_s1_text
+      location: main text
+    - source_id: uk_ogrl_page
+      location: whole page
+    - source_id: uk_fossil_inventory_page
+      location: Energy Profits Levy
+    effective_date: '2022-07-14'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-ETS
+  name: UK Emissions Trading Scheme
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-ETS
+  jurisdiction_level: federal
+  objective: Put a limit and a price on greenhouse gas emissions.
+  eligibility: Heavy industry, power stations, aviation and, since 2026, domestic shipping.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: A second phase will run from 2031 to 2040. On 20 November 2026 the UK and the EU announced that they had concluded
+    an agreement to link their schemes. It is not in force and is meant to work from 2028.
+  effective_date: '2021-01-01'
+  expiration_date: null
+  valid_from: '2021-01-01'
+  valid_to: null
+  award_information: Some industrial firms receive free allowances. Free allowances for aviation ended in 2026.
+  financial_exposure: Firms buy allowances. Auction income goes to the public purse. The scheme covers about a quarter of
+    national emissions.
+  history:
+  - date: '2021-01-01'
+    change: Scheme starts
+    source_id: uk_ets_overview_page
+    location: introduction
+  - date: '2026-11-20'
+    change: Agreement to link with the EU scheme announced as concluded
+    source_id: uk_ets_overview_page
+    location: linking agreement
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: The scheme started on this day.
+    source_id: uk_ets_overview_page
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The scheme applied.
+    source_id: uk_ets_overview_page
+    location: introduction
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Domestic shipping added in 2026.
+    source_id: uk_ets_overview_page
+    location: scope
+  provenance:
+    sources:
+    - source_id: uk_ets_overview_page
+      location: main text
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The official overview says in one place that the link agreement was concluded and in another that it was
+      signed on 20 November 2026. The joint statement of the summit speaks of the end of negotiations only.
+  as_of: '2026-12-27'
+- program_id: UK-EU-EV-ROO
+  name: Rules of origin for electric vehicles in trade with the European Union
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-EU-EV-ROO
+  jurisdiction_level: federal
+  objective: Set the share of local content that electric vehicles and batteries need for trade without tariffs between the
+    United Kingdom and the European Union.
+  eligibility: Vehicles and batteries that meet the origin rules of the Trade and Cooperation Agreement.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - trade_measure
+  - domestic_preference
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: Stricter origin rules start on 1 January 2027. In December 2026 the UK and the EU agreed two temporary arrangements
+    that soften the change. Origin statements based on supplier declarations under the 2026 rules can stay valid until 31
+    December 2028. Separate bookkeeping instead of separate storage of some battery materials is allowed until 31 December
+    2029. The same was agreed with Turkey.
+  effective_date: '2021-01-01'
+  expiration_date: null
+  valid_from: '2021-01-01'
+  valid_to: null
+  award_information: Not applicable.
+  financial_exposure: Vehicles that miss the rules face a tariff of 10%.
+  history:
+  - date: '2021-04-30'
+    change: Trade and Cooperation Agreement presented to Parliament and published
+    source_id: uk_eu_tca_ts8_2021_page
+    location: summary
+  - date: '2026-12-21'
+    change: Two temporary arrangements for electric vehicles and batteries announced
+    source_id: uk_ev_roo_2026_page
+    location: body text
+  - date: '2026-12-22'
+    change: Guidance on the temporary arrangements published
+    source_id: uk_ev_roo_guidance_2026_page
+    location: whole guidance
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: The agreement began to apply on this day, before it was ratified.
+    source_id: uk_eu_tca_ts8_2021_page
+    location: summary
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The easier rules had just been extended to the end of 2026.
+    source_id: uk_ev_roo_2026_page
+    location: background
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: The easier rules still apply. Stricter rules start on 1 January 2027, with temporary arrangements to 2028 and 2029.
+    source_id: uk_ev_roo_guidance_2026_page
+    location: about the arrangements
+  provenance:
+    sources:
+    - source_id: uk_ev_roo_2026_page
+      location: body text
+    - source_id: uk_ev_roo_guidance_2026_page
+      location: whole guidance
+    effective_date: '2021-01-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The text of the 2026 decision was not read. The start date and the date of the first extension are not stated
+      on the pages cited. The news item of 21 December 2026 describes the easier rules as extended. The guidance of 22 December
+      2026 says that stricter rules do start, with exceptions. The guidance is followed here.
+  as_of: '2026-12-27'
+- program_id: UK-EV-CHARGING
+  name: Support and rules for electric vehicle charging
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-EV-CHARGING
+  jurisdiction_level: federal
+  objective: Expand public, home and workplace charging and make public charging easier to use.
+  eligibility: Local authorities in England (Local EV Infrastructure Fund); renters, flat owners, households with on-street
+    parking, landlords, workplaces and schools (chargepoint grants). The rules bind operators of public chargers.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - regulatory
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2026'
+    period: Budget 2025
+    fiscal_measure: budget_estimate
+    amount_gbp: 100000000
+    source_id: uk_budget_2025_text
+    location: charging infrastructure entry
+    note: Extra money for charging. It adds to GBP 400 million announced in the Spending Review 2025.
+  - fiscal_year: '2026'
+    period: Spending Review 2025
+    fiscal_measure: budget_estimate
+    amount_gbp: 400000000
+    source_id: uk_budget_2025_text
+    location: charging infrastructure entry
+    note: Announced envelope.
+  implementation_status: active
+  status_note: Five chargepoint grant schemes run until 31 March 2027 with up to GBP 500 per socket. Three schemes closed
+    on 31 March 2026. Budget 2026 announced a taskforce and money for cheaper public charging, which has not started.
+  effective_date: '2020'
+  expiration_date: null
+  valid_from: '2020'
+  valid_to: null
+  award_information: The Rapid Charging Fund, announced in 2020, ran as a pilot. An evaluation came out in September 2026.
+  financial_exposure: Grants from departmental budgets. The Public Charge Point Regulations put duties and penalties on operators.
+  history:
+  - date: '2020'
+    change: Rapid Charging Fund announced
+    source_id: uk_rcf_pilot_page
+    location: summary
+  - date: '2023'
+    change: Public Charge Point Regulations 2023 made
+    source_id: uk_auth_pcp2023_text
+    location: regulation 1
+  - date: '2026-04-01'
+    change: Grant rates rise and three schemes close
+    source_id: uk_ev_chargepoint_changes_page
+    location: whole page
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: The Rapid Charging Fund had been announced in 2020.
+    source_id: uk_rcf_pilot_page
+    location: summary
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: A fund for local authorities had opened and rules for public chargers had been made in 2023.
+    source_id: uk_levi_page
+    location: whole page
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: New grant rates and more money, while three schemes closed.
+    source_id: uk_ev_chargepoint_changes_page
+    location: whole page
+  provenance:
+    sources:
+    - source_id: uk_ev_chargepoint_changes_page
+      location: whole page
+    - source_id: uk_levi_page
+      location: whole page
+    - source_id: uk_auth_pcp2023_text
+      location: whole text
+    - source_id: uk_budget_2025_text
+      location: charging infrastructure entry
+    effective_date: '2020'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The total of the fund for local authorities and the state of the main Rapid Charging Fund were not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-EXPORT-CONTROLS
+  name: Strategic export controls
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Control exports of military and dual-use goods, software and technology.
+  eligibility: Exporters of listed goods need a licence.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - export_control
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: New amending regulations came into force on 1 December 2026.
+  effective_date: '2002'
+  expiration_date: null
+  valid_from: '2002'
+  valid_to: null
+  award_information: In 2025, 501 applications for standard individual export licences were refused.
+  financial_exposure: No public funding.
+  history:
+  - date: '2002'
+    change: Export Control Act 2002 passed
+    source_id: uk_export_controls_report_2025_text
+    location: legal basis
+  - date: '2026-12-01'
+    change: Export Control (Amendment) Regulations 2026 in force
+    source_id: uk_leg_export_control_2026_text
+    location: regulation 1
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Controls applied.
+    source_id: uk_export_controls_report_2025_text
+    location: legal basis
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Controls applied.
+    source_id: uk_export_controls_report_2025_text
+    location: legal basis
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: Controls apply, with new amending rules since December 2026.
+    source_id: uk_leg_export_control_2026_text
+    location: regulation 1
+  provenance:
+    sources:
+    - source_id: uk_export_controls_report_2025_text
+      location: whole report
+    - source_id: uk_leg_export_control_2026_text
+      location: whole text
+    effective_date: '2002'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The report also gives 508 refusals when two further licence types are included.
+  as_of: '2026-12-27'
+- program_id: UK-FARADAY
+  name: Faraday Battery Challenge
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-FARADAY
+  jurisdiction_level: federal
+  objective: Build battery research, scale-up and skills in the United Kingdom.
+  eligibility: Research groups and companies in the battery value chain in the United Kingdom.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2025'
+    period: 2017 to 2025
+    fiscal_measure: budget_estimate
+    amount_gbp: 610000000
+    source_id: uk_ukri_faraday_challenge_page
+    location: overall budget
+    note: Budget of the whole program.
+  - fiscal_year: '2025'
+    period: business projects
+    fiscal_measure: obligated
+    amount_gbp: 130000000
+    source_id: uk_ukri_faraday_challenge_page
+    location: business projects
+    note: Funding for research and feasibility projects led by companies.
+  - fiscal_year: '2025'
+    period: Faraday Institution
+    fiscal_measure: obligated
+    amount_gbp: 190000000
+    source_id: uk_ukri_faraday_challenge_page
+    location: Faraday Institution
+    note: The page says more than this amount.
+  - fiscal_year: '2026'
+    period: successor program
+    fiscal_measure: obligated
+    amount_gbp: 47000000
+    source_id: uk_agratas_2026_page
+    location: battery research
+    note: Projects in the Battery Innovation Programme, announced in April 2026.
+  implementation_status: closed_to_new_awards
+  status_note: The program ran from 2017 to 2025. The Battery Innovation Programme now funds battery research.
+  effective_date: '2017'
+  expiration_date: '2025'
+  valid_from: '2017'
+  valid_to: '2025'
+  award_information: Projects led by companies, the Faraday Institution, and the UK Battery Industrialisation Centre, a facility
+    of GBP 204 million.
+  financial_exposure: Grants only.
+  history:
+  - date: '2017'
+    change: Program starts
+    source_id: uk_ukri_faraday_challenge_page
+    location: program dates
+  - date: '2025'
+    change: Program ends
+    source_id: uk_ukri_faraday_challenge_page
+    location: program dates
+  - date: '2026-04-09'
+    change: GBP 47 million for projects of the successor program
+    source_id: uk_agratas_2026_page
+    location: battery research
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Within the program period.
+    source_id: uk_ukri_faraday_challenge_page
+    location: program dates
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Within the program period.
+    source_id: uk_ukri_faraday_challenge_page
+    location: program dates
+  - date: '2026-12-27'
+    status: expired
+    change: discontinued
+    note: Ended in 2025 and followed by the Battery Innovation Programme.
+    source_id: uk_ukri_faraday_challenge_page
+    location: program dates
+  provenance:
+    sources:
+    - source_id: uk_ukri_faraday_challenge_page
+      location: overall budget
+    - source_id: uk_agratas_2026_page
+      location: battery research
+    effective_date: '2017'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The total budget of the successor program was not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-FUEL-STOCKS
+  name: Emergency oil stocks
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-FUEL-STOCKS
+  jurisdiction_level: federal
+  objective: Keep enough oil in store for a supply crisis.
+  eligibility: Oil companies above a set size must hold stocks when directed.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: Industry holds the stocks. On 11 March 2026 the country joined a joint release and offered 13.5 million barrels.
+  effective_date: '2012-12-31'
+  expiration_date: null
+  valid_from: '2012-12-31'
+  valid_to: null
+  award_information: No money is awarded. Stocks were 76.6 million barrels in March 2026.
+  financial_exposure: Companies bear the cost of storage.
+  history:
+  - date: '2012-12-31'
+    change: Oil Stocking Order 2012 in force
+    source_id: uk_oil_stocking_order_text
+    location: article 1
+  - date: '2026-03-11'
+    change: Joint release of stocks
+    source_id: uk_oil_stock_release_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The order applied.
+    source_id: uk_oil_stocking_order_text
+    location: whole order
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The order applied.
+    source_id: uk_oil_stocking_order_text
+    location: whole order
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: The order applies; stocks were released in March 2026.
+    source_id: uk_oil_stock_release_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: uk_oil_stock_release_page
+      location: main text
+    - source_id: uk_oil_stocking_order_text
+      location: article 1
+    effective_date: '2012-12-31'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-FULL-EXPENSING
+  name: Full expensing and first-year allowances
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Encourage business investment in plant and machinery.
+  eligibility: Companies that pay corporation tax and buy new plant and machinery. A 40% first-year allowance also covers
+    assets for leasing and unincorporated businesses.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  funding_type: tax_expenditure
+  funding: []
+  implementation_status: active
+  status_note: Full expensing deducts 100% of spending on main rate assets and 50% on special rate assets in the first year.
+    The law has no end date. Budget 2026 plans to raise the newer first-year allowance from 40% to 50% from January 2027;
+    this is not enacted.
+  effective_date: '2023-04-01'
+  expiration_date: null
+  valid_from: '2023-04-01'
+  valid_to: null
+  award_information: Claimed in the tax return. No list of recipients.
+  financial_exposure: Lost tax revenue. No figure was confirmed.
+  history:
+  - date: '2023-04-01'
+    change: Spending from this day qualifies
+    source_id: uk_leg_caa_s45s_text
+    location: section 45S
+  - date: '2026-01-01'
+    change: 40% first-year allowance for main rate assets
+    source_id: uk_leg_fa2026_s29_text
+    location: section 29
+  - date: '2026-04-01'
+    change: Main rate writing down allowance falls from 18% to 14%
+    source_id: uk_leg_fa2026_s28_text
+    location: section 28
+  - date: '2026-10-28'
+    change: Budget plans a 50% allowance and a 12% writing down rate
+    source_id: uk_budget_2026_page
+    location: capital allowances
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The allowance did not exist.
+    source_id: uk_leg_caa_s45s_text
+    location: section 45S
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Spending since 1 April 2023 qualified.
+    source_id: uk_leg_caa_s45s_text
+    location: section 45S
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Full expensing continues. A 40% first-year allowance was added and the writing down rate was cut.
+    source_id: uk_leg_fa2026_s29_text
+    location: section 29
+  provenance:
+    sources:
+    - source_id: uk_leg_caa_s45s_text
+      location: section 45S
+    - source_id: uk_leg_fa2026_s28_text
+      location: section 28
+    - source_id: uk_leg_fa2026_s29_text
+      location: section 29
+    - source_id: uk_budget_2026_page
+      location: capital allowances
+    effective_date: '2023-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The rates apply to all sectors. They are not aimed at clean energy.
+  as_of: '2026-12-27'
+- program_id: UK-FUSION
+  name: Fusion energy program
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Develop fusion energy, build a prototype power plant and support a fusion industry.
+  eligibility: Public fusion bodies, companies and universities that take part in the program.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - procurement
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2026'
+    period: 2025-26 to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 2500000000
+    source_id: uk_fusion_funding_page
+    location: total
+    note: The strategy says over GBP 2.5 billion in all. Planned, not voted.
+  - fiscal_year: '2026'
+    period: prototype plant, 2025-26 to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 1300000000
+    source_id: uk_fusion_funding_page
+    location: prototype plant
+    note: Part of the total.
+  implementation_status: active
+  status_note: A new strategy was published on 16 March 2026. The prototype plant is planned at West Burton for 2040.
+  effective_date: '2026-03-16'
+  expiration_date: null
+  valid_from: '2026-03-16'
+  valid_to: null
+  award_information: 'Split of the plan: GBP 1.3 billion for the prototype plant, GBP 740 million for research sites, GBP
+    180 million for a tritium facility, GBP 125 million for a computing site at Culham, GBP 110 million for industry, GBP
+    80 million for international work and GBP 50 million for skills.'
+  financial_exposure: Grants and contracts from public budgets.
+  history:
+  - date: '2024-09-10'
+    change: Rule in force that fusion plants need no nuclear site licence
+    source_id: uk_ea2023_s156_text
+    location: section 156
+  - date: '2026-03-16'
+    change: Fusion strategy and funding plan
+    source_id: uk_fusion_funding_page
+    location: whole page
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: unknown
+    note: Public fusion research existed; its terms on this date were not checked.
+    source_id: uk_fusion_funding_page
+    location: whole page
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: The Energy Act 2023 had passed, but its fusion rule started on 10 September 2024. Funding on this date was not checked.
+    source_id: uk_ea2023_s156_text
+    location: section 156
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Funding plan to 2029-30.
+    source_id: uk_fusion_funding_page
+    location: whole page
+  provenance:
+    sources:
+    - source_id: uk_fusion_funding_page
+      location: main text
+    - source_id: uk_fusion_strategy_news_page
+      location: main text
+    - source_id: uk_ea2023_s156_text
+      location: section 156
+    effective_date: '2026-03-16'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date is that of the current strategy. Public fusion research is older.
+  as_of: '2026-12-27'
+- program_id: UK-GAS-SUPPLY-SECURITY
+  name: Security of gas supply
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Keep gas supply safe while demand falls.
+  eligibility: Gas networks, storage sites, import terminals and shippers.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - coordination
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: Rules on risk assessment and emergency planning apply. A policy paper of 17 December 2026 looks at a cap and
+    floor for gas storage and links; this is a proposal.
+  effective_date: '2025-11-26'
+  expiration_date: null
+  valid_from: '2025-11-26'
+  valid_to: null
+  award_information: No money is awarded.
+  financial_exposure: No public support for gas storage was found in force.
+  history:
+  - date: '2025-11-26'
+    change: Consultation on gas security in the transition
+    source_id: uk_gas_transition_consultation_page
+    location: whole page
+  - date: '2026-10-23'
+    change: National risk assessment published
+    source_id: uk_gas_risk_assessment_2026_page
+    location: whole page
+  - date: '2026-12-17'
+    change: Policy paper on future gas market arrangements
+    source_id: uk_gas_market_paper_2026_page
+    location: whole paper
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: Rules on supply security existed; their state was not checked.
+    source_id: uk_gas_risk_assessment_2026_page
+    location: whole page
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: Rules on supply security existed; their state was not checked.
+    source_id: uk_gas_risk_assessment_2026_page
+    location: whole page
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: New support is only proposed.
+    source_id: uk_gas_market_paper_2026_page
+    location: whole paper
+  provenance:
+    sources:
+    - source_id: uk_gas_transition_consultation_page
+      location: main text
+    - source_id: uk_gas_risk_assessment_2026_page
+      location: whole page
+    - source_id: uk_gas_market_paper_2026_page
+      location: whole paper
+    effective_date: '2025-11-26'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date is that of the current consultation, not of the older rules.
+  as_of: '2026-12-27'
+- program_id: UK-GREAT-BRITISH-ENERGY
+  name: Great British Energy investment
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-GREAT-BRITISH-ENERGY
+  jurisdiction_level: federal
+  objective: Invest public money in clean energy projects and their supply chains, and own a share of them.
+  eligibility: Clean energy projects, public bodies, community groups and supply chain firms. Each fund has its own terms.
+    The solar scheme for schools and hospitals covers England.
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  - grant
+  - direct_loan
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2026'
+    period: 2025-26 to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 5300000000
+    source_id: uk_gbe_ara_2026_text
+    location: capitalisation scheme
+    note: Up to this amount for Great British Energy. The often quoted GBP 8.3 billion also covers Great British Energy -
+      Nuclear. Planned, not voted.
+  - fiscal_year: '2027'
+    period: 2026-27
+    fiscal_measure: authorized
+    amount_gbp: 510000000
+    source_id: uk_gbe_ara_2026_text
+    location: funding facility
+    note: Most that the company may draw in the year.
+  - fiscal_year: '2026'
+    period: to 31 March 2026
+    fiscal_measure: authorized
+    amount_gbp: 68000000
+    source_id: uk_gbe_ara_2026_text
+    location: funding facility
+    note: Most that the company could draw in the first period.
+  implementation_status: active
+  status_note: The company was set up by law in May 2025 and now invests. On 29 September 2026 the Government announced Great
+    British Grid as a new public body within it. The Government plans to give it powers through an amendment to the Energy
+    Independence Bill, which is not yet law. The Budget of October 2026 cut GBP 200 million; Great British Energy and Great
+    British Energy - Nuclear keep GBP 8.3 billion together.
+  effective_date: '2025-05-15'
+  expiration_date: null
+  valid_from: '2025-05-15'
+  valid_to: null
+  award_information: GBP 255 million for solar panels on schools, hospitals and other public sites; GBP 40 million in the
+    electrolyser maker ITM Power; GBP 7.5 million in Naked Energy; GBP 5.8 million for a stake in the Pentland floating wind
+    farm.
+  financial_exposure: Shares and loans stay on the public balance sheet. Grants do not come back.
+  history:
+  - date: '2025-05-15'
+    change: Great British Energy Act 2025 becomes law
+    source_id: uk_gbe_act_s3_text
+    location: Act page
+  - date: '2025-06-11'
+    change: Spending review sets out funding
+    source_id: uk_spending_review_2025_page
+    location: energy security
+  - date: '2026-09-14'
+    change: First annual report
+    source_id: uk_gbe_ara_2026_text
+    location: whole report
+  - date: '2026-09-29'
+    change: Great British Grid announced
+    source_id: uk_great_british_grid_page
+    location: whole item
+  - date: '2026-10-28'
+    change: Budget cuts GBP 200 million
+    source_id: uk_budget_2026_page
+    location: energy
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The company did not exist.
+    source_id: uk_gbe_act_s3_text
+    location: Act page
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The company did not exist.
+    source_id: uk_gbe_act_s3_text
+    location: Act page
+  - date: '2026-12-27'
+    status: active
+    change: new
+    note: Set up in 2025 and investing.
+    source_id: uk_gbe_ara_2026_text
+    location: whole report
+  provenance:
+    sources:
+    - source_id: uk_gbe_ara_2026_text
+      location: main text
+    - source_id: uk_gbe_act_s3_text
+      location: Act page
+    - source_id: uk_spending_review_2025_page
+      location: energy security
+    - source_id: uk_great_british_grid_page
+      location: whole item
+    - source_id: uk_energy_reforms_nov_2026_page
+      location: Great British Grid
+    - source_id: uk_budget_2026_page
+      location: energy
+    effective_date: '2025-05-15'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The share of the cut that falls on Great British Energy alone was not found.
+  as_of: '2026-12-27'
+- program_id: UK-GRID-CONNECTIONS-REFORM
+  name: Grid connections reform
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-GRID-CONNECTIONS-REFORM
+  jurisdiction_level: federal
+  objective: Give grid connections first to projects that are ready and that fit the clean power plan.
+  eligibility: Projects that apply for or hold a connection to the electricity network in Great Britain.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: On 18 December 2026 the department stopped new offers under phase 2 at once and announced a reset that will
+    use powers in the Planning and Infrastructure Act 2025. A timetable is due in early 2027.
+  effective_date: '2025-04-15'
+  expiration_date: null
+  valid_from: '2025-04-15'
+  valid_to: null
+  award_information: No money is awarded. By April 2026 more than 300 GW had left the queue, which fell from over 700 GW to
+    under 400 GW.
+  financial_exposure: Network users pay connection and network charges.
+  history:
+  - date: '2025-02-14'
+    change: Ofgem proposes the new system
+    source_id: uk_ofgem_connections_proposal_page
+    location: whole item
+  - date: '2025-12-18'
+    change: New powers over connections in force with the Planning and Infrastructure Act 2025
+    source_id: uk_pia2025_s14_text
+    location: section 14
+  - date: '2026-12-18'
+    change: Phase 2 offers stopped and reset announced
+    source_id: uk_connections_reset_letter_page
+    location: whole letter
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The reform had not started.
+    source_id: uk_ofgem_connections_proposal_page
+    location: whole item
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The reform had not started.
+    source_id: uk_ofgem_connections_proposal_page
+    location: whole item
+  - date: '2026-12-27'
+    status: active
+    change: restricted
+    note: Phase 2 offers stopped; rules under review.
+    source_id: uk_connections_reset_letter_page
+    location: whole letter
+  provenance:
+    sources:
+    - source_id: uk_connections_reset_letter_page
+      location: main text
+    - source_id: uk_ofgem_connections_proposal_page
+      location: whole item
+    - source_id: uk_pia2025_s14_text
+      location: section 14
+    effective_date: '2025-04-15'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date of the final Ofgem decision comes from the NEIS policy record; the decision itself was not opened.
+  as_of: '2026-12-27'
+- program_id: UK-H2-SUPPORT
+  name: Hydrogen production support
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-H2-SUPPORT
+  jurisdiction_level: federal
+  objective: Bring down the cost gap between low-carbon hydrogen and fossil fuels so that plants are built.
+  eligibility: Hydrogen producers that meet the low carbon hydrogen standard and win a contract in an allocation round.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - regulatory
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2028'
+    period: 2027-28
+    fiscal_measure: forward_estimate
+    amount_gbp: 27000000
+    source_id: uk_budget_2026_page
+    location: Gas Shipper Obligation
+    note: Extra money for the department to pay first round contracts. Planned, not voted.
+  implementation_status: active
+  status_note: Ten first round projects are going ahead. Second round projects reached the offer stage in November 2026, but
+    awards depend on the 2027 spending review. A third round is only being discussed with the market.
+  effective_date: 2023-12
+  expiration_date: null
+  valid_from: 2023-12
+  valid_to: null
+  award_information: 'First round: 11 contracts signed in 2024 and 2025; ten projects remain, with about 117 MW. One plant,
+    HyMarnham Power, has run since April 2026. Second round: 27 projects were shortlisted.'
+  financial_exposure: The Budget of October 2026 dropped the planned levy on gas shippers. The Government will pay for the
+    first round contracts from public spending.
+  history:
+  - date: 2023-12
+    change: Results of the first round
+    source_id: uk_hydrogen_update_2026_page
+    location: first round
+  - date: 2026-04
+    change: First plant starts under its contract
+    source_id: uk_hydrogen_update_2026_page
+    location: first round
+  - date: '2026-10-28'
+    change: Budget drops the gas shipper levy
+    source_id: uk_budget_2026_page
+    location: Gas Shipper Obligation
+  - date: '2026-12-15'
+    change: Hydrogen policy update
+    source_id: uk_hydrogen_update_2026_page
+    location: whole paper
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The scheme did not exist.
+    source_id: uk_hydrogen_update_2026_page
+    location: first round
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: First round results were out; contracts were not yet signed.
+    source_id: uk_hydrogen_update_2026_page
+    location: first round
+  - date: '2026-12-27'
+    status: active
+    change: restricted
+    note: Later rounds depend on the 2027 spending review.
+    source_id: uk_hydrogen_update_2026_page
+    location: second and third rounds
+  provenance:
+    sources:
+    - source_id: uk_hydrogen_update_2026_page
+      location: main text
+    - source_id: uk_budget_2026_page
+      location: Gas Shipper Obligation
+    effective_date: 2023-12
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Results came in December 2023; the exact day was not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-HEAT-NETWORKS
+  name: Heat networks support and regulation
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Build low-carbon heat networks, repair old ones and protect their customers.
+  eligibility: Owners and developers of heat networks. Grants cover England, and England and Wales for repairs. Regulation
+    covers Great Britain.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - regulatory
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2030'
+    period: 2023-24 to 2029-30
+    fiscal_measure: authorized
+    amount_gbp: 107000000
+    source_id: uk_hnes_page
+    location: introduction
+    note: Repair grants, total for the period.
+  - fiscal_year: '2027'
+    period: awards of September 2026
+    fiscal_measure: obligated
+    amount_gbp: 90000000
+    source_id: uk_heat_network_awards_2026_page
+    location: whole item
+    note: Awards for new and existing networks.
+  - fiscal_year: '2026'
+    period: plan to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 1100000000
+    source_id: uk_warm_homes_plan_page
+    location: funding table
+    note: Planned, not voted. Also counted in the Warm Homes Plan.
+  implementation_status: active
+  status_note: Ofgem has regulated heat networks since 27 January 2026. Heat network zones are planned in England; charging
+    powers are in the Energy Independence Bill, which is not yet law.
+  effective_date: '2023-10-26'
+  expiration_date: null
+  valid_from: '2023-10-26'
+  valid_to: null
+  award_information: Awards of GBP 90 million in September 2026, including GBP 41 million for a network along the Thames.
+  financial_exposure: Grants from the department.
+  history:
+  - date: '2023-10-26'
+    change: Energy Act 2023 sets the framework
+    source_id: uk_ea2023_part8_text
+    location: Part 8
+  - date: '2026-01-27'
+    change: Main part of the market rules in force; Ofgem regulates
+    source_id: uk_heat_network_regs_2025_text
+    location: regulation 1
+  - date: '2026-09-23'
+    change: Awards of GBP 90 million
+    source_id: uk_heat_network_awards_2026_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: unknown
+    note: Earlier support was not reviewed.
+    source_id: uk_ea2023_part8_text
+    location: Part 8
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Repair grants were running and the Act was in place.
+    source_id: uk_hnes_page
+    location: introduction
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Regulation has started and new awards were made.
+    source_id: uk_heat_network_awards_2026_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: uk_heat_network_awards_2026_page
+      location: main text
+    - source_id: uk_ea2023_part8_text
+      location: Part 8
+    - source_id: uk_heat_network_regs_2025_text
+      location: regulation 1
+    - source_id: uk_hnes_page
+      location: introduction
+    - source_id: uk_warm_homes_plan_page
+      location: funding table
+    effective_date: '2023-10-26'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the clearest one found; earlier steps may exist.
+  as_of: '2026-12-27'
+- program_id: UK-IETF
+  name: Industrial Energy Transformation Fund
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Help industry with high energy use to cut energy bills and emissions.
+  eligibility: Industrial sites in England, Wales and Northern Ireland. Scotland has its own fund.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2028'
+    period: whole fund to 2028
+    fiscal_measure: budget_estimate
+    amount_gbp: 500000000
+    source_id: uk_ietf_collection_page
+    location: opening text
+    note: Announced envelope for three phases.
+  - fiscal_year: '2025'
+    period: Phase 3
+    fiscal_measure: budget_estimate
+    amount_gbp: 185000000
+    source_id: uk_ietf_collection_page
+    location: Phase 3
+    note: Up to this amount between 2024 and 2028.
+  - fiscal_year: '2025'
+    period: Autumn Budget 2024
+    fiscal_measure: budget_estimate
+    amount_gbp: 163000000
+    source_id: uk_ietf_collection_page
+    location: notice of July 2025
+    note: To finish projects that already had an award.
+  implementation_status: closed_to_new_awards
+  status_note: Closed in July 2025. Projects with an award stay funded.
+  effective_date: '2020'
+  expiration_date: null
+  valid_from: '2020'
+  valid_to: null
+  award_information: Grants in three phases. The lists of winners are published.
+  financial_exposure: Grants only.
+  history:
+  - date: '2020'
+    change: Fund opens
+    source_id: uk_ietf_collection_page
+    location: opening text
+  - date: 2024-01
+    change: Phase 3 opens
+    source_id: uk_ietf_collection_page
+    location: Phase 3
+  - date: 2025-07
+    change: Fund closes
+    source_id: uk_ietf_collection_page
+    location: notice of July 2025
+  - date: '2026-06-25'
+    change: Interim impact evaluation published
+    source_id: uk_ietf_interim_evaluation_text
+    location: whole report
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: Opened in 2020.
+    source_id: uk_ietf_collection_page
+    location: opening text
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Phase 3 opened during this month.
+    source_id: uk_ietf_collection_page
+    location: Phase 3
+  - date: '2026-12-27'
+    status: closed_to_new_awards
+    change: discontinued
+    note: Closed in July 2025. Running projects are still paid.
+    source_id: uk_ietf_collection_page
+    location: notice of July 2025
+  provenance:
+    sources:
+    - source_id: uk_ietf_collection_page
+      location: whole page
+    - source_id: uk_ietf_interim_evaluation_text
+      location: whole report
+    effective_date: '2020'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The fund counts awards and payments in different ways in its reports.
+  as_of: '2026-12-27'
+- program_id: UK-INVESTMENT-ZONES-FREEPORTS
+  name: Freeports and Investment Zones
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Attract investment and jobs to chosen areas and build clusters.
+  eligibility: Companies that invest in designated tax sites. Local partnerships receive the funding.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - tax_other
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2025'
+    period: each Investment Zone in England, over 10 years
+    fiscal_measure: budget_estimate
+    amount_gbp: 160000000
+    source_id: uk_investment_zones_page
+    location: funding
+    note: Up to this amount per zone. It can be used for spending or for tax relief.
+  implementation_status: active
+  status_note: Tax reliefs run to September 2031 in English freeports and to September 2034 in Scotland and Wales. Since June
+    2025 both programs have been grouped as Industrial Strategy Zones.
+  effective_date: '2021'
+  expiration_date: null
+  valid_from: '2021'
+  valid_to: null
+  award_information: Each area has its own sector focus, for example advanced manufacturing or clean energy.
+  financial_exposure: Grants to local partnerships and lost tax revenue. No total was confirmed.
+  history:
+  - date: '2021-11-12'
+    change: Tax site guidance for freeports published
+    source_id: uk_freeport_eca_page
+    location: page history
+  - date: '2024-03-20'
+    change: Guide to Investment Zones in England published
+    source_id: uk_investment_zones_page
+    location: page history
+  - date: '2025-11-26'
+    change: Budget approves Flintshire and Wrexham Investment Zone, Anglesey Freeport and Forth Green Freeport
+    source_id: uk_budget_2025_text
+    location: Industrial Strategy Zones
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: No freeport tax site had been set up.
+    source_id: uk_freeport_eca_page
+    location: page history
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: English freeports had tax sites and Investment Zones were being set up.
+    source_id: uk_freeports_page
+    location: whole page
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Reliefs run longer and more areas are approved.
+    source_id: uk_budget_2025_text
+    location: Industrial Strategy Zones
+  provenance:
+    sources:
+    - source_id: uk_freeports_page
+      location: whole page
+    - source_id: uk_investment_zones_page
+      location: whole page
+    - source_id: uk_freeports_report_2025_text
+      location: tax reliefs
+    - source_id: uk_budget_2025_text
+      location: Industrial Strategy Zones
+    effective_date: '2021'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: In July 2026 local growth policy moved to a new office in the centre of government. The new division of tasks
+      was not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-LDES
+  name: Long duration electricity storage cap and floor scheme
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-LDES
+  jurisdiction_level: federal
+  objective: Bring forward large electricity stores that can run for at least eight hours.
+  eligibility: Storage projects in Great Britain that can discharge at full power for at least eight hours and are chosen
+    by Ofgem.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: levy_funded
+  funding: []
+  implementation_status: active
+  status_note: Ofgem chose the first 16 projects, 7.65 GW in all, on 4 December 2026. Since 18 February 2026 Ofgem has a legal
+    duty to run the scheme.
+  effective_date: '2025-03-11'
+  expiration_date: null
+  valid_from: '2025-03-11'
+  valid_to: null
+  award_information: 'First window: 12 battery projects, three pumped hydro projects (Coire Glas, Loch Kemp and Earba) and
+    one compressed air project.'
+  financial_exposure: Consumers top up a project through bills if its income falls below the floor. The project pays back
+    income above the cap. No total cost was found.
+  history:
+  - date: '2025-03-11'
+    change: Technical document sets the terms
+    source_id: uk_ofgem_ldes_technical_page
+    location: whole document
+  - date: '2026-02-18'
+    change: Section 26 of the Planning and Infrastructure Act 2025 in force
+    source_id: uk_ofgem_ldes_s26_page
+    location: letter
+  - date: '2026-12-04'
+    change: Final choice of 16 projects
+    source_id: uk_ofgem_ldes_projects_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The scheme did not exist.
+    source_id: uk_ofgem_ldes_technical_page
+    location: whole document
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The scheme did not exist.
+    source_id: uk_ofgem_ldes_technical_page
+    location: whole document
+  - date: '2026-12-27'
+    status: active
+    change: new
+    note: First 16 projects chosen.
+    source_id: uk_ofgem_ldes_projects_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: uk_ofgem_ldes_projects_page
+      location: main text
+    - source_id: uk_ldes_batteries_news_page
+      location: main text
+    - source_id: uk_ofgem_ldes_technical_page
+      location: whole document
+    - source_id: uk_ofgem_ldes_s26_page
+      location: letter
+    effective_date: '2025-03-11'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Government gives 7.6 GW and Ofgem 7.65 GW. The length of the support period was not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-METHANE
+  name: Flaring and venting rules for oil and gas
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-METHANE
+  jurisdiction_level: federal
+  objective: Cut flaring and venting of gas from oil and gas production.
+  eligibility: All oil and gas operators that need consent to flare or vent.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: New sites must be planned without routine flaring and venting. Existing sites are to stop routine flaring and
+    venting by 2030. The regulator publishes a yearly list of sites that still flare.
+  effective_date: 2021-02
+  expiration_date: null
+  valid_from: 2021-02
+  valid_to: null
+  award_information: No money is awarded.
+  financial_exposure: Operators bear the cost.
+  history:
+  - date: 2021-02
+    change: The regulator's strategy with net zero duties comes into force
+    source_id: uk_nsta_flaring_page
+    location: main text
+  - date: '2024-03-27'
+    change: Plan on emissions reduction published
+    source_id: uk_nsta_emissions_plan_page
+    location: main text
+  - date: '2025-10-29'
+    change: National methane action plan
+    source_id: uk_methane_plan_page
+    location: whole plan
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: Consent was already required by law.
+    source_id: uk_ea1976_s12a_text
+    location: section 12A
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: The 2021 strategy applied.
+    source_id: uk_nsta_flaring_page
+    location: main text
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: The 2024 emissions plan applies.
+    source_id: uk_nsta_emissions_plan_page
+    location: main text
+  provenance:
+    sources:
+    - source_id: uk_nsta_flaring_page
+      location: main text
+    - source_id: uk_nsta_emissions_plan_page
+      location: main text
+    - source_id: uk_methane_plan_page
+      location: whole plan
+    - source_id: uk_ea1976_s12a_text
+      location: section 12A
+    effective_date: 2021-02
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is that of the current strategy. The rule that consent is needed is older.
+  as_of: '2026-12-27'
+- program_id: UK-NATIONAL-WEALTH-FUND
+  name: National Wealth Fund
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-NATIONAL-WEALTH-FUND
+  jurisdiction_level: federal
+  objective: Invest public capital in infrastructure and industry to bring in private money and support growth and clean energy
+    across the United Kingdom.
+  eligibility: 'Private and public sector projects in the priority sectors: clean energy, digital and technologies, advanced
+    manufacturing and transport. Local authorities can also borrow.'
+  geographic_scope: domestic_only
+  financial_forms:
+  - direct_loan
+  - loan_guarantee
+  - equity
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2027'
+    period: capitalisation after Budget 2026
+    fiscal_measure: budget_estimate
+    amount_gbp: 43200000000
+    source_id: uk_budget_2026_page
+    location: National Wealth Fund section
+    note: Announced total capital. It rises from GBP 27.8 billion by GBP 15.4 billion, including GBP 2 billion for an Energy
+      Wealth Fund. It is an envelope, not a vote or a payment.
+  - fiscal_year: '2027'
+    period: capitalisation before Budget 2026
+    fiscal_measure: budget_estimate
+    amount_gbp: 27800000000
+    source_id: uk_budget_2026_page
+    location: National Wealth Fund section
+    note: Total capital before the October 2026 increase.
+  - fiscal_year: '2026'
+    period: investments to date
+    fiscal_measure: obligated
+    amount_gbp: 10900000000
+    source_id: uk_nwf_impact_2026_text
+    location: key figures
+    note: Commitments in 90 investments since the start, by the time of the 2026 report. Includes loans, guarantees and equity.
+  implementation_status: active
+  status_note: The UK Infrastructure Bank became the National Wealth Fund in October 2024. The founding law still carries
+    the old name. The Budget of October 2026 announced more capital.
+  effective_date: 2024-10
+  expiration_date: null
+  valid_from: 2024-10
+  valid_to: null
+  award_information: 'About 90 investments with GBP 10.9 billion committed. By field: power grid GBP 2.17 billion, energy
+    storage GBP 963 million, battery supply chain GBP 524 million, solar GBP 410 million, critical minerals GBP 190 million
+    and offshore wind GBP 87 million.'
+  financial_exposure: The Treasury owns the fund and carries the risk. The limit on economic capital, a measure of risk, rose
+    from GBP 4.5 billion to GBP 7 billion in March 2025.
+  history:
+  - date: '2023'
+    change: UK Infrastructure Bank Act 2023 gives the bank a base in law
+    source_id: uk_auth_uib2023_text
+    location: whole Act
+  - date: 2024-10
+    change: UK Infrastructure Bank becomes the National Wealth Fund
+    source_id: uk_nwf_flint_page
+    location: body text
+  - date: '2025-03-19'
+    change: Statement of Strategic Priorities; higher limit on economic capital
+    source_id: uk_nwf_priorities_page
+    location: summary
+  - date: '2026-10-28'
+    change: Budget announces GBP 15.4 billion more capital
+    source_id: uk_budget_2026_page
+    location: National Wealth Fund section
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: Neither the fund nor its forerunner had been set up.
+    source_id: uk_nwf_flint_page
+    location: body text
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Operated as the UK Infrastructure Bank under its own Act.
+    source_id: uk_auth_uib2023_text
+    location: whole Act
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Wider role, and more capital announced in October 2026.
+    source_id: uk_budget_2026_page
+    location: National Wealth Fund section
+  provenance:
+    sources:
+    - source_id: uk_budget_2026_page
+      location: National Wealth Fund section
+    - source_id: uk_nwf_impact_2026_text
+      location: key figures
+    - source_id: uk_nwf_priorities_page
+      location: summary
+    - source_id: uk_auth_uib2023_text
+      location: whole Act
+    effective_date: 2024-10
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The loan for Sizewell C is separate and belongs to that project.
+  as_of: '2026-12-27'
+- program_id: UK-NSI-SCREENING
+  name: National security screening of investment
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Find and address risks to national security from takeovers and investments.
+  eligibility: Applies to buyers of companies and assets. Notice is mandatory in 17 sensitive areas of the economy, including
+    energy and advanced materials.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - investment_screening
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The Investment Security Unit moved from the Cabinet Office to the Department for Business, Innovation, Science
+    and Trade in July 2026.
+  effective_date: '2022-01-04'
+  expiration_date: null
+  valid_from: '2022-01-04'
+  valid_to: null
+  award_information: 'In 2025-26: 1,324 notifications, 60 deals called in and 9 final orders. One order blocked a deal.'
+  financial_exposure: No public funding. A deal that needed approval and did not get it is void.
+  history:
+  - date: '2021'
+    change: National Security and Investment Act 2021 passed
+    source_id: uk_leg_nsia_s13_text
+    location: section 13
+  - date: '2022-01-04'
+    change: Regime starts
+    source_id: uk_nsia_collection_page
+    location: opening text
+  - date: 2026-07
+    change: Investment Security Unit moves to a new department
+    source_id: uk_mog_factsheet_2026_page
+    location: body text
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The Act had not been passed.
+    source_id: uk_leg_nsia_s13_text
+    location: section 13
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The regime was in operation.
+    source_id: uk_nsia_collection_page
+    location: opening text
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: In operation. The unit has moved to another department.
+    source_id: uk_mog_factsheet_2026_page
+    location: body text
+  provenance:
+    sources:
+    - source_id: uk_nsia_report_2025_26_text
+      location: figures for 2025-26
+    - source_id: uk_mog_factsheet_2026_page
+      location: body text
+    - source_id: uk_leg_nsia_s13_text
+      location: section 13
+    effective_date: '2022-01-04'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Figures are for the year to March 2026.
+  as_of: '2026-12-27'
+- program_id: UK-NUCLEAR-DECOMMISSIONING
+  name: Nuclear decommissioning
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Clean up the oldest nuclear sites and manage waste and plutonium safely.
+  eligibility: Sites owned by the Nuclear Decommissioning Authority.
+  geographic_scope: domestic_only
+  financial_forms:
+  - procurement
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2027'
+    period: 2026-27
+    fiscal_measure: budget_estimate
+    amount_gbp: 4124000000
+    source_id: uk_nda_business_plan_2026_page
+    location: planned income and spending
+    note: 'Planned spending: GBP 3.550 billion from the Government and GBP 0.574 billion from commercial income.'
+  implementation_status: active
+  status_note: The business plan for 2026 to 2029 applies. A draft plan for 2027 to 2030 is out for consultation. An independent
+    review started in January 2026.
+  effective_date: '2005-04-01'
+  expiration_date: null
+  valid_from: '2005-04-01'
+  valid_to: null
+  award_information: No open awards. Work is done by group companies and suppliers.
+  financial_exposure: A long-term public liability, paid from the yearly budget.
+  history:
+  - date: '2005'
+    change: Nuclear Decommissioning Authority set up under the Energy Act 2004
+    source_id: uk_nda_business_plan_2026_page
+    location: introduction
+  - date: '2026-03-16'
+    change: Business plan for 2026 to 2029 published
+    source_id: uk_nda_business_plan_2026_page
+    location: whole plan
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: The authority was at work.
+    source_id: uk_nda_business_plan_2026_page
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The authority was at work.
+    source_id: uk_nda_business_plan_2026_page
+    location: introduction
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: Plan for 2026 to 2029 applies.
+    source_id: uk_nda_business_plan_2026_page
+    location: whole plan
+  provenance:
+    sources:
+    - source_id: uk_nda_business_plan_2026_page
+      location: main text
+    - source_id: uk_advanced_nuclear_framework_page
+      location: role of the Nuclear Decommissioning Authority
+    effective_date: '2005-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the clearest one found; earlier steps may exist.
+  as_of: '2026-12-27'
+- program_id: UK-NUCLEAR-FUEL
+  name: Nuclear fuel support
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-NUCLEAR-FUEL
+  jurisdiction_level: federal
+  objective: Keep and build fuel conversion, enrichment and fabrication in the country and end the use of Russian fuel.
+  eligibility: Firms with fuel projects in the United Kingdom.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2023'
+    period: fund total
+    fiscal_measure: authorized
+    amount_gbp: 75000000
+    source_id: uk_nuclear_fuel_fund_page
+    location: page text
+    note: Most that the Nuclear Fuel Fund could pay.
+  - fiscal_year: '2024'
+    period: fund awards
+    fiscal_measure: obligated
+    amount_gbp: 22300000
+    source_id: uk_nuclear_fuel_fund_awards_page
+    location: page text
+    note: Offered to eight projects.
+  - fiscal_year: '2025'
+    period: one award
+    fiscal_measure: obligated
+    amount_gbp: 196000000
+    source_id: uk_haleu_urenco_page
+    location: whole item
+    note: Award to Urenco for an enrichment plant at Capenhurst.
+  implementation_status: active
+  status_note: The fund is closed to new applications. The Urenco plant is due to make fuel by 2031.
+  effective_date: '2022-07-19'
+  expiration_date: null
+  valid_from: '2022-07-19'
+  valid_to: null
+  award_information: 'Nuclear Fuel Fund: GBP 22.3 million for eight projects. Advanced fuel program: GBP 196 million for Urenco.'
+  financial_exposure: Grants from the department.
+  history:
+  - date: '2022-07-19'
+    change: Nuclear Fuel Fund announced
+    source_id: uk_nuclear_fuel_fund_page
+    location: page text
+  - date: '2023-07-18'
+    change: Eight projects chosen
+    source_id: uk_nuclear_fuel_fund_awards_page
+    location: page text
+  - date: '2024-05-08'
+    change: Award to Urenco
+    source_id: uk_haleu_urenco_page
+    location: whole item
+  - date: '2026-02-04'
+    change: Statement on fuel use, with an end to Russian uranium by the end of 2028
+    source_id: uk_nuclear_fuel_statement_page
+    location: whole statement
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The support did not exist.
+    source_id: uk_nuclear_fuel_fund_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The fund had made awards.
+    source_id: uk_nuclear_fuel_fund_awards_page
+    location: page text
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Large award for enrichment added in 2024.
+    source_id: uk_haleu_urenco_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: uk_haleu_urenco_page
+      location: main text
+    - source_id: uk_nuclear_fuel_fund_page
+      location: page text
+    - source_id: uk_nuclear_fuel_fund_awards_page
+      location: page text
+    - source_id: uk_nuclear_fuel_statement_page
+      location: whole statement
+    effective_date: '2022-07-19'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-NZIP
+  name: Net Zero Innovation Portfolio
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-NZIP
+  jurisdiction_level: federal
+  objective: Speed up new low-carbon technologies and lower their cost.
+  eligibility: Companies and research groups that won one of its competitions.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - procurement
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2025'
+    period: 2021 to 2025
+    fiscal_measure: authorized
+    amount_gbp: 1300000000
+    source_id: uk_nzip_collection_page
+    location: introduction
+    note: Total for the portfolio together with the Advanced Nuclear Fund.
+  - fiscal_year: '2025'
+    period: storage competition
+    fiscal_measure: authorized
+    amount_gbp: 70000000
+    source_id: uk_lodes_projects_page
+    location: introduction
+    note: About GBP 70 million for longer duration storage. Part of the total.
+  - fiscal_year: '2022'
+    period: floating wind competition
+    fiscal_measure: obligated
+    amount_gbp: 31600000
+    source_id: uk_floating_wind_demo_page
+    location: introduction
+    note: Grants to 11 projects. Part of the total.
+  implementation_status: closed_to_new_awards
+  status_note: The portfolio ended in March 2025. A final report came out on 25 November 2025.
+  effective_date: '2021-04-01'
+  expiration_date: '2025-03-31'
+  valid_from: '2021-04-01'
+  valid_to: '2025-03-31'
+  award_information: Competitions covered storage, floating offshore wind, hydrogen supply, carbon capture and other themes.
+  financial_exposure: Grants and research contracts, already awarded.
+  history:
+  - date: '2021-04-01'
+    change: Portfolio starts
+    source_id: uk_nzip_final_report_text
+    location: introduction
+  - date: '2022-01-25'
+    change: Floating offshore wind awards
+    source_id: uk_floating_wind_demo_page
+    location: introduction
+  - date: '2025-03-31'
+    change: Portfolio ends
+    source_id: uk_nzip_final_report_text
+    location: introduction
+  - date: '2025-11-25'
+    change: Final report
+    source_id: uk_nzip_final_report_text
+    location: whole report
+  snapshots:
+  - date: '2021-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The portfolio started later in 2021.
+    source_id: uk_nzip_final_report_text
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: Competitions and projects were running.
+    source_id: uk_nzip_collection_page
+    location: introduction
+  - date: '2026-12-27'
+    status: closed_to_new_awards
+    change: discontinued
+    note: Closed in March 2025.
+    source_id: uk_nzip_final_report_text
+    location: introduction
+  provenance:
+    sources:
+    - source_id: uk_nzip_final_report_text
+      location: main text
+    - source_id: uk_floating_wind_demo_page
+      location: introduction
+    - source_id: uk_nzip_collection_page
+      location: introduction
+    - source_id: uk_lodes_projects_page
+      location: introduction
+    effective_date: '2021-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start is given as 2021 in the sources. The day used here is the start of the financial year.
+  as_of: '2026-12-27'
+- program_id: UK-OIL-GAS-LICENSING
+  name: Oil and gas licensing
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-OIL-GAS-LICENSING
+  jurisdiction_level: federal
+  objective: License the search for and production of oil and gas.
+  eligibility: Companies that hold or seek a petroleum licence.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The Government has said it will issue no new exploration licences. The legal ban is in the Energy Independence
+    Bill, introduced on 4 November 2026 and not yet law. The bill would also create transitional energy certificates near
+    existing fields.
+  effective_date: '1998'
+  expiration_date: null
+  valid_from: '1998'
+  valid_to: null
+  award_information: The Energy Secretary agreed in October 2026 that the regulator could give consent for production at the
+    Jackdaw gas field.
+  financial_exposure: Licence holders pay fees and taxes. The tax on profits is recorded under the Energy Profits Levy.
+  history:
+  - date: '1998'
+    change: Petroleum Act 1998 passed
+    source_id: uk_petroleum_act_s3_text
+    location: Act page
+  - date: '2026-11-04'
+    change: Energy Independence Bill introduced
+    source_id: uk_bill_oil_gas_factsheet_page
+    location: whole factsheet
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: Licensing law applied; licence rounds were not reviewed.
+    source_id: uk_petroleum_act_s3_text
+    location: section 3
+  - date: '2024-01-01'
+    status: active
+    change: unknown
+    note: Licensing law applied; licence rounds were not reviewed.
+    source_id: uk_petroleum_act_s3_text
+    location: section 3
+  - date: '2026-12-27'
+    status: active
+    change: restricted
+    note: No new exploration licences as a matter of policy; the ban is not yet law.
+    source_id: uk_bill_oil_gas_factsheet_page
+    location: whole factsheet
+  provenance:
+    sources:
+    - source_id: uk_bill_oil_gas_factsheet_page
+      location: main text
+    - source_id: uk_jackdaw_page
+      location: main text
+    - source_id: uk_petroleum_act_s3_text
+      location: Act page
+    effective_date: '1998'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The bill was still before the House of Commons in December 2026.
+  as_of: '2026-12-27'
+- program_id: UK-PLANNING-REFORM
+  name: Planning reform for energy projects
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-PLANNING-REFORM
+  jurisdiction_level: federal
+  objective: Make planning decisions on energy projects faster and treat onshore wind like other energy projects.
+  eligibility: Energy projects that need planning consent. The onshore wind policy change covers England. Large onshore wind
+    and solar projects above 100 MW go to national decision.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The Planning and Infrastructure Act 2025 became law on 18 December 2025. Since 31 December 2025 onshore wind
+    and solar projects above 100 MW are decided nationally.
+  effective_date: '2024-07-08'
+  expiration_date: null
+  valid_from: '2024-07-08'
+  valid_to: null
+  award_information: No money is awarded. The Government says it has approved 37 major energy projects since July 2024, 15
+    of them in 2026.
+  financial_exposure: None.
+  history:
+  - date: '2024-07-08'
+    change: Limits on onshore wind in England lifted
+    source_id: uk_onshore_wind_statement_page
+    location: whole statement
+  - date: '2025-12-18'
+    change: Planning and Infrastructure Act 2025 becomes law
+    source_id: uk_pia2025_s14_text
+    location: Act page
+  - date: '2025-12-31'
+    change: New size limits for onshore wind and solar in force
+    source_id: uk_onshore_order_2025_text
+    location: article 1
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The reform had not started.
+    source_id: uk_onshore_wind_statement_page
+    location: whole statement
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The reform had not started.
+    source_id: uk_onshore_wind_statement_page
+    location: whole statement
+  - date: '2026-12-27'
+    status: active
+    change: new
+    note: New law and size limits in force.
+    source_id: uk_onshore_order_2025_text
+    location: article 1
+  provenance:
+    sources:
+    - source_id: uk_onshore_order_2025_text
+      location: main text
+    - source_id: uk_onshore_wind_statement_page
+      location: whole statement
+    - source_id: uk_pia2025_s14_text
+      location: Act page
+    - source_id: uk_energy_projects_dec_2026_page
+      location: number of projects approved
+    effective_date: '2024-07-08'
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-PUBLIC-SECTOR-DECARB
+  name: Public Sector Decarbonisation Scheme
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Pay for clean heating and energy saving in public buildings.
+  eligibility: Public bodies in England, such as hospitals, schools and councils, and UK-wide public services run by the UK
+    Government.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: multi_year_fund
+  funding: []
+  implementation_status: closed_to_new_awards
+  status_note: The fourth phase closed to applications in November 2024. Its projects run until 2027-28.
+  effective_date: '2020-10-01'
+  expiration_date: '2028-03-31'
+  valid_from: '2020-10-01'
+  valid_to: '2028-03-31'
+  award_information: Awards for the fourth phase are listed by project. A checked total was not found.
+  financial_exposure: Grants already awarded.
+  history:
+  - date: '2020-10-01'
+    change: Scheme opens
+    source_id: uk_psds_collection_page
+    location: page text
+  - date: 2024-11
+    change: Fourth phase closes to applications
+    source_id: uk_psds_phase4_page
+    location: page text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: Opened in October 2020.
+    source_id: uk_psds_collection_page
+    location: page text
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Later phases were running.
+    source_id: uk_psds_collection_page
+    location: page text
+  - date: '2026-12-27'
+    status: closed_to_new_awards
+    change: discontinued
+    note: No open phase; awarded projects continue.
+    source_id: uk_psds_phase4_page
+    location: page text
+  provenance:
+    sources:
+    - source_id: uk_psds_phase4_page
+      location: main text
+    - source_id: uk_psds_collection_page
+      location: page text
+    effective_date: '2020-10-01'
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-RD-TAX-RELIEF
+  name: Research and development tax relief
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Encourage companies to spend on research and development.
+  eligibility: Companies that pay corporation tax and have qualifying research spending. Loss-making small companies with
+    high research intensity have extra support.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_credit
+  funding_type: tax_expenditure
+  funding:
+  - fiscal_year: '2025'
+    period: 2024-25, provisional
+    fiscal_measure: tax_expenditure_revenue_loss
+    amount_gbp: 8200000000
+    source_id: uk_rd_tax_stats_2026_text
+    location: main points
+    note: Relief claimed. The merged and older credit schemes make up GBP 5.9 billion and the schemes for small companies
+      GBP 2.3 billion.
+  implementation_status: active
+  status_note: A merged credit of 20% applies to accounting periods that begin on or after 1 April 2024. It replaced two older
+    schemes. A separate scheme helps loss-making small companies with high research intensity.
+  effective_date: '2024-04-01'
+  expiration_date: null
+  valid_from: '2024-04-01'
+  valid_to: null
+  award_information: About 40,325 claims for 2024-25.
+  financial_exposure: Lost tax revenue and payable credits.
+  history:
+  - date: '2024-04-01'
+    change: Merged scheme starts
+    source_id: uk_rd_tax_stats_2026_text
+    location: background
+  - date: '2026-10-28'
+    change: Budget plans to drop the need to notify a claim from April 2027
+    source_id: uk_budget_2026_page
+    location: research relief
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Two separate schemes applied.
+    source_id: uk_rd_tax_stats_2026_text
+    location: background
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Two separate schemes applied. The merger came in April 2024.
+    source_id: uk_rd_tax_stats_2026_text
+    location: background
+  - date: '2026-12-27'
+    status: active
+    change: unchanged
+    note: Merged scheme in use.
+    source_id: uk_rd_tax_stats_2026_text
+    location: background
+  provenance:
+    sources:
+    - source_id: uk_rd_tax_stats_2026_text
+      location: main points
+    effective_date: '2024-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The claims are not split by clean energy technology.
+  as_of: '2026-12-27'
+- program_id: UK-RENEWABLE-HEAT-INCENTIVE
+  name: Renewable Heat Incentive
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Encourage homes, businesses and public bodies to use renewable heat.
+  eligibility: Owners of accredited renewable heat installations. No new applicants.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  funding_type: annual_appropriation
+  funding: []
+  implementation_status: active_legacy_only
+  status_note: Closed to new non-domestic applications in March 2021 and to new domestic applications in March 2022. Installations
+    already accepted keep their payments.
+  effective_date: null
+  expiration_date: null
+  valid_from: null
+  valid_to: null
+  award_information: Payments by year are in the NEIS UK subsidy ledger.
+  financial_exposure: Payments to accepted installations continue.
+  history:
+  - date: '2021-03-31'
+    change: Closed to new non-domestic applications
+    source_id: uk_ofgem_nd_rhi_page
+    location: closure notice
+  - date: 2022-03
+    change: Closed to new domestic applications
+    source_id: uk_rhi_statistics_page
+    location: main text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: Both schemes took applications.
+    source_id: uk_rhi_statistics_page
+    location: main text
+  - date: '2024-01-01'
+    status: active_legacy_only
+    change: restricted
+    note: Both schemes were closed to new applicants.
+    source_id: uk_rhi_statistics_page
+    location: main text
+  - date: '2026-12-27'
+    status: active_legacy_only
+    change: unchanged
+    note: Payments continue for installations already accepted.
+    source_id: uk_domestic_rhi_page
+    location: main text
+  provenance:
+    sources:
+    - source_id: uk_ofgem_nd_rhi_page
+      location: closure notice
+    - source_id: uk_rhi_statistics_page
+      location: main text
+    - source_id: uk_domestic_rhi_page
+      location: main text
+    - source_id: uk_ea2008_s100_text
+      location: section 100
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Start dates and the total still to be paid were not checked. The funding type is an analyst reading.
+  as_of: '2026-12-27'
+- program_id: UK-RENEWABLES-OBLIGATION
+  name: Renewables Obligation and Feed-in Tariffs
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Pay for renewable electricity from plants that joined before the schemes closed.
+  eligibility: Accredited renewable generators only. The obligation closed to most new plants on 31 March 2017, with grace
+    periods to 31 March 2019. Northern Ireland has its own order under the same system.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2027'
+    period: 1 April to 30 September 2026
+    fiscal_measure: outlaid
+    amount_gbp: 1050963025
+    source_id: uk_ro_exchequer_q3_page
+    location: cumulative spending
+    note: Paid by the Government under the move of 75 percent of the household cost to public spending. The published figure
+      is GBP 1,050,963,025.28.
+  - fiscal_year: '2025'
+    period: scheme year 2024-25
+    fiscal_measure: outlaid
+    amount_gbp: 613700000
+    source_id: uk_ofgem_ro_annual_2025_page
+    location: buy-out and late payments
+    note: Payments by suppliers that did not hand in enough certificates. This is only part of the cost of the scheme.
+  implementation_status: active_legacy_only
+  status_note: Closed to new plants. Support ends plant by plant between 2027 and 2037. Since 1 April 2026 the Government
+    pays 75 percent of the household cost of the obligation, for three years. Both schemes moved from the retail price index
+    to the consumer price index in April 2026.
+  effective_date: null
+  expiration_date: '2037-03-31'
+  valid_from: null
+  valid_to: null
+  award_information: Ofgem issued 101.4 million certificates for 2024-25, against an obligation of 119.5 million.
+  financial_exposure: Electricity suppliers carry the obligation and pass on the cost. For three years the Government pays
+    part of the household cost from its own budget.
+  history:
+  - date: '2017-03-31'
+    change: Obligation closes to most new plants
+    source_id: uk_ro_indexation_response_page
+    location: background
+  - date: '2026-01-28'
+    change: Government decides on the change of price index
+    source_id: uk_ro_indexation_page
+    location: response
+  - date: '2026-04-01'
+    change: Government starts to pay 75 percent of the household cost
+    source_id: uk_fossil_inventory_page
+    location: Renewables Obligation
+  snapshots:
+  - date: '2021-01-01'
+    status: active_legacy_only
+    change: unchanged
+    note: Closed to new plants.
+    source_id: uk_ro_indexation_response_page
+    location: background
+  - date: '2024-01-01'
+    status: active_legacy_only
+    change: unchanged
+    note: Closed to new plants.
+    source_id: uk_ro_indexation_response_page
+    location: background
+  - date: '2026-12-27'
+    status: active_legacy_only
+    change: restricted
+    note: Lower yearly price increases and a partial move to public spending since April 2026.
+    source_id: uk_ro_indexation_page
+    location: response
+  provenance:
+    sources:
+    - source_id: uk_ofgem_ro_annual_2025_page
+      location: main text
+    - source_id: uk_ro_indexation_response_page
+      location: background
+    - source_id: uk_ro_indexation_page
+      location: response
+    - source_id: uk_fossil_inventory_page
+      location: Renewables Obligation
+    - source_id: uk_ro_exchequer_q3_page
+      location: cumulative spending
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date of the obligation and the closing date of the Feed-in Tariffs were not checked.
+  as_of: '2026-12-27'
+- program_id: UK-RIIO-NETWORKS
+  name: Network price controls (RIIO)
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-RIIO-NETWORKS
+  jurisdiction_level: federal
+  objective: Set how much energy network companies may earn and what they must deliver.
+  eligibility: Licensed electricity and gas network companies in Great Britain.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  funding_type: levy_funded
+  funding: []
+  implementation_status: active
+  status_note: The third control period for electricity transmission, gas transmission and gas distribution runs from 1 April
+    2026 to 31 March 2031. Electricity distribution has its own control period, which is not covered by these decisions.
+  effective_date: '2026-04-01'
+  expiration_date: '2031-03-31'
+  valid_from: '2026-04-01'
+  valid_to: null
+  award_information: No awards. Ofgem sets allowances for each company.
+  financial_exposure: Network users pay through charges on energy bills, not through a departmental budget. The total allowance
+    was not confirmed.
+  history:
+  - date: '2025-12-04'
+    change: Ofgem publishes final decisions for the third period
+    source_id: uk_ofgem_riio3_page
+    location: whole decision
+  - date: '2026-04-01'
+    change: Third period starts
+    source_id: uk_ofgem_riio3_page
+    location: price control period
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: An earlier control period applied; its terms were not checked.
+    source_id: uk_ofgem_riio3_page
+    location: price control period
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: The second control period applied; it ended on 31 March 2026.
+    source_id: uk_ofgem_riio3_page
+    location: price control period
+  - date: '2026-12-27'
+    status: active
+    change: new
+    note: Third control period in force.
+    source_id: uk_ofgem_riio3_page
+    location: price control period
+  provenance:
+    sources:
+    - source_id: uk_ofgem_riio3_page
+      location: main text
+    effective_date: '2026-04-01'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-SEMICONDUCTORS
+  name: National Semiconductor Strategy and AI Hardware Plan
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Build strengths in chip design, compound semiconductors and hardware for artificial intelligence.
+  eligibility: Chip companies, research groups and training bodies in the United Kingdom.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - procurement
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2025'
+    period: 2023 to 2025
+    fiscal_measure: budget_estimate
+    amount_gbp: 200000000
+    source_id: uk_semiconductor_strategy_text
+    location: summary
+    note: Up to this amount. Announced envelope.
+  - fiscal_year: '2033'
+    period: ten years
+    fiscal_measure: budget_estimate
+    amount_gbp: 1000000000
+    source_id: uk_semiconductor_strategy_text
+    location: summary
+    note: Up to this amount over the next decade. Announced envelope.
+  - fiscal_year: '2027'
+    period: AI Hardware Plan
+    fiscal_measure: budget_estimate
+    amount_gbp: 1100000000
+    source_id: uk_ai_hardware_2026_page
+    location: summary
+    note: Public and private investment together. Not only public money.
+  - fiscal_year: '2027'
+    period: purchase commitment for chips
+    fiscal_measure: obligated
+    amount_gbp: 140000000
+    source_id: uk_ai_hardware_2026_page
+    location: purchase commitment
+    note: More than this amount in contracts for computing hardware from British companies.
+  implementation_status: active
+  status_note: The AI Hardware Plan of June 2026 follows the 2023 strategy. By December 2026 the government reported more
+    than GBP 300 million delivered.
+  effective_date: '2023-05-19'
+  expiration_date: null
+  valid_from: '2023-05-19'
+  valid_to: null
+  award_information: Contracts of more than GBP 140 million for OLIX, Fractile and Lumai in 2026.
+  financial_exposure: Grants, purchase commitments and training. No tax relief just for chips.
+  history:
+  - date: '2023-05-19'
+    change: National Semiconductor Strategy published
+    source_id: uk_semiconductor_strategy_text
+    location: whole document
+  - date: '2026-12-08'
+    change: Report on six months of the AI Hardware Plan
+    source_id: uk_ai_hardware_2026_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The strategy did not exist.
+    source_id: uk_semiconductor_strategy_text
+    location: whole document
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The strategy had been published in May 2023.
+    source_id: uk_semiconductor_strategy_text
+    location: whole document
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: The AI Hardware Plan added measures.
+    source_id: uk_ai_hardware_2026_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: uk_semiconductor_strategy_text
+      location: summary
+    - source_id: uk_ai_hardware_2026_page
+      location: whole item
+    effective_date: '2023-05-19'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The plan counts public and private money together.
+  as_of: '2026-12-27'
+- program_id: UK-SIZEWELL-RAB
+  name: Sizewell C nuclear power station
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-SIZEWELL-RAB
+  jurisdiction_level: federal
+  objective: Build a new nuclear power station and share the cost and risk between the state, investors and consumers.
+  eligibility: 'One project: Sizewell C in Suffolk.'
+  geographic_scope: domestic_only
+  financial_forms:
+  - equity
+  - direct_loan
+  - regulatory
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2026'
+    period: 2025-26 to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 14200000000
+    source_id: uk_spending_review_2025_page
+    location: Sizewell C
+    note: Spending review plan. Not voted.
+  - fiscal_year: '2026'
+    period: whole construction period
+    fiscal_measure: loan_authority
+    amount_gbp: 36600000000
+    source_id: uk_sizewell_business_case_text
+    location: financing
+    note: Most that the National Wealth Fund may lend. A lending limit, not a payment.
+  - fiscal_year: '2027'
+    period: 4 November 2025 to 31 March 2027
+    fiscal_measure: authorized
+    amount_gbp: 1443625216
+    source_id: uk_ofgem_sizewell_revenue_page
+    location: allowed revenue
+    note: Income that the company may collect from suppliers. The published figure is GBP 1,443,625,216.26. Not public spending.
+  implementation_status: active
+  status_note: The final investment decision was taken on 22 July 2025. Consumers have paid towards the project since November
+    2025.
+  effective_date: '2025-07-22'
+  expiration_date: null
+  valid_from: '2025-07-22'
+  valid_to: null
+  award_information: 'Owners: the Government 44.9 percent, La Caisse 20 percent, Centrica 15 percent, EDF 12.5 percent and
+    Amber Infrastructure 7.6 percent. A French export credit backs GBP 5 billion of bank debt.'
+  financial_exposure: Expected cost of about GBP 38 billion in 2024 prices. The state is shareholder and lender. Suppliers
+    pay the allowed revenue and pass it on to consumers.
+  history:
+  - date: '2022-03-31'
+    change: Nuclear Energy (Financing) Act 2022 becomes law
+    source_id: uk_nefa_2022_s1_text
+    location: Act page
+  - date: '2025-07-22'
+    change: Final investment decision
+    source_id: uk_sizewell_fid_page
+    location: whole item
+  - date: '2025-11-04'
+    change: First charging year starts
+    source_id: uk_ofgem_sizewell_revenue_page
+    location: charging period
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The financing law did not exist.
+    source_id: uk_nefa_2022_s1_text
+    location: Act page
+  - date: '2024-01-01'
+    status: not_yet_in_force
+    change: not_yet_in_force
+    note: The law was in place, but no investment decision had been taken.
+    source_id: uk_sizewell_fid_page
+    location: whole item
+  - date: '2026-12-27'
+    status: active
+    change: new
+    note: Under construction and collecting revenue.
+    source_id: uk_ofgem_sizewell_revenue_page
+    location: charging period
+  provenance:
+    sources:
+    - source_id: uk_sizewell_fid_page
+      location: main text
+    - source_id: uk_nefa_2022_s1_text
+      location: Act page
+    - source_id: uk_ofgem_sizewell_revenue_page
+      location: charging period
+    - source_id: uk_spending_review_2025_page
+      location: Sizewell C
+    - source_id: uk_sizewell_business_case_text
+      location: financing
+    effective_date: '2025-07-22'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-SMR-PROGRAMME
+  name: Small modular reactor programme
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-SMR-PROGRAMME
+  jurisdiction_level: federal
+  objective: Build the first small modular reactors in the country and support their supply chain.
+  eligibility: Rolls-Royce SMR was chosen in a competition. Private projects can apply for backing under a separate framework.
+  geographic_scope: domestic_only
+  financial_forms:
+  - procurement
+  - equity
+  - direct_loan
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2026'
+    period: 2025-26 to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 2500000000
+    source_id: uk_smr_selection_page
+    location: announcement
+    note: The Government says over GBP 2.5 billion. Planned, not voted.
+  - fiscal_year: '2026'
+    period: 2025-26 to 2029-30
+    fiscal_measure: forward_estimate
+    amount_gbp: 2600000000
+    source_id: uk_smr_contract_page
+    location: announcement
+    note: A later announcement says GBP 2.6 billion for the same program. Planned, not voted.
+  - fiscal_year: '2026'
+    period: Rolls-Royce SMR
+    fiscal_measure: loan_authority
+    amount_gbp: 599000000
+    source_id: uk_smr_contract_page
+    location: National Wealth Fund
+    note: Most that the National Wealth Fund may provide. A lending limit, not a payment.
+  implementation_status: active
+  status_note: The contract with Rolls-Royce SMR for three units at Wylfa was signed on 13 April 2026. The final investment
+    decision is still to come.
+  effective_date: '2025-06-10'
+  expiration_date: null
+  valid_from: '2025-06-10'
+  valid_to: null
+  award_information: Rolls-Royce SMR is the technology partner. By June 2026 Great British Energy - Nuclear had signed contracts
+    of nearly GBP 900 million.
+  financial_exposure: Public spending on design and early works; total cost of the station is not known.
+  history:
+  - date: '2025-06-10'
+    change: Rolls-Royce SMR chosen as preferred bidder
+    source_id: uk_smr_selection_page
+    location: whole item
+  - date: '2026-02-04'
+    change: Framework for private advanced nuclear projects
+    source_id: uk_advanced_nuclear_framework_page
+    location: whole page
+  - date: '2026-04-13'
+    change: Contract signed
+    source_id: uk_smr_contract_page
+    location: whole item
+  - date: '2026-12-03'
+    change: First project in the private pipeline, at Hartlepool
+    source_id: uk_advanced_nuclear_hartlepool_page
+    location: whole item
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The program did not exist in this form.
+    source_id: uk_smr_selection_page
+    location: whole item
+  - date: '2024-01-01'
+    status: funded_not_launched
+    change: not_yet_in_force
+    note: A competition was running; no supplier had been chosen.
+    source_id: uk_smr_selection_page
+    location: whole item
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Contract signed; no final investment decision.
+    source_id: uk_smr_contract_page
+    location: whole item
+  provenance:
+    sources:
+    - source_id: uk_smr_contract_page
+      location: main text
+    - source_id: uk_smr_selection_page
+      location: whole item
+    - source_id: uk_advanced_nuclear_framework_page
+      location: whole page
+    - source_id: uk_advanced_nuclear_hartlepool_page
+      location: whole item
+    - source_id: uk_smr_supply_contracts_page
+      location: total value of contracts
+    effective_date: '2025-06-10'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: Two official figures for the budget are kept. The start of the competition was not checked.
+  as_of: '2026-12-27'
+- program_id: UK-STEEL-SUPPORT
+  name: Support for the steel industry
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Keep steelmaking in the United Kingdom and move it to electric arc furnaces.
+  eligibility: Steel producers in the United Kingdom. Support so far is case by case.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - loan_guarantee
+  - equity
+  - trade_measure
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2027'
+    period: this Parliament
+    fiscal_measure: budget_estimate
+    amount_gbp: 2500000000
+    source_id: uk_steel_strategy_text
+    location: financial support
+    note: Up to this amount for the sector. Announced envelope.
+  - fiscal_year: '2025'
+    period: Tata Steel
+    fiscal_measure: obligated
+    amount_gbp: 500000000
+    source_id: uk_steel_strategy_text
+    location: Port Talbot
+    note: Grant toward a project of GBP 1.25 billion for an electric arc furnace.
+  - fiscal_year: '2027'
+    period: British Steel suppliers
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 27800000
+    source_id: uk_estimates_main2027_text
+    location: Department for Business and Trade, contingent liabilities
+    note: Guarantees to key suppliers of British Steel Limited.
+  implementation_status: active
+  status_note: The government took British Steel into public ownership on 16 July 2026. The Steel Strategy came out in March
+    2026. A new tariff quota system for steel has applied since 1 July 2026.
+  effective_date: 2024-09
+  expiration_date: null
+  valid_from: 2024-09
+  valid_to: null
+  award_information: Grant for Tata Steel at Port Talbot. Running costs of British Steel have been paid since April 2025.
+  financial_exposure: The state now owns British Steel and carries its costs. In September 2026 the government said it plans
+    to buy Speciality Steel UK.
+  history:
+  - date: 2024-09
+    change: Grant of GBP 500 million for Port Talbot announced
+    source_id: uk_steel_strategy_text
+    location: Port Talbot
+  - date: 2025-04
+    change: Government steps in at British Steel to keep the blast furnaces running
+    source_id: uk_british_steel_2026_page
+    location: body text
+  - date: '2026-03-19'
+    change: Steel Strategy published
+    source_id: uk_steel_strategy_text
+    location: whole document
+  - date: '2026-07-01'
+    change: New steel trade measure
+    source_id: uk_steel_trade_measure_page
+    location: whole page
+  - date: '2026-07-15'
+    change: Steel Industry (Nationalisation) Act 2026 becomes law
+    source_id: uk_ukpga_2026_27_text
+    location: date of Royal Assent
+  - date: '2026-07-16'
+    change: British Steel taken into public ownership
+    source_id: uk_british_steel_2026_page
+    location: body text
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: unknown
+    note: No evidence was collected for this date.
+    source_id: uk_steel_strategy_text
+    location: whole document
+  - date: '2024-01-01'
+    status: unknown
+    change: unknown
+    note: The grant for Port Talbot had not yet been signed.
+    source_id: uk_steel_strategy_text
+    location: Port Talbot
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Public ownership of British Steel, a strategy and a new trade measure.
+    source_id: uk_british_steel_2026_page
+    location: body text
+  provenance:
+    sources:
+    - source_id: uk_steel_strategy_text
+      location: financial support
+    - source_id: uk_british_steel_2026_page
+      location: body text
+    - source_id: uk_ukpga_2026_27_text
+      location: whole Act
+    - source_id: uk_steel_trade_measure_page
+      location: whole page
+    effective_date: 2024-09
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total spending on British Steel since April 2025 was not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-SUPERCHARGER
+  name: British Industry Supercharger
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Bring electricity costs of the most energy-intensive industries closer to those in other countries.
+  eligibility: About 370 companies in sectors such as steel, metals, chemicals, cement, glass and paper that pass an electricity
+    intensity test.
+  geographic_scope: domestic_only
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: levy_funded
+  funding: []
+  implementation_status: active
+  status_note: 'It exempts companies from the costs of Contracts for Difference, the Renewables Obligation, Feed-in Tariffs
+    and the Capacity Market. It also pays back part of network charges: 60% at first and 90% since April 2026.'
+  effective_date: '2024-04-01'
+  expiration_date: null
+  valid_from: '2024-04-01'
+  valid_to: null
+  award_information: About 370 companies. The government estimated savings of GBP 320 million to 410 million in 2025.
+  financial_exposure: Electricity suppliers fund the payments through a levy and pass it on to other customers. It is not
+    paid from a departmental budget.
+  history:
+  - date: '2024-04-01'
+    change: Supercharger starts
+    source_id: uk_supercharger_2024_page
+    location: body text
+  - date: '2025-10-31'
+    change: Decision to raise the compensation to 90%
+    source_id: uk_ncc_uplift_page
+    location: outcome
+  - date: '2026-04-01'
+    change: Higher rate in force
+    source_id: uk_leg_eii_amendment_2026_text
+    location: regulation 1
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Earlier reliefs for energy-intensive industries had existed since 2013.
+    source_id: uk_supercharger_2024_page
+    location: background
+  - date: '2024-01-01'
+    status: active
+    change: unchanged
+    note: Earlier reliefs applied. The wider package began in April 2024.
+    source_id: uk_supercharger_2024_page
+    location: background
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Compensation for network charges raised to 90%.
+    source_id: uk_leg_eii_amendment_2026_text
+    location: whole text
+  provenance:
+    sources:
+    - source_id: uk_auth_eii_text
+      location: whole text
+    - source_id: uk_leg_eii_amendment_2026_text
+      location: whole text
+    - source_id: uk_supercharger_2024_page
+      location: body text
+    effective_date: '2024-04-01'
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The savings are an estimate from 2024, before the higher rate.
+  as_of: '2026-12-27'
+- program_id: UK-SUSTAINABLE-FUELS
+  name: Sustainable aviation fuel mandate and revenue support
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Increase the use and the domestic production of sustainable aviation fuel.
+  eligibility: Suppliers of aviation fuel must meet the mandate. Producers in the United Kingdom can apply for grants and
+    later for revenue contracts.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - regulatory
+  - grant
+  funding_type: mixed
+  funding: []
+  implementation_status: active
+  status_note: The obligation rises from about 2% of fuel in 2025 to 10% in 2030 and 22% in 2040. The Sustainable Aviation
+    Fuel Act 2026 allows revenue contracts. The first allocation round is planned to open in 2027, with contracts from late
+    2028.
+  effective_date: '2025-01-01'
+  expiration_date: null
+  valid_from: '2025-01-01'
+  valid_to: null
+  award_information: In 2025, 320 million litres were certified, equal to 2.2% of aviation fuel. The Advanced Fuels Fund gave
+    grants to plant projects, with winners in July 2025.
+  financial_exposure: Suppliers pay a buy-out price if they miss the mandate. The revenue contracts are to be paid by a levy
+    on fuel suppliers; the levy rules had not been made.
+  history:
+  - date: '2022-12-22'
+    change: First winners of the Advanced Fuels Fund
+    source_id: uk_aff_winners_page
+    location: page history
+  - date: '2025-01-01'
+    change: Mandate starts
+    source_id: uk_leg_saf_order_2024_text
+    location: article 1
+  - date: '2026'
+    change: Sustainable Aviation Fuel Act 2026 becomes law
+    source_id: uk_ukpga_2026_9_text
+    location: whole Act
+  - date: '2026-07-13'
+    change: Allocation strategy for revenue contracts published
+    source_id: uk_saf_allocation_page
+    location: page history
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: Neither the mandate nor the grant fund existed.
+    source_id: uk_aff_winners_page
+    location: page history
+  - date: '2024-01-01'
+    status: active
+    change: new
+    note: The Advanced Fuels Fund gave grants. The mandate had not started.
+    source_id: uk_aff_winners_page
+    location: page history
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: The mandate applies and the law for revenue contracts has passed.
+    source_id: uk_ukpga_2026_9_text
+    location: whole Act
+  provenance:
+    sources:
+    - source_id: uk_leg_saf_order_2024_text
+      location: tables of shares
+    - source_id: uk_ukpga_2026_9_text
+      location: whole Act
+    - source_id: uk_saf_allocation_strategy_text
+      location: timeline
+    - source_id: uk_saf_stats_2025_text
+      location: main points
+    effective_date: '2025-01-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Announced shares are rounded. The Order gives them in another form, as a share of other fuel supplied.
+  as_of: '2026-12-27'
+- program_id: UK-UKEF-AUTO
+  name: Export Development Guarantees for car makers
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-UKEF-AUTO
+  jurisdiction_level: federal
+  objective: Guarantee bank loans to exporters in the car industry so that they can invest, including in electric vehicles.
+  eligibility: Large companies in the United Kingdom that export. The guarantee covers up to 80% of a commercial loan and
+    is not tied to one export contract.
+  geographic_scope: domestic_only
+  financial_forms:
+  - loan_guarantee
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2021'
+    period: Ford guarantee 2020
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 500000000
+    source_id: uk_ukef_ford_2020_page
+    location: body text
+    note: Guarantee behind a bank loan of GBP 625 million.
+  - fiscal_year: '2022'
+    period: Jaguar Land Rover guarantee 2022
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 500000000
+    source_id: uk_ukef_jlr_2022_page
+    location: body text
+    note: 80% of a bank loan of GBP 625 million for battery electric vehicles.
+  - fiscal_year: '2026'
+    period: Ford guarantee 2025
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 800000000
+    source_id: uk_ukef_ford_2025_page
+    location: body text
+    note: 80% of a bank loan of GBP 1 billion.
+  - fiscal_year: '2026'
+    period: Jaguar Land Rover, first facility in the 2025-26 list
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 1063189088
+    source_id: uk_ukef_supported_2025_26_text
+    location: Jaguar Land Rover rows
+    note: Listed for general purposes including investment in electric vehicles. The list gives the maximum liability or value
+      of support.
+  - fiscal_year: '2026'
+    period: Jaguar Land Rover, second facility in the 2025-26 list
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 1467550597
+    source_id: uk_ukef_supported_2025_26_text
+    location: Jaguar Land Rover rows
+    note: Listed for general corporate purposes. It may be the guarantee agreed after the cyber attack in 2025.
+  - fiscal_year: '2026'
+    period: Ford facility in the 2025-26 list
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 1071439128
+    source_id: uk_ukef_supported_2025_26_text
+    location: Ford row
+    note: Higher than the GBP 800 million in the announcement. Both values are kept.
+  implementation_status: active
+  status_note: Used for Ford, Jaguar Land Rover and Nissan. A support package for Jaguar Land Rover after a cyber attack was
+    agreed in September 2025 on a direction from ministers.
+  effective_date: 2020-07
+  expiration_date: null
+  valid_from: 2020-07
+  valid_to: null
+  award_information: Ford in 2020, 2022 and 2025; Jaguar Land Rover in 2022 and 2025; Nissan in 2025-26. Nissan, Ford and
+    one Jaguar Land Rover facility name investment in electric vehicles as a purpose.
+  financial_exposure: UK Export Finance pays the banks if the borrower defaults. The guarantees count toward the limit in
+    the export credit law.
+  history:
+  - date: '2020-07-21'
+    change: First guarantee for Ford announced
+    source_id: uk_ukef_ford_2020_page
+    location: body text
+  - date: '2022-01-31'
+    change: Guarantee for Jaguar Land Rover
+    source_id: uk_ukef_jlr_2022_page
+    location: body text
+  - date: '2025-07-31'
+    change: New guarantee for Ford
+    source_id: uk_ukef_ford_2025_page
+    location: body text
+  - date: '2025-09-28'
+    change: Guarantee for Jaguar Land Rover for a loan of up to GBP 1.5 billion
+    source_id: uk_ukef_jlr_2025_page
+    location: body text
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: new
+    note: A first guarantee for Ford had been given in 2020.
+    source_id: uk_ukef_ford_2020_page
+    location: body text
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Guarantees for Jaguar Land Rover and Ford had followed in 2022.
+    source_id: uk_ukef_jlr_2022_page
+    location: body text
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: New guarantees for Ford, Jaguar Land Rover and Nissan in 2025-26.
+    source_id: uk_ukef_supported_2025_26_text
+    location: car maker rows
+  provenance:
+    sources:
+    - source_id: uk_ukef_supported_2025_26_text
+      location: car maker rows
+    - source_id: uk_ukef_jlr_2025_page
+      location: body text
+    - source_id: uk_ukef_jlr_direction_page
+      location: body text
+    effective_date: 2020-07
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The yearly list and the announcements give different values for the same companies. The value for Nissan
+      is not published.
+  as_of: '2026-12-27'
+- program_id: UK-UKEF-ENERGY-EXPORTS
+  name: UK Export Finance support for energy exports
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-UKEF-ENERGY-EXPORTS
+  jurisdiction_level: federal
+  objective: Help companies win energy export contracts and support investment in clean growth through guarantees, insurance
+    and loans.
+  eligibility: Exporters and their overseas buyers. Projects need content from the United Kingdom. Support for the fossil
+    fuel energy sector overseas has ended.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - loan_guarantee
+  - insurance
+  - direct_loan
+  funding_type: mixed
+  funding:
+  - fiscal_year: '2027'
+    period: limit in law since 18 May 2026
+    fiscal_measure: loan_authority
+    amount_gbp: 160000000000
+    source_id: uk_leg_eiga_s6_text
+    location: section 6
+    note: Limit on all commitments of UK Export Finance, not only energy.
+  - fiscal_year: '2027'
+    period: maximum commitment limit 2026-27
+    fiscal_measure: loan_authority
+    amount_gbp: 130000000000
+    source_id: uk_ukef_ara_2025_26_text
+    location: financial framework
+    note: Limit approved by the Treasury in June 2026. It includes GBP 50 billion for defence exports. All sectors.
+  - fiscal_year: '2026'
+    period: maximum commitment limit 2025-26
+    fiscal_measure: loan_authority
+    amount_gbp: 80000000000
+    source_id: uk_ukef_ara_2025_26_text
+    location: financial framework
+    note: Limit set with the Treasury. All sectors.
+  - fiscal_year: '2026'
+    period: new business 2025-26
+    fiscal_measure: loan_principal
+    amount_gbp: 10970000000
+    source_id: uk_ukef_ara_2025_26_text
+    location: five year table
+    note: All sectors, net of support passed to reinsurers.
+  - fiscal_year: '2029'
+    period: clean growth target to 2029
+    fiscal_measure: budget_estimate
+    amount_gbp: 10000000000
+    source_id: uk_ukef_ara_2025_26_text
+    location: clean growth section
+    note: Target for clean growth finance. It is an aim, not a budget.
+  - fiscal_year: '2024'
+    period: SeAH Wind 2023
+    fiscal_measure: guarantee_exposure
+    amount_gbp: 257000000
+    source_id: uk_ukef_seah_2023_page
+    location: body text
+    note: Part supported by UK Export Finance in a financing of GBP 367 million for a monopile plant on Teesside.
+  implementation_status: active
+  status_note: The limit in law has been GBP 160 billion since 18 May 2026. Parliament passed the change in March 2026. About
+    GBP 2.8 billion counted toward the clean growth target by March 2026.
+  effective_date: '1991'
+  expiration_date: null
+  valid_from: '1991'
+  valid_to: null
+  award_information: SeAH monopile plant on Teesside (2023 and 2024), JDR subsea cables (2024) and offshore wind farms in
+    Taiwan.
+  financial_exposure: UK Export Finance bears the loss if buyers or borrowers fail to pay. It charges premiums and is expected
+    to cover its cost.
+  history:
+  - date: '2021-07-21'
+    change: Page on clean growth notes the end of support for fossil fuel energy overseas
+    source_id: uk_ukef_clean_growth_page
+    location: body text
+  - date: '2023-11-22'
+    change: Guarantee for the SeAH plant
+    source_id: uk_ukef_seah_2023_page
+    location: body text
+  - date: '2024-12-10'
+    change: GBP 30 million of support for JDR Cables
+    source_id: uk_ukef_jdr_2024_page
+    location: body text
+  - date: 2026-03
+    change: Parliament passes the Industry and Exports (Financial Assistance) Act 2026, which doubles the limit in law
+    source_id: uk_ukef_ara_2025_26_text
+    location: financial framework
+  - date: '2026-05-18'
+    change: Limit of GBP 160 billion takes effect
+    source_id: uk_leg_eiga_s6_text
+    location: section 6, amendment notes
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unchanged
+    note: Export finance ran under the 1991 Act.
+    source_id: uk_leg_eiga_s6_text
+    location: section 6
+  - date: '2024-01-01'
+    status: active
+    change: restricted
+    note: Support for fossil fuel energy overseas had ended.
+    source_id: uk_ukef_clean_growth_page
+    location: body text
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Higher limits in law and from the Treasury.
+    source_id: uk_ukef_ara_2025_26_text
+    location: financial framework
+  provenance:
+    sources:
+    - source_id: uk_ukef_ara_2025_26_text
+      location: financial framework
+    - source_id: uk_ukef_clean_growth_page
+      location: body text
+    - source_id: uk_leg_eiga_s6_text
+      location: section 6
+    effective_date: '1991'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Most figures cover all sectors, because energy is not shown apart in the accounts lines.
+  as_of: '2026-12-27'
+- program_id: UK-VAT-RELIEF
+  name: VAT relief on energy-saving materials
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-VAT-RELIEF
+  jurisdiction_level: federal
+  objective: Lower the cost of fitting energy-saving products in homes.
+  eligibility: Installation in homes and, since February 2024, in buildings used by charities. The product alone, without
+    installation, does not qualify.
+  geographic_scope: domestic_only
+  financial_forms:
+  - tax_other
+  funding_type: tax_expenditure
+  funding: []
+  implementation_status: active
+  status_note: The zero rate applies until 31 March 2027. From 1 April 2027 the rate goes back to 5 percent, and the Government
+    plans to add heat batteries; the rules for this have not yet been laid before Parliament.
+  effective_date: '2022-04-01'
+  expiration_date: '2027-03-31'
+  valid_from: '2022-04-01'
+  valid_to: null
+  award_information: No awards. Relief is given on the invoice.
+  financial_exposure: Tax revenue forgone. The amount was not confirmed.
+  history:
+  - date: '2022-04-01'
+    change: Zero rate starts in Great Britain
+    source_id: uk_vat_notice_708_6_page
+    location: section 2.2 and change log
+  - date: '2023-05-01'
+    change: Zero rate starts in Northern Ireland
+    source_id: uk_vat_notice_708_6_page
+    location: introduction
+  - date: '2024-02-01'
+    change: Separate batteries and charity buildings added
+    source_id: uk_vat_notice_708_6_page
+    location: introduction
+  snapshots:
+  - date: '2021-01-01'
+    status: active
+    change: unknown
+    note: A reduced rate applied, not a zero rate.
+    source_id: uk_vat_notice_708_6_page
+    location: introduction
+  - date: '2024-01-01'
+    status: active
+    change: expanded
+    note: Zero rate applied across the country.
+    source_id: uk_vat_notice_708_6_page
+    location: introduction
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Zero rate applies, also to separate batteries, until 31 March 2027.
+    source_id: uk_vat_notice_708_6_page
+    location: introduction
+  provenance:
+    sources:
+    - source_id: uk_vat_notice_708_6_page
+      location: main text
+    - source_id: uk_budget_2026_tax_page
+      location: paragraph 2.22
+    effective_date: '2022-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- program_id: UK-WARM-HOMES
+  name: Warm Homes Plan
+  program_origin: atlas
+  ips_policy_ids: []
+  jurisdiction_level: federal
+  objective: Cut energy bills by improving homes and fitting clean heating.
+  eligibility: Low-income households and social landlords for grants; other home owners for loans. Most grant schemes cover
+    England.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - direct_loan
+  funding_type: multi_year_fund
+  funding:
+  - fiscal_year: '2026'
+    period: whole plan
+    fiscal_measure: authorized
+    amount_gbp: 15000000000
+    source_id: uk_warm_homes_plan_page
+    location: funding table
+    note: Announced total. It includes GBP 2.7 billion for the Boiler Upgrade Scheme and GBP 1.1 billion for heat networks,
+      which have their own records. Not voted as one sum. Set before the Budget of October 2026, which cut GBP 1 billion of
+      capital grant.
+  - fiscal_year: '2026'
+    period: low-income homes
+    fiscal_measure: authorized
+    amount_gbp: 5000000000
+    source_id: uk_warm_homes_plan_page
+    location: funding table
+    note: Part of the total.
+  - fiscal_year: '2026'
+    period: consumer loans
+    fiscal_measure: authorized
+    amount_gbp: 2000000000
+    source_id: uk_warm_homes_plan_page
+    location: funding table
+    note: Part of the total.
+  - fiscal_year: '2026'
+    period: social housing round
+    fiscal_measure: authorized
+    amount_gbp: 1290000000
+    source_id: uk_warm_homes_wave3_page
+    location: page text
+    note: Third round of the Social Housing Fund. Part of the wider plan.
+  implementation_status: active
+  status_note: Grants for social and low-income homes are running. A Warm Homes Agency is planned; it needs the Energy Independence
+    Bill, which is not yet law. The Budget of October 2026 cut GBP 1 billion of capital grant from the plan and moved some
+    loan money to other uses.
+  effective_date: '2026-01-21'
+  expiration_date: null
+  valid_from: '2026-01-21'
+  valid_to: null
+  award_information: The Social Housing Fund allocated GBP 1.29 billion in its third round.
+  financial_exposure: Grants from the department and planned loans.
+  history:
+  - date: '2026-01-21'
+    change: Warm Homes Plan published
+    source_id: uk_warm_homes_plan_page
+    location: whole plan
+  - date: '2026-10-28'
+    change: Budget cuts GBP 1 billion of capital grant and moves some loan funding
+    source_id: uk_budget_2026_page
+    location: Warm Homes Plan and housing scheme
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The plan did not exist.
+    source_id: uk_warm_homes_plan_page
+    location: whole plan
+  - date: '2024-01-01'
+    status: unknown
+    change: not_applicable
+    note: The plan did not exist.
+    source_id: uk_warm_homes_plan_page
+    location: whole plan
+  - date: '2026-12-27'
+    status: active
+    change: new
+    note: Plan in force; some parts not started.
+    source_id: uk_warm_homes_plan_page
+    location: whole plan
+  provenance:
+    sources:
+    - source_id: uk_warm_homes_plan_page
+      location: main text
+    - source_id: uk_budget_2026_page
+      location: housing scheme
+    - source_id: uk_warm_homes_wave3_page
+      location: page text
+    effective_date: '2026-01-21'
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The amounts are those of the plan of January 2026. The split of the later cut between the parts was not published
+      on the pages read.
+  as_of: '2026-12-27'
+- program_id: UK-WIND-GRID-MFG
+  name: Support for offshore wind and grid manufacturing
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-WIND-GRID-MFG
+  jurisdiction_level: federal
+  objective: Build factories and ports in the United Kingdom that supply offshore wind.
+  eligibility: Makers of large offshore wind parts and ports for floating wind. Importers of listed wind parts can use the
+    tariff relief.
+  geographic_scope: domestic_only
+  financial_forms:
+  - grant
+  - trade_measure
+  funding_type: annual_appropriation
+  funding:
+  - fiscal_year: '2024'
+    period: floating wind scheme
+    fiscal_measure: budget_estimate
+    amount_gbp: 160000000
+    source_id: uk_flowmis_evaluation_page
+    location: summary
+    note: Largest amount the scheme could give.
+  - fiscal_year: '2025'
+    period: Port of Cromarty Firth
+    fiscal_measure: obligated
+    amount_gbp: 55700000
+    source_id: uk_cromarty_2025_page
+    location: body text
+    note: Grant for a port for floating offshore wind.
+  - fiscal_year: '2027'
+    period: Port Talbot
+    fiscal_measure: obligated
+    amount_gbp: 64000000
+    source_id: uk_sau_abp_page
+    location: summary
+    note: Grant of up to this amount to Associated British Ports for design and consents, June 2026 to March 2029.
+  implementation_status: active_legacy_only
+  status_note: Both grant schemes are closed to applications. Awards are still being paid. Tariff relief for 33 industrial
+    goods used in offshore wind has applied since 1 April 2026.
+  effective_date: '2021'
+  expiration_date: null
+  valid_from: '2021'
+  valid_to: null
+  award_information: The first scheme funded three factory projects. The floating wind scheme supports Port of Cromarty Firth
+    and Port Talbot.
+  financial_exposure: Grants only. Extra payments to wind farms for cleaner supply chains belong to the Contracts for Difference.
+  history:
+  - date: '2023-03-30'
+    change: Floating Offshore Wind Manufacturing Investment Scheme opens
+    source_id: uk_flowmis_page
+    location: page history
+  - date: '2023-08-27'
+    change: That scheme closes to applications
+    source_id: uk_flowmis_page
+    location: status note
+  - date: '2025-03-05'
+    change: Grant for Port of Cromarty Firth
+    source_id: uk_cromarty_2025_page
+    location: body text
+  - date: '2026-04-01'
+    change: Tariffs removed on 33 goods for offshore wind
+    source_id: uk_wind_tariffs_2026_page
+    location: body text
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The first scheme had not opened.
+    source_id: uk_owmis_evaluation_text
+    location: background
+  - date: '2024-01-01'
+    status: closed_to_new_awards
+    change: unknown
+    note: The floating wind scheme had closed to applications and awards were still to come.
+    source_id: uk_flowmis_page
+    location: status note
+  - date: '2026-12-27'
+    status: active_legacy_only
+    change: expanded
+    note: Awards run on. Tariff relief was added in April 2026.
+    source_id: uk_wind_tariffs_2026_page
+    location: body text
+  provenance:
+    sources:
+    - source_id: uk_owmis_evaluation_text
+      location: background
+    - source_id: uk_flowmis_page
+      location: status note
+    - source_id: uk_wind_tariffs_2026_page
+      location: body text
+    effective_date: '2021'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date on which the first scheme opened was not confirmed.
+  as_of: '2026-12-27'
+- program_id: UK-ZEV-MANDATE
+  name: Zero Emission Vehicle Mandate
+  program_origin: ips_record
+  ips_policy_ids:
+  - UK-ZEV-MANDATE
+  jurisdiction_level: federal
+  objective: Raise the share of zero emission cars and vans in new sales each year.
+  eligibility: Makers of new cars and vans registered in the United Kingdom.
+  geographic_scope: domestic_and_foreign
+  financial_forms:
+  - regulatory
+  funding_type: none
+  funding: []
+  implementation_status: active
+  status_note: The share of zero emission cars rises from 22% in 2024 to 33% in 2026, 52% in 2028 and 80% in 2030. For vans
+    it rises from 10% to 70%. A review consultation closed in October 2026; no change to the rules was found.
+  effective_date: '2024-01-03'
+  expiration_date: '2030-12-31'
+  valid_from: '2024-01-03'
+  valid_to: '2030-12-31'
+  award_information: Makers met the targets for 2024, also by using flexibilities and trading.
+  financial_exposure: A maker that misses the target pays GBP 12,000 per car (GBP 15,000 for 2024) or GBP 15,000 per van.
+    There is no public funding.
+  history:
+  - date: '2024-01-03'
+    change: Order in force in Great Britain
+    source_id: uk_zev_law_2024_page
+    location: body text
+  - date: '2025-01-01'
+    change: Scheme extended to Northern Ireland
+    source_id: uk_auth_veto2023_text
+    location: amendments shown
+  - date: '2026-08-14'
+    change: Review consultation opens
+    source_id: uk_zev_review_2026_page
+    location: body text
+  snapshots:
+  - date: '2021-01-01'
+    status: unknown
+    change: not_applicable
+    note: The trading schemes had not been set up.
+    source_id: uk_auth_veto2023_text
+    location: whole Order
+  - date: '2024-01-01'
+    status: unknown
+    change: not_yet_in_force
+    note: The Order came into force two days later.
+    source_id: uk_zev_law_2024_page
+    location: body text
+  - date: '2026-12-27'
+    status: active
+    change: expanded
+    note: Covers all of the United Kingdom. The targets are higher than in 2024.
+    source_id: uk_auth_veto2023_text
+    location: tables of targets
+  provenance:
+    sources:
+    - source_id: uk_auth_veto2023_text
+      location: tables of targets
+    - source_id: uk_zev_compliance_2024_text
+      location: results
+    - source_id: uk_zev_review_2026_page
+      location: body text
+    effective_date: '2024-01-03'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Order sets targets only up to 2030. A share of 100% by 2035 is government policy and is not in the Order.
+  as_of: '2026-12-27'

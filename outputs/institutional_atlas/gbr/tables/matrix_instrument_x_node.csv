@@ -1,0 +1,21 @@
+"instrument_id","Batteries|Assembly","Batteries|Components","Batteries|Deployment","Batteries|Recovery","Batteries|Refining","Coal|Deployment","Electric Grid|Components","Electric Grid|Deployment","Electric Vehicles|Assembly","Electric Vehicles|Components","Electric Vehicles|Deployment","Gas|Deployment","Gas|Extraction","Green Hydrogen|Components","Green Hydrogen|Deployment","Green Hydrogen|Refining","Nuclear|Recovery","Oil|Deployment","Oil|Extraction","Oil|Refining","Solar|Deployment","Wind|Components","Wind|Deployment"
+"capital_grant",1,0,1,1,2,0,2,0,1,1,0,0,0,1,0,0,0,0,0,0,1,3,0
+"carbon_pricing",0,0,0,0,0,1,0,0,0,0,0,2,1,0,0,1,0,0,1,0,0,0,0
+"circularity_mandate",0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"concessional_loan",0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+"demand_mandate",0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,1
+"demonstration_funding",2,0,0,2,3,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0
+"domestic_content_rule",1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"enabling_infrastructure",0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0
+"import_tariff_or_restriction",1,1,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+"interconnection_access_rules",0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+"investment_tax_credit",0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1
+"market_design_reform",0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0
+"performance_standard",0,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0
+"permitting_reform",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,1
+"price_floor_cfd",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1
+"public_equity",0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
+"rd_grant_mission",2,0,0,2,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"standards_certification_testing",0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+"strategic_stockpile",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+"strategy_or_announcement",0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0

@@ -116,3 +116,5 @@ data/institutional_atlas/eu/_staging/
 # German and French Institutional Atlas research staging (notes archived in review_queue/batch_notes)
 data/institutional_atlas/deu/_staging/
 data/institutional_atlas/fra/_staging/
+# UK Institutional Atlas research staging (notes archived in review_queue/batch_notes)
+data/institutional_atlas/gbr/_staging/
