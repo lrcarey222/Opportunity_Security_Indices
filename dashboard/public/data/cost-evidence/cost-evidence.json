@@ -529,7 +529,7 @@
       "stage": "Refining",
       "node": "cathode-materials-and-precursors",
       "hs6": ["284190"],
-      "note": "Nickel-rich (NMC811) cathode, cost per kWh of cell. One study only. Nothing was found for LFP cathode.",
+      "note": "Nickel-rich (NMC811) cathode, cost per kWh of cell, including precursor made in the same country. One study only. Nothing was found for LFP cathode.",
       "capacity": {
         "kind": "production",
         "covers": "all cathode material",

@@ -74,6 +74,29 @@ sources:
       - data/reference/cost_evidence/cost_evidence.csv
     status: integrated
 
+  - source_id: cost_model_inputs
+    name: Cost model inputs, China's cost shares by product and wages, energy prices, financing and plant costs in 14 economies
+    publisher: This project (NEIS, RMI), compiled from the sources listed in config/cost_model.yml (statistical offices, tariffs, the IEA, APVI, Damodaran, UN Comtrade, Chinese company filings)
+    licence: Per source, in config/cost_model.yml (reuse open or cite_only)
+    redistribution: cite_only
+    retrieved: "2026-12-27"
+    published: 2020 to 2026, by source
+    coverage: 17 products; China and 14 economies; mostly 2024 and 2025
+    units: Shares of China's cost; USD per hour and per MWh; ratios to China
+    frequency: By hand
+    limitations: Test page only (/lab/cost-evidence); feeds no score or choice. The model built on these inputs is not good enough to use yet (docs/cost-model.md), so no modelled cost is shown in the Explorer or on the test page. The IEA plant costs list Wood Mackenzie and BNEF among their inputs; only ratios of the IEA's own published averages are used.
+    consumers:
+      - script:cost_model/02_test_model.R
+      - script:cost_model/03_sensitivity.R
+      - script:cost_model/04_export_cost_model.R
+    location:
+      - data/reference/cost_model/iea_cost_shares.csv
+      - data/reference/cost_model/company_cost_shares.csv
+      - data/reference/cost_model/locations.csv
+      - data/reference/cost_model/parameters.csv
+      - data/reference/cost_model/secondary_checks.csv
+    status: integrated
+
   - source_id: irena_solar_cost_tool
     name: Solar PV Supply Chain Cost Tool, workbook v1 (six-country recalculation)
     publisher: International Renewable Energy Agency (IRENA)
