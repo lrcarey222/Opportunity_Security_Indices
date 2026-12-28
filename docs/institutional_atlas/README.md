@@ -18,6 +18,7 @@ Status: v0.1.0 (2026-12-13), AI-provisional; nothing is researcher-verified yet.
 | [kor/README.md](kor/README.md) | Korean Atlas (same country layer: `--country kor`) |
 | [eu/README.md](eu/README.md) | EU Atlas (same country layer: `--country eu`) |
 | [deu/README.md](deu/README.md), [fra/README.md](fra/README.md) | German and French Atlases, linked to the EU Atlas (`--country deu`, `--country fra`) |
+| [gbr/README.md](gbr/README.md) | UK Atlas (same country layer: `--country gbr`) |
 
 Data: `data/institutional_atlas/` (registries `*.yml`, `crosswalks/`, `sources/`, `review_queue/`).
 Outputs (versioned): `outputs/institutional_atlas/` (tables, queries, profiles, exports, figures,

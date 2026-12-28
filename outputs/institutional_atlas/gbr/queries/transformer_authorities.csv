@@ -1,0 +1,7 @@
+"authority_id","title","citation","legal_status","authority_type","programs","bases"
+"uk_electricity_act_1989","Electricity Act 1989","Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37","in_force_amended","regulatory_authority","UK-RIIO-NETWORKS","indirect_enabling"
+"uk_export_investment_guarantees_act_1991","Export and Investment Guarantees Act 1991","Export and Investment Guarantees Act 1991 (c. 67) ss 1-4, 6, 7, 13","in_force_amended","credit_authority","UK-UKEF-ENERGY-EXPORTS","observed_use"
+"uk_gas_act_1986","Gas Act 1986","Gas Act 1986 (c. 44) ss 4AA, 5, 7, 7A, 7B, 8, 23","in_force_amended","regulatory_authority","UK-RIIO-NETWORKS","indirect_enabling"
+"uk_gbe_act_2025","Great British Energy Act 2025","Great British Energy Act 2025 (c. 16) ss 1-9","in_force","equity_authority","UK-GREAT-BRITISH-ENERGY","explicit_targeting"
+"uk_supply_appropriation_acts","Supply and Appropriation Acts","Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)","in_force","appropriation_authority","UK-UKEF-ENERGY-EXPORTS; UK-WIND-GRID-MFG","formal_eligibility; observed_use"
+"uk_trade_act_2021_remedies","Trade remedies and tariffs (Taxation (Cross-border Trade) Act 2018 and Trade Act 2021)","Taxation (Cross-border Trade) Act 2018 (c. 22) ss 8, 9, 11, 13-15 and schs 4-5A; Trade Act 2021 (c. 10) ss 2, 5-6","in_force_amended","trade_authority","UK-WIND-GRID-MFG","formal_eligibility"

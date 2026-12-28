@@ -1,0 +1,15 @@
+"actor_id","inst","fiscal_measure","amount"
+"uk_gben","GBE-N","obligated",1.6e+08
+"uk_dft","DfT","obligated",191620000
+"uk_ukri","UKRI","obligated",266997460
+"uk_ozev","OZEV","obligated",349530000
+"BEIS (former department)","BEIS (former department)","obligated",567354018
+"uk_dbt","BIST","obligated",967481242
+"uk_desnz","DESNZ","obligated",7420603263
+"uk_desnz","DESNZ","loan_principal",40890000
+"uk_nwf","NWF","loan_principal",37734100000
+"uk_gbe","GBE","equity_exposure",5800000
+"uk_nwf","NWF","equity_exposure",295800000
+"uk_desnz","DESNZ","equity_exposure",6489540000
+"uk_ukef","UKEF","guarantee_exposure",6.08e+08
+"uk_nwf","NWF","guarantee_exposure",2.372e+09

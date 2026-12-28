@@ -77,9 +77,9 @@ def main():
         only = set(sys.argv[sys.argv.index("--batches") + 1].split(","))
     country = sys.argv[sys.argv.index("--country") + 1].lower() if "--country" in sys.argv else "usa"
     data = os.path.join(root, "data", "institutional_atlas") if country == "usa" else os.path.join(root, "data", "institutional_atlas", country)
-    title = "US Industrial Policy Institutional Atlas" if country == "usa" else "Australian Industrial Policy Institutional Atlas" if country == "aus" else "Japanese Industrial Policy Institutional Atlas" if country == "jpn" else "EU Industrial Policy Institutional Atlas" if country == "eu" else "German Industrial Policy Institutional Atlas" if country == "deu" else "French Industrial Policy Institutional Atlas" if country == "fra" else f"{country.upper()} Industrial Policy Institutional Atlas"
+    title = "US Industrial Policy Institutional Atlas" if country == "usa" else "Australian Industrial Policy Institutional Atlas" if country == "aus" else "Japanese Industrial Policy Institutional Atlas" if country == "jpn" else "EU Industrial Policy Institutional Atlas" if country == "eu" else "German Industrial Policy Institutional Atlas" if country == "deu" else "French Industrial Policy Institutional Atlas" if country == "fra" else "UK Industrial Policy Institutional Atlas" if country == "gbr" else f"{country.upper()} Industrial Policy Institutional Atlas"
     if country != "usa":  # local-currency amount column in program_appropriations
-        XW["program_appropriations"] = [("amount_" + {"aus": "aud", "jpn": "jpy", "kor": "krw", "eu": "eur", "deu": "eur", "fra": "eur"}.get(country, "lcu") if c == "amount_usd" else c) for c in XW["program_appropriations"]]
+        XW["program_appropriations"] = [("amount_" + {"aus": "aud", "jpn": "jpy", "kor": "krw", "eu": "eur", "deu": "eur", "fra": "eur", "gbr": "gbp"}.get(country, "lcu") if c == "amount_usd" else c) for c in XW["program_appropriations"]]
     stg = os.path.join(data, "_staging")
     batches = sorted(d for d in os.listdir(stg) if not d.startswith("_") if os.path.isdir(os.path.join(stg, d)) and (only is None or d in only))
     log = []
@@ -144,6 +144,8 @@ def main():
                             extra.append(c)
                 rows += rr
                 log.append(f"- {b}/{name}.csv: {len(rr)} rows")
+        if name == "eu_program_link" and not rows:   # member states only
+            continue
         allc = cols + PROV + extra
         seen, out = set(), []
         for r in rows:
