@@ -174,10 +174,10 @@ def fig_barriers(p):
         low = c["gate"] < 0.25
         h += (f'<tr><td><b>{PLAIN[s]}</b><small>{c["n"]} policies</small></td><td>{mini(c["intensity"] / 100, "b-gray")}</td><td>{mini(c["strength"] / 100, "b-mid")}</td>'
               f'<td>{GATE[s]}: <b>{round(c["gate"] * 100)}% covered</b>{"<small>Below 25%, so strength is capped at 50</small>" if low else ""}</td></tr>')
-    return ('<figure><p class="fig-t">Refining gets almost as much policy as cells, and far less out of it</p>'
+    return ('<figure><p class="fig-t">Refining gets plenty of policy, and far less out of it than cells do</p>'
             '<p class="fig-s">How much policy there is (intensity), how well it fits the barriers (strength), and how far it covers each step\'s must-have. Out of 100.</p>'
             '<table class="stack bart ipst"><thead><tr><th>Step</th><th>Intensity</th><th>Strength</th><th>The must-have, and how far policy covers it</th></tr></thead><tbody>'
-            f'{h}</tbody></table><figcaption>Draft scores from unreviewed records. Our confidence in them is low, or insufficient for pack parts and recycling. Source: Industrial Policy Strength, method 0.10.0, run on 27 December 2026.</figcaption></figure>')
+            f'{h}</tbody></table><figcaption>Draft scores from unreviewed records. Our confidence in them is low, or insufficient for pack parts and recycling. Source: Industrial Policy Strength, method 0.10.0, run on 28 December 2026.</figcaption></figure>')
 
 
 def fig_ladder(lad):

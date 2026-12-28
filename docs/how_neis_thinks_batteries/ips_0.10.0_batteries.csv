@@ -7,14 +7,14 @@ Extraction,55.28,16.45,69.75,55.28,63.04,7,low,External constraints and internat
 Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Demand creation / anchor demand,False,0.06,0,0,
 Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Missing public data and resource information,False,0.05,1,1,US-ENERGY-ACT-2020-MINERALS
 Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Below-cost import competition / overcapacity,False,0,0.2692,1,US-301-CHINA-BATT
-Refining,50,36.34,50,51.7,81.83,13,low,Below-cost import competition / overcapacity,False,0.24,0.8077,3,US-301-CHINA-BATT-MATERIALS
-Refining,50,36.34,50,51.7,81.83,13,low,Import dependence / concentrated supply,False,0.2,0.6667,3,US-EXIM-VAULT
-Refining,50,36.34,50,51.7,81.83,13,low,High capital cost / cost of capital,False,0.18,0.7455,8,US-BIL-BATTERY-GRANTS
-Refining,50,36.34,50,51.7,81.83,13,low,Demand creation / anchor demand,True,0.12,0,0,
-Refining,50,36.34,50,51.7,81.83,13,low,Technology performance risk,False,0.1,0,0,
-Refining,50,36.34,50,51.7,81.83,13,low,External constraints and international leverage,False,0.1,0,0,
-Refining,50,36.34,50,51.7,81.83,13,low,Learning-curve cost gap,False,0.06,0.9281,1,US-45X-BATT
-Refining,50,36.34,50,51.7,81.83,13,low,Missing forward markets / price volatility,False,0,0.4444,1,US-EXIM-VAULT
+Refining,50,36.34,50,51.7,77.84,12,low,Below-cost import competition / overcapacity,False,0.24,0.8077,2,US-301-CHINA-BATT-MATERIALS
+Refining,50,36.34,50,51.7,77.84,12,low,Import dependence / concentrated supply,False,0.2,0.6667,3,US-EXIM-VAULT
+Refining,50,36.34,50,51.7,77.84,12,low,High capital cost / cost of capital,False,0.18,0.7455,8,US-BIL-BATTERY-GRANTS
+Refining,50,36.34,50,51.7,77.84,12,low,Demand creation / anchor demand,True,0.12,0,0,
+Refining,50,36.34,50,51.7,77.84,12,low,Technology performance risk,False,0.1,0,0,
+Refining,50,36.34,50,51.7,77.84,12,low,External constraints and international leverage,False,0.1,0,0,
+Refining,50,36.34,50,51.7,77.84,12,low,Learning-curve cost gap,False,0.06,0.9281,1,US-45X-BATT
+Refining,50,36.34,50,51.7,77.84,12,low,Missing forward markets / price volatility,False,0,0.4444,1,US-EXIM-VAULT
 Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Import dependence / concentrated supply,False,0.235,0.8731,3,US-FEOC-45X-BATT
 Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Learning-curve cost gap,False,0.1766,0.9281,1,US-45X-BATT
 Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,High capital cost / cost of capital,False,0.1766,0.7455,4,US-BIL-BATTERY-GRANTS

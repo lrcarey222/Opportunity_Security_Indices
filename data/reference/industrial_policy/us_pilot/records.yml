@@ -426,8 +426,7 @@ records:
     instrument_type_raw: "Anti-dumping duty"
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
-    mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "EMD is a cathode material for primary and some lithium batteries."}
+    mappings: []
     evidence:
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "GTA NIPO"}
       legal_form: {value: regulation, confidence: medium, source: "GTA NIPO"}
@@ -435,6 +434,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO", evidence: "Trade covered USD 0.2m in NIPO."}
       exit_logic: {value: sunset_or_review, confidence: high, source: analyst}
     spillovers: []
+    analyst_notes: "Kept with no mappings since 2026-12-28, so it is not scored. The order covers all electrolytic manganese dioxide from China (73 FR 58537), a cathode material for primary and some lithium batteries. It does not answer the import-competition need at Batteries | Refining, which is about Chinese anode material. Same treatment as EU-ADCVD-EMD; see docs/industrial_policy_strength_us_battery_correction.md."
     record_status: pilot_unreviewed
 
   - policy_id: US-STATE-BATTERY-INCENTIVES

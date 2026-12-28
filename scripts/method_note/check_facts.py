@@ -71,10 +71,10 @@ print("partners named in bundle:", {k: k in partners for k in ("KOR", "FIN", "JP
 
 # --- Policy strength
 g = lambda s, k: pct(next(v for b, v in ips[s]["barriers"].items() if b.startswith(k)))
-say("ips 0.10.0", f"Thirteen policies push on this step. Its intensity is {r0(ips['Refining']['intensity'])} and its strength is {r0(ips['Refining']['strength'])}.", f"Strength is {r0(ips['Assembly']['strength'])}, the best in the chain", f"Strength is {r0(ips['Recovery']['strength'])}.",
+say("ips 0.10.0", f"Twelve policies push on this step. Its intensity is {r0(ips['Refining']['intensity'])} and its strength is {r0(ips['Refining']['strength'])}.", f"Strength is {r0(ips['Assembly']['strength'])}, the best in the chain", f"Strength is {r0(ips['Recovery']['strength'])}.",
     f"Strength is {r0(ips['Deployment']['strength'])}.", f"customers, is only {g('Assembly', 'Demand')} covered", f"cells score 81, not {r0(ips['Assembly']['strength'])}",
     f"US battery refining has {ips['Refining']['n']} policies on our list.", f"high mark against cheap imports, {g('Refining', 'Below-cost')}. That comes from a 25% duty")
-assert ips["Refining"]["n"] == 13 and ips["Refining"]["gate"] == 0 and ips["Recovery"]["gate"] == 0 and max(ips, key=lambda s: ips[s]["strength"]) == "Assembly"
+assert ips["Refining"]["n"] == 12 and ips["Refining"]["gate"] == 0 and ips["Recovery"]["gate"] == 0 and max(ips, key=lambda s: ips[s]["strength"]) == "Assembly"
 top = {r["barrier"]: r for r in B.rows(B.NOTE / "ips_0.10.0_batteries.csv") if r["stage"] == "Refining"}
 rec = (B.ROOT / "data/reference/industrial_policy/us_pilot/records.yml").read_text(encoding="utf-8").split("US-301-CHINA-BATT-MATERIALS")[1].split("policy_id:")[0]
 assert "materiality_price_wedge: {value: 0.25" in rec and "until that exclusion was allowed to lapse on 14 June 2024" in rec

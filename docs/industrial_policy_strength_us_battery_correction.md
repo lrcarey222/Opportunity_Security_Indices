@@ -17,6 +17,7 @@ material, and that is the need the duties were credited with meeting.
 | U1 | US-232-ALUMINIUM | Batteries Refining removed. Its cost to cell makers is recorded as a negative spillover on Batteries Assembly, which is not scored. The Electric Grid Refining mapping stays | The need profile defines this barrier by dumped anode material. Credit is not split by product, so a foil tariff was credited in full |
 | U2 | US-ADCVD-ALUMINIUM-FOIL | Kept with no mappings | Same product, same reason. The orders target general foil that shares its customs codes with battery foil |
 | U3 | US-301-CHINA-BATT-MATERIALS | New record: 25% on Chinese artificial graphite, lithium chemicals, precursor and cathode chemicals | 83 FR 47974 (list), 84 FR 20459 (25% from 10 May 2019), 85 FR 32094 (anode graphite excluded), 89 FR 46948 (that exclusion lapsed on 14 June 2024) |
+| U4 | US-ADCVD-EMD | Kept with no mappings | Same treatment as E2: manganese dioxide is not anode material. The US order is wider than the EU one. It covers all electrolytic manganese dioxide (73 FR 58537), so heat-treated material is not left out |
 | E1 | EU-ADCVD-ALUMINIUM-FOIL (Germany, France, Italy) | Batteries Refining removed. The low-confidence Batteries Components mapping stays | Same reason. The EU Institutional Atlas had flagged the tag as too broad and found Components supported |
 | E2 | EU-ADCVD-EMD (Germany, France, Italy) | Kept with no mappings | Commission Implementing Regulation (EU) 2024/844: covers manganese dioxide that is not heat-treated (art. 1). Over 90% of its use is in carbon-zinc and alkaline dry cells (recital 187). No lithium-ion use is named |
 
@@ -33,12 +34,14 @@ Only Batteries Refining moves. The other 65 US cells are identical.
 |---|---|---|
 | Strength | 50 -> 50 (capped: no policy lines up a buyer) | 50 -> 50 (capped) |
 | Strength before the cap | 54.0 -> 51.7 | not compared |
-| Range | 37 to 50 -> 36 to 50 | 49 to 50, unchanged |
-| Intensity | 83.8 -> 81.8 | 83.8 -> 81.8 |
-| Mark against cheap imports | 90% -> 81% | 99% -> 98% |
-| Policies counted | 14 -> 13 | 14 -> 13 |
+| Range | 37 to 50 -> 36 to 50 | 49 to 50 -> 47 to 50 |
+| Intensity | 83.8 -> 77.8 | 83.8 -> 77.8 |
+| Mark against cheap imports | 90% -> 81% | 99% -> 92% |
+| Policies counted | 14 -> 12 | 14 -> 12 |
 
-The mark stays high, but it now rests on a duty that covers the right goods.
+The mark stays high, but it now rests on a duty that covers the right goods. U4 lowers intensity (81.8 -> 77.8) and the count of
+policies (13 -> 12). On the dashboard method, where different kinds of policy add up, it also lowers the mark against cheap
+imports (98% -> 92%). Strength stays at the cap on both.
 
 ## Effect on scores: Germany, France and Italy
 
@@ -70,7 +73,6 @@ that mark goes to 0. All other strength and intensity scores in each set are ide
 
 ## Left as it is
 
-- **US-ADCVD-EMD.** The US order on the same material still counts at US Batteries Refining. See the open points.
 - **The 12.5% forced-labor duty** (Section 301, from 24 July 2026) is not counted. It reportedly exempts lithium chemicals, its
   treatment of graphite is not confirmed, and it is under challenge in court.
 - **The dashboard bundle** (`dashboard/public/data/policy-strength/`) is not rebuilt. It still names the aluminum tariff (US)
@@ -79,10 +81,8 @@ that mark goes to 0. All other strength and intensity scores in each set are ide
 
 ## Open for NEIS
 
-- **US-ADCVD-EMD: same treatment?** The US set still counts a duty on Chinese manganese dioxide. The US order is wider than the
-  EU one: it covers all electrolytic manganese dioxide (73 FR 58537), so heat-treated material is not left out. It still does
-  not cover anode material. Removing it would leave US strength at 50 and take intensity 81.8 -> 77.8 and policies counted
-  13 -> 12.
+- **Is the import need too narrow?** Its text names anode material only. Reviewers who want it to cover all refined battery
+  materials would need to widen it, and then revisit U1, U2, U4, E1 and E2.
 - **Credit by product.** One duty can meet the need for one product in a step and not another. The method has no way to say so.
   A mapping-level target would fix it, but needs a new method version.
 - **PAM's graphite duty may be 3.7 points too high.** `battery_chain.yml` uses 41.2% for Chinese anode graphite, which includes
