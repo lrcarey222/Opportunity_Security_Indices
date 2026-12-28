@@ -1,0 +1,4 @@
+# GitHub Pages publishes this repository from the root of main. Folders listed here stay in the repository but are left off that
+# site. The page address is https://<owner>.github.io/<repository>/<path>.
+exclude:
+  - docs/how_neis_thinks_batteries   # draft for NEIS review
