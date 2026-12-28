@@ -32,7 +32,7 @@ Sector coverage from sources other than the IPS records (a program can appear in
 | Solar |  9 | 3 | 1 |
 | Wind | 14 | 3 | 4 |
 
-Of 136 inherited Industrial Policy Strength mappings, 82 independently supported, 7 indirect or potential only, 47 no independent evidence. Verdicts of the AI mapping review: 91 confirmed, 2 not reviewed, 22 reclassified, 8 too broad, 13 unsupported. Suggested corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (not applied).
+Of 176 inherited Industrial Policy Strength mappings, 99 independently supported, 7 indirect or potential only, 70 no independent evidence. Verdicts of the AI mapping review: 91 confirmed, 47 not reviewed, 22 reclassified, 8 too broad, 8 unsupported. Suggested corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (partly applied).
 
 The NEIS Canadian subsidy ledgers cover 52 programs (531 of 568 ledger records are linked; years 2018-2026):
 C$35.2bn loan principal, C$16.6bn payments, C$13.9bn grants and similar awards, C$10.7bn tax revenue forgone, C$7.9bn equity, C$7.8bn estimated concessional value of loans, C$4.4bn refundable tax credits, C$0.2bn budget estimates. These are different measures and are never added.

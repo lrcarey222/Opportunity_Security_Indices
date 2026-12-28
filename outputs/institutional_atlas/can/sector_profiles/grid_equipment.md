@@ -99,7 +99,7 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | public_finance_performance | modelled_result | pbo-2024-investment-tax-credits-f1 | Long-Term Fiscal Cost of Major Economic Investment Tax Credits | Parliamentary Budget Officer, Long-Term Fiscal Cost of Major Economic Investment Tax Credits (2024): the office projects a total cost of C$103 billion over 2022-23 to 2034-35 for six investment tax credits, compared with C$93 billion in Budget 2024. |
 
 ## Coverage bases and data limitations
-- Programs by basis: 6 formal eligibility or explicit targeting, 8 observed use, 2 indirect enabling or potential applicability (independently sourced). For comparison, 11 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
+- Programs by basis: 6 formal eligibility or explicit targeting, 8 observed use, 2 indirect enabling or potential applicability (independently sourced). For comparison, 14 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
 - Broad eligibility is not evidence of active sectoral support; observed use is limited to awards in the NEIS Canadian subsidy ledgers that the Atlas links to a program (grants, loans, guarantees, equity) and to awards the research batches documented.
 - Provincial programs are recorded only where a NEIS record or the ledger covers them.
 - Verification: 1 AI-extracted, 15 source-checked, 0 researcher-verified.

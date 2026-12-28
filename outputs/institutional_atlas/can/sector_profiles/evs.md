@@ -130,7 +130,7 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | public_finance_performance | modelled_result | pbo-2023-battery-costing-f1 | Costing Support for EV Battery Manufacturing | Parliamentary Budget Officer, Costing Support for EV Battery Manufacturing (2023): the office estimates the total cost of support for Northvolt, Volkswagen and Stellantis-LGES at C$43.6 billion over 2022-23 to 2032-33, compared with announced costs of C$37.7 billion. |
 
 ## Coverage bases and data limitations
-- Programs by basis: 14 formal eligibility or explicit targeting, 7 observed use, 0 indirect enabling or potential applicability (independently sourced). For comparison, 18 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
+- Programs by basis: 14 formal eligibility or explicit targeting, 7 observed use, 0 indirect enabling or potential applicability (independently sourced). For comparison, 20 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
 - Broad eligibility is not evidence of active sectoral support; observed use is limited to awards in the NEIS Canadian subsidy ledgers that the Atlas links to a program (grants, loans, guarantees, equity) and to awards the research batches documented.
 - Provincial programs are recorded only where a NEIS record or the ledger covers them.
 - Verification: 1 AI-extracted, 20 source-checked, 0 researcher-verified.
