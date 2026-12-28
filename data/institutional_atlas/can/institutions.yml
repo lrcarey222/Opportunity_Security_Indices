@@ -1,0 +1,3157 @@
+# Canadian Industrial Policy Institutional Atlas: institutions. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+institutions:
+- institution_id: ca_ab_aer_aeso
+  name: Alberta Energy Regulator and Alberta Electric System Operator
+  acronym: AER / AESO
+  parent_id: null
+  institution_type: independent_regulatory_commission
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Two bodies shown together. The Regulator oversees oil, gas and coal activity and dates from 2013 under
+    the Responsible Energy Development Act. The System Operator runs the power market and grid under the Electric Utilities
+    Act.
+  mandate_authority_ids:
+  - ca_ab_electric_utilities_act
+  - ca_ab_mines_minerals_act
+  operational_functions:
+  - The Regulator grants permits and closes sites.
+  - The System Operator runs the power pool and the contracts of the ended Renewable Electricity Program.
+  decision_authority: Each has its own board.
+  governance_independence: Bodies outside the ministries, paid by industry levies and market fees.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_ab_aer_history_page
+      location: main text
+    - source_id: ca_ab_aeso_rep_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Alberta
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: One record for two bodies. The funding of the System Operator was not checked.
+- institution_id: ca_ab_apmc
+  name: Alberta Petroleum Marketing Commission
+  acronym: APMC
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: industrial_energy_policy
+  statutory_mandate: Provincial Crown body under the Petroleum Marketing Act. It sells the royalty oil of the Province and
+    holds its commercial energy deals.
+  mandate_authority_ids:
+  - ca_ab_petroleum_marketing_act
+  operational_functions:
+  - Takes and sells oil that the Province receives as royalty.
+  - Holds 75% of the processing capacity and half of the ownership of the Sturgeon Refinery.
+  - Held the investment in the Keystone XL pipeline.
+  decision_authority: Its board, under the Minister of Energy and Minerals.
+  governance_independence: Provincial Crown corporation.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  financial_position:
+  - measure: statutory_ceiling
+    program_or_authority: Borrowing to buy and sell oil and gas
+    amount_cad: 900000000
+    as_of: '2026-01-31'
+    period: from January 2026
+    basis: Ceiling on borrowing approved in January 2026
+    source_id: ca_ab_energy_report_2026_text
+    location: p. 45
+    note: A ceiling, not money used.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_ab_energy_report_2024_text
+      location: Sturgeon Refinery; Keystone XL
+    - source_id: ca_ab_energy_report_2026_text
+      location: pp. 45-46
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Alberta
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The papers of the Commission itself were not checked.
+- institution_id: ca_ab_era
+  name: Emissions Reduction Alberta
+  acronym: ERA
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Body that invests money from the provincial carbon fund in projects that cut emissions.
+  mandate_authority_ids:
+  - ca_ab_emissions_management_act_tier
+  operational_functions:
+  - Runs funding calls for technology projects.
+  - Uses money from the provincial fund, the federal Low Carbon Economy Leadership Fund and payments under the federal Clean
+    Fuel Regulations.
+  decision_authority: Its board makes final investment decisions.
+  governance_independence: Separate organization funded mainly by the Province.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  financial_position:
+  - measure: annual_appropriation
+    program_or_authority: Yearly allocation from the TIER Fund
+    amount_cad: 50000000
+    as_of: '2026-05-31'
+    period: 2026-29 plan
+    basis: Planned yearly allocation in the business plan
+    source_id: ca_ab_era_business_plan_text
+    location: funding sources
+    note: A plan figure.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_ab_era_about_page
+      location: main text
+    - source_id: ca_ab_era_business_plan_text
+      location: funding sources
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Alberta
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+- institution_id: ca_ab_government
+  name: Government of Alberta
+  acronym: null
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: Provincial government. It owns most oil, gas and minerals in the province and sets royalties and an industrial
+    carbon price.
+  mandate_authority_ids:
+  - ca_ab_emissions_management_act_tier
+  - ca_ab_mines_minerals_act
+  - ca_ab_petroleum_marketing_act
+  - ca_ab_electric_utilities_act
+  operational_functions:
+  - 'Energy and Minerals: royalties, petrochemical and carbon capture grants.'
+  - 'Environment and Protected Areas: industrial carbon pricing and its fund.'
+  - 'Affordability and Utilities: electricity policy.'
+  decision_authority: Ministers and the Lieutenant Governor in Council.
+  governance_independence: Government of the province, answerable to its legislature.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings:
+    - Government of Alberta
+    - Alberta
+  provenance:
+    sources:
+    - source_id: ca_ab_ministries_page
+      location: main text
+    - source_id: ca_ab_energy_report_2026_text
+      location: pp. 36-46
+    - source_id: ca_ab_environment_report_2026_text
+      location: pp. 51-53
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Alberta
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+- institution_id: ca_aecl
+  name: Atomic Energy of Canada Limited
+  acronym: AECL
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Crown corporation that owns federal nuclear sites and wastes and funds nuclear science. The Nuclear Energy
+    Act lets the minister set up such companies (s 10).
+  mandate_authority_ids:
+  - ca_nuclear_energy_act
+  - ca_nuclear_fuel_waste_act
+  operational_functions:
+  - Oversees the contractor that runs Canadian Nuclear Laboratories.
+  - Pays for the clean-up of federal nuclear sites.
+  organizational_structure: The chief executive is Fred Dermarkar. The chair is James Burpee. The Minister of Energy and Natural
+    Resources is responsible.
+  decision_authority: Its board and managers decide. A contractor runs the laboratories.
+  governance_independence: Crown corporation funded mainly by Parliament.
+  staffing:
+    count: 55
+    as_of: '2026-03-31'
+    basis: employees at 31 March 2026
+    source_id: ca_aecl_ar_2026_text
+    location: PDF p. 14
+    note: Laboratory staff work for the contractor and are not counted.
+    verification_status: source_checked
+  international_functions:
+  - research_collaboration
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: 2025-12
+    change: Nuclear Laboratory Partners of Canada Inc. took over management of the laboratories.
+    source_id: ca_aecl_ar_2026_text
+    location: PDF p. 8
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: annual_appropriation
+    program_or_authority: Parliamentary appropriations
+    amount_cad: 1527000000
+    as_of: '2026-03-31'
+    period: 2025-26
+    basis: appropriations recorded in the annual report
+    source_id: ca_aecl_ar_2026_text
+    location: PDF p. 35
+    note: $1,434 million a year before.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_nea_statute_text
+      location: s 10
+    - source_id: ca_aecl_ar_2026_text
+      location: PDF pp. 8, 14, 35, 37
+    - source_id: ca_org_aecl_page
+      location: appointments
+    - source_id: ca_budget_2026_text
+      location: PDF p. 141
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The record rests on the minister's power in the Act. The company's founding papers are not cited.
+- institution_id: ca_atlantic_governments
+  name: Governments of the Atlantic provinces
+  acronym: null
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: The governments of Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador, shown
+    as one record. Each has its own electricity law.
+  mandate_authority_ids:
+  - ca_atlantic_electricity_acts
+  operational_functions:
+  - Set renewable electricity standards or minimum prices.
+  - Nova Scotia prepares offshore wind calls with the offshore regulator.
+  - Newfoundland and Labrador owns its hydro company and holds oil interests through the Oil and Gas Corporation of Newfoundland
+    and Labrador.
+  decision_authority: Ministers in each province.
+  governance_independence: Four separate governments.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings:
+    - Provincial governments
+  provenance:
+    sources:
+    - source_id: ca_ns_renewable_electricity_regs_text
+      location: ss 5-6B
+    - source_id: ca_nb_reg_2015_60_text
+      location: s 3
+    - source_id: ca_pe_renewable_energy_act_text
+      location: whole Act
+    - source_id: ca_nl_churchill_falls_release_page
+      location: whole release
+    - source_id: ca_ns_offshore_wind_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada (provinces, territories and local government)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: One record for four governments. Facts for one province do not apply to the others.
+- institution_id: ca_bc_energy_regulator
+  name: BC Energy Regulator
+  acronym: BCER
+  parent_id: null
+  institution_type: independent_regulatory_commission
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Provincial regulator of energy resource activities under the Energy Resource Activities Act. The 2025
+    streamlined permitting law gives it wind and power line permits.
+  mandate_authority_ids:
+  - ca_bc_petroleum_natural_gas_act
+  - ca_bc_infrastructure_projects_acts_2025
+  operational_functions:
+  - Permits and oversight for oil, gas, pipelines and hydrogen.
+  - Permits for streamlined renewable projects.
+  decision_authority: Its board and commissioner.
+  governance_independence: Provincial Crown agency.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_bc_bcer_about_page
+      location: main text
+    - source_id: ca_bc_streamlined_permitting_act_text
+      location: s 2
+    - source_id: ca_bc_energy_resource_act_text
+      location: contents
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: British Columbia
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+- institution_id: ca_bc_government
+  name: Government of British Columbia
+  acronym: null
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: Provincial government. It owns most minerals, oil and gas in the province and owns BC Hydro.
+  mandate_authority_ids:
+  - ca_bc_clean_energy_act
+  - ca_bc_infrastructure_projects_acts_2025
+  - ca_bc_zev_act
+  - ca_bc_carbon_pricing
+  - ca_bc_petroleum_natural_gas_act
+  operational_functions:
+  - 'Ministry of Energy, Mines and Petroleum Resources: electricity, mines, oil and gas, royalties, and the Clean Energy and
+    Major Projects Office.'
+  - 'Ministry of Finance: mining tax credits.'
+  - 'Ministry of Environment: carbon pricing for industry.'
+  decision_authority: Ministers and the Lieutenant Governor in Council.
+  governance_independence: Government of the province, answerable to its legislature.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-11-20'
+    change: New government sworn in. The Ministry of Energy, Mines and Petroleum Resources replaced the Ministry of Energy
+      and Climate Solutions.
+    source_id: ca_bc_release_cabinet_2026_page
+    location: whole release
+  external_ids:
+    ips_owner_strings:
+    - Government of British Columbia
+  provenance:
+    sources:
+    - source_id: ca_bc_release_cabinet_2026_page
+      location: whole release
+    - source_id: ca_bc_major_projects_office_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: British Columbia
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The division of tasks after the change of government in November 2026 is a summary. The home of carbon pricing
+      was not confirmed after that change.
+- institution_id: ca_bc_hydro
+  name: British Columbia Hydro and Power Authority
+  acronym: BC Hydro
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: industrial_energy_policy
+  statutory_mandate: Provincial power company set up by the Hydro and Power Authority Act. It is an agent of the government
+    (s 3).
+  mandate_authority_ids:
+  - ca_bc_clean_energy_act
+  operational_functions:
+  - Produces, moves and sells electricity.
+  - Buys power through calls for power.
+  - Builds the North Coast Transmission Line.
+  decision_authority: Its board of directors.
+  governance_independence: Crown corporation and agent of the government.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_bc_hydro_act_text
+      location: ss 1-12.1
+    - source_id: ca_bc_hydro_2025_call_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: British Columbia
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+- institution_id: ca_bdc
+  name: Business Development Bank of Canada
+  acronym: BDC
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Development bank for Canadian entrepreneurs (Business Development Bank of Canada Act, ss 3-4).
+  mandate_authority_ids:
+  - ca_bdc_act
+  operational_functions:
+  - Lends to small and medium-sized firms.
+  - Provides venture capital and advice.
+  organizational_structure: The chief executive is Isabelle Hudon. The chair is Brian O'Neil. The Minister of Industry is
+    responsible.
+  decision_authority: Its board and managers decide on loans.
+  governance_independence: Crown corporation and agent of the Crown.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2025-03-14'
+    change: An order named the Minister of Industry as its minister.
+    source_id: ca_bdc_minister_si_text
+    location: whole order
+  - date: '2026-11-05'
+    change: Budget 2026 proposed to merge it with Export Development Canada.
+    source_id: ca_budget_2026_text
+    location: PDF p. 324
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: funding_under_management
+    program_or_authority: Commitment to entrepreneurs
+    amount_cad: 57200000000
+    as_of: 2026-03
+    period: at the time of the plan
+    basis: total commitment, rounded
+    source_id: ca_bdc_corp_plan_2026_text
+    location: PDF p. 5
+    verification_status: source_checked
+  - measure: paid_in_capital
+    program_or_authority: Shares held by the Government
+    amount_cad: 6240000000
+    as_of: '2025-03-31'
+    period: at the end of fiscal 2025
+    basis: paid-in capital
+    source_id: ca_bdc_corp_plan_2026_text
+    location: PDF p. 58
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_bdc_statute_text
+      location: ss 3, 4, 20, 23
+    - source_id: ca_bdc_corp_plan_2026_text
+      location: PDF pp. 5, 58
+    - source_id: ca_bdc_minister_si_text
+      location: whole order
+    - source_id: ca_org_bdc_page
+      location: responsible minister
+    - source_id: ca_bill_45_1_c43_text
+      location: Division 52
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The annual report was not found, so staff numbers are not recorded. A bill before Parliament would join it
+      with Export Development Canada. It is not law.
+- institution_id: ca_cabinet
+  name: Cabinet and the Governor in Council
+  parent_id: null
+  institution_type: executive_office_component
+  functional_group: executive_coordination
+  statutory_mandate: Ministers acting together. Many Acts give powers to the Governor in Council, which means the Governor
+    General acting on the advice of Cabinet.
+  mandate_authority_ids:
+  - ca_building_canada_act
+  - ca_impact_assessment_act
+  - ca_customs_tariff
+  - ca_investment_canada_act
+  - ca_export_import_permits_act
+  - ca_canadian_energy_regulator_act
+  operational_functions:
+  - Makes regulations and orders under many Acts.
+  - Lists national interest projects under the Building Canada Act (s 5).
+  - Works through committees, including a Build Canada committee for the economy, housing, infrastructure and climate.
+  organizational_structure: Committees include Priorities, Planning and Strategy; Operations and Parliamentary Affairs; Treasury
+    Board; National Security Council; Build Canada; Government Transformation; Secure and Sovereign Canada; and Quality of
+    Life and Well-Being.
+  decision_authority: The Governor in Council decides by order. Each Act says which minister recommends the order.
+  governance_independence: Part of the executive. The Prime Minister sets its membership and committees.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_cabinet_ministers_page
+      location: list of ministers
+    - source_id: ca_cabinet_committees_page
+      location: committee mandates and membership
+    - source_id: ca_bca_statute_text
+      location: s 5
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Cabinet itself rests on convention, not on one Act. Its discussions are not published. No staff number is
+      recorded.
+- institution_id: ca_cbsa
+  name: Canada Border Services Agency
+  acronym: CBSA
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: trade
+  statutory_mandate: Agency that provides border services and enforces customs and trade law (Canada Border Services Agency
+    Act, ss 3-6).
+  mandate_authority_ids:
+  - ca_customs_tariff
+  - ca_sima
+  operational_functions:
+  - Collects duties at the border.
+  - Investigates dumping and subsidies.
+  organizational_structure: The Minister of Public Safety is Gary Anandasangaree.
+  decision_authority: The President makes findings on dumping and subsidies under the Special Import Measures Act. The Tribunal
+    decides on injury.
+  governance_independence: Agency under the Minister of Public Safety.
+  international_functions:
+  - trusted_sourcing
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_c_1_4_text
+      location: ss 3-6
+    - source_id: ca_sima_statute_text
+      location: ss 2, 41, 42
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Public Safety
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_ccc
+  name: Canadian Commercial Corporation
+  acronym: CCC
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: trade
+  statutory_mandate: Crown corporation that helps Canadian firms sell to foreign governments (Canadian Commercial Corporation
+    Act, ss 3-4).
+  mandate_authority_ids:
+  - ca_ccc_act
+  operational_functions:
+  - Acts as prime contractor for sales to foreign governments.
+  organizational_structure: The president is Robert Kwon. The Minister of International Trade is responsible.
+  decision_authority: Its board and managers decide.
+  governance_independence: Crown corporation and agent of the Crown.
+  international_functions:
+  - international_procurement
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_ccc_statute_text
+      location: ss 3, 4
+    - source_id: ca_org_ccc_page
+      location: appointments
+    - source_id: ca_bill_45_1_c43_text
+      location: Division 51
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A bill before Parliament would make it a subsidiary of Export Development Canada. It is not law. Its own
+      site was not available. No staff number is recorded.
+- institution_id: ca_cdev
+  name: Canada Development Investment Corporation
+  acronym: CDEV
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Crown corporation that manages federal investments and advises on transactions. An Act of 2026 now sets
+    its mandate (Canada Development Investment Corporation Act, s 10).
+  mandate_authority_ids:
+  - ca_cgf_authority
+  - ca_indigenous_loan_guarantee_authority
+  operational_functions:
+  - Owns Trans Mountain, the Canada Growth Fund and the Indigenous loan guarantee company through subsidiaries.
+  - Holds the new Canada Strong Fund company for now.
+  - Advises on federal assets.
+  organizational_structure: Head office in Toronto. The chief executive is Elizabeth Wademan, whose term ends on 27 March
+    2027. The chair is Dwight Ball.
+  decision_authority: Its board decides. The Minister of Finance is the designated minister.
+  governance_independence: Crown corporation and agent of the Crown (ss 5, 7).
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-06-14'
+    change: Its own statute, passed on 26 March 2026, came into force.
+    source_id: ca_act_c_3_43_text
+    location: whole Act
+  - date: '2026-12-15'
+    change: The corporation said its chief executive will leave in March 2027.
+    source_id: ca_cdev_ceo_page
+    location: news release
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: funding_under_management
+    program_or_authority: Assets and programs overseen
+    amount_cad: 75000000000
+    as_of: '2025-12-31'
+    period: '2025'
+    basis: rounded figure in the annual report
+    source_id: ca_cdev_ar_2025_text
+    location: p. 7
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_bill_45_1_c15_text
+      location: s 386 (Canada Development Investment Corporation Act, ss 4-17)
+    - source_id: ca_act_c_3_43_text
+      location: ss 4-17 and date in force
+    - source_id: ca_cdev_ar_2025_text
+      location: pp. 7, 28
+    - source_id: ca_org_cdev_page
+      location: appointments
+    - source_id: ca_cdev_ceo_page
+      location: news release
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The $75 billion covers assets and programs overseen, not its own balance sheet. No staff number is recorded.
+- institution_id: ca_ceefc
+  name: Canada Enterprise Emergency Funding Corporation
+  acronym: CEEFC
+  parent_id: ca_cdev
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Federal company set up in 2020 to lend to large firms. Since March 2025 it runs the Large Enterprise
+    Tariff Loan facility.
+  mandate_authority_ids:
+  - ca_emergency_tariff_finance
+  operational_functions:
+  - Lends to large firms hurt by tariffs.
+  - Manages older pandemic loans.
+  decision_authority: Its board approves loans under terms set by the Government.
+  governance_independence: Subsidiary of the Canada Development Investment Corporation, which does not consolidate its accounts.
+  financial_authorities:
+  - Funded by preferred shares bought by the Government.
+  operational_status: active
+  valid_from: 2020-05
+  as_of: '2026-12-28'
+  history:
+  - date: 2025-03
+    change: The company received the tariff loan mandate.
+    source_id: ca_cdev_corp_plan_2026_text
+    location: PDF p. 6
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: available_funding
+    program_or_authority: Large Enterprise Tariff Loan facility
+    amount_cad: 10000000000
+    as_of: 2025-03
+    period: facility total
+    basis: budget envelope
+    source_id: ca_cdev_corp_plan_2026_text
+    location: PDF p. 60
+    note: An envelope and not loans made.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Tariff loans approved
+    amount_cad: 575000000
+    as_of: '2025-12-31'
+    period: '2025'
+    basis: commitments approved
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 5
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_cdev_ar_2025_text
+      location: PDF pp. 5, 28, 32
+    - source_id: ca_cdev_corp_plan_2026_text
+      location: PDF pp. 6, 60
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Approved loans are not the same as loans paid out. No staff number is recorded.
+- institution_id: ca_cer
+  name: Canada Energy Regulator
+  acronym: CER
+  parent_id: null
+  institution_type: independent_regulatory_commission
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Regulator of federal pipelines, power lines and energy trade. The law calls it the Canadian Energy Regulator
+    (Canadian Energy Regulator Act, ss 10-11).
+  mandate_authority_ids:
+  - ca_canadian_energy_regulator_act
+  - ca_canada_oil_gas_operations_act
+  operational_functions:
+  - Decides on and oversees federal pipelines and power lines.
+  - Regulates offshore renewable and northern oil and gas activity.
+  - Publishes energy data.
+  organizational_structure: Head office in Calgary. The chief executive is Tracy Sletto. The interim chair is Dale Eisler.
+    The Minister of Energy and Natural Resources is responsible.
+  decision_authority: Its Commission decides applications. Cabinet must approve certificates for major pipelines.
+  governance_independence: Body corporate and agent of the Crown, with a board and a separate Commission of up to seven full-time
+    members (ss 10, 26).
+  staffing:
+    count: 583.0
+    as_of: '2026-03-31'
+    basis: full-time equivalents, 2025-26
+    source_id: ca_cer_drr_2025_26_page
+    location: people
+    note: 580.2 a year before.
+    verification_status: source_checked
+  reporting_requirements: A 2026 order ended the separate annual report of its board to Parliament.
+  operational_status: active
+  as_of: '2026-12-28'
+  former_names:
+  - National Energy Board
+  history:
+  - date: '2026-09-25'
+    change: An order ended the annual report of its board to Parliament.
+    source_id: ca_reg_si_2026_55_text
+    location: whole order
+  - date: '2026-12-16'
+    change: The Building Canada Strong Act amended its Act. The changes take effect by order.
+    source_id: ca_c39_2026_text
+    location: Canadian Energy Regulator Act changes
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: historical_deployment
+    program_or_authority: Total spending
+    amount_cad: 117770749
+    as_of: '2026-03-31'
+    period: 2025-26
+    basis: actual spending, including internal services
+    source_id: ca_cer_drr_2025_26_page
+    location: spending
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_cera_statute_text
+      location: ss 10, 11, 26
+    - source_id: ca_cer_drr_2025_26_page
+      location: results at a glance
+    - source_id: ca_org_cer_page
+      location: appointments
+    - source_id: ca_c39_2026_text
+      location: Canadian Energy Regulator Act changes
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: December 2026 changes to its Act wait for an order. The offshore work is as described in its mandate section.
+- institution_id: ca_cgf
+  name: Canada Growth Fund
+  acronym: CGF
+  parent_id: ca_cdev
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Investment fund for projects and firms that cut emissions. It is run by Canada Growth Fund Inc., a subsidiary
+    of the Canada Development Investment Corporation.
+  mandate_authority_ids:
+  - ca_cgf_authority
+  operational_functions:
+  - Invests through equity, debt and carbon contracts for difference.
+  - Shares the price and policy risk of low-carbon projects.
+  organizational_structure: A management agreement of 11 March 2024 covers the work of its manager. The Minister of Finance
+    is responsible.
+  decision_authority: Canada Growth Fund Investment Management Inc., part of PSP Investments, has full discretion over investments.
+  governance_independence: At arm's length. Its board is appointed by its parent corporation.
+  financial_authorities:
+  - Funded by preferred shares bought by the Government.
+  staffing:
+    count: 0
+    as_of: '2026'
+    basis: employees of the fund company
+    source_id: ca_cgf_corp_plan_2026_text
+    location: PDF p. 12
+    note: The fund has no employees. Its manager employs the staff.
+    verification_status: source_checked
+  operational_status: active
+  valid_from: 2022-12
+  as_of: '2026-12-28'
+  history:
+  - date: 2022-12
+    change: Canada Growth Fund Inc. was incorporated.
+    source_id: ca_cgf_corp_plan_2026_text
+    location: PDF p. 4
+  - date: '2024-03-11'
+    change: The fund signed the agreement with its investment manager.
+    source_id: ca_cdev_ar_2025_text
+    location: p. 28
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: available_funding
+    program_or_authority: Size of the fund
+    amount_cad: 15000000000
+    as_of: '2026'
+    period: total fund
+    basis: fund size in the corporate plan
+    source_id: ca_cgf_corp_plan_2026_text
+    location: PDF p. 4
+    note: The planned total. Not all of it has been paid in.
+    verification_status: source_checked
+  - measure: paid_in_capital
+    program_or_authority: Shares bought by the Government
+    amount_cad: 7390000000
+    as_of: '2026-09-30'
+    period: since the fund was set up
+    basis: contributed capital at 30 September 2026
+    source_id: ca_cgf_q3_2026_text
+    location: PDF p. 7
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: Commitments signed
+    amount_cad: 6200000000
+    as_of: 2026-12
+    period: since the fund was set up
+    basis: commitments to 26 investments, rounded
+    source_id: ca_cgf_presentation_2026_text
+    location: PDF p. 4
+    note: These are commitments and not payments.
+    verification_status: source_checked
+  - measure: funding_under_management
+    program_or_authority: Portfolio investments
+    amount_cad: 1800000000
+    as_of: '2026-09-30'
+    period: at 30 September 2026
+    basis: value of investments, rounded
+    source_id: ca_cgf_q3_2026_text
+    location: PDF p. 6
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_cgf_corp_plan_2026_text
+      location: PDF pp. 4, 12, 63
+    - source_id: ca_cgf_q3_2026_text
+      location: PDF pp. 6, 7
+    - source_id: ca_cgf_presentation_2026_text
+      location: PDF p. 4
+    - source_id: ca_cdev_ar_2025_text
+      location: p. 28
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Commitments are not payments. Budget 2026 proposes a wider mandate, which is not yet law.
+- institution_id: ca_cib
+  name: Canada Infrastructure Bank
+  acronym: CIB
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Crown corporation that invests in infrastructure that earns revenue and seeks private investment (Canada
+    Infrastructure Bank Act, s 6).
+  mandate_authority_ids:
+  - ca_cib_act
+  operational_functions:
+  - Lends to and invests in clean power, transit, trade, broadband and green infrastructure.
+  - Lends for Indigenous infrastructure and equity.
+  organizational_structure: The chief executive is Ehren Cory. The chair is Macky Tall. The Minister of Housing and Infrastructure
+    is responsible.
+  decision_authority: Its board and investment committee decide. The minister sets priorities.
+  governance_independence: Crown corporation with a chair and 8 to 11 directors. It is not an agent of the Crown, with listed
+    exceptions.
+  financial_authorities:
+  - The Minister of Finance may pay it up to $45 billion in total (s 23).
+  staffing:
+    count: 162
+    as_of: '2026-03-31'
+    basis: employees at 31 March 2026
+    source_id: ca_cib_ar_2026_text
+    location: PDF p. 66
+    note: 149 a year before.
+    verification_status: source_checked
+  operational_status: active
+  valid_from: '2017-06-22'
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-03-26'
+    change: The legal ceiling on payments to the bank rose to $45 billion.
+    source_id: ca_bill_45_1_c15_text
+    location: s 202
+  - date: '2026-11-05'
+    change: Budget 2026 proposed to move the bank to the finance minister and to give it the Indigenous loan guarantee program.
+    source_id: ca_budget_2026_text
+    location: PDF p. 324
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: statutory_ceiling
+    program_or_authority: Payments to the bank under its Act (s 23)
+    amount_cad: 45000000000
+    as_of: '2026-03-26'
+    period: total since the bank was set up
+    basis: ceiling on payments set by the Act
+    source_id: ca_cib_act_text
+    location: s 23
+    note: A legal ceiling and not spending.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: Money advanced on investments
+    amount_cad: 9021016000
+    as_of: '2026-09-30'
+    period: since the bank was set up
+    basis: cash advanced at 30 September 2026
+    source_id: ca_cib_q2_2027_text
+    location: PDF p. 26
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Investment commitments not yet advanced
+    amount_cad: 10754559000
+    as_of: '2026-09-30'
+    period: at 30 September 2026
+    basis: signed commitments of $19,775,575,000 less advances
+    source_id: ca_cib_q2_2027_text
+    location: PDF p. 26
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_cib_act_text
+      location: ss 3-8, 23
+    - source_id: ca_cib_ar_2026_text
+      location: PDF pp. 3, 5, 66
+    - source_id: ca_cib_q2_2027_text
+      location: PDF p. 26
+    - source_id: ca_org_cibbic_page
+      location: responsible minister
+    - source_id: ca_bill_45_1_c43_text
+      location: Division 48
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Commitments, advances and the legal ceiling are different measures. Budget 2026 changes to its minister and
+      role are proposed only.
+- institution_id: ca_citt
+  name: Canadian International Trade Tribunal
+  acronym: CITT
+  parent_id: null
+  institution_type: independent_regulatory_commission
+  functional_group: trade
+  statutory_mandate: Tribunal that inquires into injury from dumped or subsidised imports, safeguards and federal procurement
+    complaints (Canadian International Trade Tribunal Act, ss 3 and 16).
+  mandate_authority_ids:
+  - ca_citt_act
+  - ca_sima
+  operational_functions:
+  - Decides whether dumped or subsidised imports cause injury.
+  - Hears complaints about federal procurement.
+  - Reports on trade matters referred to it.
+  organizational_structure: The chairperson is Bree Jamieson-Holloway, appointed on 13 March 2026. The Minister of Finance
+    and National Revenue is responsible.
+  decision_authority: The Tribunal decides cases itself.
+  governance_independence: Independent tribunal with up to seven permanent members.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_citt_statute_text
+      location: ss 3, 16
+    - source_id: ca_sima_statute_text
+      location: s 42
+    - source_id: ca_org_citt_page
+      location: appointments
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_cmhc
+  name: Canada Mortgage and Housing Corporation
+  acronym: CMHC
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: National housing agency (Canada Mortgage and Housing Corporation Act, s 3).
+  mandate_authority_ids: []
+  operational_functions:
+  - Insures mortgages.
+  - Runs federal housing programs.
+  organizational_structure: The president is Coleen Volk. The Minister of Housing and Infrastructure is responsible.
+  decision_authority: Its board and managers decide within program terms.
+  governance_independence: Crown corporation and agent of the Crown.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_c_7_text
+      location: s 3
+    - source_id: ca_org_cmhc_page
+      location: appointments
+    - source_id: ca_bill_c20_text
+      location: Royal Assent
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_cnl
+  name: Canadian Nuclear Laboratories
+  acronym: CNL
+  parent_id: ca_aecl
+  institution_type: federal_laboratory_system
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Operator of the federal nuclear laboratories. It works under contract for Atomic Energy of Canada Limited.
+  mandate_authority_ids:
+  - ca_nuclear_energy_act
+  operational_functions:
+  - Runs nuclear research at Chalk River and other sites.
+  - Carries out clean-up of old nuclear sites.
+  decision_authority: Its managers run the sites under the contract. Atomic Energy of Canada Limited sets the work.
+  governance_independence: Private company working on sites owned by the Crown.
+  international_functions:
+  - research_collaboration
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: 2025-12
+    change: A new contractor, Nuclear Laboratory Partners of Canada Inc., took over its management.
+    source_id: ca_aecl_ar_2026_text
+    location: PDF p. 8
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_aecl_ar_2026_text
+      location: PDF p. 8
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Its own site was not available. This record rests on the annual report of Atomic Energy of Canada Limited.
+      No staff number is recorded.
+- institution_id: ca_cnsc
+  name: Canadian Nuclear Safety Commission
+  acronym: CNSC
+  parent_id: null
+  institution_type: independent_regulatory_commission
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Regulator of nuclear energy and materials (Nuclear Safety and Control Act, ss 8-9).
+  mandate_authority_ids:
+  - ca_nuclear_safety_control_act
+  operational_functions:
+  - Licenses nuclear facilities, uranium mines and reactors.
+  - Sets nuclear safety rules.
+  organizational_structure: The president is Pierre Tremblay. The Minister of Energy and Natural Resources is responsible.
+  decision_authority: The Commission decides on licences. Cabinet may give it broad policy directions (s 19).
+  governance_independence: Body corporate and agent of the Crown.
+  staffing:
+    count: 1050
+    as_of: '2026-03-31'
+    basis: full-time equivalents, 2025-26
+    source_id: ca_cnsc_drr_2025_26_page
+    location: people
+    note: 1,015 a year before.
+    verification_status: source_checked
+  international_functions:
+  - standards_cooperation
+  reporting_requirements: A 2026 order ended its separate annual report to Parliament.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-09-25'
+    change: An order ended its separate annual report to Parliament.
+    source_id: ca_reg_si_2026_55_text
+    location: whole order
+  - date: '2026-12-16'
+    change: A new law gives it the impact assessment of nuclear projects. The change takes effect by order.
+    source_id: ca_c39_2026_text
+    location: nuclear projects
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: historical_deployment
+    program_or_authority: Total spending
+    amount_cad: 196798708
+    as_of: '2026-03-31'
+    period: 2025-26
+    basis: actual spending, including internal services
+    source_id: ca_cnsc_drr_2025_26_page
+    location: spending
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_nsca_statute_text
+      location: ss 8, 9, 19
+    - source_id: ca_cnsc_drr_2025_26_page
+      location: results at a glance
+    - source_id: ca_org_cnsc_page
+      location: appointments
+    - source_id: ca_c39_2026_text
+      location: nuclear projects
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The new law on impact assessment of nuclear projects waits for an order.
+- institution_id: ca_competition_bureau
+  name: Competition Bureau
+  parent_id: ca_ised
+  institution_type: statutory_office_holder
+  functional_group: industrial_energy_policy
+  statutory_mandate: Office of the Commissioner of Competition, who administers and enforces the Competition Act (ss 7-8).
+  mandate_authority_ids: []
+  operational_functions:
+  - Reviews mergers.
+  - Investigates anti-competitive conduct.
+  organizational_structure: The interim commissioner is Jeanne Pratt, appointed on 25 March 2026. The Minister of Industry
+    is responsible.
+  decision_authority: The Commissioner investigates and brings cases. The Competition Tribunal and courts decide them.
+  governance_independence: The Commissioner is appointed by the Governor in Council.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_c_34_text
+      location: ss 7, 8
+    - source_id: ca_org_occp_page
+      location: appointments
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Act names the Commissioner and not the bureau. No staff number is recorded.
+- institution_id: ca_cra
+  name: Canada Revenue Agency
+  acronym: CRA
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: public_finance
+  statutory_mandate: Agency that supports the administration of federal tax law (Canada Revenue Agency Act, ss 4-6).
+  mandate_authority_ids:
+  - ca_ita_clean_technology_itc
+  - ca_ita_ctm_itc
+  - ca_ita_clean_electricity_itc
+  - ca_ita_clean_hydrogen_itc
+  - ca_ita_ccus_itc
+  - ca_ita_flow_through_shares
+  - ca_ita_cca
+  - ca_ita_zet_rate_reduction
+  - ca_ita_sred
+  operational_functions:
+  - Assesses tax returns and clean economy tax credits.
+  - Administers federal tax Acts for the minister.
+  organizational_structure: The Minister of Finance and National Revenue is responsible.
+  decision_authority: The Minister of National Revenue administers the Income Tax Act (s 220). The agency acts for the minister.
+  governance_independence: Body corporate and agent of the Crown, with a board of management.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_c_10_11_text
+      location: ss 4-6
+    - source_id: ca_income_tax_act_text
+      location: s 220
+    - source_id: ca_org_cra_page
+      location: responsible minister
+    - source_id: ca_hc_journals_90_page
+      location: Main Estimates
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_dfo
+  name: Fisheries and Oceans Canada
+  acronym: DFO
+  parent_id: null
+  institution_type: executive_department
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Department for sea coast and inland fisheries, harbours and marine sciences (Department of Fisheries
+    and Oceans Act, ss 2-4).
+  mandate_authority_ids: []
+  operational_functions:
+  - Reviews projects that affect fish and their habitat.
+  - Manages fisheries.
+  organizational_structure: The Minister of Fisheries is Joanne Thompson.
+  decision_authority: The minister decides within the law.
+  governance_independence: Government department under a minister.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2025-09-02'
+    change: An order moved the Canadian Coast Guard to the defence department.
+    source_id: ca_reg_si_2025_96_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_f_15_text
+      location: ss 2, 4
+    - source_id: ca_reg_si_2025_96_text
+      location: whole order
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Fisheries
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The role on fish habitat comes from the Fisheries Act, which is not cited here. No staff number is recorded.
+- institution_id: ca_dia
+  name: Defence Investment Agency
+  acronym: DIA
+  parent_id: ca_pspc
+  institution_type: sub_agency_office
+  functional_group: economic_national_security
+  statutory_mandate: Agency that leads major defence buying. Canadian law now creates a Crown corporation to take over this
+    work (Canadian Corporation for Defence Investment Act).
+  mandate_authority_ids:
+  - ca_defence_investment_agency_authority
+  - ca_defence_production_act
+  operational_functions:
+  - Runs large defence purchases.
+  - Works with industry on defence supply.
+  organizational_structure: The chief executive is Doug Guzman. The Secretary of State (Defence Procurement) is Stephen Fuhr.
+  decision_authority: Works under the powers of the public works minister until its functions move to the new corporation
+    by order.
+  governance_independence: Special operating agency within the public works department. The new corporation will be an agent
+    of the Crown.
+  international_functions:
+  - international_procurement
+  operational_status: active_restructured
+  valid_from: '2025-10-02'
+  as_of: '2026-12-28'
+  history:
+  - date: '2025-10-02'
+    change: The Prime Minister launched the agency.
+    source_id: ca_dia_launch_page
+    location: launch
+  - date: '2026-12-16'
+    change: Royal Assent for the Act that creates the corporation. The transfer of the agency waits for an order.
+    source_id: ca_c40_2026_text
+    location: ss 2, 48
+  - date: '2026-12-16'
+    change: An earlier version of the agency Act, passed the same day in another bill, was repealed.
+    source_id: ca_c40_2026_text
+    location: s 47
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_dia_launch_page
+      location: launch
+    - source_id: ca_c40_2026_text
+      location: ss 2, 47, 48
+    - source_id: ca_pspc_drr_2025_26_page
+      location: Defence Investment Agency
+    - source_id: ca_dia_home_page
+      location: home page
+    - source_id: ca_dia_leadership_page
+      location: leadership
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The agency's site gives 18 December 2026 for Royal Assent. The Act itself is dated 16 December 2026. No order
+      moving the agency into the corporation was found. No staff number is recorded.
+- institution_id: ca_dnd
+  name: Department of National Defence
+  acronym: DND
+  parent_id: null
+  institution_type: executive_department
+  functional_group: economic_national_security
+  statutory_mandate: Department for national defence. The minister manages the Canadian Forces (National Defence Act, ss 3-4).
+  mandate_authority_ids:
+  - ca_defence_production_act
+  operational_functions:
+  - Sets defence needs and funds defence equipment.
+  - Now holds the Canadian Coast Guard.
+  organizational_structure: The Minister of National Defence is David McGuinty.
+  decision_authority: The minister decides within the law and the approved budget. The public works minister holds contracting
+    powers under the Defence Production Act.
+  governance_independence: Government department under a minister.
+  international_functions:
+  - international_procurement
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2025-09-02'
+    change: An order moved the Canadian Coast Guard here from the fisheries department.
+    source_id: ca_reg_si_2025_96_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_n_5_text
+      location: ss 3, 4
+    - source_id: ca_reg_si_2025_96_text
+      location: whole order
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of National Defence
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_eccc
+  name: Environment and Climate Change Canada
+  acronym: ECCC
+  parent_id: null
+  institution_type: executive_department
+  functional_group: industrial_energy_policy
+  statutory_mandate: Department for the quality of the natural environment, weather, wildlife and related federal policy.
+    Its legal name is the Department of the Environment (Department of the Environment Act, ss 2-4).
+  mandate_authority_ids:
+  - ca_cepa_1999
+  - ca_methane_regs
+  - ca_coal_electricity_regs
+  - ca_clean_electricity_regs
+  - ca_clean_fuel_regs
+  - ca_vehicle_ghg_zev_regs
+  - ca_ggppa
+  - ca_net_zero_accountability_act
+  operational_functions:
+  - Administers the Canadian Environmental Protection Act, 1999 and its regulations.
+  - Runs the federal industrial carbon pricing system.
+  - Leads federal climate plans.
+  organizational_structure: The Minister of Environment, Climate Change and Nature is Julie Dabrusin.
+  decision_authority: The minister decides or recommends regulations to Cabinet.
+  governance_independence: Government department under a minister.
+  operational_status: active
+  as_of: '2026-12-28'
+  former_names:
+  - Environment Canada
+  history:
+  - date: '2026-07-30'
+    change: The Office of Energy Efficiency moved here from the natural resources department.
+    source_id: ca_reg_si_2026_43_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_e_10_text
+      location: ss 2-4
+    - source_id: ca_eccc_mandate_page
+      location: mandate and role
+    - source_id: ca_ggppa_statute_text
+      location: s 169
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Environment, Climate Change and Nature
+    - source_id: ca_reg_si_2026_43_text
+      location: whole order
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_edc
+  name: Export Development Canada
+  acronym: EDC
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: trade
+  statutory_mandate: Export credit agency. It supports Canadian export trade and business (Export Development Act, s 10).
+  mandate_authority_ids:
+  - ca_export_development_act
+  - ca_canada_account
+  operational_functions:
+  - Provides loans, insurance and guarantees to exporters and buyers.
+  - Administers the Canada Account on ministers' instructions.
+  organizational_structure: The chief executive is Alison Nankivell. The chair is Vivian Abdelmessih. The Minister of International
+    Trade is responsible.
+  decision_authority: Its board decides on its own account. Ministers decide on Canada Account deals.
+  governance_independence: Crown corporation and agent of the Crown, funded by its own income and borrowing.
+  financial_authorities:
+  - Borrowing is limited to 15 times its paid-in capital and retained earnings (s 14).
+  - The Canada Account is limited to $100 billion (s 24).
+  staffing:
+    count: 2200
+    as_of: '2025-12-31'
+    basis: employees, rounded
+    source_id: ca_edc_ar_2025_text
+    location: p. 5
+    verification_status: source_checked
+  international_functions:
+  - export_finance
+  - development_finance
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-11-05'
+    change: Budget 2026 proposed to merge it with the Business Development Bank of Canada.
+    source_id: ca_budget_2026_text
+    location: PDF p. 324
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: statutory_ceiling
+    program_or_authority: Canada Account (s 24)
+    amount_cad: 100000000000
+    as_of: '2026-12-28'
+    period: at any time
+    basis: limit on loans, commitments and contingent liabilities
+    source_id: ca_eda_statute_text
+    location: s 24
+    note: A legal ceiling and not spending.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Canada Account position against the limit
+    amount_cad: 47600000000
+    as_of: '2025-12-31'
+    period: at the end of 2025
+    basis: position under the Act, rounded
+    source_id: ca_edc_ar_2025_text
+    location: p. 166
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: Business facilitated
+    amount_cad: 135000000000
+    as_of: '2025-12-31'
+    period: '2025'
+    basis: trade and investment supported, rounded
+    source_id: ca_edc_ar_2025_text
+    location: p. 14
+    note: Business supported and not money lent.
+    verification_status: source_checked
+  - measure: funding_under_management
+    program_or_authority: Total assets
+    amount_cad: 75674000000
+    as_of: '2025-12-31'
+    period: at 31 December 2025
+    basis: balance sheet total on its own account
+    source_id: ca_edc_ar_2025_text
+    location: p. 85
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_eda_statute_text
+      location: ss 10, 14, 23, 24
+    - source_id: ca_edc_ar_2025_text
+      location: pp. 5, 14, 85, 166
+    - source_id: ca_org_edc_page
+      location: responsible minister
+    - source_id: ca_reg_si_93_108_text
+      location: whole order
+    - source_id: ca_bill_45_1_c43_text
+      location: Division 45
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A bill before Parliament would raise the Canada Account limit to $150 billion. Budget 2026 also proposes
+      a merger with the Business Development Bank of Canada. Neither is law.
+- institution_id: ca_esdc
+  name: Employment and Social Development Canada
+  acronym: ESDC
+  parent_id: null
+  institution_type: executive_department
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Department for employment, skills, labour and social programs (Department of Employment and Social Development
+    Act, ss 3-5).
+  mandate_authority_ids:
+  - ca_sustainable_jobs_act
+  operational_functions:
+  - Funds skills and training.
+  - Holds the Sustainable Jobs Secretariat since May 2026.
+  organizational_structure: The Minister of Jobs and Families is Patty Hajdu.
+  decision_authority: The minister decides within the law and the approved budget.
+  governance_independence: Government department under a minister.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-05-01'
+    change: This minister became the minister for the Canadian Sustainable Jobs Act, and the Sustainable Jobs Secretariat
+      moved here.
+    source_id: ca_sj_minister_si_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_h_5_7_text
+      location: ss 3, 5
+    - source_id: ca_sj_minister_si_text
+      location: whole order
+    - source_id: ca_reg_si_2026_17_text
+      location: whole order
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Jobs and Families
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_finance
+  name: Department of Finance Canada
+  parent_id: null
+  institution_type: executive_department
+  functional_group: public_finance
+  statutory_mandate: Department set up by the Financial Administration Act (s 14). The minister manages the Consolidated Revenue
+    Fund and federal financial affairs (s 15).
+  mandate_authority_ids:
+  - ca_constitution_supply_faa
+  - ca_customs_tariff
+  - ca_canada_account
+  - ca_indigenous_loan_guarantee_authority
+  - ca_cgf_authority
+  operational_functions:
+  - Prepares the federal budget.
+  - Develops tax and tariff policy and law.
+  - Manages federal borrowing.
+  - Oversees the Canada Development Investment Corporation group.
+  organizational_structure: The minister is François-Philippe Champagne, Minister of Finance and National Revenue.
+  decision_authority: The Minister of Finance decides or recommends to Cabinet. Parliament enacts tax law.
+  governance_independence: Government department under a minister.
+  financial_authorities:
+  - Management of the Consolidated Revenue Fund (Financial Administration Act, s 15).
+  international_functions:
+  - trade_negotiation
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-11-05'
+    change: Budget 2026 proposed to move responsibility for the Canada Infrastructure Bank to this minister.
+    source_id: ca_budget_2026_text
+    location: PDF p. 324
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_faa_act_text
+      location: ss 14, 15
+    - source_id: ca_finance_mandate_page
+      location: responsibilities
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Finance and National Revenue
+    - source_id: ca_org_cdev_page
+      location: responsible minister
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Budget 2026 proposes to give this minister responsibility for the Canada Infrastructure Bank. That change
+      is proposed only. No staff number is recorded.
+- institution_id: ca_findev
+  name: FinDev Canada
+  parent_id: ca_edc
+  institution_type: government_corporation
+  functional_group: trade
+  statutory_mandate: Canada's development finance institution. It is a subsidiary of Export Development Canada.
+  mandate_authority_ids:
+  - ca_export_development_act
+  operational_functions:
+  - Lends to and invests in private firms in developing countries.
+  organizational_structure: The Minister of International Trade is responsible for its parent.
+  decision_authority: Its board and managers decide on investments.
+  governance_independence: Wholly owned subsidiary of a Crown corporation.
+  international_functions:
+  - development_finance
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_findev_ar_2025_page
+      location: results
+    - source_id: ca_eda_statute_text
+      location: s 10
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: It reports in United States dollars, so no Canadian amount is recorded. It had US$2.1 billion of signed commitments
+      and 58 clients at 31 December 2025. No staff number is recorded.
+- institution_id: ca_gac
+  name: Global Affairs Canada
+  acronym: GAC
+  parent_id: null
+  institution_type: executive_department
+  functional_group: trade
+  statutory_mandate: Department for foreign relations, international trade and development. Its legal name is the Department
+    of Foreign Affairs, Trade and Development (its Act, ss 2, 3 and 10).
+  mandate_authority_ids:
+  - ca_export_import_permits_act
+  - ca_export_development_act
+  - ca_canada_account
+  - ca_cusma_implementation
+  operational_functions:
+  - Negotiates trade agreements.
+  - Issues export and import permits.
+  - Portfolio department for the export credit agencies.
+  organizational_structure: The Minister of Foreign Affairs is Anita Anand. The Minister of International Trade is Maninder
+    Sidhu.
+  decision_authority: The Minister of Foreign Affairs and the Minister of International Trade decide within their powers.
+  governance_independence: Government department under several ministers.
+  international_functions:
+  - trade_negotiation
+  - export_controls
+  - export_finance
+  - development_finance
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2025-05-13'
+    change: An order made the Minister of Foreign Affairs the minister for the Export and Import Permits Act.
+    source_id: ca_eipa_minister_si_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_f_27_5_text
+      location: ss 2, 3, 10
+    - source_id: ca_eipa_minister_si_text
+      location: whole order
+    - source_id: ca_cabinet_ministers_page
+      location: Foreign Affairs; International Trade
+    - source_id: ca_reg_si_2025_81_text
+      location: whole order
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The department's own page is not cited. No staff number is recorded.
+- institution_id: ca_granting_councils
+  name: Federal research granting agencies
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Group record for the federal bodies that fund university research. They include the Natural Sciences
+    and Engineering Research Council (its Act, ss 3-4) and the Canada Foundation for Innovation.
+  mandate_authority_ids: []
+  operational_functions:
+  - Fund university research, training and research equipment.
+  decision_authority: Each body decides on its own awards.
+  governance_independence: Separate federal bodies that answer to the Minister of Industry.
+  international_functions:
+  - research_collaboration
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_n_21_text
+      location: ss 3, 4
+    - source_id: ca_org_serc_page
+      location: appointments
+    - source_id: ca_org_cfi_page
+      location: responsible minister
+    - source_id: ca_hc_journals_90_page
+      location: Main Estimates
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A group record and not one legal body. The laws of the social science and health councils are not cited.
+      No staff number is recorded.
+- institution_id: ca_gsc_canmet
+  name: Geological Survey of Canada and CanmetENERGY
+  parent_id: ca_nrcan
+  institution_type: federal_laboratory_system
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Research groups inside Natural Resources Canada. The minister may do geological and technical surveys
+    (Resources and Technical Surveys Act).
+  mandate_authority_ids:
+  - ca_nrcan_act
+  operational_functions:
+  - Map minerals and geology.
+  - Run energy technology research.
+  decision_authority: The department decides on their work.
+  governance_independence: Part of a government department.
+  international_functions:
+  - research_collaboration
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_r_7_text
+      location: powers of the minister
+    - source_id: ca_nrcan_dept_act_text
+      location: s 6
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The department's own site is not cited. The Acts do not name these groups. No staff number is recorded.
+- institution_id: ca_hicc
+  name: Housing, Infrastructure and Communities Canada
+  acronym: HICC
+  parent_id: null
+  institution_type: executive_department
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Federal department for housing and public infrastructure. The Financial Administration Act lists it as
+    the Department of Housing, Infrastructure and Communities (Schedule I).
+  mandate_authority_ids:
+  - ca_cib_act
+  operational_functions:
+  - Funds public infrastructure and housing.
+  - Portfolio department for the Canada Infrastructure Bank.
+  organizational_structure: The Minister of Housing and Infrastructure is Gregor Robertson.
+  decision_authority: The minister decides within the approved budget.
+  governance_independence: Government department under a minister.
+  operational_status: active
+  as_of: '2026-12-28'
+  former_names:
+  - Infrastructure Canada
+  history:
+  - date: '2026-06-18'
+    change: The Build Canada Homes Act received Royal Assent. The new Crown corporation answers to the same minister.
+    source_id: ca_bill_c20_text
+    location: Royal Assent
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_faa_act_text
+      location: Schedule I
+    - source_id: ca_hicc_about_page
+      location: about
+    - source_id: ca_org_cibbic_page
+      location: responsible minister
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Housing and Infrastructure
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No Act of its own was found. No staff number is recorded.
+- institution_id: ca_iaac
+  name: Impact Assessment Agency of Canada
+  acronym: IAAC
+  parent_id: ca_eccc
+  institution_type: independent_agency
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Agency that runs federal impact assessments and advises the minister (Impact Assessment Act, ss 153-155).
+  mandate_authority_ids:
+  - ca_impact_assessment_act
+  operational_functions:
+  - Runs impact assessments of major projects.
+  - Coordinates consultation with Indigenous peoples.
+  organizational_structure: The president is Terence Hubbard. The Minister of Environment, Climate Change and Nature is responsible.
+  decision_authority: The minister or Cabinet decides whether a project is in the public interest. The agency assesses and
+    advises.
+  governance_independence: Federal agency that answers to the environment minister.
+  operational_status: active
+  as_of: '2026-12-28'
+  former_names:
+  - Canadian Environmental Assessment Agency
+  history:
+  - date: '2026-12-16'
+    change: The Building Canada Strong Act amended the Impact Assessment Act. The changes take effect by order.
+    source_id: ca_c39_2026_text
+    location: Impact Assessment Act changes
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_iaa_statute_text
+      location: ss 153-155
+    - source_id: ca_iaac_mandate_page
+      location: who we are
+    - source_id: ca_org_ipac_page
+      location: appointments
+    - source_id: ca_c39_2026_text
+      location: Impact Assessment Act changes
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: December 2026 changes to its Act wait for an order. No staff number is recorded.
+- institution_id: ca_iilgc
+  name: Canada Indigenous Loan Guarantee Corporation
+  acronym: CILGC
+  parent_id: ca_cdev
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Federal company that guarantees loans so that Indigenous groups can buy stakes in projects. It is a subsidiary
+    of the Canada Development Investment Corporation.
+  mandate_authority_ids:
+  - ca_indigenous_loan_guarantee_authority
+  operational_functions:
+  - Issues loan guarantees for Indigenous ownership of projects.
+  organizational_structure: The Minister of Finance is responsible.
+  decision_authority: It assesses applications. The Act gives the Minister of Finance the approval of terms.
+  governance_independence: Wholly owned subsidiary of a Crown corporation.
+  operational_status: active
+  valid_from: 2024-12
+  as_of: '2026-12-28'
+  history:
+  - date: 2024-12
+    change: The company was incorporated.
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 28
+  - date: 2025-03
+    change: The program doubled from $5 billion to $10 billion and opened to more sectors.
+    source_id: ca_cdev_corp_plan_2026_text
+    location: PDF p. 153
+  - date: 2025-07
+    change: The first guarantee was issued.
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 7
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: guarantee_ceiling
+    program_or_authority: Indigenous Loan Guarantee Program
+    amount_cad: 10000000000
+    as_of: '2025-12-31'
+    period: program total
+    basis: program size
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 7
+    note: The size of the program and not guarantees issued.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: First guarantee, for the Westcoast pipeline stake
+    amount_cad: 400000000
+    as_of: 2025-07
+    period: '2025'
+    basis: value of the guarantee issued
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 12
+    note: A guarantee and not a payment.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_cdev_ar_2025_text
+      location: PDF pp. 7, 12, 28
+    - source_id: ca_cdev_corp_plan_2026_text
+      location: PDF pp. 19, 153
+    - source_id: ca_bill_45_1_c43_text
+      location: ss 630-638
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A bill before Parliament would dissolve the company and move its work to the Canada Infrastructure Bank.
+      It is not law. The order that raised the program to $10 billion was not found. No staff number is recorded.
+- institution_id: ca_isc_cirnac
+  name: Indigenous Services Canada and Crown-Indigenous Relations and Northern Affairs Canada
+  parent_id: null
+  institution_type: executive_department
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Two departments shown together. One supports services for First Nations, Inuit and Métis (Department
+    of Indigenous Services Act, ss 3-6). The other handles Crown-Indigenous relations and northern affairs.
+  mandate_authority_ids: []
+  operational_functions:
+  - Funds services and infrastructure in Indigenous communities.
+  - Handles treaties, rights and northern affairs.
+  organizational_structure: The Minister of Indigenous Services is Mandy Gull-Masty. The Minister of Crown-Indigenous Relations
+    is Rebecca Alty. The Minister of Northern and Arctic Affairs is Rebecca Chartrand.
+  decision_authority: Each minister decides within the law and the approved budget.
+  governance_independence: Two government departments under three ministers.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_i_7_88_text
+      location: ss 3, 6
+    - source_id: ca_cabinet_ministers_page
+      location: Indigenous Services; Crown-Indigenous Relations; Northern and Arctic Affairs
+    - source_id: ca_hc_journals_90_page
+      location: Main Estimates
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Act of the second department is not cited. No staff number is recorded.
+- institution_id: ca_ised
+  name: Innovation, Science and Economic Development Canada
+  acronym: ISED
+  parent_id: null
+  institution_type: executive_department
+  functional_group: industrial_energy_policy
+  statutory_mandate: Department for industry, technology, trade and commerce in Canada, science, investment and small business.
+    Its legal name is the Department of Industry (Department of Industry Act, ss 2-5).
+  mandate_authority_ids:
+  - ca_ised_act
+  - ca_investment_canada_act
+  operational_functions:
+  - Runs industrial support programs.
+  - Administers the Investment Canada Act.
+  - Supports the Minister of Artificial Intelligence and Digital Innovation.
+  organizational_structure: The Minister of Industry is Mélanie Joly. The Minister of Artificial Intelligence and Digital
+    Innovation is Evan Solomon.
+  decision_authority: The Minister of Industry decides within the law and the approved budget.
+  governance_independence: Government department under a minister.
+  international_functions:
+  - investment_screening
+  - technology_partnership
+  operational_status: active
+  as_of: '2026-12-28'
+  former_names:
+  - Industry Canada
+  history:
+  - date: '2025-07-03'
+    change: An order named the department to support the Minister of Artificial Intelligence and Digital Innovation.
+    source_id: ca_reg_si_2025_91_text
+    location: whole order
+  - date: '2026-07-16'
+    change: The branch that manages industrial and technological benefits in defence buying moved to the public works department,
+      except its research directorate.
+    source_id: ca_reg_si_2026_42_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_industry_act_text
+      location: ss 2-5
+    - source_id: ca_ica_statute_text
+      location: s 4
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Industry
+    - source_id: ca_reg_si_2025_91_text
+      location: whole order
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_mpo
+  name: Major Projects Office
+  acronym: MPO
+  parent_id: ca_pco
+  institution_type: sub_agency_office
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Office that is the single point of contact for projects of national interest. The Building Canada Act
+    lets such an office be set up (s 20).
+  mandate_authority_ids:
+  - ca_building_canada_act
+  operational_functions:
+  - Helps structure and finance major projects.
+  - Coordinates federal reviews and approvals of major projects.
+  - Point of contact for proponents, provinces and Indigenous peoples.
+  organizational_structure: Head office in Calgary, with offices in Ottawa, Toronto, Montreal and Whitehorse. The chief executive
+    is Dawn Farrell. The minister is Dominic LeBlanc.
+  decision_authority: Advises and coordinates. Cabinet lists projects and the responsible minister sets conditions under the
+    Building Canada Act.
+  governance_independence: Special operating agency supported by the Privy Council Office. It is not a separate legal person.
+  operational_status: active
+  valid_from: 2025-08
+  as_of: '2026-12-28'
+  history:
+  - date: 2025-08
+    change: The office was set up.
+    source_id: ca_mpo_about_page
+    location: about the office
+  - date: '2026-12-03'
+    change: A separate Crown corporation, Major Projects Infrastructure Canada Inc., was placed under the Minister of Public
+      Works and Government Services. Dawn Farrell chairs it.
+    source_id: ca_reg_si_2026_82_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_mpo_about_page
+      location: about the office
+    - source_id: ca_bca_statute_text
+      location: s 20
+    - source_id: ca_org_mpic_page
+      location: profile
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Act does not use the name of this office. No staff number is recorded.
+- institution_id: ca_net_zero_advisory_body
+  name: Net-Zero Advisory Body
+  acronym: NZAB
+  parent_id: ca_eccc
+  institution_type: interagency_body
+  functional_group: evaluation_oversight
+  statutory_mandate: Advisory body on how Canada can reach net-zero emissions by 2050 (Canadian Net-Zero Emissions Accountability
+    Act, ss 20-21).
+  mandate_authority_ids:
+  - ca_net_zero_accountability_act
+  operational_functions:
+  - Advises the environment minister on targets and plans.
+  - Hears from the public.
+  organizational_structure: The co-chair is Robert Hornung, whose term ends on 31 December 2026. The other co-chair seat is
+    empty.
+  decision_authority: It advises only.
+  governance_independence: Members are appointed by the Governor in Council and work part time.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-12-09'
+    change: A new member was appointed. Two others joined in September and November 2026.
+    source_id: ca_org_neto_page
+    location: appointments
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_cnzeaa_statute_text
+      location: ss 20, 21
+    - source_id: ca_org_neto_page
+      location: appointments
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Its secretariat and budget are not recorded. No staff number is recorded.
+- institution_id: ca_nrc
+  name: National Research Council of Canada
+  acronym: NRC
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Federal research organisation (National Research Council Act, ss 3-5).
+  mandate_authority_ids:
+  - ca_nrc_act
+  operational_functions:
+  - Runs federal laboratories.
+  - Supports technology firms through its industry program.
+  organizational_structure: The president is Mitch Davies. The Minister of Industry is responsible.
+  decision_authority: Its president and council decide.
+  governance_independence: Agent of the Crown under the Minister of Industry.
+  international_functions:
+  - research_collaboration
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2024-06-04'
+    change: The Government announced that clean technology funding would move here from Sustainable Development Technology
+      Canada.
+    source_id: ca_sdtc_governance_2024_page
+    location: announcement
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_nrc_statute_text
+      location: ss 3-5
+    - source_id: ca_org_nrc_page
+      location: appointments
+    - source_id: ca_sdtc_governance_2024_page
+      location: announcement
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Its own site is not cited. Details of the industry program are not confirmed from an official page. No staff
+      number is recorded.
+- institution_id: ca_nrcan
+  name: Natural Resources Canada
+  acronym: NRCan
+  parent_id: null
+  institution_type: executive_department
+  functional_group: industrial_energy_policy
+  statutory_mandate: Department for energy, minerals and metals, forests and earth sciences. Its legal name is the Department
+    of Natural Resources (Department of Natural Resources Act, ss 2-6).
+  mandate_authority_ids:
+  - ca_nrcan_act
+  - ca_energy_efficiency_act
+  - ca_nuclear_energy_act
+  - ca_nuclear_liability_act
+  - ca_offshore_accord_acts
+  operational_functions:
+  - Runs energy and critical minerals programs.
+  - Checks technical matters for some clean economy tax credits.
+  - Portfolio department for the energy and nuclear regulators.
+  organizational_structure: The Minister of Energy and Natural Resources is Tim Hodgson.
+  decision_authority: The minister decides within the law and the approved budget.
+  governance_independence: Government department under a minister.
+  international_functions:
+  - critical_minerals_agreement
+  - technology_partnership
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-05-01'
+    change: The Sustainable Jobs Secretariat moved to the employment department.
+    source_id: ca_reg_si_2026_17_text
+    location: whole order
+  - date: '2026-07-30'
+    change: The Office of Energy Efficiency moved to the environment department.
+    source_id: ca_reg_si_2026_43_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_nrcan_dept_act_text
+      location: ss 2-6
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Energy and Natural Resources
+    - source_id: ca_income_tax_act_text
+      location: ss 127.44, 127.45, 127.48
+    - source_id: ca_reg_si_2026_43_text
+      location: whole order
+    - source_id: ca_reg_si_2026_17_text
+      location: whole order
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The department's own site is not cited. The Act still names the Minister of Natural Resources; the title
+      in use is Minister of Energy and Natural Resources. No staff number is recorded.
+- institution_id: ca_nwmo
+  name: Nuclear Waste Management Organization
+  acronym: NWMO
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Not-for-profit body set up by nuclear power companies, as the Nuclear Fuel Waste Act requires (s 6).
+  mandate_authority_ids:
+  - ca_nuclear_fuel_waste_act
+  operational_functions:
+  - Plans the long-term storage of used nuclear fuel.
+  - Works on other high-level and intermediate-level waste.
+  decision_authority: Its board decides. Cabinet chose the general approach under the Act.
+  governance_independence: Funded by waste owners and separate from the Government.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_nfwa_text
+      location: ss 6, 12
+    - source_id: ca_nwmo_about_page
+      location: who we are
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_oag
+  name: Office of the Auditor General of Canada
+  acronym: OAG
+  parent_id: null
+  institution_type: statutory_office_holder
+  functional_group: evaluation_oversight
+  statutory_mandate: Office that audits federal bodies for Parliament (Auditor General Act, ss 3-7).
+  mandate_authority_ids:
+  - ca_auditor_general_act
+  - ca_net_zero_accountability_act
+  operational_functions:
+  - Audits the accounts of Canada.
+  - Reports on how programs are run.
+  - Houses the Commissioner of the Environment and Sustainable Development.
+  organizational_structure: The Auditor General is Karen Hogan.
+  decision_authority: The Auditor General decides what to audit and report.
+  governance_independence: Officer of Parliament, independent of the Government.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_aga_statute_text
+      location: ss 3, 5, 7
+    - source_id: ca_org_oag_page
+      location: appointments
+    - source_id: ca_cnzeaa_statute_text
+      location: s 24
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_offshore_regulators
+  name: Canada-Newfoundland and Labrador and Canada-Nova Scotia Offshore Energy Regulators
+  parent_id: null
+  institution_type: intergovernmental_body
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Two joint federal and provincial regulators of offshore energy. Federal and provincial Acts set them
+    up together (s 9 of each federal Act).
+  mandate_authority_ids:
+  - ca_offshore_accord_acts
+  operational_functions:
+  - License and oversee offshore oil and gas.
+  - Regulate offshore renewable energy.
+  organizational_structure: The chief executives are Scott Tessier (Newfoundland and Labrador) and Christine Bonnell-Eisnor
+    (Nova Scotia).
+  decision_authority: Each board decides. Federal and provincial ministers can review some key decisions.
+  governance_independence: Joint boards, separate from both governments. The first has seven members and the second has five.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_nl_accord_statute_text
+      location: ss 9, 10
+    - source_id: ca_ns_accord_statute_text
+      location: ss 9, 10
+    - source_id: ca_org_cfo_page
+      location: appointments
+    - source_id: ca_org_cno_page
+      location: appointments
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A group record for two separate bodies. No staff number is recorded.
+- institution_id: ca_on_building_ontario_fund
+  name: Building Ontario Fund
+  acronym: BOF
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Provincial infrastructure investment body. It lists the Darlington New Nuclear Project among its investments.
+  mandate_authority_ids: []
+  operational_functions:
+  - Invests in infrastructure with private and Indigenous investors.
+  - Runs an Indigenous financing program.
+  decision_authority: Its board of directors.
+  governance_independence: Provincial agency with its own board.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_on_bof_page
+      location: investment highlights
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Ontario
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Act that sets up the fund was not found, so no law is cited.
+- institution_id: ca_on_government
+  name: Government of Ontario
+  acronym: null
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: Provincial government. Under the Constitution it controls most natural resources and electricity in the
+    province. Ministries act under their own Acts.
+  mandate_authority_ids:
+  - ca_on_electricity_act_1998
+  - ca_on_special_economic_zones_act_2025
+  - ca_on_mining_act
+  - ca_on_development_corporations_act
+  operational_functions:
+  - 'Ministry of Energy and Mines: energy policy, mines, critical minerals strategy, directives to the system operator.'
+  - 'Ministry of Economic Development, Job Creation and Trade: support for auto, battery and processing plants, with Invest
+    Ontario.'
+  - 'Ministry of Finance: provincial tax credits and the Ontario mining tax measures.'
+  decision_authority: Ministers and the Lieutenant Governor in Council.
+  governance_independence: Government of the province, answerable to its legislature.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings:
+    - Government of Ontario
+    - Ontario Ministry of Mines
+    - Ontario
+  provenance:
+    sources:
+    - source_id: ca_on_medjct_page
+      location: main text
+    - source_id: ca_on_medt_act_text
+      location: ss 5-6
+    - source_id: ca_on_electricity_act_text
+      location: s 25.32
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Ontario
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The division of tasks between ministries is a summary, not a full list.
+- institution_id: ca_on_ieso
+  name: Independent Electricity System Operator
+  acronym: IESO
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Runs the Ontario power system and signs supply contracts under the Electricity Act, 1998. The Minister
+    may direct it to buy supply, capacity and storage (s 25.32).
+  mandate_authority_ids:
+  - ca_on_electricity_act_1998
+  operational_functions:
+  - Runs the grid and the electricity market.
+  - Runs competitive purchases of power, capacity and storage.
+  - Runs the Hydrogen Innovation Fund.
+  decision_authority: Its board. The Minister can issue directives with approval of the Lieutenant Governor in Council.
+  governance_independence: Statutory corporation outside the ministry, subject to ministerial directives.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_on_electricity_act_text
+      location: s 25.32
+    - source_id: ca_on_ieso_lt2_page
+      location: main text
+    - source_id: ca_on_hydrogen_fund_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Ontario
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+- institution_id: ca_on_oeb
+  name: Ontario Energy Board
+  acronym: OEB
+  parent_id: null
+  institution_type: independent_regulatory_commission
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Energy regulator of Ontario under the Ontario Energy Board Act, 1998. The Act sets its objectives for
+    electricity and gas (ss 1-2).
+  mandate_authority_ids:
+  - ca_on_electricity_act_1998
+  operational_functions:
+  - Regulates electricity and gas rates and licences.
+  - Hears applications for transmission lines.
+  decision_authority: Commissioners and panels.
+  governance_independence: Independent regulator with its own board of directors, chief executive and commissioners.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_on_oeb_act_text
+      location: ss 1-4.3
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Ontario
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The website of the Board did not respond. The functions are taken from its Act.
+- institution_id: ca_on_opg
+  name: Ontario Power Generation
+  acronym: OPG
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: industrial_energy_policy
+  statutory_mandate: Power producer owned by the Province of Ontario. It leads the Darlington New Nuclear Project.
+  mandate_authority_ids:
+  - ca_on_electricity_act_1998
+  operational_functions:
+  - Runs nuclear, hydro and gas stations.
+  - Builds the first small modular reactors at Darlington.
+  - Refurbishes the Pickering station.
+  decision_authority: Its board, with the Province as sole shareholder.
+  governance_independence: Provincial Crown corporation.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_on_release_1007658_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Ontario
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Ownership and functions beyond the Darlington project are not checked against its own papers. Its federal
+      nuclear licences are described in the federal records.
+- institution_id: ca_parliament_services
+  name: Library of Parliament and parliamentary research services
+  parent_id: null
+  institution_type: legislative_branch_agency
+  functional_group: evaluation_oversight
+  statutory_mandate: Library and research service for both Houses of Parliament (Parliament of Canada Act, s 75).
+  mandate_authority_ids: []
+  operational_functions:
+  - Prepares research and bill summaries for members and committees.
+  organizational_structure: The Parliamentary Librarian is Christine Ivory.
+  decision_authority: It informs Parliament and makes no policy decisions.
+  governance_independence: Serves the Senate and the House of Commons. The Speakers of both Houses direct it.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_poca_statute_text
+      location: s 75
+    - source_id: ca_org_lib_page
+      location: appointments
+    - source_id: ca_hc_journals_90_page
+      location: Main Estimates
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_pbo
+  name: Office of the Parliamentary Budget Officer
+  acronym: PBO
+  parent_id: null
+  institution_type: statutory_office_holder
+  functional_group: evaluation_oversight
+  statutory_mandate: Office that gives Parliament independent analysis of federal finances and the economy (Parliament of
+    Canada Act, ss 79.01-79.2).
+  mandate_authority_ids:
+  - ca_parliament_of_canada_act_pbo
+  operational_functions:
+  - Publishes fiscal outlooks and cost estimates.
+  - Costs proposals for members and committees.
+  organizational_structure: The Parliamentary Budget Officer is Annette Ryan.
+  decision_authority: The officer decides how to do the work within a yearly plan.
+  governance_independence: Officer of Parliament, independent of the Government.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_poca_statute_text
+      location: ss 79.01, 79.2
+    - source_id: ca_org_opbo_page
+      location: appointments
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_pco
+  name: Privy Council Office
+  acronym: PCO
+  parent_id: null
+  institution_type: executive_office_component
+  functional_group: executive_coordination
+  statutory_mandate: Department that supports the Prime Minister and Cabinet. The Major Projects Office operates with its
+    support.
+  mandate_authority_ids:
+  - ca_building_canada_act
+  operational_functions:
+  - Supports Cabinet and its committees.
+  - Supports the Major Projects Office.
+  organizational_structure: The President of the King's Privy Council for Canada is Dominic LeBlanc. He is also responsible
+    for trade with the United States, intergovernmental affairs, internal trade and One Canadian Economy.
+  decision_authority: Advises. The Prime Minister, Cabinet and the President of the King's Privy Council decide.
+  governance_independence: Central agency under the Prime Minister.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2025-07-03'
+    change: An order made the President of the King's Privy Council the minister for the Building Canada Act.
+    source_id: ca_bca_minister_si_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_mpo_about_page
+      location: about the office
+    - source_id: ca_cabinet_ministers_page
+      location: President of the King's Privy Council
+    - source_id: ca_bca_minister_si_text
+      location: whole order
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No founding Act was found for the office. No staff number is recorded.
+- institution_id: ca_provincial_audit
+  name: Provincial Auditors General
+  acronym: null
+  parent_id: null
+  institution_type: statutory_office_holder
+  functional_group: evaluation_oversight
+  statutory_mandate: Auditors that report to provincial legislatures on public money. The Auditor General of Québec reported
+    on state investments in companies in June 2026.
+  mandate_authority_ids: []
+  operational_functions:
+  - Financial and performance audits of provincial bodies.
+  - The Quebec audit of June 2026 reviewed 29 support files in 11 battery sector companies.
+  decision_authority: Each Auditor General decides what to audit within the law.
+  governance_independence: Independent officers of the legislatures.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_qc_vgq_investments_audit_text
+      location: pp. 1-38
+    - source_id: ca_qc_vgq_home_page
+      location: main text
+    - source_id: ca_on_auditor_general_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada (provinces, territories and local government)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: One record for several offices. The offices of Alberta and British Columbia were not checked.
+- institution_id: ca_pspc
+  name: Public Services and Procurement Canada
+  acronym: PSPC
+  parent_id: null
+  institution_type: executive_department
+  functional_group: executive_coordination
+  statutory_mandate: Federal department for buying goods and services and for federal property. Its legal name is the Department
+    of Public Works and Government Services (its Act, ss 3-6).
+  mandate_authority_ids:
+  - ca_defence_production_act
+  - ca_procurement_buy_canadian
+  operational_functions:
+  - Buys goods and services for federal bodies.
+  - Applies the Buy Canadian policy.
+  - Holds powers over defence supply.
+  organizational_structure: The Minister of Government Transformation, Public Works and Procurement is Joël Lightbound.
+  decision_authority: The minister decides within the law. Departments that need the goods fund them.
+  governance_independence: Government department under a minister.
+  staffing:
+    count: 18432
+    as_of: '2026-03-31'
+    basis: full-time equivalents, 2025-26
+    source_id: ca_pspc_drr_2025_26_page
+    location: results at a glance
+    verification_status: source_checked
+  international_functions:
+  - international_procurement
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-07-16'
+    change: The industrial and technological benefits branch moved here from the industry department.
+    source_id: ca_reg_si_2026_42_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: historical_deployment
+    program_or_authority: Total spending
+    amount_cad: 6152293431
+    as_of: '2026-03-31'
+    period: 2025-26
+    basis: actual spending, including internal services
+    source_id: ca_pspc_drr_2025_26_page
+    location: results at a glance
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_act_p_38_2_text
+      location: ss 3-6
+    - source_id: ca_dpa_statute_text
+      location: ss 10, 12, 16
+    - source_id: ca_pspc_drr_2025_26_page
+      location: results at a glance
+    - source_id: ca_cabinet_ministers_page
+      location: Government Transformation, Public Works and Procurement
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: New Defence Production Act powers were enacted in December 2026 and take effect by order.
+- institution_id: ca_qc_government
+  name: Government of Quebec
+  acronym: null
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: Provincial government. It controls natural resources in the province and owns Hydro-Québec and Investissement
+    Québec.
+  mandate_authority_ids:
+  - ca_qc_energy_board_and_hydro_acts
+  - ca_qc_zev_act
+  - ca_qc_cap_and_trade_regulation
+  - ca_qc_taxation_act_credits
+  operational_functions:
+  - 'Ministère du Développement économique, de l’Innovation et de l’Énergie: industry and energy policy, and government mandates
+    given to Investissement Québec.'
+  - 'Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de
+    la Faune et des Parcs: carbon market, electric vehicle rules and the climate fund.'
+  - 'Ministère des Finances: tax credits.'
+  decision_authority: Ministers and the government in council.
+  governance_independence: Government of the province, answerable to its legislature.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-10-21'
+    change: New cabinet after the general election of 5 October 2026. The economy ministry took a new name.
+    source_id: ca_qc_cabinet_2026_page
+    location: whole release
+  external_ids:
+    ips_owner_strings:
+    - Government of Quebec
+  provenance:
+    sources:
+    - source_id: ca_qc_cabinet_list_page
+      location: main text
+    - source_id: ca_qc_economy_ministry_page
+      location: main text
+    - source_id: ca_qc_environment_ministry_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Quebec
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Policy statements made before the change of government in October 2026 may be revised.
+- institution_id: ca_qc_hydro_quebec
+  name: Hydro-Québec
+  acronym: null
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: industrial_energy_policy
+  statutory_mandate: State power company of Quebec. It produces, moves and sells electricity.
+  mandate_authority_ids:
+  - ca_qc_energy_board_and_hydro_acts
+  operational_functions:
+  - Runs hydro power, transmission and distribution.
+  - Buys wind power through calls for tenders.
+  - Runs efficiency programs such as LogisVert.
+  decision_authority: Its board, under directions of the government.
+  governance_independence: State company owned by the province.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_qc_green_plan_2026_text
+      location: Hydro-Québec programs
+    - source_id: ca_nl_churchill_falls_release_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Quebec
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The website of the company does not open from outside Canada. Its plan and legal status are not checked against
+      its own papers.
+- institution_id: ca_qc_investissement_quebec
+  name: Investissement Québec
+  acronym: null
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: State investment company of Quebec. It makes its own investments and also carries out mandates that the
+    government gives it through public funds.
+  mandate_authority_ids:
+  - ca_qc_investissement_quebec_act
+  operational_functions:
+  - Loans, guarantees, debentures and shares for firms.
+  - Carries out government mandates paid by the Fonds du développement économique.
+  - Manages the fund Capital ressources naturelles et énergie.
+  decision_authority: Its board for its own investments. The government for mandates.
+  governance_independence: State company with its own board under a government minister.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings:
+    - Investissement Quebec
+  financial_position:
+  - measure: historical_deployment
+    program_or_authority: Files in 11 companies reviewed by the provincial audit
+    amount_cad: 1877295149
+    as_of: '2025-09-30'
+    period: 1 April 2020 to 30 September 2025
+    basis: Money paid out, all forms of support
+    source_id: ca_qc_vgq_investments_audit_text
+    location: pp. 36-38
+    note: 'Authorised amount for the same files: CAD 2,204,454,778. The audit covers selected battery sector files, not the
+      whole portfolio.'
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_qc_vgq_investments_audit_text
+      location: pp. 36-38
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Quebec
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The site of the company could not be read. The roles are taken from the 2026 audit.
+- institution_id: ca_rdas
+  name: Regional development agencies
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Group record for the seven federal agencies that support regional economies. They cover Atlantic Canada,
+    Quebec, Southern Ontario, Northern Ontario, the Prairies, British Columbia and the North.
+  mandate_authority_ids:
+  - ca_regional_development_acts
+  operational_functions:
+  - Fund firms and regional projects.
+  - Deliver parts of national support programs in their regions.
+  organizational_structure: The ministers are Mélanie Joly (Quebec), Sean Fraser (Atlantic), Evan Solomon (Southern Ontario)
+    and Patty Hajdu (Northern Ontario). For the West and North they are Eleanor Olszewski (Prairies), Gregor Robertson (British
+    Columbia) and Rebecca Chartrand (North).
+  decision_authority: Each minister or agency head decides on awards.
+  governance_independence: Federal agencies under different ministers.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_cabinet_ministers_page
+      location: ministers responsible for the agencies
+    - source_id: ca_act_e_1_3_text
+      location: whole Act
+    - source_id: ca_hc_journals_90_page
+      location: Main Estimates
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A group record. The laws of only some agencies are cited. No staff number is recorded.
+- institution_id: ca_sdtc
+  name: Sustainable Development Technology Canada
+  acronym: SDTC
+  parent_id: null
+  institution_type: independent_agency
+  functional_group: innovation_workforce_regional
+  statutory_mandate: Foundation that funded clean technology. Its Act calls it the Canada Foundation for Sustainable Development
+    Technology.
+  mandate_authority_ids: []
+  operational_functions:
+  - Funded clean technology projects before its programs moved.
+  decision_authority: Its board decided on funding before the move.
+  governance_independence: Not-for-profit body funded by the Government.
+  operational_status: active_restructured
+  as_of: '2026-12-28'
+  history:
+  - date: '2024-06-04'
+    change: The Government named a new board and said the programs would move to the National Research Council.
+    source_id: ca_sdtc_governance_2024_page
+    location: announcement
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_c_5_5_text
+      location: whole Act
+    - source_id: ca_sdtc_governance_2024_page
+      location: announcement
+    - source_id: ca_sdtc_qp_note_2024_page
+      location: note
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The Government said in 2024 that its programs would move to the National Research Council. The end date of
+      the move is not confirmed. Its Act is still in the statutes.
+- institution_id: ca_sk_government
+  name: Government of Saskatchewan
+  acronym: null
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: Provincial government. It runs its own carbon pricing for industry, methane rules and incentives for
+    oil, gas and minerals.
+  mandate_authority_ids:
+  - ca_sk_powers
+  operational_functions:
+  - 'Ministry of Environment: performance standards and the Saskatchewan Technology Fund.'
+  - 'Ministry of Energy and Resources: oil, gas and mineral incentives and methane rules.'
+  decision_authority: Ministers and the Lieutenant Governor in Council.
+  governance_independence: Government of the province, answerable to its legislature.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sk_ministries_page
+      location: main text
+    - source_id: ca_sk_obps_page
+      location: main text
+    - source_id: ca_sk_oil_gas_incentives_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Saskatchewan
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+- institution_id: ca_standards_council
+  name: Standards Council of Canada
+  acronym: SCC
+  parent_id: null
+  institution_type: government_corporation
+  functional_group: trade
+  statutory_mandate: Crown corporation that promotes voluntary standards (Standards Council of Canada Act, ss 3-4).
+  mandate_authority_ids: []
+  operational_functions:
+  - Accredits standards and testing bodies.
+  - Represents Canada in international standards bodies.
+  organizational_structure: The chief executive is Chantal Guay.
+  decision_authority: Its council and managers decide.
+  governance_independence: Crown corporation. The Minister of Industry is responsible.
+  international_functions:
+  - standards_cooperation
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_s_16_text
+      location: ss 3, 4
+    - source_id: ca_org_sccccn_page
+      location: appointments
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_strong_fund
+  name: Canada Strong Fund
+  parent_id: ca_cdev
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: New federal investment fund. Its company is a subsidiary of the Canada Development Investment Corporation
+    for now. A bill before Parliament would give it its own Act.
+  mandate_authority_ids: []
+  operational_functions:
+  - Meant to invest alongside private investors in Canadian projects and firms.
+  organizational_structure: The first chief executive is Karen Karniol-Tambour, announced on 9 November 2026.
+  decision_authority: Its board and chief executive will decide on investments. The full rules are in a bill that is not yet
+    law.
+  governance_independence: Interim subsidiary of a Crown corporation.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2026-04-27'
+    change: The Government announced the fund.
+    source_id: ca_strong_fund_backgrounder_page
+    location: backgrounder
+  - date: '2026-11-09'
+    change: The Prime Minister announced its chief executive.
+    source_id: ca_strong_fund_ceo_page
+    location: news release
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_strong_fund_backgrounder_page
+      location: backgrounder
+    - source_id: ca_strong_fund_ceo_page
+      location: news release
+    - source_id: ca_bill_45_1_c43_text
+      location: Division 49
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The first $25 billion over three years was announced. No Act providing it was found. The date the company
+      was set up was not found. No staff number is recorded.
+- institution_id: ca_sub_local
+  name: Territories, municipalities and other provinces
+  acronym: null
+  parent_id: null
+  institution_type: subnational_category
+  functional_group: subnational
+  statutory_mandate: 'Other governments below the federal level that touch industrial policy: the three territories, municipalities
+    and provinces without their own record.'
+  mandate_authority_ids: []
+  operational_functions:
+  - Local planning, land and services for plants.
+  - Vehicle and building rebates in some places.
+  decision_authority: Each government for itself.
+  governance_independence: Separate governments.
+  operational_status: active
+  valid_from: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: neis_can_subsidy_ledger
+      location: records 004 to 008 and 215
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada (provinces, territories and local government)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: A grouped record. Territories and Manitoba were not studied one by one.
+- institution_id: ca_supreme_court
+  name: Supreme Court of Canada
+  parent_id: null
+  institution_type: statutory_office_holder
+  functional_group: evaluation_oversight
+  statutory_mandate: Highest court of Canada (Supreme Court Act, ss 3-4).
+  mandate_authority_ids:
+  - ca_constitution_division_powers
+  operational_functions:
+  - Decides appeals.
+  - Rules on whether laws fit the division of powers.
+  decision_authority: The court decides cases. It has a chief justice and eight other judges.
+  governance_independence: Independent court. It is not part of Parliament or the Government.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_s_26_text
+      location: ss 3, 4
+    - source_id: ca_org_scc_page
+      location: profile
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_tbs
+  name: Treasury Board of Canada Secretariat
+  acronym: TBS
+  parent_id: null
+  institution_type: executive_office_component
+  functional_group: executive_coordination
+  statutory_mandate: Supports the Treasury Board, a committee of the Privy Council set up by the Financial Administration
+    Act (s 5). The Board acts on financial management, spending plans and government administration (s 7).
+  mandate_authority_ids:
+  - ca_constitution_supply_faa
+  - ca_appropriation_acts
+  - ca_procurement_buy_canadian
+  operational_functions:
+  - Prepares the Estimates laid before Parliament.
+  - Sets federal rules on spending, contracts and staffing.
+  organizational_structure: The President of the Treasury Board is Shafqat Ali.
+  decision_authority: The Treasury Board decides. The secretariat advises and administers.
+  governance_independence: Central agency under the President of the Treasury Board.
+  operational_status: active
+  as_of: '2026-12-28'
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_faa_act_text
+      location: ss 5, 7
+    - source_id: ca_cabinet_ministers_page
+      location: President of the Treasury Board
+    - source_id: ca_hc_journals_90_page
+      location: Main Estimates
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No staff number is recorded.
+- institution_id: ca_tc
+  name: Transport Canada
+  acronym: TC
+  parent_id: null
+  institution_type: executive_department
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Department for transport by land, sea and air (Department of Transport Act, s 3).
+  mandate_authority_ids:
+  - ca_free_trade_labour_mobility_act
+  operational_functions:
+  - Sets transport rules and runs transport programs.
+  organizational_structure: The Minister of Transport is Steven MacKinnon.
+  decision_authority: The minister decides within the law and the approved budget.
+  governance_independence: Government department under a minister.
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2025-07-03'
+    change: An order named the Minister of Transport for the Free Trade and Labour Mobility in Canada Act.
+    source_id: ca_reg_si_2025_90_text
+    location: whole order
+  external_ids:
+    ips_owner_strings: []
+  provenance:
+    sources:
+    - source_id: ca_act_t_18_text
+      location: s 3
+    - source_id: ca_cabinet_ministers_page
+      location: Minister of Transport
+    - source_id: ca_reg_si_2025_90_text
+      location: whole order
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: An order of July 2025 names the Minister of Transport for the Free Trade and Labour Mobility in Canada Act.
+      Another minister now holds the internal trade title, and no later order was found. The department's own site is not
+      cited. No staff number is recorded.
+- institution_id: ca_tmc
+  name: Trans Mountain Corporation
+  acronym: TMC
+  parent_id: ca_cdev
+  institution_type: government_corporation
+  functional_group: infrastructure_regulation_deployment
+  statutory_mandate: Federal company that owns and runs the Trans Mountain pipeline system from Alberta to British Columbia.
+    It is owned through TMP Finance Ltd., a subsidiary of the Canada Development Investment Corporation.
+  mandate_authority_ids:
+  - ca_canada_account
+  operational_functions:
+  - Moves crude oil and refined products by pipeline.
+  - Runs the expanded system, in service since 1 May 2024.
+  decision_authority: Its board and managers decide. The Canada Energy Regulator regulates the pipeline.
+  governance_independence: Crown corporation held through a parent corporation.
+  staffing:
+    count: 700
+    as_of: '2025-12-31'
+    basis: employees, rounded
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 28
+    note: The report says more than 700.
+    verification_status: source_checked
+  operational_status: active
+  as_of: '2026-12-28'
+  history:
+  - date: '2024-05-01'
+    change: The expanded pipeline system went into service.
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 30
+  - date: 2024-12
+    change: About $19 billion of outside debt was refinanced with federal loans.
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 31
+  - date: 2026-09
+    change: The Government offered a 15 per cent stake to 128 Indigenous groups.
+    source_id: ca_budget_2026_text
+    location: PDF p. 179
+  external_ids:
+    ips_owner_strings: []
+  financial_position:
+  - measure: outstanding_commitments
+    program_or_authority: Acquisition and construction loans from the Canada Account
+    amount_cad: 17060262000
+    as_of: '2025-12-31'
+    period: at 31 December 2025
+    basis: amount drawn by TMP Finance Ltd.
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 31
+    note: A loan balance owed and not a grant.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Refinancing loan from the Canada Account
+    amount_cad: 18343653000
+    as_of: '2025-12-31'
+    period: at 31 December 2025
+    basis: amount drawn by TMP Finance Ltd.
+    source_id: ca_cdev_ar_2025_text
+    location: PDF p. 31
+    note: A loan balance owed and not a grant.
+    verification_status: source_checked
+  provenance:
+    sources:
+    - source_id: ca_cdev_ar_2025_text
+      location: PDF pp. 28, 30, 31
+    - source_id: ca_budget_2026_text
+      location: PDF p. 179
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The loans are those of its parent TMP Finance Ltd. The company's own site was not available. An offer of
+      a 15 per cent stake to Indigenous groups in 2026 is not a completed sale.
