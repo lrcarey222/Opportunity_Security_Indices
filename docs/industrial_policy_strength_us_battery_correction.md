@@ -71,13 +71,28 @@ that mark goes to 0. All other strength and intensity scores in each set are ide
 - **Germany's upper range stays high** (73 on the dashboard method, 70 on the draft). DEU-TCTF-NET-ZERO-SCHEME also names cheap
   imports as a target, and the method has no rating for a capital grant against that need.
 
+## Dashboard rebuilt (28 December 2026)
+
+The policy scores in `dashboard/public/data/` now carry all six corrections, on the dashboard method (0.9.0):
+
+- **Rebuilt files:** the four country sets, the set list, the policy module and the slices for the Explorer's Country and
+  Sector policy sections. The other 15 sets are unchanged.
+- **Compared value by value with the previous files.** Scores move at Batteries Refining only. US Batteries Assembly also gains
+  two warnings, that the materials duty and the aluminum tariff raise costs for cell makers. Its scores do not move.
+- **Top tool at this step:** the United States now shows the Section 301 materials duty. The foil and manganese dioxide duties
+  no longer appear there for any of the four countries.
+- **Rating on the Country and Sector pages.** The choice for this step asks for a strength of 70 in all four countries. Germany
+  and France move from "Somewhat short" to "Well short". The United States stays "Somewhat short" and Italy "Well short".
+- **Rebuild:** `scripts/44` from commit 31a37f63 (the 0.9.0 code) with these records and the strategic need table, one set at a
+  time, then `scripts/46` with the cell scores of all 19 sets.
+
 ## Left as it is
 
 - **The 12.5% forced-labor duty** (Section 301, from 24 July 2026) is not counted. It reportedly exempts lithium chemicals, its
   treatment of graphite is not confirmed, and it is under challenge in court.
-- **The dashboard bundle** (`dashboard/public/data/policy-strength/`) is not rebuilt. It still names the aluminum tariff (US)
-  and the foil duties (Germany, France, Italy) as the top tool on this step, with the old scores. The German, French and US
-  country briefs are not rebuilt either.
+- **The country briefs, the posture data and the Country page's lists of measures.** They stay on the December 2026 policy files
+  until review round 1 closes (`docs/country_briefs.md`). The policy scores on the Country page are not part of that hold. Of the
+  German, French and US briefs, only the US one prints policy scores.
 
 ## Open for NEIS
 
