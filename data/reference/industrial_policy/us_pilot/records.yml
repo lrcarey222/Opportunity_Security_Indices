@@ -115,6 +115,34 @@ records:
       - {tech: Batteries, stage: Deployment, direction: negative, mechanism: "Raises the cost of imported storage cells.", source: CBAT-01}
     record_status: pilot_unreviewed
 
+  - policy_id: US-301-CHINA-BATT-MATERIALS
+    country: USA
+    policy_name: "Section 301 tariffs on Chinese refined battery materials (artificial graphite, lithium chemicals, cathode chemicals; List 3, 25%)"
+    source_database: statute
+    source_ids: [83-FR-47974, 84-FR-20459, 85-FR-32094, 89-FR-46948]
+    source_url: https://www.federalregister.gov/documents/2018/09/21/2018-20610/notice-of-modification-of-section-301-action-chinas-acts-policies-and-practices-related-to
+    announcement_date: 2018-09-21
+    implementation_date: 2018-09-24
+    status: in_force
+    instrument_type_raw: "Section 301 additional duty"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "HTS 3801.10.50 (artificial graphite), 2825.20 and 2836.91 (lithium hydroxide and carbonate), 2841.90 and 2842.90 (cathode chemicals), 2825.90 (precursor)."}
+    evidence:
+      objective_statement: {value: implicit, confidence: medium, source: 83-FR-47974, evidence: "The action answers China's technology-transfer practices; it does not name battery materials as an aim."}
+      targeted_constraints: {value: [import_price_competition, import_dependence], confidence: medium, source: analyst, evidence: "A duty on Chinese supply only. Same reading as US-301-CHINA-BATT."}
+      legal_form: {value: executive_action, confidence: high, source: 83-FR-47974}
+      materiality_price_wedge: {value: 0.25, confidence: high, source: 84-FR-20459, evidence: "10% from 24 September 2018, 25% from 10 May 2019."}
+      coverage_band: {value: segment, confidence: medium, source: 83-FR-47974, evidence: "Chinese origin only."}
+      owner: {value: "USTR / CBP", confidence: high, source: 83-FR-47974}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: 89-FR-46948, evidence: "Four-year reviews."}
+    spillovers:
+      - {tech: Batteries, stage: Assembly, direction: negative, mechanism: "Raises the cost of anode and cathode materials for cell makers.", source: analyst}
+    analyst_notes: "Added 2026-12-27. Artificial graphite for lithium-ion anodes was excluded from the duty (85 FR 32094) until that exclusion was allowed to lapse on 14 June 2024 (89 FR 46948); Census duties collected on Chinese 3801.10.50 rose from 6.8% in June 2024 to 24.8% in August 2024. The separate 12.5% forced-labour Section 301 duty (24 July 2026) is not counted: it exempts lithium chemicals, its treatment of graphite is not confirmed, and it is under challenge in court. No AD/CVD order exists on anode material (USITC negative, March 2026)."
+    record_status: pilot_unreviewed
+
   - policy_id: US-BIL-BATTERY-GRANTS
     pams_ids: [10177, 8320]
     country: USA
@@ -352,7 +380,6 @@ records:
     stated_objectives: [security]
     mappings:
       - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high, note: "Primary aluminium."}
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Aluminium foil for current collectors."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: USCA-11}
       targeted_constraints: {value: [import_dependence, import_price_competition], confidence: medium, source: USCA-11}
@@ -364,6 +391,8 @@ records:
     spillovers:
       - {tech: Electric Grid, stage: Components, direction: negative, mechanism: "Raises input costs for cable and conductor makers.", source: analyst}
       - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises input costs for transformer and switchgear makers.", source: analyst}
+      - {tech: Batteries, stage: Assembly, direction: negative, mechanism: "Raises the cost of current-collector foil for cell makers.", source: analyst}
+    analyst_notes: "Batteries | Refining mapping removed 2026-12-27. The import-competition need at that step is about Chinese anode material and lithium chemicals; a duty on aluminium foil does not answer it, and credit is not split by product. See docs/industrial_policy_strength_us_battery_correction.md."
     record_status: pilot_unreviewed
 
   - policy_id: US-ADCVD-ALUMINIUM-FOIL
@@ -375,8 +404,7 @@ records:
     instrument_type_raw: "Anti-dumping and anti-subsidy duties"
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
-    mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: low, note: "Current-collector foil shares the HS codes; the orders target general foil."}
+    mappings: []
     evidence:
       objective_statement: {value: implicit, confidence: medium, source: "GTA NIPO"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "GTA NIPO"}
@@ -386,7 +414,7 @@ records:
       owner: {value: "Commerce / USITC", confidence: high, source: "GTA NIPO"}
       exit_logic: {value: sunset_or_review, confidence: high, source: analyst}
     spillovers: []
-    analyst_notes: "Duty rates are not in the repo."
+    analyst_notes: "Duty rates are not in the repo. Kept with no mappings since 2026-12-27: the orders target general foil that shares its HS codes with current-collector foil, and do not answer the import competition in anode material and lithium chemicals that Batteries | Refining is scored on."
     record_status: pilot_unreviewed
 
   - policy_id: US-ADCVD-EMD
