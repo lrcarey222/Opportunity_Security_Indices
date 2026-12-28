@@ -1,0 +1,1295 @@
+# Canadian Industrial Policy Institutional Atlas: arrangements. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+arrangements:
+- arrangement_id: AUS-ARR-SCMA
+  name: Sustainable Critical Minerals Alliance
+  arrangement_type: plurilateral
+  partners:
+  - AUS
+  - FRA
+  - DEU
+  - JPN
+  - GBR
+  - USA
+  - SWE
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Governments of the member countries
+  authority_ids: []
+  legal_form: framework
+  status: signed
+  signed_date: '2022-12-12'
+  sectors:
+  - critical_minerals
+  description: Voluntary alliance for environmentally sustainable and responsible mining, processing and recycling of critical
+    minerals. Canada announced it at the United Nations biodiversity conference in Montreal.
+  status_note: Sweden joined on 27 June 2024. Later activity was not checked.
+  provenance:
+    sources:
+    - source_id: ca_ia_scma22_page
+      location: whole release
+    - source_id: ca_ia_scma_swe_page
+      location: whole release
+    effective_date: '2022-12-12'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-AUS-CRITMIN
+  name: Canada-Australia Joint Declaration of Intent on critical minerals cooperation
+  arrangement_type: bilateral
+  partners:
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Department of Industry, Science and Resources (Australia)
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2025-10-30'
+  sectors:
+  - critical_minerals
+  description: Declaration on cooperation in critical minerals. It is not legally binding and creates no financial commitment.
+  status_note: Australia joined the critical minerals production alliance led by Canada in 2026.
+  provenance:
+    sources:
+    - source_id: ca_ia_aus_jdi_text
+      location: whole text
+    - source_id: ca_ia_loi26_page
+      location: section on the alliance
+    effective_date: '2025-10-30'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-CHN-ECONOMIC-TRADE
+  name: Canada-China preliminary agreement-in-principle on economic and trade issues (January 2026)
+  arrangement_type: bilateral
+  partners:
+  - CHN
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - ca_gac
+  - ca_finance
+  - ca_nrcan
+  foreign_counterparts:
+  - Ministry of Commerce (China)
+  authority_ids:
+  - ca_customs_tariff
+  legal_form: framework
+  status: operating
+  signed_date: null
+  sectors:
+  - evs
+  - batteries
+  description: Arrangement announced on 16 January 2026, with a roadmap for economic and trade cooperation between Global
+    Affairs Canada and the Chinese Ministry of Commerce. Canada admits up to 49,000 Chinese electric vehicles at the ordinary
+    tariff rate of 6.1 percent. China lowers or suspends tariffs on several Canadian farm and seafood products.
+  status_note: The vehicle quota has applied since 1 March 2026. The 100 percent surtax is lifted only within the quota. China
+    suspended some tariffs until the end of 2026. Whether the suspension continues in 2027 was not confirmed. Ministers met
+    again in the economic and financial dialogue in November 2026.
+  provenance:
+    sources:
+    - source_id: ca_ia_china_road_page
+      location: whole text
+    - source_id: ca_ia_china_page
+      location: backgrounder on the preliminary agreement-in-principle
+    - source_id: ca_ia_china_mar_page
+      location: whole release
+    - source_id: ca_ia_china_nov_page
+      location: whole text
+    effective_date: '2026-03-01'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The government describes the arrangement as preliminary. No treaty text was found.
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-EUU-SAFE
+  name: Agreement on the participation of Canada in the Security Action for Europe (SAFE) instrument
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - international_procurement
+  institution_ids:
+  - ca_gac
+  - ca_dia
+  - ca_dnd
+  foreign_counterparts:
+  - European Commission
+  authority_ids: []
+  legal_form: treaty
+  status: operating
+  signed_date: null
+  sectors:
+  - advanced_manufacturing
+  description: SAFE is a European Union loan program of EUR 150 billion for defence purchases by member states. Under the
+    agreement, Canadian content may reach 80 percent of the value of a purchase. Canada pays a first contribution of EUR 10
+    million, of which EUR 7.5 million counts towards later fees. A fee of 15 percent of the Canadian content applies where
+    European content is below 65 percent.
+  status_note: The Prime Minister stated in June 2026 that Canada had joined as the first non-European member in February,
+    and reported a first purchase with a Canadian supplier. The dates of signature and entry into force were not confirmed.
+  provenance:
+    sources:
+    - source_id: ca_ia_safe_gac_text
+      location: whole text
+    - source_id: ca_ia_g7_26_page
+      location: paragraph on SAFE
+    effective_date: 2026-02
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text in the Official Journal of the European Union could not be opened.
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-EUU-STRATEGIC-PARTNERSHIP
+  name: Canada-European Union strategic partnership and Alliance for the Future
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - trade_negotiation
+  - standards_cooperation
+  - critical_minerals_agreement
+  institution_ids:
+  - ca_gac
+  - ca_pco
+  - ca_ised
+  - ca_nrcan
+  foreign_counterparts:
+  - European Commission
+  - European Council
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-23'
+  sectors:
+  - critical_minerals
+  - semiconductors
+  - nuclear
+  - advanced_manufacturing
+  description: Political partnership launched in June 2025 together with a signed Security and Defence Partnership. The joint
+    statement of 30 October 2026 starts work on an Alliance for the Future. It covers trade, digital policy, critical raw
+    materials, energy, finance and security.
+  status_note: In October 2026 the two sides launched work towards the alliance. They reported that talks on a Digital Trade
+    Agreement were substantively concluded, and that talks between Canada and the European Investment Bank on an agreement
+    for investment in critical raw materials were concluded. Entry into force of either text was not found.
+  provenance:
+    sources:
+    - source_id: ca_ia_eu_oct30_page
+      location: whole text
+    - source_id: ca_ia_eu25_page
+      location: whole release
+    effective_date: '2026-10-30'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-GRL-CRITMIN
+  name: Canada-Greenland Joint Declaration of Intent on critical minerals and energy cooperation
+  arrangement_type: bilateral
+  partners:
+  - GRL
+  international_functions:
+  - critical_minerals_agreement
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Government of Greenland
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-03-02'
+  sectors:
+  - critical_minerals
+  description: Declaration on cooperation in critical minerals and energy. It creates no legal rights or obligations.
+  status_note: Later activity was not checked.
+  provenance:
+    sources:
+    - source_id: ca_ia_greenland_text
+      location: whole text
+    effective_date: '2026-03-02'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-IDN-CEPA
+  name: Canada-Indonesia Comprehensive Economic Partnership Agreement
+  arrangement_type: bilateral
+  partners:
+  - IDN
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - ca_gac
+  foreign_counterparts:
+  - Government of Indonesia
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: null
+  sectors:
+  - critical_minerals
+  description: Trade agreement between Canada and Indonesia.
+  status_note: In force since 1 December 2026.
+  provenance:
+    sources:
+    - source_id: ca_ia_indonesia_dec_page
+      location: whole release
+    effective_date: '2026-12-01'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date of signature was not checked. The link to critical minerals is an analyst reading.
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-IND-ENERGY-TRADE
+  name: Canada-India strategic energy partnership and trade agreement negotiations
+  arrangement_type: bilateral
+  partners:
+  - IND
+  international_functions:
+  - critical_minerals_agreement
+  - trade_negotiation
+  - technology_partnership
+  institution_ids:
+  - ca_gac
+  - ca_nrcan
+  foreign_counterparts:
+  - Ministry of Commerce and Industry (India)
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: '2026-03-02'
+  sectors:
+  - nuclear
+  - critical_minerals
+  description: Partnership launched in March 2026 with memoranda on critical minerals and energy. A private contract for Canadian
+    uranium worth C$2.6 billion was announced at the same time.
+  status_note: Negotiations on a Comprehensive Economic Partnership Agreement were concluded on 12 December 2026. The agreement
+    was not yet signed or in force. The leaders also renewed a working group on nuclear cooperation.
+  provenance:
+    sources:
+    - source_id: ca_ia_india_dec_page
+      location: whole release
+    - source_id: ca_ia_india_mar_page
+      location: whole release
+    effective_date: '2026-12-12'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The uranium contract is a commercial deal between companies. It is not a public commitment.
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-ITA-CRITMIN
+  name: Canada-Italy statement of intent on critical minerals and critical raw materials
+  arrangement_type: bilateral
+  partners:
+  - ITA
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  institution_ids:
+  - ca_ised
+  - ca_nrcan
+  foreign_counterparts:
+  - Ministry of Enterprises and Made in Italy
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2024-10-10'
+  sectors:
+  - critical_minerals
+  description: Statement on trade and investment, exchange of policies and standards, and regular talks on critical minerals
+    and energy.
+  status_note: Italy stated in June 2026 that it intends to work with Canada on stockpiling.
+  provenance:
+    sources:
+    - source_id: ca_ia_msp24_text
+      location: whole text
+    - source_id: ca_ia_g7_26_page
+      location: paragraph on stockpiling
+    effective_date: '2024-10-10'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-JPN-ENERGY-RESOURCES
+  name: Canada-Japan joint statement on cooperation in the energy resources sector
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - trusted_sourcing
+  - technology_partnership
+  - export_finance
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Ministry of Economy, Trade and Industry (Japan)
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2025-10-31'
+  sectors:
+  - nuclear
+  - batteries
+  - fossil
+  - critical_minerals
+  description: Statement of the two ministries on liquefied natural gas, nuclear power and battery storage. They plan to work
+    together on nuclear supply chains and on support for nuclear technology in third countries.
+  status_note: A political statement. No later formal agreement was checked.
+  provenance:
+    sources:
+    - source_id: ca_ia_japan_js_text
+      location: whole text
+    effective_date: '2025-10-31'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-NUCLEAR-COOPERATION
+  name: Nuclear cooperation agreements of Canada
+  arrangement_type: bilateral
+  partners:
+  - USA
+  - EUU
+  - JPN
+  - KOR
+  - AUS
+  - IND
+  - UKR
+  - ARG
+  - BRA
+  - CHN
+  - KAZ
+  - PHL
+  - ARE
+  international_functions:
+  - export_controls
+  - technology_partnership
+  institution_ids:
+  - ca_cnsc
+  - ca_gac
+  - ca_nrcan
+  foreign_counterparts:
+  - Governments and nuclear regulators of the partner countries
+  authority_ids:
+  - ca_nuclear_safety_control_act
+  - ca_export_import_permits_act
+  legal_form: treaty
+  status: in_force
+  signed_date: null
+  sectors:
+  - nuclear
+  description: Bilateral agreements that govern trade in nuclear material, equipment and technology. Canadian nuclear exports
+    need such an agreement. Examples are the agreements with the United States (1955), Japan (1960), Korea (1976) and Australia
+    (1981). An arrangement of 2013 puts the agreement with India into effect.
+  status_note: This record groups several separate agreements. The partner list names a selection. The agreement with Poland
+    has its own record.
+  provenance:
+    sources:
+    - source_id: ca_ia_cnsc2_page
+      location: country list and entries
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The regulator lists the agreements but does not state for each one that it is still in force.
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-POL-NUCLEAR
+  name: Canada-Poland Nuclear Cooperation Agreement
+  arrangement_type: bilateral
+  partners:
+  - POL
+  international_functions:
+  - export_controls
+  - technology_partnership
+  institution_ids:
+  - ca_gac
+  - ca_cnsc
+  - ca_nrcan
+  foreign_counterparts:
+  - Government of Poland
+  - National Atomic Energy Agency (Poland)
+  authority_ids:
+  - ca_nuclear_safety_control_act
+  legal_form: treaty
+  status: signed
+  signed_date: '2025-01-28'
+  sectors:
+  - nuclear
+  description: Agreement on peaceful nuclear cooperation. It lets Canadian companies offer nuclear technology and services
+    to Poland once it is in force.
+  status_note: An administrative arrangement to put the agreement into effect was signed in September 2026. The date of entry
+    into force was not confirmed.
+  provenance:
+    sources:
+    - source_id: ca_ia_pol25_page
+      location: whole release
+    - source_id: ca_ia_cnsc3_page
+      location: first entry of the list
+    effective_date: '2025-01-28'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-SMR-REGULATORS
+  name: Memorandum of cooperation on advanced reactors and small modular reactors between the nuclear regulators of Canada,
+    the United Kingdom and the United States
+  arrangement_type: plurilateral
+  partners:
+  - GBR
+  - USA
+  international_functions:
+  - technology_partnership
+  - standards_cooperation
+  institution_ids:
+  - ca_cnsc
+  foreign_counterparts:
+  - US Nuclear Regulatory Commission
+  - Office for Nuclear Regulation (United Kingdom)
+  authority_ids:
+  - ca_nuclear_safety_control_act
+  legal_form: mou
+  status: signed
+  signed_date: '2024-03-12'
+  sectors:
+  - nuclear
+  description: The three regulators exchange information and share practices on reviews of new reactor designs. It adds to
+    a memorandum of 2019 between the Canadian and United States regulators, under which both worked on the BWRX-300 design.
+  status_note: No end date is given on the page.
+  provenance:
+    sources:
+    - source_id: ca_ia_cnsc2_page
+      location: entries for the United States
+    effective_date: '2024-03-12'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-USA-NUCLEAR
+  name: Canada-United States joint statement on nuclear energy cooperation
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - technology_partnership
+  - trusted_sourcing
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - US Department of Energy
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-03-27'
+  sectors:
+  - nuclear
+  description: The two departments plan to diversify the nuclear fuel supply chain and to work on new reactors. The statement
+    refers to a memorandum on energy cooperation of 2021.
+  status_note: Current activity was not confirmed.
+  provenance:
+    sources:
+    - source_id: ca_ia_us_nuc_text
+      location: whole text
+    effective_date: '2023-03-27'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: CAN-ARR-USA-TARIFF-TALKS
+  name: Canada-United States negotiations on tariffs and sectors
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - ca_gac
+  - ca_pco
+  - ca_finance
+  foreign_counterparts:
+  - Government of the United States
+  authority_ids:
+  - ca_customs_tariff
+  - ca_cusma_implementation
+  status: under_negotiation
+  signed_date: null
+  sectors:
+  - evs
+  - grid_equipment
+  - advanced_manufacturing
+  description: Talks on United States tariffs on Canadian goods. There is no signed agreement. Canada applies counter-tariffs
+    to goods from the United States worth C$27.6 billion of imports, at 15, 25 and 50 percent, from 8 September 2026.
+  status_note: The Prime Minister suspended the negotiations on 21 August 2026, after the United States announced a 50 percent
+    tariff on a group of Canadian goods. On 19 November 2026 the Canadian minister reported on ongoing trade discussions.
+    No formal restart or agreement was found by 28 December 2026.
+  provenance:
+    sources:
+    - source_id: ca_ia_adv_nov_page
+      location: second paragraph
+    - source_id: ca_ia_us_aug21_page
+      location: whole statement
+    - source_id: ca_ia_a25_page
+      location: opening and section on counter-tariffs
+    - source_id: ca_ia_ct_sep8_page
+      location: introduction
+    - source_id: ca_ia_s301_page
+      location: whole statement
+    effective_date: '2026-08-21'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: 'The statements of 21 and 25 August give slightly different values for the goods covered: about C$28 billion
+      and C$27.6 billion.'
+  as_of: '2026-12-28'
+- arrangement_id: CCRM-M1
+  name: Forum on Resource Geostrategic Engagement (FORGE), successor to the Minerals Security Partnership (MSP)
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - JPN
+  - KOR
+  - AUS
+  - DEU
+  - FRA
+  - GBR
+  - IND
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - development_finance
+  institution_ids:
+  - ca_nrcan
+  - ca_gac
+  foreign_counterparts:
+  - US Department of State
+  authority_ids: []
+  legal_form: framework
+  status: unknown
+  signed_date: '2022-06-14'
+  sectors:
+  - critical_minerals
+  description: The Minerals Security Partnership of 2022 coordinated member support for critical minerals projects. The United
+    States relaunched it as the Forum on Resource Geostrategic Engagement in February 2026.
+  status_note: Canada belonged to the Minerals Security Partnership. Whether Canada takes part in the successor was not confirmed.
+  provenance:
+    sources:
+    - source_id: repo_partnership_plurilateral_mechanisms
+      location: row CCRM-M1
+    effective_date: '2022-06-14'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Taken from the NEIS partnership dataset. Not confirmed in an official source.
+  as_of: '2026-12-28'
+- arrangement_id: CCRM-M4
+  name: G7 Critical Minerals Action Plan (endorsed by Australia)
+  arrangement_type: plurilateral
+  partners:
+  - FRA
+  - DEU
+  - ITA
+  - JPN
+  - GBR
+  - USA
+  - EUU
+  - AUS
+  international_functions:
+  - critical_minerals_agreement
+  - standards_cooperation
+  - development_finance
+  - trusted_sourcing
+  institution_ids:
+  - ca_nrcan
+  - ca_pco
+  - ca_finance
+  - ca_edc
+  foreign_counterparts:
+  - Governments of the G7 members
+  - Government of Australia
+  authority_ids:
+  - ca_defence_production_act
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2025-06-17'
+  sectors:
+  - critical_minerals
+  - batteries
+  - capital_mobilization
+  description: The G7 leaders adopted the action plan at Kananaskis on 17 June 2025. Canada launched the production alliance
+    with it. The alliance announces investments, offtake agreements and stockpiling arrangements for named mineral projects.
+  status_note: 'Since 2026 the name is Critical Minerals Resilience and Production Alliance. Australia joined in 2026. Canada
+    announced a fourth round on 9 December 2026: 35 partnerships, for a total of 104 across 20 countries and C$27.5 billion
+    of project investment by its own count.'
+  provenance:
+    sources:
+    - source_id: ca_news_35_page
+      location: whole release
+    - source_id: ca_ia_g7cmap_text
+      location: whole text
+    - source_id: ca_news_all25_page
+      location: whole release
+    - source_id: ca_ia_loi26_page
+      location: section on the alliance
+    effective_date: '2025-06-17'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The amounts are project values announced by the government. They are not public spending. The part of the
+      United States in the alliance rounds was not confirmed.
+  as_of: '2026-12-28'
+- arrangement_id: DEU-ARR-CAN-CRITMIN
+  name: Germany-Canada Joint Declaration of Intent on cooperation on critical raw materials
+  arrangement_type: bilateral
+  partners:
+  - DEU
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - research_collaboration
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Federal Ministry for Economic Affairs and Energy (Germany)
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2025-08-26'
+  sectors:
+  - critical_minerals
+  description: Declaration on cooperation in critical minerals value chains. It is not legally binding and creates no financial
+    commitment.
+  status_note: Germany stated in June 2026 that it intends to work with Canada on stockpiling.
+  provenance:
+    sources:
+    - source_id: ca_ia_germany_jdi_text
+      location: whole text
+    - source_id: ca_ia_g7_26_page
+      location: paragraph on stockpiling
+    effective_date: '2025-08-26'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: DEU-ARR-CAN-HYDROGEN
+  name: German-Canadian Hydrogen Alliance
+  arrangement_type: bilateral
+  partners:
+  - DEU
+  international_functions:
+  - technology_partnership
+  - trusted_sourcing
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Federal Ministry for Economic Affairs and Energy (Germany)
+  - H2Global Foundation
+  authority_ids: []
+  legal_form: joint_statement
+  status: operating
+  signed_date: '2022'
+  sectors:
+  - hydrogen
+  description: Alliance signed in Stephenville, Newfoundland and Labrador, in August 2022 for a hydrogen supply corridor.
+    A memorandum of March 2024 plans a joint funding window through the H2Global Foundation.
+  status_note: The status is taken from the German records of this Atlas. Results of an auction under the joint window were
+    not checked.
+  provenance:
+    sources:
+    - source_id: ca_ia_hyd_all_page
+      location: whole release
+    effective_date: '2024-03-18'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: EU-ARR-CAN-CRM
+  name: EU-Canada strategic partnership on raw materials
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - European Commission
+  authority_ids: []
+  legal_form: framework
+  status: operating
+  signed_date: 2021-06
+  sectors:
+  - critical_minerals
+  description: Partnership on linking raw material value chains, on science, technology and innovation, and on environmental,
+    social and governance standards.
+  status_note: In October 2026 the two sides said they would build on the partnership to support investment in critical raw
+    materials projects in Canada and in the European Union.
+  provenance:
+    sources:
+    - source_id: ca_ia_eucrm_page
+      location: whole release
+    - source_id: ca_ia_eu_oct30_page
+      location: section on critical raw materials and energy
+    effective_date: '2021-06-21'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: EU-ARR-CAN-GREEN-ALLIANCE
+  name: EU-Canada Green Alliance
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - technology_partnership
+  - research_collaboration
+  - standards_cooperation
+  institution_ids:
+  - ca_eccc
+  - ca_nrcan
+  foreign_counterparts:
+  - European Commission
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-11-24'
+  sectors:
+  - hydrogen
+  - critical_minerals
+  description: Alliance set up at the summit of November 2023 to deepen cooperation on climate action, the environment and
+    a net-zero economy.
+  status_note: The joint statement of October 2026 still refers to the alliance as the compass for this cooperation.
+  provenance:
+    sources:
+    - source_id: ca_ia_eu_oct30_page
+      location: paragraph on the Green Alliance
+    effective_date: '2023-11-24'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date of creation comes from the European Union records of this Atlas.
+  as_of: '2026-12-28'
+- arrangement_id: EU-ARR-CETA
+  name: EU-Canada Comprehensive Economic and Trade Agreement (CETA)
+  arrangement_type: bilateral
+  partners:
+  - EUU
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - ca_gac
+  foreign_counterparts:
+  - European Commission
+  - Member States of the European Union
+  authority_ids: []
+  legal_form: treaty
+  status: signed
+  signed_date: '2016-10-30'
+  sectors:
+  - critical_minerals
+  description: Trade agreement between Canada, the European Union and its member states. Most of it has been applied provisionally
+    since 21 September 2017.
+  status_note: Applied provisionally, not fully in force. In October 2026 the two sides noted that ratification in member
+    states continued. The joint committee met for the fifth time in March 2026.
+  provenance:
+    sources:
+    - source_id: ca_ia_ceta_mar_page
+      location: whole release
+    - source_id: ca_ia_agr_page
+      location: row for the European Union
+    - source_id: ca_ia_eu_oct30_page
+      location: section on trade
+    effective_date: '2017-09-21'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The signature date comes from the European Union records of this Atlas.
+  as_of: '2026-12-28'
+- arrangement_id: FRA-ARR-CAN-CRITMIN
+  name: Canada-France letter of intent on critical minerals supply chains
+  arrangement_type: bilateral
+  partners:
+  - FRA
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Government of France
+  authority_ids:
+  - ca_defence_production_act
+  legal_form: mou
+  status: signed
+  signed_date: 2026-06
+  sectors:
+  - critical_minerals
+  description: The two governments intend to explore the supply of materials from the Canadian critical minerals stockpile
+    to French companies or other institutions, starting with graphite. They also continue to look for joint investments.
+  status_note: The letter foresees a possible formal agreement within six months. Whether it was concluded was not confirmed.
+  provenance:
+    sources:
+    - source_id: ca_ia_loi26_page
+      location: section on the letter of intent between Canada and France
+    effective_date: '2026-06-17'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: FRA-ARR-NUCLEAR-FINANCING
+  name: Statement on nuclear financing (26 countries)
+  arrangement_type: multilateral
+  partners:
+  - ARM
+  - ARG
+  - BEL
+  - BGR
+  - EST
+  - FIN
+  - FRA
+  - HUN
+  - ITA
+  - JPN
+  - JOR
+  - MAR
+  - MNG
+  - NLD
+  - POL
+  - CZE
+  - GRC
+  - ROU
+  - RWA
+  - SVK
+  - SVN
+  - TUR
+  - UKR
+  - GBR
+  - VNM
+  international_functions:
+  - export_finance
+  - development_finance
+  institution_ids:
+  - ca_gac
+  - ca_edc
+  foreign_counterparts:
+  - Governments of the signatory countries
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-03-10'
+  sectors:
+  - nuclear
+  - capital_mobilization
+  description: The signatories recognise the need for predictable and diverse financing for nuclear projects, including public
+    funds, international financial institutions, export credit agencies and private investors.
+  status_note: A political statement without a financial commitment for Canada in the text.
+  provenance:
+    sources:
+    - source_id: ca_ia_nucfin_text
+      location: whole text
+    effective_date: '2026-03-10'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: GBR-ARR-CAN-CRITMIN
+  name: UK-Canada critical minerals dialogue
+  arrangement_type: bilateral
+  partners:
+  - GBR
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Department for Business and Trade (United Kingdom)
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2023-03-06'
+  sectors:
+  - critical_minerals
+  description: Cooperation on critical mineral supply chains through a dialogue between the two governments.
+  status_note: Ministers met again on energy and resources in October 2025.
+  provenance:
+    sources:
+    - source_id: ca_ia_uk_cm_page
+      location: whole release
+    - source_id: ca_ia_uk_oct_page
+      location: whole release
+    effective_date: '2023-03-06'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: JPN-ARR-CAN-BATTERY-MOC
+  name: Canada-Japan Memorandum of Cooperation concerning Battery Supply Chains
+  arrangement_type: bilateral
+  partners:
+  - JPN
+  international_functions:
+  - critical_minerals_agreement
+  - trusted_sourcing
+  - standards_cooperation
+  - research_collaboration
+  institution_ids:
+  - ca_ised
+  - ca_nrcan
+  - ca_gac
+  foreign_counterparts:
+  - Ministry of Economy, Trade and Industry (Japan)
+  - Ministry of Foreign Affairs (Japan)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: '2023-09-21'
+  sectors:
+  - batteries
+  - critical_minerals
+  - evs
+  description: Memorandum between three Canadian departments and two Japanese ministries on battery supply chains, from minerals
+    to manufacturing. It is not legally binding.
+  status_note: No end date or replacement was found. Dialogue meetings after 2023 were not checked.
+  provenance:
+    sources:
+    - source_id: ca_ia_jpmoc_text
+      location: title, participants, status and final dispositions
+    effective_date: '2023-09-21'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The signature date comes from the Japanese records of this Atlas.
+  as_of: '2026-12-28'
+- arrangement_id: JPN-ARR-CPTPP
+  name: 'Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP): export duties, export restrictions
+    and procurement provisions'
+  arrangement_type: plurilateral
+  partners:
+  - AUS
+  - BRN
+  - CHL
+  - JPN
+  - MYS
+  - MEX
+  - NZL
+  - PER
+  - SGP
+  - VNM
+  - GBR
+  international_functions:
+  - trade_negotiation
+  - international_procurement
+  institution_ids:
+  - ca_gac
+  foreign_counterparts:
+  - Governments of the member countries
+  authority_ids: []
+  legal_form: treaty
+  status: in_force
+  signed_date: null
+  sectors: []
+  description: Trade agreement with rules on goods, services, investment and procurement. It has been in force for Canada
+    since 30 December 2018.
+  status_note: Canada ratified the accession of the United Kingdom on 3 July 2026. The agreement has applied between the two
+    countries since 1 September 2026. The commission of the agreement met in Hanoi in November 2026.
+  provenance:
+    sources:
+    - source_id: ca_ia_ukacc_page
+      location: whole release
+    - source_id: ca_ia_agr_page
+      location: row for the agreement
+    - source_id: ca_ia_cptpp_nov_page
+      location: whole release
+    effective_date: '2018-12-30'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: conflict_flagged
+    limitations: The government list of trade agreements still showed the agreement as not in force for the United Kingdom.
+      The later news release is used here.
+  as_of: '2026-12-28'
+- arrangement_id: KOR-ARR-CAN-CRITMIN
+  name: Korea-Canada memorandum of understanding on critical mineral supply chains, clean energy transition and energy security
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  - trusted_sourcing
+  institution_ids:
+  - ca_nrcan
+  - ca_ised
+  - ca_gsc_canmet
+  foreign_counterparts:
+  - Ministry of Trade, Industry and Resources (Korea)
+  authority_ids: []
+  legal_form: mou
+  status: operating
+  signed_date: 2023-05
+  sectors:
+  - critical_minerals
+  - hydrogen
+  description: Memorandum on critical mineral supply chains, clean energy and energy security. It is not legally binding and
+    is valid for five years.
+  status_note: In June 2026 the two sides agreed to prepare a joint plan on critical minerals stockpiling by the end of 2026.
+    Publication of that plan was not found.
+  provenance:
+    sources:
+    - source_id: ca_ia_korea_page
+      location: whole release
+    - source_id: ca_ia_kormou_text
+      location: final provisions
+    effective_date: '2023-05-16'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: KOR-ARR-CAN-INDUSTRY
+  name: Korea-Canada memorandum of understanding on industrial cooperation
+  arrangement_type: bilateral
+  partners:
+  - KOR
+  international_functions:
+  - technology_partnership
+  institution_ids:
+  - ca_ised
+  foreign_counterparts:
+  - Ministry of Trade, Industry and Resources (Korea)
+  authority_ids: []
+  legal_form: mou
+  status: signed
+  signed_date: 2026-01
+  sectors:
+  - evs
+  - batteries
+  - advanced_manufacturing
+  description: Creates the Canada-Korea Industrial Cooperation Committee and a forum on future mobility, including electric
+    vehicle manufacturing.
+  status_note: Later meetings of the committee were not checked.
+  provenance:
+    sources:
+    - source_id: ca_ia_korind_page
+      location: whole release
+    effective_date: 2026-01
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: USAU-M7
+  name: Joint Ministerial Statement on Addressing Structural Excess Capacity (sectoral platforms)
+  arrangement_type: plurilateral
+  partners:
+  - ARG
+  - AUS
+  - EUU
+  - FRA
+  - DEU
+  - IND
+  - ITA
+  - JPN
+  - KOR
+  - MEX
+  - POL
+  - TUR
+  - GBR
+  - USA
+  international_functions:
+  - trade_negotiation
+  - trusted_sourcing
+  institution_ids:
+  - ca_gac
+  foreign_counterparts:
+  - Office of the United States Trade Representative
+  - Trade ministries of the signatories
+  authority_ids: []
+  legal_form: joint_statement
+  status: signed
+  signed_date: '2026-10-07'
+  sectors:
+  - evs
+  - batteries
+  - semiconductors
+  - solar
+  description: Trade ministers of 14 countries and the European Union state concerns about structural excess capacity in manufacturing
+    and commit to further work together.
+  status_note: The sectors and the exact date come from other country records of this Atlas.
+  provenance:
+    sources:
+    - source_id: ca_ia_ustr_text
+      location: whole text
+    effective_date: 2026-10
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- arrangement_id: USCA-M1
+  name: United States-Mexico-Canada Agreement (USMCA) and its joint review
+  arrangement_type: plurilateral
+  partners:
+  - USA
+  - MEX
+  international_functions:
+  - trade_negotiation
+  institution_ids:
+  - ca_gac
+  - ca_pco
+  foreign_counterparts:
+  - Office of the United States Trade Representative
+  - Secretariat of Economy (Mexico)
+  authority_ids:
+  - ca_cusma_implementation
+  legal_form: treaty
+  status: in_force
+  signed_date: '2018-11-30'
+  sectors:
+  - evs
+  - batteries
+  - advanced_manufacturing
+  description: Trade agreement between Canada, the United States and Mexico. Canada calls it the Canada-United States-Mexico
+    Agreement (CUSMA). It entered into force on 1 July 2020 and stays in force until 2036. If all three parties agree, it
+    is extended by 16 years.
+  status_note: The joint review meeting took place on 1 July 2026. Canada supported renewal. No extension had been announced
+    by 28 December 2026. The Canadian minister stated that the agreement stays fully in force until 2036 and can be renewed
+    at any time.
+  provenance:
+    sources:
+    - source_id: ca_ia_cusma_jul1_page
+      location: whole statement
+    - source_id: ca_ia_cusma_review_page
+      location: introduction and section on the joint review
+    effective_date: '2020-07-01'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The signature date comes from the United States records of this Atlas.
+  as_of: '2026-12-28'
+- arrangement_id: USCA-M3
+  name: Canada-US Joint Action Plan on Critical Minerals Collaboration
+  arrangement_type: bilateral
+  partners:
+  - USA
+  international_functions:
+  - critical_minerals_agreement
+  - research_collaboration
+  institution_ids:
+  - ca_nrcan
+  foreign_counterparts:
+  - Government of the United States
+  authority_ids: []
+  legal_form: joint_statement
+  status: unknown
+  signed_date: '2020-01-09'
+  sectors:
+  - critical_minerals
+  - batteries
+  description: Plan for cooperation on industry engagement, supply chains for strategic industries and defence, information
+    on mineral resources, and work in international forums.
+  status_note: The two governments renewed their Energy Transformation Task Force for one year in May 2024 and announced joint
+    support for mineral projects. Current activity was not confirmed. No newer signed critical minerals agreement between
+    the two countries was found.
+  provenance:
+    sources:
+    - source_id: ca_ia_us20_page
+      location: whole release
+    - source_id: ca_ia_us_cm_page
+      location: whole release
+    effective_date: '2020-01-09'
+    date_accessed: '2026-12-28'
+    geography: Canada and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'

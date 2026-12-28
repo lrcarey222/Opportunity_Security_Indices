@@ -1,0 +1,13 @@
+"institution_id","name","international_functions","operational_status","foreign_eligible_programs"
+"ca_cabinet","Cabinet and the Governor in Council",,"active","CAN-CHINA-EV-SURTAX; CAN-EXPORT-CONTROLS; CAN-ICA-CRITICAL-MINERALS; CAN-STEEL-MEASURES"
+"ca_cbsa","Canada Border Services Agency","trusted_sourcing","active","CAN-ADCVD-CABLES; CAN-ADCVD-OCTG-PIPE; CAN-ADCVD-SILICON-METAL; CAN-ADCVD-TRANSFORMERS; CAN-ADCVD-WIND-TOWERS; CAN-CHINA-EV-SURTAX; CAN-EXPORT-CONTROLS; CAN-STEEL-MEASURES"
+"ca_cgf","Canada Growth Fund",,"active","CAN-CRITICAL-MINERALS-ALLIANCE"
+"ca_citt","Canadian International Trade Tribunal",,"active","CAN-ADCVD-CABLES; CAN-ADCVD-OCTG-PIPE; CAN-ADCVD-SILICON-METAL; CAN-ADCVD-TRANSFORMERS; CAN-ADCVD-WIND-TOWERS"
+"ca_edc","Export Development Canada","export_finance; development_finance","active","CAN-CRITICAL-MINERALS-ALLIANCE; CAN-EDC-OIL-GAS; CAN-NUCLEAR-EXPORT-FINANCE"
+"ca_finance","Department of Finance Canada","trade_negotiation","active","CAN-CHINA-EV-SURTAX; CAN-STEEL-MEASURES"
+"ca_findev","FinDev Canada","development_finance","active",
+"ca_gac","Global Affairs Canada","trade_negotiation; export_controls; export_finance; development_finance","active","CAN-CHINA-EV-SURTAX; CAN-EDC-OIL-GAS; CAN-EXPORT-CONTROLS; CAN-STEEL-MEASURES"
+"ca_ised","Innovation, Science and Economic Development Canada","investment_screening; technology_partnership","active","CAN-ICA-CRITICAL-MINERALS; CAN-STEEL-MEASURES"
+"ca_nrcan","Natural Resources Canada","critical_minerals_agreement; technology_partnership","active","CAN-NUCLEAR-EXPORT-FINANCE"
+"ca_on_government","Government of Ontario",,"active","CAN-STEEL-MEASURES"
+"ca_tc","Transport Canada",,"active","CAN-IZEV; CAN-STEEL-MEASURES"
