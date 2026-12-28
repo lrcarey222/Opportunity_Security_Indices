@@ -4,7 +4,9 @@ Generated from `outputs/institutional_atlas/eu/tables/v02_ips_comparison.csv` an
 `data/institutional_atlas/eu/review_queue/batch_notes/`. No EU set of Industrial Policy Strength (IPS) records exists: the
 EU-level records sit inside the German, French and Italian sets. Most are the same in all three; five differ, mainly
 EU-INNOVATION-FUND, EU-IPCEI and EU-EIB-CLEAN-ENERGY, which list projects in each country. The clear errors were corrected
-on 23 December 2026 (`docs/industrial_policy_strength_eu_corrections.md`). The tables below show the state before that. The
+on 23 December 2026 (`docs/industrial_policy_strength_eu_corrections.md`), and the aluminium foil and manganese dioxide
+tags on Batteries Refining on 27 and 28 December 2026 (`docs/industrial_policy_strength_us_battery_correction.md`). The
+tables below show the state before all of these. The
 IPS scoring method and the EU subsidy ledger are unchanged. These are leads found by AI agents and not verified by a
 researcher.
 
