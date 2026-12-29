@@ -1,0 +1,170 @@
+record_id,ledger_policy_id,program_id,fiscal_measure,reason
+GBR-000,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-001,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-002,,UK-NATIONAL-WEALTH-FUND,,"Guarantee of the National Wealth Fund for a battery plant. The ledger splits one joint facility in equal parts, which is an assumption."
+GBR-003,,UK-UKEF-AUTO,,"Guarantee of UK Export Finance for a battery plant. The ledger splits one joint facility in equal parts, which is an assumption."
+GBR-004,,UK-DRIVE35-ATF,,"Support for the Nissan plant in Sunderland. The source does not state the scheme, so the match is an assumption."
+GBR-005,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-006,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-007,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-008,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-009,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-010,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-011,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-012,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-013,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-014,,UK-FARADAY,,"Faraday Battery Challenge awards or program budgets, at award value. The budgets of 2018 and 2022 may contain later project awards."
+GBR-015,,UK-FARADAY,,"Faraday Battery Challenge awards or program budgets, at award value. The budgets of 2018 and 2022 may contain later project awards."
+GBR-016,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-017,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-018,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-019,,UK-FARADAY,,"Faraday Battery Challenge awards or program budgets, at award value. The budgets of 2018 and 2022 may contain later project awards."
+GBR-020,,UK-FARADAY,,"Faraday Battery Challenge awards or program budgets, at award value. The budgets of 2018 and 2022 may contain later project awards."
+GBR-024,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-025,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-026,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-027,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-028,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-029,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-030,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-031,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-032,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-033,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-034,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-035,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-036,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-037,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-038,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-039,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-040,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-041,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-042,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-043,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-044,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-045,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-046,,UK-NZIP,,"Net Zero Innovation Portfolio competition awards, at award value."
+GBR-047,,UK-H2-SUPPORT,,Grants for hydrogen in transport by the Department for Transport. The fit with this program is an assumption.
+GBR-049,,UK-IETF,,"Total of awards over several years, recorded in one award year."
+GBR-051,,UK-CCUS,,Total spent to mid-2024 as reported by the National Audit Office. It includes the Industrial Decarbonisation Challenge.
+GBR-053,,UK-CCUS,,Carbon capture contract. It shows zero because no payment is recorded.
+GBR-054,,UK-CCUS,,Carbon capture contract. It shows zero because no payment is recorded.
+GBR-056,,UK-CCUS,,Carbon capture contract. It shows zero because no payment is recorded.
+GBR-057,,UK-CCUS,,Carbon capture contract. It shows zero because no payment is recorded.
+GBR-058,,UK-NZIP,,"Net Zero Innovation Portfolio competition awards, at award value."
+GBR-060,,UK-GAS-SUPPLY-SECURITY,,"Support related to the Rough gas storage site, at award value."
+GBR-061,,UK-SUSTAINABLE-FUELS,,"Advanced Fuels Fund and similar grants for aviation fuel, at award value."
+GBR-062,,UK-SUSTAINABLE-FUELS,,"Advanced Fuels Fund and similar grants for aviation fuel, at award value."
+GBR-063,,UK-SUSTAINABLE-FUELS,,"Advanced Fuels Fund and similar grants for aviation fuel, at award value."
+GBR-064,,UK-STEEL-SUPPORT,,"Grant to a steel maker, at award value."
+GBR-065,,UK-STEEL-SUPPORT,,"Grant to a steel maker, at award value."
+GBR-066,,UK-STEEL-SUPPORT,outlaid,"Money spent by the department to keep the Scunthorpe site running, to 31 January 2026. The National Audit Office describes it as a debt to the Crown without a repayment schedule."
+GBR-068,,UK-SMR-PROGRAMME,,"Grant for the development of small or advanced reactors, at award value."
+GBR-069,,UK-SMR-PROGRAMME,,"Grant for the development of small or advanced reactors, at award value."
+GBR-070,,UK-SMR-PROGRAMME,,"Grant for the development of small or advanced reactors, at award value."
+GBR-072,,UK-NUCLEAR-FUEL,,"Nuclear Fuel Fund grants, at award value."
+GBR-074,,UK-SIZEWELL-RAB,,"Government equity in the project company before the final investment decision. The ledger records add up to about £6.5 billion, while the National Audit Office gives £5 billion."
+GBR-075,,UK-SIZEWELL-RAB,,"Government equity in the project company before the final investment decision. The ledger records add up to about £6.5 billion, while the National Audit Office gives £5 billion."
+GBR-076,,UK-SIZEWELL-RAB,,"Government equity in the project company before the final investment decision. The ledger records add up to about £6.5 billion, while the National Audit Office gives £5 billion."
+GBR-077,,UK-SIZEWELL-RAB,,"Government equity in the project company before the final investment decision. The ledger records add up to about £6.5 billion, while the National Audit Office gives £5 billion."
+GBR-078,,UK-SIZEWELL-RAB,,"Government equity in the project company before the final investment decision. The ledger records add up to about £6.5 billion, while the National Audit Office gives £5 billion."
+GBR-079,,UK-SIZEWELL-RAB,,"Government equity in the project company before the final investment decision. The ledger records add up to about £6.5 billion, while the National Audit Office gives £5 billion."
+GBR-080,,UK-SIZEWELL-RAB,,"Government equity in the project company before the final investment decision. The ledger records add up to about £6.5 billion, while the National Audit Office gives £5 billion."
+GBR-082,,UK-SIZEWELL-RAB,,"Debt limit committed to the project, not the amount drawn."
+GBR-084,,UK-SMR-PROGRAMME,obligated,"Price paid for the Wylfa and Oldbury sites. A purchase of land, not a subsidy to the seller."
+GBR-086,,UK-WIND-GRID-MFG,,"Grant for offshore wind manufacturing or ports, at award value."
+GBR-087,,UK-WIND-GRID-MFG,,"Grant for offshore wind manufacturing or ports, at award value."
+GBR-088,,UK-WIND-GRID-MFG,,"Grant for offshore wind manufacturing or ports, at award value."
+GBR-089,,UK-WIND-GRID-MFG,,"Grant for offshore wind manufacturing or ports, at award value."
+GBR-090,,UK-NZIP,,"Net Zero Innovation Portfolio competition awards, at award value."
+GBR-094,,UK-GREAT-BRITISH-ENERGY,,"Grant announced by Great British Energy and paid by the department, at award value."
+GBR-095,,UK-GREAT-BRITISH-ENERGY,,"Grant announced by Great British Energy and paid by the department, at award value."
+GBR-096,,UK-GREAT-BRITISH-ENERGY,,"Grant announced by Great British Energy and paid by the department, at award value."
+GBR-097,,UK-GREAT-BRITISH-ENERGY,,"Grant announced by Great British Energy and paid by the department, at award value."
+GBR-098,,UK-GREAT-BRITISH-ENERGY,,"Equity investment by Great British Energy, at face value."
+GBR-099,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-100,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-101,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-102,,UK-NATIONAL-WEALTH-FUND,loan_principal,"Investment that mixes loan and equity. The ledger does not split it, so the whole amount is shown as loan principal."
+GBR-103,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-104,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-105,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-106,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-107,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-108,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-109,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-110,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-111,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-112,,UK-EV-CHARGING,,"Public share of the Charging Infrastructure Investment Fund, at face value."
+GBR-116,,UK-UKEF-ENERGY-EXPORTS,,Guarantee for an energy project abroad. The asset is outside the United Kingdom.
+GBR-117,,UK-UKEF-ENERGY-EXPORTS,,Guarantee for an energy project abroad. The asset is outside the United Kingdom.
+GBR-118,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-119,,UK-CRITICAL-MINERALS,,"Innovation grants for lithium production or battery recycling, at award value."
+GBR-120,,UK-CRITICAL-MINERALS,,"Innovation grants for lithium production or battery recycling, at award value."
+GBR-122,,UK-ELECTRIC-CAR-GRANT,outlaid,"Payments under the Plug-in Car Grant, a predecessor that has closed."
+GBR-123,,UK-ELECTRIC-CAR-GRANT,outlaid,"Payments under the Plug-in Car Grant, a predecessor that has closed."
+GBR-124,,UK-ELECTRIC-CAR-GRANT,outlaid,"Payments under the Plug-in Car Grant, a predecessor that has closed."
+GBR-125,,UK-ELECTRIC-CAR-GRANT,outlaid,"Payments under the Plug-in Car Grant, a predecessor that has closed."
+GBR-126,,UK-ELECTRIC-CAR-GRANT,,"Electric Car Grant awards to vehicle manufacturers, at award value."
+GBR-127,,UK-BOILER-UPGRADE,outlaid,Payments under the Boiler Upgrade Scheme.
+GBR-128,,UK-BOILER-UPGRADE,outlaid,Payments under the Boiler Upgrade Scheme.
+GBR-129,,UK-BOILER-UPGRADE,outlaid,Payments under the Boiler Upgrade Scheme.
+GBR-130,,UK-WARM-HOMES,,"Green Homes Grant vouchers, a predecessor scheme. The amount includes £50.5 million of administration."
+GBR-131,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-132,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-133,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-134,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-135,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-136,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-137,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-138,,UK-WARM-HOMES,,Home upgrade allocation to local authorities or social landlords. Allocations can be higher than the money spent.
+GBR-139,,UK-PUBLIC-SECTOR-DECARB,,"Budget of several phases of the scheme, recorded as one award."
+GBR-140,,UK-PUBLIC-SECTOR-DECARB,,"Budget of several phases of the scheme, recorded as one award."
+GBR-141,,UK-EV-CHARGING,,Funding issued to local authorities by October 2024.
+GBR-142,,UK-EV-CHARGING,,"Total of the on-street residential charging scheme for 2017 to 2024, recorded in one award year."
+GBR-143,,UK-EV-CHARGING,,Funding announced for motorway service areas. The amount awarded was not confirmed.
+GBR-144,,UK-RENEWABLE-HEAT-INCENTIVE,outlaid,"Yearly payments of the Renewable Heat Incentive, domestic and non-domestic together."
+GBR-145,,UK-RENEWABLE-HEAT-INCENTIVE,outlaid,"Yearly payments of the Renewable Heat Incentive, domestic and non-domestic together."
+GBR-146,,UK-RENEWABLE-HEAT-INCENTIVE,outlaid,"Yearly payments of the Renewable Heat Incentive, domestic and non-domestic together."
+GBR-147,,UK-RENEWABLE-HEAT-INCENTIVE,outlaid,"Yearly payments of the Renewable Heat Incentive, domestic and non-domestic together."
+GBR-148,,UK-RENEWABLE-HEAT-INCENTIVE,outlaid,"Yearly payments of the Renewable Heat Incentive, domestic and non-domestic together."
+GBR-149,,UK-RENEWABLE-HEAT-INCENTIVE,outlaid,"Yearly payments of the Renewable Heat Incentive, domestic and non-domestic together."
+GBR-150,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-151,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-152,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-153,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-154,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-155,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-156,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-157,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-158,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-159,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-160,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-161,,UK-HEAT-NETWORKS,,"Loan for heat networks, at face value."
+GBR-162,,UK-HEAT-NETWORKS,,"Loan for heat networks, at face value."
+GBR-163,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-164,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-165,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-166,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-192,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-193,,UK-DRIVE35-ATF,,Automotive support for a semiconductor plant. The technology lies outside the technologies shown in the Atlas.
+GBR-194,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-195,,UK-DRIVE35-ATF,,"Automotive transformation, scale-up or Advanced Propulsion Centre support, at award value."
+GBR-196,,UK-FARADAY,,"Faraday Battery Challenge awards or program budgets, at award value. The budgets of 2018 and 2022 may contain later project awards."
+GBR-197,,UK-ELECTRIC-CAR-GRANT,,"Electric Car Grant awards to vehicle manufacturers, at award value."
+GBR-198,,UK-ELECTRIC-CAR-GRANT,,"Awards of the grant for zero emission vans, a sister scheme. The fit with this program is an assumption."
+GBR-199,,UK-H2-SUPPORT,,Net Zero Hydrogen Fund grants and first-round hydrogen contracts. The contract records show zero because payments depend on future prices.
+GBR-200,,UK-GREAT-BRITISH-ENERGY,,"Equity investment by Great British Energy, at face value."
+GBR-201,,UK-GREAT-BRITISH-ENERGY,,"Equity investment by Great British Energy, at face value."
+GBR-202,,UK-WIND-GRID-MFG,,"Grant for offshore wind manufacturing or ports, at award value."
+GBR-203,,UK-WIND-GRID-MFG,,"Grant for offshore wind manufacturing or ports, at award value."
+GBR-204,,UK-CCUS,,"Grants for the development of carbon capture projects, at award value."
+GBR-206,,UK-SMR-PROGRAMME,,"Convertible loan to the reactor developer, at face value."
+GBR-207,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-208,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-209,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-210,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-211,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-212,,UK-NATIONAL-WEALTH-FUND,,"Loan, equity or guarantee of the National Wealth Fund or its predecessor, the UK Infrastructure Bank, at face value."
+GBR-214,,UK-HEAT-NETWORKS,,"Grant for heat networks, at award value."
+GBR-215,,UK-PUBLIC-SECTOR-DECARB,,"Grants to public bodies under the scheme, at award value."
+GBR-217,,UK-SUSTAINABLE-FUELS,,"Advanced Fuels Fund and similar grants for aviation fuel, at award value."

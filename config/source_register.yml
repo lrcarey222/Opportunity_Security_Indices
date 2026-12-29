@@ -74,6 +74,29 @@ sources:
       - data/reference/cost_evidence/cost_evidence.csv
     status: integrated
 
+  - source_id: cost_model_inputs
+    name: Cost model inputs, China's cost shares by product and wages, energy prices, financing and plant costs in 14 economies
+    publisher: This project (NEIS, RMI), compiled from the sources listed in config/cost_model.yml (statistical offices, tariffs, the IEA, APVI, Damodaran, UN Comtrade, Chinese company filings)
+    licence: Per source, in config/cost_model.yml (reuse open or cite_only)
+    redistribution: cite_only
+    retrieved: "2026-12-27"
+    published: 2020 to 2026, by source
+    coverage: 17 products; China and 14 economies; mostly 2024 and 2025
+    units: Shares of China's cost; USD per hour and per MWh; ratios to China
+    frequency: By hand
+    limitations: Test page only (/lab/cost-evidence); feeds no score or choice. The model built on these inputs is not good enough to use yet (docs/cost-model.md), so no modelled cost is shown in the Explorer or on the test page. The IEA plant costs list Wood Mackenzie and BNEF among their inputs; only ratios of the IEA's own published averages are used.
+    consumers:
+      - script:cost_model/02_test_model.R
+      - script:cost_model/03_sensitivity.R
+      - script:cost_model/04_export_cost_model.R
+    location:
+      - data/reference/cost_model/iea_cost_shares.csv
+      - data/reference/cost_model/company_cost_shares.csv
+      - data/reference/cost_model/locations.csv
+      - data/reference/cost_model/parameters.csv
+      - data/reference/cost_model/secondary_checks.csv
+    status: integrated
+
   - source_id: irena_solar_cost_tool
     name: Solar PV Supply Chain Cost Tool, workbook v1 (six-country recalculation)
     publisher: International Renewable Energy Agency (IRENA)
@@ -1049,6 +1072,40 @@ sources:
       - script:66_build_capability_space.R
     location:
       - data/capability_space/curated/us_battery_chain_facilities.csv
+    status: integrated
+
+  - source_id: census_cps_asec
+    name: Current Population Survey, Annual Social and Economic Supplement, person records
+    publisher: U.S. Census Bureau and U.S. Bureau of Labor Statistics
+    url: https://api.census.gov/data/2026/cps/asec/mar
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-28'
+    coverage: USA, survey years 1992-1993 and 1995-2026; employed people who worked last calendar year (industry last year
+      and now). The main analysis uses 2003-2026.
+    limitations: Small samples (489 auto leavers with clean records); batteries and robotics cannot be separated; some
+      imputed industry values are not marked from 2003. Microdata stay git-ignored.
+    consumers:
+      - script:capability_space/fetch_cps_asec.R
+      - script:capability_space/diag_spillover_workers.R
+    location:
+      - data/raw/capability_space/census_cps_asec
+    status: integrated
+
+  - source_id: bls_tfp_detail
+    name: BLS Total Factor Productivity for Detailed Industries, 4-digit manufacturing, with the BEA R&D price index
+    publisher: U.S. Bureau of Labor Statistics; U.S. Bureau of Economic Analysis
+    url: https://api.bls.gov/publicAPI/v2/timeseries/data/
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-28'
+    coverage: USA, annual 1987-2023, 4-digit NAICS manufacturing; R&D price indexes to 2025.
+    limitations: One national R&D series per source industry, so spillover tests built on it have very little power.
+    consumers:
+      - script:capability_space/fetch_bls_tfp_detail.R
+      - script:capability_space/diag_spillover_tfp.R
+    location:
+      - data/raw/capability_space/bls_tfp_detail
     status: integrated
 
   # --- Staged only on unmerged branches ----------------------------------------------------

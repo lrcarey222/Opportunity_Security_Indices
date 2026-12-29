@@ -1,0 +1,3 @@
+"severity","check","record_type","record_id","field","message"
+"warning","inconsistent_roles","programs","UK-COAL-PHASEOUT","institution_program_role","federal program with no executive delivery role (administrator/allocator/financier/purchaser/regulator)"
+"warning","missing_legal_citation","programs","UK-CEIS","program_authority","federal program with no linked authority"

@@ -1,0 +1,823 @@
+# UK Industrial Policy Institutional Atlas: accounts. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+accounts:
+- account_id: UK-EST-DBT-DEPARTMENT
+  title: 'DBT Estimate: department'
+  institution_id: uk_dbt
+  agency_code: DBT
+  budget_function: Industry support, trade policy and running costs of the department.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Until 2025-26 one line held almost all spending of the department. Net resource and net capital: 2023-24 £1,859,264,000
+    and £686,199,000; 2024-25 £1,644,016,000 and £585,661,000; 2025-26 £2,279,989,000 and £1,558,484,000 (Supplementary Estimates).
+    In 2025-26 it paid for the action on British Steel, partly with money first planned for the Automotive Transformation
+    Fund.'
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 424
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 406
+    - source_id: uk_estimates_supp2026_text
+      location: PDF pages 389, 392 and 399
+    - source_id: uk_dbt_memo_2024_25_page
+      location: tables of spending by group
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Much wider than any one program and not split. In 2026-27 the line was replaced by several new lines, so
+      years cannot be compared.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DBT-GRANTS
+  title: 'DBT Estimate: grants'
+  institution_id: uk_dbt
+  agency_code: DBT
+  budget_function: Grants to firms.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: 'New line in 2026-27. Main Estimate: net resource £371,510,000 and net capital £891,569,000. A second line, Other
+    Business Support, has £278,305,000 and £249,300,000.'
+  provenance:
+    sources:
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 299
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Estimate does not say which programs are in the line, so no program is linked to it.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DBT-TRA
+  title: 'DBT Estimate: Trade Remedies Authority'
+  institution_id: uk_dbt
+  agency_code: DBT
+  budget_function: Running costs of the body that investigates unfair imports.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Part of the line for public bodies.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 430
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 411
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 405
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 306
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Running costs of the authority for all its cases, not only solar and battery inputs. Amounts per year are
+      recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-AFFORDABLE-ENERGY
+  title: 'DESNZ Estimate: affordable energy'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Schemes that cut energy costs and energy use in homes, public buildings and firms.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: The name of the line changed over the years. In 2022-23 a similar line in an earlier department also held the energy
+    bill schemes, so that year is not recorded.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 361
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 350
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 345
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 258
+    - source_id: uk_desnz_memo_2024_25_text
+      location: table of spending by program
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The line is wider than this program. It also pays for heat, public building, industry and hydrogen schemes.
+      It is not split. Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-CCUS-LIVERPOOL-BAY
+  title: 'DESNZ Estimate: Liverpool Bay CCS Limited'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Capital for a carbon transport and storage company in the public accounts.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Part of the line for climate change and decarbonisation bodies.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The figure is for one carbon storage company. Support contracts for capture projects are not in this line.
+      Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-CCUS-NORTH-SEA
+  title: 'DESNZ Estimate: Net Zero North Sea Storage Limited'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Capital for a carbon transport and storage company in the public accounts.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Part of the line for climate change and decarbonisation bodies.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The figure is for one carbon storage company. Support contracts for capture projects are not in this line.
+      Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-CLIMATE
+  title: 'DESNZ Estimate: climate change and decarbonisation'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Carbon capture, renewable energy, energy innovation and related schemes.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Net resource and net capital: 2023-24 £145,752,000 and £622,405,000; 2024-25 £169,291,000 and £1,441,827,000; 2025-26
+    £244,725,000 and £1,153,870,000 (Supplementary Estimates); 2026-27 £141,687,000 and £445,310,000 (Main Estimate).'
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 361
+    - source_id: uk_estimates_supp2025_text
+      location: PDF pages 343 and 350
+    - source_id: uk_estimates_supp2026_text
+      location: PDF pages 337 and 345
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 258
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The line pays for several programs and is not split, so no amounts are given for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-ESC
+  title: 'DESNZ Estimate: Electricity Settlements Company'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Running costs of the company that settles Capacity Market payments.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Part of the line for energy system bodies.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 358
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Running costs of the company. Capacity payments come from electricity suppliers and are not in this line.
+      Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-GBE
+  title: 'DESNZ Estimate: Great British Energy'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Grant and capital for the publicly owned energy company.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Part of the line for climate change and decarbonisation bodies. The revised plan for 2025-26 has no resource amount.
+    The Main Estimate for that year had £34,403,000.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The line covers the whole company. Money for its solar program on public buildings was in another line, and
+      part of it moved to other departments. Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-GBEN
+  title: 'DESNZ Estimate: Great British Energy - Nuclear'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Funding for the publicly owned nuclear delivery company.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Part of the line for energy system bodies. The company was called Great British Nuclear until 2025.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 358
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The line covers the whole company, not only the small modular reactor program. Amounts per year are recorded
+      for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-LCCC
+  title: 'DESNZ Estimate: Low Carbon Contracts Company'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Running costs of the company that manages Contracts for Difference.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: The Estimate also has a much larger managed expenditure line for this company (£55,501,539,000 in 2026-27). It is
+    a change in the accounting value of contracts, not cash, so no yearly rows are recorded for it.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2023_text
+      location: PDF page 324
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 368
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 358
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Running costs of the company, for all its schemes. Payments under Contracts for Difference come from electricity
+      suppliers and are not in this line. Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-NDA
+  title: 'DESNZ Estimate: Nuclear Decommissioning Authority'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Clean-up of old nuclear sites.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Covers the authority and the companies that hold the site licences. The large yearly change in the value of future
+    clean-up costs is in another line and is not recorded.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2023_text
+      location: PDF page 314
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 361
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 350
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 345
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 258
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Income of the authority is shown separately in the Estimate and is not taken off here. Amounts per year are
+      recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-SIZEWELL
+  title: 'DESNZ Estimate: Sizewell C'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Public capital for the Sizewell C nuclear project company.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Voted as capital. Small amounts of managed expenditure for 2024-25 and 2025-26 are not recorded.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 368
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 358
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Public capital for the project company. It is not the regulated payment from electricity suppliers. Amounts
+      per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DESNZ-UKAEA
+  title: 'DESNZ Estimate: United Kingdom Atomic Energy Authority'
+  institution_id: uk_desnz
+  agency_code: DESNZ
+  budget_function: Funding for the national fusion research body.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: In 2022-23 the line was in the Estimate of the former Department for Business, Energy and Industrial Strategy.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2023_text
+      location: PDF page 324
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 368
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 358
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 353
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 266
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The line covers the whole authority. It is not split by program. Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DFT-SUSTAINABLE-TRAVEL
+  title: 'DfT Estimate: sustainable travel'
+  institution_id: uk_dft
+  agency_code: DFT
+  budget_function: Grants for electric vehicles, charge points, walking and cycling.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: 'In 2026-27 the line is called Decarbonisation and Sustainable Travel. Earlier years, net resource and net capital:
+    2022-23 £157,872,000 and £557,065,000; 2023-24 £140,368,000 and £480,518,000; 2024-25 £133,490,000 and £576,759,000. They
+    came before the current car grant, so they have no yearly rows.'
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 319
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 241
+    - source_id: uk_estimates_supp2023_text
+      location: PDF page 279
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 336
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 325
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The line is wider than this program. It also pays for charge points, walking, cycling and other grants. It
+      is not split. The grant started during 2025-26. Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-DSIT-UKRI
+  title: 'DSIT Estimate: UK Research and Innovation'
+  institution_id: uk_dsit
+  agency_code: DSIT
+  budget_function: Public funding of research and innovation.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Net resource and net capital: 2023-24 £242,045,000 and £8,475,202,000; 2024-25 £306,443,000 and £9,131,216,000; 2025-26
+    £255,821,000 and £9,326,463,000 (Supplementary Estimates); 2026-27 £5,709,000 and £8,930,191,000 (Main Estimate).'
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 321
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 309
+    - source_id: uk_estimates_supp2026_text
+      location: PDF pages 304 and 406
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 233
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all research councils and Innovate UK. It is not split by program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-HMT-NWF-INVESTMENT
+  title: 'HM Treasury Estimate: National Wealth Fund investment'
+  institution_id: uk_hmt
+  agency_code: HMT
+  budget_function: Loans and equity made by the public investment bank.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: financing
+  note: Voted as managed expenditure. The reduction during 2024-25 relates mainly to Sizewell C.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2023_text
+      location: PDF page 480
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 502
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 485
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 473
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 361
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Capital covers loans and investments, which can be repaid. Resource is mostly change in value. A negative
+      figure means expected net income. Amounts per year are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-HMT-NWF-RUNNING
+  title: 'HM Treasury Estimate: National Wealth Fund running costs'
+  institution_id: uk_hmt
+  agency_code: HMT
+  budget_function: Running costs of the public investment bank.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Voted within the departmental limit.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2023_text
+      location: PDF page 480
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 502
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 485
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 473
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 361
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Running costs of the fund. The fund was called the UK Infrastructure Bank until 2024-25. Amounts per year
+      are recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-EST-UKEF-EXPORT-CREDITS
+  title: 'UK Export Finance Estimate: export credits'
+  institution_id: uk_ukef
+  agency_code: ECGD
+  budget_function: Export credit guarantees and insurance.
+  funding_type: annual_appropriation
+  appropriations_bill: 'Supply and Appropriation Act of each year: Main and Supplementary Estimates'
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: program
+  note: Subhead C, Export Credits, annually managed expenditure. Covers all sectors.
+  provenance:
+    sources:
+    - source_id: uk_estimates_main2027_text
+      location: Export Credits Guarantee Department, subhead C, page 508
+    effective_date: '2026-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Amounts are plans in the Main Estimate. Supplementary Estimates can change them during the year.
+  as_of: '2026-12-27'
+- account_id: UK-EST-UKEF-LENDING
+  title: 'UK Export Finance Estimate: direct lending'
+  institution_id: uk_ukef
+  agency_code: UKEF
+  budget_function: Loans to buyers of UK exports.
+  funding_type: annual_appropriation
+  appropriations_bill: Supply and Appropriation Acts of each year
+  house_subcommittee_id: uk_hc_supply
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: financing
+  note: Net capital. The Estimate also has resource lines for export credits (£3,232,847,000 in 2026-27) and for lending (£526,440,000).
+    They are mostly provisions for possible losses, so no yearly rows are recorded for them.
+  provenance:
+    sources:
+    - source_id: uk_estimates_supp2023_text
+      location: PDF page 668
+    - source_id: uk_estimates_supp2024_text
+      location: PDF page 698
+    - source_id: uk_estimates_supp2025_text
+      location: PDF page 658
+    - source_id: uk_estimates_supp2026_text
+      location: PDF page 636
+    - source_id: uk_estimates_main2027_text
+      location: PDF page 511
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: New loans less repayments, for exports in all sectors. The energy share is not shown. Amounts per year are
+      recorded for each program.
+  as_of: '2026-12-27'
+- account_id: UK-LEVY-CAPACITY-MARKET
+  title: Supplier payments for the Capacity Market
+  institution_id: uk_lccc
+  agency_code: ESC
+  budget_function: Payments under capacity agreements.
+  funding_type: levy_funded
+  appropriations_bill: 'Not voted in the Estimates: paid by electricity suppliers'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: Suppliers can be required to pay for capacity.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2013_32_text
+      location: s. 28
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The money comes from electricity suppliers, who can pass the cost on to customers. It is not a departmental
+      budget. Yearly amounts are not recorded.
+  as_of: '2026-12-27'
+- account_id: UK-LEVY-CFD
+  title: Supplier payments for Contracts for Difference
+  institution_id: uk_lccc
+  agency_code: LCCC
+  budget_function: Payments under Contracts for Difference.
+  funding_type: levy_funded
+  appropriations_bill: 'Not voted in the Estimates: paid by electricity suppliers'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: Suppliers pay the contract company, which pays or is paid by the generators.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2013_32_text
+      location: s. 9
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The money comes from electricity suppliers, who can pass the cost on to customers. It is not a departmental
+      budget. Yearly amounts are not recorded.
+  as_of: '2026-12-27'
+- account_id: UK-LEVY-FEED-IN-TARIFFS
+  title: Feed-in Tariffs paid by electricity suppliers
+  institution_id: uk_ofgem
+  agency_code: OFGEM
+  budget_function: Payments for small renewable electricity plants that joined before the scheme closed.
+  funding_type: levy_funded
+  appropriations_bill: 'Not voted in the Estimates: paid by electricity suppliers'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: Suppliers share the cost and pass it on to customers.
+  provenance:
+    sources:
+    - source_id: uk_fit_order_2012_text
+      location: levelisation
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: The money comes from electricity suppliers. It is not a departmental budget. Yearly amounts are not recorded.
+  as_of: '2026-12-27'
+- account_id: UK-LEVY-NETWORK-CHARGES
+  title: Network charges paid through energy bills
+  institution_id: uk_ofgem
+  agency_code: OFGEM
+  budget_function: Building and running the electricity and gas networks.
+  funding_type: levy_funded
+  appropriations_bill: 'Not voted in the Estimates: paid by network users'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: Ofgem sets how much the network companies may collect in each control period.
+  provenance:
+    sources:
+    - source_id: uk_ofgem_riio3_page
+      location: main text
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The money comes from network users. It is not a departmental budget. Yearly amounts are not recorded.
+  as_of: '2026-12-27'
+- account_id: UK-LEVY-NUCLEAR-RAB
+  title: Supplier payments for new nuclear
+  institution_id: uk_lccc
+  agency_code: LCCC
+  budget_function: Regulated revenue of a designated nuclear company.
+  funding_type: levy_funded
+  appropriations_bill: 'Not voted in the Estimates: paid by electricity suppliers'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: Suppliers pay the body that passes the money to the nuclear company.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_15_text
+      location: ss. 15 and 19
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The money comes from electricity suppliers, who can pass the cost on to customers. It is not a departmental
+      budget. Yearly amounts are not recorded.
+  as_of: '2026-12-27'
+- account_id: UK-LEVY-RENEWABLES-OBLIGATION
+  title: Supplier obligation for renewable electricity
+  institution_id: uk_ofgem
+  agency_code: OFGEM
+  budget_function: Certificates for renewable electricity.
+  funding_type: levy_funded
+  appropriations_bill: 'Not voted in the Estimates: paid by electricity suppliers'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: Suppliers must hold certificates. The government says that public funds now pay 75% of the household cost. The Estimates
+    line for this is not identified.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1989_29_text
+      location: ss. 32 to 32B
+    - source_id: uk_eib_moving_the_renewables_obligation_to_the_page
+      location: why we are legislating
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The money comes from electricity suppliers, who can pass the cost on to customers. It is not a departmental
+      budget. Yearly amounts are not recorded.
+  as_of: '2026-12-27'
+- account_id: UK-LIM-IDA-SECTION-8
+  title: Legal limit on general aid to industry
+  institution_id: uk_dbt
+  agency_code: DBT
+  budget_function: Ceiling on aid under section 8 of the Industrial Development Act 1982.
+  funding_type: none
+  appropriations_bill: 'Not voted in the Estimates: a limit set by law'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: £20 billion, raised from £12 billion in 2026. It can be raised in steps of up to £1.5 billion.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_14_text
+      location: s. 1
+    - source_id: uk_ukpga_1982_52_text
+      location: s. 8
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A legal ceiling, not a budget and not spending. The amount already used is not recorded.
+  as_of: '2026-12-27'
+- account_id: UK-LIM-UKEF-COMMITMENTS
+  title: Legal limit on UK Export Finance commitments
+  institution_id: uk_ukef
+  agency_code: UKEF
+  budget_function: Ceiling on commitments for exports and insurance.
+  funding_type: none
+  appropriations_bill: 'Not voted in the Estimates: a limit set by law'
+  house_subcommittee_id: null
+  senate_subcommittee_id: null
+  in_fedspend: false
+  credit_account_type: none
+  note: £160 billion. The limit was 82,700 million special drawing rights until 2026. It can be raised in steps of up to £15
+    billion.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_14_text
+      location: s. 2
+    - source_id: uk_auth_eiga1991_text
+      location: s. 6
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A legal ceiling, not a budget and not spending. The amount already used is not recorded.
+  as_of: '2026-12-27'

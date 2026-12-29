@@ -1,0 +1,40 @@
+"tech","stage","n"
+"Batteries","Assembly",2
+"Batteries","Components",1
+"Batteries","Deployment",3
+"Batteries","Extraction",2
+"Batteries","Recovery",1
+"Batteries","Refining",2
+"Coal","Deployment",3
+"Electric Grid","Assembly",1
+"Electric Grid","Components",1
+"Electric Grid","Deployment",4
+"Electric Grid","Extraction",2
+"Electric Vehicles","Assembly",4
+"Electric Vehicles","Components",2
+"Electric Vehicles","Deployment",10
+"Electric Vehicles","Extraction",2
+"Gas","Components",1
+"Gas","Deployment",4
+"Gas","Extraction",3
+"Geothermal","Assembly",2
+"Geothermal","Deployment",4
+"Green Hydrogen","Components",2
+"Green Hydrogen","Deployment",4
+"Nuclear","Components",2
+"Nuclear","Deployment",2
+"Nuclear","Extraction",1
+"Nuclear","Recovery",2
+"Nuclear","Refining",1
+"Oil","Components",1
+"Oil","Deployment",2
+"Oil","Extraction",4
+"Oil","Refining",2
+"Solar","Assembly",2
+"Solar","Components",1
+"Solar","Deployment",7
+"Solar","Extraction",1
+"Wind","Assembly",2
+"Wind","Components",2
+"Wind","Deployment",11
+"Wind","Extraction",1

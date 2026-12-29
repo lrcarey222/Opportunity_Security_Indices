@@ -1,0 +1,39 @@
+"check_id","kind","product","economies","version","cause","published","source","locator","note","estimate"
+"GAP-TUM-BATLOC-USA","gap_parts_at_china_price","battery-cells","USA","location_only",,4.3,"TU Munich 2026","Fig 1a p.4, levelised cost","The cell plant alone moves, with the same yield and material prices, so the model holds anode and cathode at the price in China.",29.103
+"GAP-TUM-BATLOC-CAN","gap_parts_at_china_price","battery-cells","CAN","location_only",,3.3,"TU Munich 2026","Fig 1a p.4, levelised cost","The cell plant alone moves, with the same yield and material prices, so the model holds anode and cathode at the price in China.",23.979
+"GAP-IEA26-POLY-EU","gap","polysilicon","EU","full",,151.7,"IEA 2026","Fig 7.24 left p.334, bars","Not independent: the IEA supplies the shares.",77.245
+"GAP-IEA26-WAF-EU","gap","wafer","EU","full",,152.5,"IEA 2026","Fig 7.24 left p.334, bars","Not independent: the IEA supplies the shares.",103.746
+"GAP-IEA26-CEL-EU","gap","pv-cell","EU","full",,169.3,"IEA 2026","Fig 7.24 left p.334, bars","Not independent: the IEA supplies the shares.",98.707
+"GAP-IEA26-MOD-EU","gap","module-assembly","EU","full",,55.6,"IEA 2026","Fig 7.24 left p.334, bars","Not independent: the IEA supplies the shares.",53.258
+"GAP-IEA26-POLY-IND","gap","polysilicon","IND","full",,23.3,"IEA 2026","Fig 7.24 p.334, right over left","Not independent.",10.11
+"GAP-IEA26-POLY-SEA","gap","polysilicon","VNM MYS IDN","full",,25,"IEA 2026","Fig 7.24 p.334, right over left","Not independent.",16.186
+"GAP-IEA22-MODC-USA","gap","module-chain","USA","full",,22.5,"IEA 2022","p.87 chart, bars","Costs of 2022, with equal material prices.",64.472
+"GAP-IEA22-MODC-EU","gap","module-chain","EU","full",,36.2,"IEA 2022","p.87 chart, bars","Costs of 2022, with equal material prices.",74.811
+"GAP-IEA22-MODC-IND","gap","module-chain","IND","full",,9,"IEA 2022","p.87 chart, bars","Costs of 2022, with equal material prices.",7.355
+"GAP-IEA22-MODC-KOR","gap","module-chain","KOR","full",,28.4,"IEA 2022","p.87 chart, bars","Costs of 2022, with equal material prices.",66.617
+"GAP-IEA22-MODC-SEA","gap","module-chain","VNM MYS IDN","full",,4.8,"IEA 2022","p.87 chart, bars","Costs of 2022, with equal material prices.",10.751
+"GAP-NREL18-WAF-KOR","gap_parts_at_china_price","wafer","KOR","full",,25.5,"NREL 2018","Fig 13 top p.21, labels summed","Costs of 2018, on older cell designs. The figure counts polysilicon at one price, so the model does too.",49.816
+"GAP-NREL18-CEL-KOR","gap","pv-cell","KOR","full",,21.9,"NREL 2018","Fig 19 top p.28, labels summed","Costs of 2018, on older cell designs.",87.569
+"GAP-NREL18-MOD-KOR","gap","module-assembly","KOR","full",,10,"NREL 2018","Fig 23 p.35, labels summed","Costs of 2018, on older cell designs.",46.872
+"GAP-NREL18-WAF-MYS","gap_parts_at_china_price","wafer","MYS","full",,-7.9,"NREL 2018","Fig 13 top p.21, labels summed","Costs of 2018, on older cell designs. The figure counts polysilicon at one price, so the model does too.",18.533
+"GAP-APVI-POLY-AUS","gap","polysilicon","AUS","full",,65.1,"APVI 2024","Figs 3-2, 3-3 p.47; table p.169","Not independent: the study supplies plant and material costs. A tariff of USD 1.5 per kg is taken out; with it the figure is 82.",60.422
+"GAP-APVI-WAF-AUS","gap","wafer","AUS","full",,98.8,"APVI 2024","Figs 3-7, 3-8 p.55; table p.169","Not independent: the study supplies plant and material costs.",90.728
+"GAP-APVI-CEL-AUS","gap","pv-cell","AUS","full",,85.4,"APVI 2024","Table p.170 (Fig 3-15 data)","Not independent: the study supplies plant and material costs. A lost rebate of 0.3 US cents per watt is taken out; with it the figure is 94.",90.167
+"GAP-APVI-MOD-AUS","gap","module-assembly","AUS","full",,32.4,"APVI 2024","Figs 3-19, 3-20 p.73; table p.170","Not independent: the study supplies plant and material costs.",50.695
+"PART-IEA26-MODC-EU-CAPEX","cause","module-chain","EU","full","capex",17.7,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap. The IEA shows plant size apart (19 points), which the model has inside plant cost.",14.673
+"PART-IEA26-MODC-EU-ENERGY","cause","module-chain","EU","full","energy",48.9,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap.",16.912
+"PART-IEA26-MODC-EU-LABOUR","cause","module-chain","EU","full","labour",14.7,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap.",21.767
+"PART-IEA26-MODC-USA-CAPEX","cause","module-chain","USA","full","capex",15.7,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap. The IEA shows plant size apart (19 points), which the model has inside plant cost.",14.689
+"PART-IEA26-MODC-USA-ENERGY","cause","module-chain","USA","full","energy",-4.7,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap.",0.852
+"PART-IEA26-MODC-USA-LABOUR","cause","module-chain","USA","full","labour",19.6,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap.",26.522
+"PART-IEA26-MODC-IND-CAPEX","cause","module-chain","IND","full","capex",6.3,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap. The IEA shows plant size apart (19 points), which the model has inside plant cost.",5.206
+"PART-IEA26-MODC-IND-ENERGY","cause","module-chain","IND","full","energy",4.3,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap.",0
+"PART-IEA26-MODC-IND-LABOUR","cause","module-chain","IND","full","labour",-3.3,"IEA 2026","Fig 7.22 p.332, bars","Part of the gap.",-3.409
+"PART-IEA26-BAT-USA-CAPEX","cause","battery-cells","USA","full","capex+fixed_opex",9,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap. The IEA counts upkeep with plant cost.",16.492
+"PART-IEA26-BAT-USA-ENERGY","cause","battery-cells","USA","full","energy",-0.9,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",-0.786
+"PART-IEA26-BAT-USA-LABOUR","cause","battery-cells","USA","full","labour",8.7,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",33.15
+"PART-IEA26-BAT-USA-INEFFICIENCY","cause","battery-cells","USA","full","yield",14.9,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",4.402
+"PART-IEA26-BAT-KOR-CAPEX","cause","battery-cells","KOR","full","capex+fixed_opex",10.4,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap. The IEA counts upkeep with plant cost.",16.061
+"PART-IEA26-BAT-KOR-ENERGY","cause","battery-cells","KOR","full","energy",0.7,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",3.805
+"PART-IEA26-BAT-KOR-LABOUR","cause","battery-cells","KOR","full","labour",2.4,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",20.58
+"PART-IEA26-BAT-KOR-INEFFICIENCY","cause","battery-cells","KOR","full","yield",1.5,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",0

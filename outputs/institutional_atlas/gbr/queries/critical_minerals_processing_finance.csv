@@ -1,0 +1,5 @@
+"institution_id","institution_name","roles","n_programs","programs","bases"
+"uk_ukri","UK Research and Innovation","administrator",2,"UK-CRITICAL-MINERALS [active]; UK-DRIVE35-ATF [active]","explicit_targeting; formal_eligibility; observed_use"
+"uk_apc","Advanced Propulsion Centre UK","administrator",1,"UK-DRIVE35-ATF [active]","observed_use"
+"uk_nwf","National Wealth Fund","allocator; financier",1,"UK-NATIONAL-WEALTH-FUND [active]","observed_use"
+"uk_ukef","UK Export Finance","financier",1,"UK-UKEF-ENERGY-EXPORTS [active]","explicit_targeting"

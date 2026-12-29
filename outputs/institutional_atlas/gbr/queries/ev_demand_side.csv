@@ -1,0 +1,7 @@
+"institution_id","institution_name","roles","n_programs","programs","bases"
+"uk_dft","Department for Transport","administrator; policymaker",3,"UK-ELECTRIC-CAR-GRANT [active]; UK-EV-CHARGING [active]; UK-ZEV-MANDATE [active]","explicit_targeting; formal_eligibility; indirect_enabling; observed_use"
+"uk_ozev","Office for Zero Emission Vehicles","administrator; policymaker",3,"UK-ELECTRIC-CAR-GRANT [active]; UK-EV-CHARGING [active]; UK-ZEV-MANDATE [active]","explicit_targeting; formal_eligibility; indirect_enabling; observed_use"
+"uk_hmrc","HM Revenue and Customs","administrator",1,"UK-FULL-EXPENSING [active]","explicit_targeting"
+"uk_hmt","HM Treasury","policymaker",1,"UK-FULL-EXPENSING [active]","explicit_targeting"
+"uk_sub_local","Strategic authorities and local government","administrator",1,"UK-EV-CHARGING [active]","explicit_targeting"
+"uk_vca","Vehicle Certification Agency","administrator",1,"UK-ELECTRIC-CAR-GRANT [active]","indirect_enabling; observed_use"

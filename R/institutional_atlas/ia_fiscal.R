@@ -140,7 +140,7 @@ ia_fiscal_ledger <- function(ledger, keys, overrides = NULL, label = "aus_subsid
   d <- ledger[!is.na(ledger$policy_id) & nzchar(ledger$policy_id) & !ledger$tech %in% c("Out of scope", NA), ]
   d <- merge(d, ik, by.x = "policy_id", by.y = "key")
   if (!nrow(d)) return(NULL)
-  lcu <- function(stem) { k <- intersect(paste0(stem, c("_aud", "_jpy", "_krw", "_eur", "_lcu")), names(d)); if (length(k)) d[[k[1]]] else NA }
+  lcu <- function(stem) { k <- intersect(paste0(stem, c("_aud", "_jpy", "_krw", "_eur", "_gbp", "_cad", "_lcu")), names(d)); if (length(k)) d[[k[1]]] else NA }
   d$face <- ia_num(lcu("face_value")); d$sub <- ia_num(lcu("subsidy"))
   d$measure <- unname(IA_LEDGER_MEASURE[d$instrument])
   if (!is.null(d$override_measure)) d$measure <- ifelse(is.na(d$override_measure) | !nzchar(d$override_measure), d$measure, d$override_measure)
@@ -249,7 +249,7 @@ ia_registry_funding <- function(inp_programs, xw_approps) {
   }
   if (!is.null(xw_approps) && nrow(xw_approps)) rows[[length(rows) + 1]] <- data.frame(
     program_id = xw_approps$program_id, fiscal_measure = xw_approps$fiscal_measure,
-    amount = suppressWarnings(as.numeric(xw_approps[["amount"]] %||% xw_approps[["amount_usd"]] %||% xw_approps[["amount_aud"]] %||% xw_approps[["amount_jpy"]] %||% xw_approps[["amount_krw"]] %||% xw_approps[["amount_eur"]])), period = xw_approps$fiscal_year,
+    amount = suppressWarnings(as.numeric(xw_approps[["amount"]] %||% xw_approps[["amount_usd"]] %||% xw_approps[["amount_aud"]] %||% xw_approps[["amount_jpy"]] %||% xw_approps[["amount_krw"]] %||% xw_approps[["amount_eur"]] %||% xw_approps[["amount_gbp"]] %||% xw_approps[["amount_cad"]])), period = xw_approps$fiscal_year,
     law = xw_approps$legislation_id, account_id = xw_approps$account_id, source_id = xw_approps$source_id,
     location = xw_approps$source_location, note = xw_approps$note, limitations = as.character(xw_approps[["limitations"]] %||% rep(NA, nrow(xw_approps))), origin = "program_appropriations.csv",
     stringsAsFactors = FALSE)

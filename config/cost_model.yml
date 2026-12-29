@@ -1,0 +1,242 @@
+# Cost model: what it computes, the test it has to pass, and where its inputs live.
+# Read by scripts/cost_model/*.R. Functions are in R/cost_model/. Method note: docs/cost-model.md.
+# No score, strategic choice or partner ranking reads this.
+
+as_of: "2026-12-27"
+
+# ---------------------------------------------------------------------------------------------------------------------
+# The test. WRITTEN 2026-12-27 BEFORE ANY ESTIMATE WAS COMPUTED. Do not edit the marks after seeing results. If the model
+# is changed after a first run, `runs` below records the change and both results.
+# ---------------------------------------------------------------------------------------------------------------------
+test:
+  set_on: "2026-12-27"
+  # What is compared: the model's gap to China against each published gap that the cost evidence table counts
+  # (role estimate, cost against cost, before tax credits), one publisher per product and economy.
+  # A comparison is independent when its publisher supplied no input to the model for that product. Only independent
+  # comparisons decide the result. The rest are reported beside them.
+  marks:
+    # 1. As close to the publishers as they are to each other: the model's median absolute error is no larger than the
+    #    median absolute difference between two publishers on the same product and economy group (the page's regions).
+    max_median_abs_error: publisher_disagreement
+    # 2. The estimate falls in the published band (small, material, large), or inside the published range, at least this
+    #    often.
+    min_share_in_band_or_range: 0.667
+    # 3. No lean: the median signed error is within this many points of zero.
+    max_abs_median_signed_error: 10
+    # 4. Better than a simple rule: a lower median absolute error than using the economy group's average published gap on
+    #    the other products (that product left out). The rule sees the same publishers' figures for neighbouring steps.
+    must_beat: economy_average_leave_product_out
+  # A product group is judged on its own where it has at least this many independent comparisons. A group that fails, or
+  # has too few, shows no estimate: only its cost breakdown.
+  min_comparisons_per_group: 5
+  # Two versions are run once each and both are reported.
+  versions:
+    location_only: Labour, energy and financing prices. The legacy index's idea in physical units.
+    full: Location prices plus plant cost, material prices and battery yield, each from a source that is not a published gap.
+  # If both versions pass for a group, the one with the smaller median error is shown. If neither passes, none is.
+  if_both_pass: smaller_median_abs_error
+  # No parameter is fitted to a published gap.
+  fitted_parameters: 0
+  # The range shown around an estimate is the test's own error, not only the spread of the inputs.
+  range_from: test_error
+
+  # Set on 2026-12-27 after the first run and its review, before the second run.
+  second_run_rule: "The first result stands and stays on file. The second run corrects every confirmed error together, whatever its effect: an input that contradicts its own source or a rule written here. Judgements are left alone. A pass on the second run does not unlock estimates, because the published gaps are known by now. That takes published figures that are not in the evidence table today."
+  shows_estimates: false
+  runs:
+    - run: 1
+      on: "2026-12-27"
+      label: "First run: the result of the test"
+      results: run_1
+      outcome: "Neither group met all four marks in either version. Batteries on wages, energy and financing missed one mark by one comparison out of ten."
+    - run: 2
+      on: "2026-12-27"
+      label: "Corrected run: not a fresh test"
+      results: "."
+      outcome: "Batteries on wages, energy and financing met all four marks. That came only from restating Stanford's cathode figures (the first change below): with every other correction and without it, the version scores 60% and fails. It turns on the German cathode. A lower wage or power price in China, or a higher power price in Germany, each within its range, undoes it. The US cell counts as right only because it falls below the IEA's figure, and without the IEA's figures the version fails. The other three still failed. The fuller battery version would pass if staff per unit outside China were 0.6 of China's, the low end of the range, so neither battery verdict is firm. By the rule above, no estimates are shown."
+      changes:
+        - "Stanford's cathode and cell figures include precursor made in the same country (its workbook, rows 156 to 189). The model prices precursor the same everywhere. The published figures are restated with precursor at its cost in China (matching: restated)."
+        - "The first run counted what the company accounts leave over as plant upkeep and scaled it with plant cost. The filings show steam, consumables and freight there. It is now its own line and costs the same everywhere."
+        - "Staff per unit of good output was meant to be the same everywhere, but the first run divided labour by battery yield."
+        - "Australian polysilicon power is USD 65 per MWh in the source, not 90. This makes one exception to the choice below of one national price for every product. China's polysilicon plants, which often pay less, still use the national price."
+        - "Power prices that average all industry (United States, Korea, Japan, Brazil, Mexico) were compared with China's price for the largest users. They are now compared with China at 1-10 kV, 82.2 against 74.0. The heat prices derived from them for Japan, Mexico and Brazil move too."
+        - "India's wage is mostly for 2024, so it is compared with China in 2024."
+        - "Ranges, not values: wages in Germany and France, power in Canada, Australia and the United States, and gas in China. These reach only sensitivity.csv."
+        - "Six side checks that do not count: a tariff and a lost rebate taken out of two Australian figures, and four put on the same scope as the publisher's."
+      not_changed:
+        - "Battery cells use the IEA's breakdown for the world average mix, but the published gaps are for nickel cells. The IEA also charts a nickel cell in China (Figure 7.27), without splitting cathode and anode from other materials, so it cannot replace the breakdown. Putting its labour, energy and plant shares in changes no verdict (sensitivity.csv)."
+        - "The materials ratio for solar outside China comes from a small Australian plant, so it carries an effect of plant size. No better source was found."
+        - "The EU's power price is 1.7 times China's here. The IEA, whose cost shares are used, says about three times."
+        - "The cost of capital leaves out tax on profits."
+        - "The precursor's plant share is book depreciation, while the IEA's shares include a return on capital, and the model treats both alike. Converting it moves the battery results by about 1 point and changes no verdict."
+        - "Korea's copper foil ratio compares Korean and Chinese prices in third countries. The US and EU ratios divide import prices by China's export price. On their basis Korean cells would come out about 3 points higher in the fuller version. No mark changes."
+        - "Not every price is for the same year as China's, as the choice below says. China's gas price is from May 2026 and for one city, and power for Japan, Canada and Mexico is for 2024. No Chinese figure for the same year was found."
+        - "Equal staffing is an assumption. Plant filings do not show it, as the choice below says. Equal use of capacity is one too: Stanford states it, and the others do not say."
+        - "The first run's definition of the fuller version was itself changed on 27 December between the first registration and the first run: plant size and use of capacity were dropped and material prices added. The four marks did not change."
+        - "The line below that says all comparisons with NLR, IRENA, Fraunhofer ISE and Stanford stay independent is too strong. No input is taken from them directly. One step back, the IEA's solar energy and material use draws on NREL (now NLR), NLR's figures come from a joint model with Fraunhofer ISE, and IRENA's tool was built from APVI and NREL inputs, while APVI supplies material, plant and power figures here. Agreement on solar is weaker evidence than it looks. sensitivity.csv shows the result without IRENA's five Australian figures."
+      wording:
+        - "The comments on marks 1 and 4 said economy and now say economy group, which is what the code always did. No mark or result changed. With exact economy names, all four verdicts are the same."
+        - "The rule for the second run gives as its reason that the published gaps are known. They were known before the first run too. What makes the second run different is that the first results were known when the errors were corrected."
+
+  # Two questions the sensitivity script answers beside the inputs' ranges. Neither changes the result.
+  sensitivity:
+    # China's nickel (NMC811) cell, measured from the bars of IEA 2026, Figure 7.27, without its indirect costs and
+    # inefficiency, which the chart behind the shares leaves out. The rest is materials, cathode and anode, split as in the
+    # world average mix.
+    nickel_cell_shares: {labour: 0.049, energy: 0.032, plant: 0.159}
+    # Comparisons that share a source with the inputs: IRENA's tool was built from the study that supplies Australia's.
+    set_aside: [POLY-IRE-AUS, WAF-IRE-AUS, PVC-IRE-AUS, MODA-IRE-AUS, MODC-IRE-AUS]
+
+  # Choices made on 2026-12-27 after the research and before the first run. The published gaps were already in the
+  # evidence table and known, so each choice follows a stated rule rather than a preferred result.
+  decided_before_first_run:
+    - "Plant size has no term of its own. The IEA plant costs are averages over plants of different sizes (Figure 1.22 note), so a size effect on top would count it twice. IRENA, Fraunhofer ISE and Stanford give every country the same plant size, so against them the model may run high."
+    - "Use of capacity is the same everywhere, as every publisher assumes. Staff per unit of output is the same everywhere, because plant filings point both ways."
+    - "One national average electricity price for every product, because the IEA shares rest on one national price. Polysilicon and graphite plants in China often pay less."
+    - "Wages and prices are compared with China in the same year. Japan, Canada, Brazil and Viet Nam have wages for 2024 only."
+    - "Economies with no plant cost of their own take the average of the United States and Europe (advanced) or India (emerging)."
+    - "A figure that an organisation publishes openly as its own analysis may be used with credit, even where it lists paid data among its inputs, as in the evidence table. A number copied from a paid provider may not: wages from Statista and a lithium ore price from Benchmark were dropped for this reason."
+    - "No input comes from NLR, IRENA, Fraunhofer ISE or either Stanford team, so all their comparisons stay independent."
+    - "Natural graphite is left out: its only cost breakdown comes from the study it would be tested against."
+    - "Publisher disagreement is measured on each product group's own products. The simple rule averages all other products in the table, as written above."
+
+# ---------------------------------------------------------------------------------------------------------------------
+# How each publisher's figure is matched to the model, so that like is compared with like. Set before any estimate, except
+# `restated`, which was added for the second run.
+# ---------------------------------------------------------------------------------------------------------------------
+matching:
+  # Publishers the model's errors are not measured against, because it uses their figures. Their gaps still count in how far
+  # publishers disagree, in the published range and in the simple rule.
+  not_independent:
+    iea_etp_2026: "Supplies China's cost shares."
+  # Tariffs a publisher's figure contains, taken out before comparing, in the row's own unit. The model has no tariffs.
+  tariffs_inside:
+    WAF-NLR-USA: 7
+    PVC-NLR-USA: 8
+    MODA-NLR-USA: 14
+  # Published figures restated on the model's basis, in the row's own unit: Stanford's own formulas with precursor at its
+  # cost in China in every country (workbook, Cost Analysis, rows 100 to 272).
+  restated:
+    CAM-STF-USA: 41.61
+    CAM-STF-DEU: 43.77
+    CAM-STF-KOR: 40.25
+    CELL-STF-USA: 90.37
+    CELL-STF-DEU: 101.34
+    CELL-STF-KOR: 84.21
+  # The economy or economies the model uses for each name a publisher uses.
+  economies:
+    United States: [USA]
+    Germany: [DEU]
+    European Union: [EU]
+    Europe: [EU]
+    Korea: [KOR]
+    India: [IND]
+    Viet Nam: [VNM]
+    ASEAN: [VNM, MYS, IDN]
+    Southeast Asia: [VNM, MYS, IDN]
+    Australia: [AUS]
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Products. Ids match config/cost_evidence.yml where the product is there. shares: whose cost shares are used, from
+# data/reference/cost_model/iea_cost_shares.csv or company_cost_shares.csv. chain: every upstream step is made in the same
+# economy; otherwise the step alone. breakdown_only: the evidence table holds no published gap to test against, so only the
+# cost make-up in China is shown. Published gaps do exist for wind and electrolysers (IEA 2026 and 2024, Roland Berger, and
+# GLWN's supplier quotes for towers and blades); they were found and are not in the table yet.
+# ---------------------------------------------------------------------------------------------------------------------
+products:
+  polysilicon: {label: Polysilicon, group: solar, shares: polysilicon}
+  wafer: {label: Wafers, group: solar, shares: wafer}
+  pv-cell: {label: Solar cells, group: solar, shares: pv-cell}
+  module-assembly: {label: Module assembly, group: solar, shares: module-assembly}
+  module-chain: {label: Whole solar module, group: solar, shares: module-assembly, chain: true}
+  battery-cells: {label: Battery cells, group: batteries, shares: battery-cells, chain: true, makeup_note: world average mix of chemistries}
+  cathode: {label: Cathode material, group: batteries, shares: cathode}
+  precursor: {label: Cathode precursor, group: batteries, shares: precursor, makeup_note: with some cobalt oxide and iron phosphate}
+  anode-synthetic: {label: "Anode graphite, synthetic", group: batteries, shares: anode, makeup_note: all anode material}
+  lfp-cathode: {label: LFP cathode, group: batteries, shares: lfp-cathode, breakdown_only: true}
+  lithium-hydroxide: {label: Lithium hydroxide, group: batteries, shares: lithium-hydroxide, breakdown_only: true, makeup_note: "all its lithium products, with its own mine and a plant in Indonesia"}
+  nacelle: {label: Wind nacelles, group: wind, shares: nacelle, breakdown_only: true}
+  blade: {label: Wind blades, group: wind, shares: blade, breakdown_only: true}
+  tower: {label: Wind towers, group: wind, shares: tower, breakdown_only: true}
+  electrolyser: {label: Electrolysers, group: electrolysers, shares: electrolyser, breakdown_only: true}
+  ndfeb-magnets: {label: Rare-earth magnets, group: magnets, shares: ndfeb-magnets, breakdown_only: true}
+  large-power-transformer: {label: Large power transformers, group: grid, shares: large-power-transformer, breakdown_only: true, makeup_note: other is mostly delivery}
+groups:
+  solar: Solar
+  batteries: Batteries
+  wind: Wind
+  electrolysers: Electrolysers
+  magnets: Rare-earth magnets
+  grid: Electric grid
+
+# class: which general row of parameters.csv applies when the economy has none of its own. like: read as another economy
+# first. region: the group on the test page.
+economies:
+  USA: {label: United States, class: advanced, region: USA}
+  EU: {label: European Union, class: advanced, region: EUR}
+  DEU: {label: Germany, class: advanced, like: EU, region: EUR}
+  FRA: {label: France, class: advanced, like: EU, region: EUR}
+  KOR: {label: Korea, class: advanced, region: KOR}
+  JPN: {label: Japan, class: advanced}
+  CAN: {label: Canada, class: advanced}
+  AUS: {label: Australia, class: advanced, region: AUS}
+  IND: {label: India, class: emerging, region: IND}
+  VNM: {label: Viet Nam, class: emerging, region: SEA}
+  MYS: {label: Malaysia, class: emerging, region: SEA}
+  IDN: {label: Indonesia, class: emerging, region: SEA}
+  MEX: {label: Mexico, class: emerging}
+  BRA: {label: Brazil, class: emerging}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Sources of the inputs. reuse as in config/cost_evidence.yml: open, or cite_only (no reuse licence stated).
+# ---------------------------------------------------------------------------------------------------------------------
+sources:
+  iea_etp_2026: {label: IEA 2026, citation: "IEA (2026), Energy Technology Perspectives 2026", url: "https://www.iea.org/reports/energy-technology-perspectives-2026", licence: CC BY 4.0, reuse: open, note: "Cost shares measured from the bars of Figure 7.18."}
+  iea_etp_2024: {label: IEA 2024, citation: "IEA (2024), Energy Technology Perspectives 2024", url: "https://www.iea.org/reports/energy-technology-perspectives-2024", licence: CC BY 4.0, reuse: open, note: "IEA analysis that lists Wood Mackenzie, BNEF, the IEA and Atlas EV Hub as inputs, with gaps filled by the IEA's regional multipliers. Only the ratio of IEA averages is used."}
+  apvi_2024: {label: APVI, citation: "Australian PV Institute (2024), Silicon to Solar, for ARENA", url: "https://arena.gov.au/assets/2024/02/APVI-Silicon-to-Solar-Detailed-Report.pdf", licence: None stated, reuse: cite_only}
+  damodaran: {label: Damodaran, citation: "Damodaran, Country risk premiums, NYU Stern; US Treasury yields from FRED", url: "https://pages.stern.nyu.edu/~adamodar/", licence: "Free to use, no formal licence", reuse: cite_only, note: "The author's own country figures, which rest on credit ratings and paid market data. The model holds the cost of capital built here, not the author's table."}
+  bls_ecec: {label: US BLS, citation: "US Bureau of Labor Statistics, Employer Costs for Employee Compensation", url: "https://www.bls.gov/ecec/", licence: US public domain, reuse: open}
+  eurostat_labour: {label: Eurostat, citation: "Eurostat, Labour cost levels (lc_lci_lev)", url: "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table", licence: CC BY 4.0, reuse: open}
+  eurostat_electricity: {label: Eurostat, citation: "Eurostat, Electricity prices for non-household consumers (nrg_pc_205)", url: "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table", licence: CC BY 4.0, reuse: open}
+  eurostat_gas: {label: Eurostat, citation: "Eurostat, Gas prices for non-household consumers (nrg_pc_203)", url: "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_203/default/table", licence: CC BY 4.0, reuse: open}
+  china_nbs_wages: {label: NBS China, citation: "National Bureau of Statistics of China, 2025 average wages; employer costs from company filings", url: "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html", licence: "Copyright, all rights reserved", reuse: cite_only}
+  korea_moel: {label: Korea labour ministry, citation: "Korea Ministry of Employment and Labor, Enterprise labour cost survey", url: "https://www.index.go.kr/unify/idx-info.do?idxCd=1488", licence: Not checked, reuse: cite_only}
+  oecd_accounts: {label: OECD, citation: "OECD, Annual national accounts, Tables 6 and 7", url: "https://data-explorer.oecd.org/", licence: CC BY 4.0, reuse: open}
+  statcan_36100480: {label: Statistics Canada, citation: "Statistics Canada, Table 36-10-0480-01", url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610048001", licence: Statistics Canada Open Licence, reuse: open}
+  india_asi: {label: India ASI, citation: "Government of India, Annual Survey of Industries 2024-25", url: "https://www.mospi.gov.in/uploads/release_calendar/1790765931141_Factsheet_ASI_2024-25.pdf", licence: Not checked, reuse: cite_only}
+  ilostat: {label: ILO, citation: "ILOSTAT, Earnings and hours by economic activity", url: "https://ilostat.ilo.org/data/", licence: Not checked, reuse: cite_only}
+  malaysia_dosm: {label: DOSM, citation: "Department of Statistics Malaysia, Monthly Manufacturing Statistics, December 2025", url: "https://www.dosm.gov.my/portal-main/release-content/monthly-manufacturing-statistics-malaysia-december-2025", licence: "Copyright, all rights reserved", reuse: cite_only}
+  indonesia_bps: {label: Indonesia, citation: "Karawang minimum wage 2025, with employer rates; Statistics Indonesia survey for the low value", url: "https://www.cnbcindonesia.com/news/20251105143003-4-682562/", licence: Not checked, reuse: cite_only}
+  mexico_inegi: {label: INEGI, citation: "INEGI, Annual manufacturing survey 2025", url: "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/eaim/EAIM2025_CP.pdf", licence: Free to use with credit, reuse: open}
+  brazil_ibge: {label: IBGE, citation: "IBGE, Annual industrial survey (PIA-Empresa), table 10474", url: "https://sidra.ibge.gov.br/tabela/10474", licence: Not checked, reuse: cite_only}
+  china_grid_tariffs: {label: China tariffs, citation: "Provincial grid tariffs for industry, as listed by China Briefing", url: "https://www.china-briefing.com/news/china-electricity-prices-industrial-consumers/", licence: Copyright of the publisher, reuse: cite_only}
+  eia_epa: {label: US EIA, citation: "US EIA, Electric Power Annual, Table 2.4", url: "https://www.eia.gov/electricity/annual/", licence: US public domain, reuse: open}
+  eia_gas: {label: US EIA, citation: "US EIA, Industrial natural gas price (N3035US3)", url: "https://www.eia.gov/dnav/ng/hist/n3035us3a.htm", licence: US public domain, reuse: open}
+  kepco: {label: KEPCO, citation: "KEPCO average sales price by use, from EPSIS", url: "https://epsis.kpx.or.kr/", licence: KOGL Type 1, reuse: open}
+  kogas: {label: KOGAS, citation: "KOGAS, Retail city gas tariffs", url: "https://www.data.go.kr/data/15157367/fileData.do", licence: No restriction on use, reuse: open}
+  meti_energy: {label: METI, citation: "METI, Japan's Energy 2025", url: "https://www.enecho.meti.go.jp/about/pamphlet/energy2025/03.html", licence: CC BY 4.0 compatible, reuse: open}
+  merc_tata: {label: MERC, citation: "Maharashtra Electricity Regulatory Commission, Tata Power order, 2025", url: "https://merc.gov.in/wp-content/uploads/2025/03/Press-Note_MYT-Order_TPC_English.pdf", licence: None stated, reuse: cite_only}
+  vietnam_tariff: {label: Viet Nam tariff, citation: "Viet Nam retail electricity tariff, Decision 1279/QD-BCT", url: "https://vtcnews.vn/thay-doi-khung-gio-tinh-gia-dien-ai-se-chiu-tac-dong-ar1014779.html", licence: Government tariff, reuse: cite_only}
+  malaysia_tnb: {label: TNB, citation: "TNB industrial tariff, 2025", url: "https://www.plusxnergy.com/?p=2574", licence: None stated, reuse: cite_only}
+  indonesia_pln: {label: PLN, citation: "PLN industrial tariff, late 2025", url: "https://www.cnbcindonesia.com/news/20251031184841-4-681231/", licence: Government tariff, reuse: cite_only}
+  cdhowe: {label: C.D. Howe, citation: "C.D. Howe Institute, Commentary 719 and its online appendix", url: "https://cdhowe.org/wp-content/uploads/2026/06/Commentary_719.pdf", licence: "Copyright, all rights reserved", reuse: cite_only}
+  mexico_sener: {label: SENER, citation: "SENER, PLADESE, chapter 2", url: "https://recursos.elclip.org/condorito/PLADESE_cap_2.pdf", licence: None stated, reuse: cite_only}
+  brazil_mme: {label: MME Brazil, citation: "Brazil Ministry of Mines and Energy, Informativo Tarifario 2025", url: "https://www.gov.br/mme/pt-br/", licence: None stated, reuse: cite_only}
+  shanghai_gas: {label: Shanghai tariff, citation: "Shanghai Development and Reform Commission, notice 2026 No. 18", url: "https://fgw.sh.gov.cn/cmsres/34/343e9c03a61c458cabd357e7e6caf237/f739905a0252750500b0d15d0b6366c3.pdf", licence: Government tariff, reuse: cite_only}
+  comtrade_foil: {label: UN Comtrade, citation: "UN Comtrade, import and export unit values, copper and aluminium foil, 2023-24; foil weights from CellEst 3.0 (Ruppert and others, 2025)", url: "https://comtradeplus.un.org/", licence: Not checked, reuse: cite_only, note: "The codes mix battery foil with other foil. CellEst's foil costs rest on Trading Economics and Shanghai Metals Market prices; only the two weights are taken from it."}
+  comtrade_coke: {label: UN Comtrade, citation: "UN Comtrade, unit values, calcined petroleum coke, 2023-24", url: "https://comtradeplus.un.org/", licence: Not checked, reuse: cite_only, note: "Needle coke is not separated. The weight of coke in raw materials is from Shangtai's bond prospectus of January 2026 (http://static.cninfo.com.cn/finalpage/2026-01-14/1224932792.PDF), PDF p. 80."}
+  fraunhofer_ffb: {label: Fraunhofer FFB, citation: "Fraunhofer FFB and RWTH PEM, Mastering Ramp-up of Battery Production", url: "https://batterien.fraunhofer.de/content/dam/batterien/de/documents/Whitepaper_Mastering%20Ramp-up%20of%20Battery%20Production.pdf", licence: None stated, reuse: cite_only}
+  degen_2023: {label: Degen and others, citation: "Degen and others (2023), Energy consumption of current and future production of lithium-ion and post lithium-ion battery cells, Nature Energy 8", url: "https://doi.org/10.1038/s41560-023-01355-z", licence: CC BY 4.0, reuse: open}
+  cngr_2025: {label: CNGR, citation: "CNGR Advanced Material, annual report 2025", url: "http://static.cninfo.com.cn/finalpage/2026-03-31/1225054811.PDF", licence: Company filing, reuse: cite_only}
+  cngr_2020: {label: CNGR, citation: "CNGR Advanced Material, listing prospectus, December 2020", url: "http://static.cninfo.com.cn/finalpage/2020-12-17/1208919369.PDF", licence: Company filing, reuse: cite_only}
+  yuneng_2025: {label: Hunan Yuneng, citation: "Hunan Yuneng, offering document, January 2026", url: "http://static.cninfo.com.cn/finalpage/2026-01-19/1224938994.PDF", licence: Company filing, reuse: cite_only}
+  yuneng_ar_2025: {label: Hunan Yuneng, citation: "Hunan Yuneng, annual report 2025", url: "http://static.cninfo.com.cn/finalpage/2026-04-23/1225155057.PDF", licence: Company filing, reuse: cite_only}
+  yuneng_2023: {label: Hunan Yuneng, citation: "Hunan Yuneng, listing prospectus, February 2023", url: "http://static.cninfo.com.cn/finalpage/2023-02-03/1215755735.PDF", licence: Company filing, reuse: cite_only}
+  chengxin_2025: {label: Chengxin Lithium, citation: "Chengxin Lithium, annual report 2025", url: "http://static.cninfo.com.cn/finalpage/2026-03-28/1225044105.PDF", licence: Company filing, reuse: cite_only}
+  sanhuan_2025: {label: Zhong Ke San Huan, citation: "Zhong Ke San Huan, annual report 2025", url: "http://static.cninfo.com.cn/finalpage/2026-03-28/1225043199.PDF", licence: Company filing, reuse: cite_only}
+  baobian_2025: {label: Baobian Electric, citation: "Baoding Tianwei Baobian Electric, annual report 2025", url: "http://static.cninfo.com.cn/finalpage/2026-04-11/1225094301.PDF", licence: Company filing, reuse: cite_only}
+  # used only for the ends of a range
+  gcim: {label: Clean Investment Monitor, citation: "Global Clean Investment Monitor (Rhodium Group and MIT), median of announced US plants, worked out here", url: "https://www.cleaninvestmentmonitor.org/database-access", licence: Not checked, reuse: cite_only}
+  catl_2025: {label: CATL, citation: "CATL, Hong Kong prospectus, May 2025, plant in Debrecen, Hungary", url: "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0512/2025051200005.pdf", licence: Company filing, reuse: cite_only}
+  lg_arizona: {label: LG Energy Solution, citation: "LG Energy Solution, plant in Queen Creek, Arizona, as reported by Trade & Industry Development", url: "https://www.tradeandindustrydev.com/region/arizona/news/az-lg-energy-solution-invest-55b-build-battery-31692", licence: Copyright of the publisher, reuse: cite_only}
+  judgement: {label: Our assumption, citation: "Set here, with the reason in the note", reuse: open}

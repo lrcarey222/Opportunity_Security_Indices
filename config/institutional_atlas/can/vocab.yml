@@ -1,0 +1,684 @@
+# Canada: Industrial Policy Institutional Atlas controlled vocabularies (country = can).
+#
+# Same engine and descriptive rules as the US Atlas (config/institutional_atlas/vocab.yml). Only the jurisdiction-specific parts
+# differ. None of these vocabularies scores, ranks or recommends.
+#
+# Programs = CAN-* records of the IPS set can plus Atlas-minted CAN- ids. Fiscal = NEIS Canadian subsidy ledgers, federal and
+# provincial together (scripts/52 --country can and --country can_sub). Committees = ca_hc_... (House of Commons), ca_sen_...
+# (Senate), ca_joint_... ids. Budget rows use ca_hc_supply and ca_sen_nffn.
+
+schema_version: "0.1.0"
+as_of: "2026-12-28"
+baseline_congress: 45        # field name kept from the US schema: here the number of the Parliament
+
+country:
+  iso3: CAN
+  name: Canada
+  name_in_text: Canada
+  atlas_title: Canadian Industrial Policy Institutional Atlas
+  government_label: Canadian
+  government_adjective: Canadian
+  geography_default: Canada
+  currency: CAD
+  currency_symbol: C$
+  legislature: Parliament of Canada
+  formal_jurisdiction_source: authority_committee
+  session_label: Parliament
+  tab_label: Parliament
+  review_legal_question: Check citation, amendments, coming into force, legal status, decision maker and limits against the current text published by the Department of Justice or the province.
+  review_committee_question: Confirm against the Standing Orders, the committee's page and the stages shown in LEGISinfo.
+  chambers:
+  - House of Commons
+  - Senate
+  - Joint
+  appropriations_label: Estimates voted by Parliament
+  appropriations_committee_label: Supply and Estimates procedure
+  fiscal_year_label: fiscal year (1 April to 31 March), named by the year in which it ends
+  ips_set: can
+  fiscal_source: can_subsidy_ledger
+  ips_source_id: neis_ips_can
+  fiscal_source_id: neis_can_subsidy_ledger
+  fiscal_label: NEIS Canadian subsidy ledgers
+  value_labels:
+    federal: Federal Government
+    federal_state: Federal and provincial governments
+    state: Provincial government
+    subnational: Provinces, territories and local government
+    legislative_branch_agency: Parliament service or officer
+    inspector_general: Audit institution
+    executive_department: Federal department
+    executive_office_component: Centre of government
+    independent_agency: Agency or departmental corporation
+    government_corporation: Crown corporation or publicly owned company
+    sub_agency_office: Office of a department
+    independent_regulatory_commission: Regulator or tribunal
+    interagency_body: Committee, council or taskforce
+    intergovernmental_body: Intergovernmental body
+    federal_laboratory_system: Research organisation
+    federal_policy: Federal policy
+    executive_action: Government decision, policy statement or strategy
+    congressional_rule: Standing Orders
+    congressional_record: Parliamentary record
+    score_estimate: Proposed amount or estimate (not enacted)
+    passed_one_chamber: Passed by one House, not yet complete
+    observed_use: Observed use (awards or documented cases)
+    funding_under_management: Funding under management
+  separate_proposals: true
+  evidence_gap_all_programs: true
+  evidence_note_pattern: ^(oag|pbo|INST)
+  net_ledger_adjustments: true
+  account_link_means_funded: true
+  readable_amounts: true
+  position_notes: true
+  responsibilities_from_arrangements: true
+  line_note_length: 900
+  chart_labels:
+  - from: ^Indigenous Services Canada and Crown-Indigenous Relations and Northern Affairs Canada$
+    to: Indigenous Services and Crown-Indigenous Relations
+  - from: ^Department of (the )?
+    to: ''
+  - from: ' \(generic category\)$'
+    to: ''
+  committee_chart_labels:
+  - from: '^Special Joint Committee on the Exercise of Powers Under the '
+    to: 'Powers under the '
+  - from: '^Standing Joint Committee for the '
+    to: ''
+  - from: ^(House of Commons |Senate )?(Standing (Senate )?)?Committee on (the )?
+    to: ''
+  - from: ^House of Commons in Supply proceedings$
+    to: Supply proceedings
+  financial_note: The ledgers are partial. They hold identified federal and provincial awards, tax measures and budget lines, not all public support. Yearly program payments and refundable tax credits are other measures and are not in this exhibit.
+  finance_query_roles:
+  - financier
+  - allocator
+  - administrator
+  policy_function_labels:
+  - from: Defense production, procurement and stockpiling
+    to: Procurement and stockpiling
+  handbook_eyebrow: Canadian Industrial Policy Institutional Atlas | Companion to Handbook Part III
+  handbook_first_chapter: 1
+  handbook:
+    title: '# Canada: institutions, authorities, and parliamentary responsibilities (draft v0.1, companion to the US Industrial Policy Handbook 2027 Part III)
+
+      '
+    evidence_intro: 'The Atlas links %d evidence records to %d programs and institutions. Many linked findings are cross-country or concern comparable instruments outside Canada; they are labelled where quoted. The records include findings quoted from reports of the Auditor General and the Parliamentary Budget Officer that are not yet in the Evidence Base; they are given in the words of the reports. Audits document what happened and whether rules were followed; they are not causal estimates of effectiveness and do not show that another institutional design would have performed better.
+
+      '
+    landscape: 'The Atlas records %d institutions and bodies across eight functions, federal and provincial. %d are recorded as operating after a reorganisation or renaming, or as closed, among them %s.
+
+      '
+    finance_intro: 'Estimates provision, announced envelopes, signed commitments, payments, tax revenue forgone and exposure are different measures. They are reported side by side and never added. Loan principal, equity and guarantees are exposure, not spending. Parliament votes money through the Main and Supplementary Estimates and Appropriation Acts; other spending rests on standing statutory authority, including much of the refundable tax credits. A federal Budget announces amounts; it does not provide them. The Canada Infrastructure Bank, the Canada Growth Fund and Export Development Canada work with capital and limits set by law or by agreement with ministers. Provinces own most natural resources and run their own budgets, utilities and programs.
+
+      '
+    congress_intro: 'This layer is a baseline for the %dth Parliament (from May 2025). A government bill is normally referred after second reading to a standing committee of the House of Commons, and then to a Senate committee. The Standing Orders give each standing committee a department or subject, and the Estimates of a department are referred to its committee. Budget bills usually go to the finance committees. The layers recorded are formal remit, supply, oversight, and actual stages of bills. Provincial legislatures are not recorded as committees.
+
+      '
+    congress_contested: '- Open readings (for example shared responsibility between the natural resources, industry, environment, finance and trade committees) are recorded with the readings found and flagged for review.
+
+      '
+    fig4: Canadian public financial commitments by institution, award years 2022-2025 (NEIS Canadian subsidy ledgers)
+    benchmark_intro: 'Program envelopes, Estimates votes and announced amounts are listed line by line in Appendix F, because lines for one program differ in measure, year and instrument and cannot be summed. Commitments, loan principal and equity are sums of award years 2022-2025 from the NEIS Canadian subsidy ledgers, which record grants at award value and loans, equity and guarantees at face value. Blank means not recorded, not zero. Columns are different measures and are not added.
+
+
+      '
+  l10n_ui:
+  - from: US Industrial Policy Institutional Atlas
+    to: Canadian Industrial Policy Institutional Atlas
+  - from: The Atlas links federal institutions, the statutes that empower them, the programs they run, the money behind those programs and the congressional committees that oversee them
+    to: The Atlas links Canadian institutions, the laws that empower them, the programs they run, the money behind those programs and the committees of Parliament that deal with them
+  - from: Institutions, Authorities, Programs and Congress list
+    to: Institutions, Authorities, Programs and Parliament list
+  - from: Federal departments, offices, independent agencies, government corporations, legislative-branch agencies and general categories of state institutions.
+    to: Government, ministries, agencies, regulators, public banks and companies, research bodies, audit bodies and general categories of provincial, territorial and local institutions.
+  - from: permit federal industrial policy action
+    to: permit Canadian industrial policy action
+  - from: Formal jurisdiction from House Rule X and Senate Rule XXV, with the statutory authorities each committee oversees.
+    to: Responsibilities of the committees of Parliament, with the authorities linked to each.
+  - from: Congressional committees
+    to: Committees of Parliament
+  - from: Congressional jurisdiction
+    to: Committees of Parliament
+  - from: United States Code citation
+    to: Legal citation
+  - from: Legislative branch agency
+    to: Parliament service
+  - from: Federal regional commission
+    to: Regional body
+  - from: State institutions (general category)
+    to: Provinces, territories and local government (general category)
+  - from: Federal and state
+    to: Federal and provincial governments
+  - from: the federal spending tracker program map
+    to: the NEIS subsidy ledger
+  - from: Obligated (spending data)
+    to: Committed (subsidy ledger)
+  - from: Outlaid (spending data)
+    to: Paid (subsidy ledger)
+  - from: Which federal institutions
+    to: Which Canadian institutions
+  - from: Which congressional committees
+    to: Which committees of Parliament
+  - from: Passed both chambers
+    to: Passed by both chambers
+  - from: Instruments the statute permits
+    to: Instruments the law permits
+  - from: Decision maker named in statute
+    to: Decision maker named in the law
+  - from: From statute or program documents
+    to: From laws or program documents
+  - from: Referral of a bill
+    to: Referral of a bill
+  - from: Committees and subcommittees
+    to: committees of Parliament
+  - from: Appropriations accounts
+    to: Estimates votes and funds
+  - from: Bills
+    to: laws, budgets and bills
+  l10n:
+  - from: NEIS US Industrial Policy Institutional Atlas v0.2
+    to: NEIS Canadian Industrial Policy Institutional Atlas v0.1
+  - from: (statute, regulations or solicitations make the sector eligible)
+    to: (laws, implementing rules or funding calls make the sector eligible)
+  - from: (statute or program documents name it as a purpose)
+    to: (a law or program document names it as a purpose)
+  - from: Programs whose statute, regulations or solicitations make
+    to: Programs whose laws, implementing rules or funding calls make
+  - from: ' bills with '
+    to: ' laws, budgets and bills with '
+  - from: (full committees; rule text
+    to: (committees of Parliament; rule text
+  - from: sub-agency offices indented under their parent
+    to: bodies that belong to another body are indented under it
+  - from: '**How to read Part III.**'
+    to: '**How to read these chapters.**'
+  - from: '`scripts/73_atlas_handbook_exhibits.R`'
+    to: '`scripts/73_atlas_handbook_exhibits.R --country can`'
+  - from: what Congress has authorized and appropriated
+    to: what Parliament has legislated and budgeted
+  - from: committee and subcommittee records for the
+    to: Parliament committee records for the
+  - from: appropriations accounts and
+    to: Estimates votes, statutory authorities and legal limits, and
+  - from: US institutions, mandates and authorities
+    to: Canadian institutions, mandates and authorities
+  - from: Themes with no linked US finding
+    to: Themes with no linked finding
+  - from: US industrial policy institutional architecture
+    to: Canadian industrial policy institutional architecture
+  - from: Federal industrial policy instruments
+    to: Canadian industrial policy instruments
+  - from: Federal institutions in the Atlas
+    to: Canadian institutions in the Atlas
+  - from: restructured covers 2025-26 renamings and reorganisations
+    to: restructured covers machinery-of-government changes and renamings
+  - from: Federal financial resources by institution, FY2022-FY2025
+    to: Canadian financial commitments by institution, award years 2022-2025
+  - from: NEIS federal spending tracker attributed to Atlas programs
+    to: Awards in the NEIS Canadian subsidy ledgers attributed to Atlas programs
+  - from: US$ billion (nominal, sum FY2022-FY2025)
+    to: C$ billion (nominal, sum of award years 2022-2025)
+  - from: 'Note: Loan principal is face value committed (exposure), not spending. Tax expenditures are Treasury revenue-loss estimates.'
+    to: 'Note: Loan principal, equity and guarantees are face value committed (exposure), not spending. Grants and funding agreements are commitments at award value.'
+  - from: Obligations (spending)
+    to: Grant commitments (spending)
+  - from: Loan principal (exposure, not spending)
+    to: Loan principal (exposure)
+  - from: Guarantees (exposure, not spending)
+    to: Guarantees (exposure)
+  - from: Equity (exposure, not spending)
+    to: Equity (exposure)
+  - from: '
+
+      FY2025 amounts attributed by the NEIS federal spending tracker'
+    to: '
+
+      Award-year 2025 amounts attributed by the NEIS Canadian subsidy ledgers'
+  - from: observed use is limited to programs the federal spending tracker links (account lines and DOE/EXIM/USDA/DOT/EPA award pulls)
+    to: observed use is limited to awards in the NEIS Canadian subsidy ledgers that the Atlas links to a program (grants, loans, guarantees, equity) and to awards the research batches documented
+  - from: Award data, announcements, spending tracker
+    to: Award data, announcements, subsidy ledger
+  - from: award data, announcements, spending tracker
+    to: award data, announcements, subsidy ledger
+  - from: H = House, S = Senate, J = Joint
+    to: H = House of Commons, S = Senate, J = Joint
+  - from: Congressional jurisdictions by policy instrument
+    to: Committees of Parliament by policy instrument
+  - from: Congressional jurisdictions by sector
+    to: Committees of Parliament by sector
+  - from: Congressional jurisdictions
+    to: Parliament responsibilities, legislation and budgets
+  - from: each committee's jurisdiction (formal rule, interpretation or inferred
+    to: the remit of each committee (formal rule, interpretation or inferred
+  - from: await congressional review
+    to: await review by a researcher
+  - from: for congressional review
+    to: for researcher review
+  - from: reported or markup
+    to: voted on or reported by the committee
+  - from: (GovInfo BILLSTATUS, Atlas bill list)
+    to: (parliamentary procedure records, Atlas list of laws)
+  - from: '## Congressional committee jurisdictions'
+    to: '## Committees of Parliament'
+  - from: '## Congressional jurisdiction'
+    to: '## Committees of Parliament'
+  - from: Authorization, appropriation, obligation and outlay for benchmark programs
+    to: Legislation, appropriation, commitment and payment for benchmark programs
+  - from: '| Obligated | Outlaid |'
+    to: '| Committed | Paid |'
+  - from: Appendix E. Committees and formal jurisdiction
+    to: Appendix E. Committees of Parliament
+  - from: State programs are recorded at a general level only.
+    to: Provincial programs are recorded only where a NEIS record or the ledger covers them.
+  - from: '## Federal programs'
+    to: '## Canadian programs'
+  - from: Federal programs
+    to: Canadian programs
+  - from: federal programs
+    to: Canadian programs
+  - from: federal institutions
+    to: Canadian institutions
+  - from: Descriptive ratio of tracker outlays (FY2018-FY2025, account lines linked to the program)
+    to: Descriptive ratio of ledger payments (award years 2018-2025, ledger awards linked to the program)
+  - from: Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value (`loan_principal`); shares by cell often rest on program_map assumptions.
+    to: 'Ledger attribution, award years 2018-2025: commitments (`obligated`), loan principal and equity at face value, and paid production or underwriting payments (`outlaid`); cell shares rest on the ledger''s classification rules.'
+  - from: Program-level tracker total
+    to: Program-level ledger total
+  - from: Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal)
+    to: Ledger commitments for award years 2018-2025 (obligated), or loan and equity face value
+  - from: spending tracker
+    to: subsidy ledger
+  - from: tracker
+    to: ledger
+  - from: outputs/institutional_atlas/
+    to: outputs/institutional_atlas/can/
+  - from: th Congress
+    to: th Parliament
+  - from: st Congress
+    to: st Parliament
+  - from: nd Congress
+    to: nd Parliament
+  - from: rd Congress
+    to: rd Parliament
+  - from: 45 Congress)
+    to: 45th Parliament)
+  - from: Congressional
+    to: Parliament
+  - from: congressional
+    to: Parliament
+  # ledger agency label -> body that provided the money (Exhibit 4); a plain label where several bodies share it
+  ledger_agencies:
+    'Alberta Energy': 'ca_ab_government'
+    'Alberta Energy (Climate Change program)': 'ca_ab_government'
+    'Alberta Energy and Minerals': 'ca_ab_government'
+    'Alberta Environment and Protected Areas (TIER Fund)': 'ca_ab_government'
+    'Alberta Petroleum Marketing Commission (APMC)': 'ca_ab_apmc'
+    'BC Ministry of Energy, Mines and Low Carbon Innovation': 'ca_bc_government'
+    'BC Ministry of Finance': 'ca_bc_government'
+    'BC Ministry of Finance / Ministry of Energy and Climate Solutions': 'ca_bc_government'
+    'BDC': 'ca_bdc'
+    'CMHC (for NRCan)': 'ca_cmhc'
+    'Canada Growth Fund (CDEV / PSP)': 'ca_cgf'
+    'Canada Infrastructure Bank': 'ca_cib'
+    'ECCC': 'ca_eccc'
+    'Finance Canada / CDEV / EDC Canada Account': 'ca_finance'
+    'Finance Canada / CRA': 'ca_cra'
+    'Government of Quebec (MEIE)': 'ca_qc_government'
+    'Housing, Infrastructure and Communities Canada': 'ca_hicc'
+    'ISED': 'ca_ised'
+    'Investissement Québec (Capital ressources naturelles et énergie fund, Government of Quebec)': 'ca_qc_investissement_quebec'
+    'Investissement Québec (FDE mandate, Government of Quebec)': 'ca_qc_investissement_quebec'
+    'Investissement Québec (own equity)': 'ca_qc_investissement_quebec'
+    'NL Department of Industry, Energy and Technology / Finance': 'ca_atlantic_governments'
+    'NRCan': 'ca_nrcan'
+    'NRCan / Finance Canada': 'ca_finance'
+    'Ontario MEDJCT': 'ca_on_government'
+    'Ontario Ministry of Economic Development, Job Creation and Trade (MEDJCT)': 'ca_on_government'
+    'Ontario Ministry of Energy and Mines': 'ca_on_government'
+    'Ontario Ministry of Energy and Mines / Ministry of Transportation': 'ca_on_government'
+    'Ontario Ministry of Mines': 'ca_on_government'
+    'Ontario Ministry of Transportation': 'ca_on_government'
+    'Quebec MELCCFP': 'ca_qc_government'
+    'Quebec MELCCFP / MEIE / MTMD (Fonds d''électrification et de changements climatiques)': 'ca_qc_government'
+    'Quebec Ministère de l''Environnement (MELCCFP); formerly MERN / Transition énergétique Québec': 'ca_qc_government'
+    'Revenu Québec / Ministère des Finances du Québec': 'ca_qc_government'
+    'Transport Canada': 'ca_tc'
+  # sources that report awards, auction results or payments
+  award_source_pattern: '_awards?_|_projects_|_portfolio_|_winners|ca_(cdev_q2_2026|edc_climate_2025|nl_federal_guarantee_2013|ab_energy_report_2026)_'
+  benchmarks:
+  - benchmark: Clean economy investment tax credits
+    authority_id: ca_ita_clean_electricity_itc
+    program_id: CAN-CLEAN-ELECTRICITY-ITC
+  - benchmark: Clean technology manufacturing credit
+    authority_id: ca_ita_ctm_itc
+    program_id: CAN-CTM-ITC
+  - benchmark: Canada Infrastructure Bank
+    authority_id: ca_cib_act
+    program_id: CAN-CIB
+  - benchmark: Canada Growth Fund
+    authority_id: ca_cgf_authority
+    program_id: CAN-CANADA-GROWTH-FUND
+  - benchmark: Strategic Response Fund (formerly Strategic Innovation Fund)
+    authority_id: ca_ised_act
+    program_id: CAN-SIF-EV-SUPPLY-CHAIN
+  - benchmark: Critical minerals programs
+    authority_id: ca_nrcan_act
+    program_id: CAN-CRITICAL-MINERALS-PROGRAMS
+  - benchmark: Export finance
+    authority_id: ca_export_development_act
+    program_id: CAN-EDC-OIL-GAS
+  - benchmark: Investment screening for critical minerals
+    authority_id: ca_investment_canada_act
+    program_id: CAN-ICA-CRITICAL-MINERALS
+  - benchmark: Major projects
+    authority_id: ca_building_canada_act
+    program_id: CAN-BUILDING-CANADA-ACT
+  - benchmark: Industrial carbon pricing
+    authority_id: ca_ggppa
+    program_id: CAN-CARBON-PRICING
+  ips_member_sets:
+  - can
+  ips_id_prefix: ^CAN-
+  observed_view_note: One award can count for more than one sector, so do not add across sectors either
+  limited_query_note: Estimates votes and ledger awards cover different years.
+
+# ---------------------------------------------------------------------------------------------
+# Provenance (every material record and relationship)
+# ---------------------------------------------------------------------------------------------
+verification_statuses:
+  # ordered from weakest to strongest. Only a named person may set researcher_verified.
+  - ai_extracted
+  - source_checked
+  - researcher_verified
+conflict_flag_values: [none, conflict_flagged]
+
+source_types:
+  - statute
+  - regulation
+  - executive_action
+  - congressional_rule
+  - congressional_record
+  - budget_document
+  - fiscal_data
+  - agency_document
+  - audit_evaluation
+  - reference_manual
+  - secondary
+  - repository
+
+# ---------------------------------------------------------------------------------------------
+# Institutions
+# ---------------------------------------------------------------------------------------------
+institution_types:
+  - executive_office_component
+  - executive_department
+  - sub_agency_office
+  - independent_agency
+  - government_corporation
+  - commonwealth_company
+  - independent_regulatory_commission
+  - statutory_office_holder
+  - federal_laboratory_system
+  - interagency_body
+  - intergovernmental_body
+  - legislative_branch_agency
+  - inspector_general
+  - subnational_category
+
+
+functional_groups:
+  - executive_coordination
+  - industrial_energy_policy
+  - economic_national_security
+  - trade
+  - public_finance
+  - infrastructure_regulation_deployment
+  - innovation_workforce_regional
+  - evaluation_oversight
+  - subnational
+
+operational_statuses:
+  - active
+  - active_restructured
+  - suspended
+  - terminated
+  - proposed
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Statutory authorities
+# ---------------------------------------------------------------------------------------------
+authority_types:
+  - organic_mandate
+  - tax_provision
+  - credit_authority
+  - equity_authority
+  - grant_authority
+  - procurement_authority
+  - priorities_allocations
+  - stockpile_authority
+  - trade_authority
+  - export_control_authority
+  - investment_screening_authority
+  - domestic_preference
+  - regulatory_authority
+  - coordination_authority
+  - appropriation_authority
+  - research_authority
+
+legal_statuses:
+  - in_force
+  - in_force_amended
+  - in_force_phasing_out
+  - enacted_not_in_force
+  - expired
+  - repealed
+  - terminated
+  - enjoined_or_litigated
+  - proposed
+  - unknown
+
+authority_institution_relations:
+  - decision_maker
+  - delegated_implementer
+  - administrator
+  - regulator
+  - consulted_party
+  - reviewer
+  - oversight_body
+
+# ---------------------------------------------------------------------------------------------
+# Programs
+# ---------------------------------------------------------------------------------------------
+program_origins:
+  - ips_record
+  - ips_package
+  - atlas
+
+jurisdiction_levels: [federal, federal_state, state, regional, local]
+
+implementation_statuses:
+  - active
+  - active_legacy_only
+  - closed_to_new_awards
+  - funding_exhausted
+  - suspended
+  - terminated
+  - expired
+  - authorized_not_funded
+  - funded_not_launched
+  - proposed
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Financial form: what the government actually provides. Kept apart from the IPS instrument (what the
+# policy does economically). A program can have several.
+financial_forms:
+  - grant
+  - tax_credit
+  - tax_other
+  - direct_loan
+  - loan_guarantee
+  - insurance
+  - equity
+  - procurement
+  - stockpile_purchase
+  - capacity_contract
+  - technical_assistance
+  - regulatory
+  - trade_measure
+  - export_control
+  - investment_screening
+  - domestic_preference
+  - coordination
+  - none
+
+# Fiscal measure types. NEVER add across types.
+fiscal_measures:
+  - authorized
+  - appropriated
+  - budget_estimate
+  - forward_estimate
+  - rescinded
+  - obligated
+  - outlaid
+  - tax_expenditure_revenue_loss
+  - tax_expenditure_outlays
+  - score_estimate
+  - loan_authority
+  - loan_principal
+  - loan_subsidy_cost
+  - guarantee_exposure
+  - equity_exposure
+
+
+funding_types:
+  - annual_appropriation
+  - supplementary_budget
+  - special_account
+  - special_appropriation
+  - filp
+  - multi_year_fund
+  - own_source
+  - national_interest_account
+  - tax_expenditure
+  - levy_funded
+  - mixed
+  - none
+  - unknown
+
+
+# ---------------------------------------------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
+roles:
+  authorizer: "Parliament passing the Act that establishes the program; recorded against the standing committee responsible for the department. Provincial programs have no committee record"
+  appropriator: "Parliament voting supply; recorded against ca_hc_supply and the Senate finance committee"
+  policymaker: "Sets program policy, rules or guidelines (normally the lead ministry)"
+  administrator: "Runs day-to-day operation (applications, contracts, registers), including agencies, project managers and public banks"
+  allocator: "Selects recipients or allocates a capped amount (award decisions, auctions)"
+  financier: "Provides or commits the money, credit or equity"
+  purchaser:      "Buys goods or services, holds offtake, power purchase or stockpile contracts"
+  regulator:      "Issues or enforces binding rules that define program eligibility or market conditions"
+  coordinator: "Coordinates across institutions or levels of government"
+  evaluator: "Produces performance or program evaluation"
+  oversight_body: "Audits or oversees (Auditors General, parliamentary committees)"
+
+# ---------------------------------------------------------------------------------------------
+# Sector / supply-chain coverage
+# ---------------------------------------------------------------------------------------------
+coverage_types:
+  explicit_sector:       "Statute/rules name the technology or sector"
+  explicit_node:         "Statute/rules name a supply-chain stage or component (e.g. electrode active materials)"
+  multi_sector:          "Eligibility lists several named sectors"
+  horizontal:            "Eligibility is economy-wide or sector-neutral; sector cells shown only where eligible"
+  indirect_enabling:     "Supports an enabling input (workforce, infrastructure, R&D) used by the sector"
+  regulatory:            "Binding rule that covers the sector (no funds)"
+coverage_bases:
+  # v0.2: five independently sourced bases. Only these count as Atlas coverage.
+  formal_eligibility:    "Statute, regulations or solicitations make the sector or node eligible. Never evidence of use."
+  explicit_targeting:    "Statute, rules or program documents name the sector or node as a purpose or priority"
+  observed_use:          "Documented awards, obligations, loans or claims in the sector (award data, agency announcements, NEIS Canadian subsidy ledgers)"
+  indirect_enabling:     "Supports an input the sector depends on (workforce, infrastructure, R&D, permitting) without targeting it"
+  potential_applicability: "Broadly available instrument that could apply on its terms; no targeting and no documented use"
+  # Legacy / comparison values (not coverage):
+  stated_targeting:      "v0.1 name for explicit_targeting (kept so old rows validate; migrated in v0.2)"
+  ips_mapping:           "Imported from the IPS record mapping; analyst judgement, kept for comparison only, not independently verified"
+ips_review_verdicts:
+  - confirmed
+  - reclassified
+  - too_broad
+  - outdated
+  - unsupported
+  - not_reviewed
+snapshot_changes: [new, expanded, unchanged, restricted, suspended, discontinued, not_yet_in_force, not_applicable, unknown]
+snapshot_dates: ["2021-01-01", "2024-01-01", "2026-12-28"]
+financial_position_measures:
+  - statutory_ceiling
+  - available_funding
+  - outstanding_commitments
+  - funding_under_management
+  - remaining_authority
+  - historical_deployment
+  - annual_appropriation
+  - credit_subsidy_available
+  - staffing
+  - paid_in_capital
+  - paid_in_to_funds
+  - guarantee_ceiling
+  - budget_request
+# ---------------------------------------------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
+committee_kinds: [authorizing, appropriations, appropriations_subcommittee, budget, tax, oversight, joint, select, subcommittee,
+                  standing_committee, special_committee, joint_body]
+jurisdiction_bases:
+  formal_rule: "Constitution, rules of procedure or committee remit that names the subject (cite)"
+  rule_interpretation: "Documented decision on responsibility (cite)"
+  referral: "Bill was referred to the committee as lead (parliamentary record). Not exclusive responsibility."
+  reported_or_markup: "Committee reported on the bill"
+  appropriations_allocation: "Budget procedure: the budget or finance committee of the chamber"
+  inferred:            "AI inference from rule text; needs review (always in review_queue)"
+
+legislative_statuses: [enacted, signed_awaiting_public_law, passed_both_chambers, budget_approved, passed_one_chamber, reported, introduced, vetoed, failed, proposed_draft, lapsed]
+provision_effects: [establishes, amends, extends, appropriates, rescinds, repeals, terminates, phases_out, conditions, directs_study, proposed_amendment]
+
+# ---------------------------------------------------------------------------------------------
+# Evidence (Industrial Policy Evidence Base)
+# ---------------------------------------------------------------------------------------------
+evidence_classes:
+  statutory_fact:          "From statute or regulation"
+  administrative_record:   "Agency records, award data, fiscal data"
+  associational_research:  "Descriptive or associational research (including regressions without a causal design); not an official record"
+  descriptive_audit:       "Auditor General, Parliamentary Budget Officer or other official descriptive or audit evidence (not causal)"
+  causal_research:         "Research design that supports a causal claim"
+  modelled_result:         "Model or simulation output"
+  qualitative_institutional: "Case study, interviews, institutional analysis"
+evidence_themes:
+  - administrative_capacity
+  - staffing
+  - program_implementation
+  - disbursement_delivery
+  - public_finance_performance
+  - monitoring_evaluation
+  - interagency_coordination
+  - procurement
+  - conditionality_enforcement
+  - political_durability
+  - institutional_capture
+  - international_cooperation
+
+# ---------------------------------------------------------------------------------------------
+# International functions (section 7 of the brief)
+# ---------------------------------------------------------------------------------------------
+international_functions:
+  - export_finance
+  - development_finance
+  - international_procurement
+  - trade_negotiation
+  - export_controls
+  - technology_partnership
+  - research_collaboration
+  - critical_minerals_agreement
+  - investment_screening
+  - trusted_sourcing
+  - standards_cooperation
+geographic_scopes: [domestic_only, domestic_and_foreign, foreign_only, unknown]

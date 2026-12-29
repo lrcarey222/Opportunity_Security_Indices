@@ -1,0 +1,807 @@
+# Canadian Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: ca_hc_ciit
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on International Trade
+  committee_kind: standing_committee
+  formal_jurisdiction: Trade policy and trade agreements.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Trade agreements
+  - Tariffs
+  - Export finance
+  members: 12
+  chair: Hon. Judy A. Sgro
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_ciit_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_envi
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Environment and Sustainable Development
+  committee_kind: standing_committee
+  formal_jurisdiction: The environment department, Parks Canada and the impact assessment agency. It also studies reports
+    of the Commissioner of the Environment and Sustainable Development.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Climate policy
+  - Impact assessment
+  - Clean fuel and electricity rules
+  members: 12
+  chair: Shannon Miedema
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_envi_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published mandate still uses an older department name. The start date is the first day of the current
+      Parliament. Members can change at any time.
+- committee_id: ca_hc_faae
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Foreign Affairs and International Development
+  committee_kind: standing_committee
+  formal_jurisdiction: The foreign affairs, trade and development department.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Foreign policy
+  - Development finance
+  members: 12
+  chair: Hon. Ahmed Hussen
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_faae_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_fina
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Finance
+  committee_kind: standing_committee
+  formal_jurisdiction: The Department of Finance and the Canada Revenue Agency. It holds the consultations before each budget.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Tax credits
+  - Budget bills
+  - Federal investment funds
+  members: 12
+  chair: Hon. Karina Gould
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_fina_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_huma
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities
+  committee_kind: standing_committee
+  formal_jurisdiction: The employment and social development department, with skills, labour and housing agency matters sent
+    to it.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Workforce
+  - Sustainable jobs
+  members: 12
+  chair: Robert Morrissey
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_huma_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_inan
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Indigenous and Northern Affairs
+  committee_kind: standing_committee
+  formal_jurisdiction: The departments for Indigenous services, Crown-Indigenous relations and northern affairs.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Indigenous participation
+  - Northern development
+  members: 12
+  chair: Terry Sheehan
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_inan_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_indu
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Industry and Technology
+  committee_kind: standing_committee
+  formal_jurisdiction: 'The industry department and its portfolio: industry, technology, investment and small business.'
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Industrial policy
+  - Foreign investment review
+  - Regional development
+  members: 12
+  chair: Ben Carr
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_indu_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published mandate still uses an older department name. The start date is the first day of the current
+      Parliament. Members can change at any time.
+- committee_id: ca_hc_legislative_c39
+  congress: 45
+  chamber: House of Commons
+  name: Legislative Committee on Bill C-39
+  committee_kind: special_committee
+  formal_jurisdiction: Study of one bill, the Building Canada Strong Act.
+  rule_citation: Set up for one bill (Bill C-39)
+  relevant_policy_functions:
+  - Major projects
+  - Impact assessment
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_legisinfo_45_1_c39_page
+      location: House of Commons committee stage
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The bill was sent to it on 8 October 2026 and it reported on 25 November 2026. The chair, the members and
+      the date it was set up are not recorded.
+- committee_id: ca_hc_nddn
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on National Defence
+  committee_kind: standing_committee
+  formal_jurisdiction: The Department of National Defence and the Canadian Armed Forces.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Defence procurement
+  - Defence industry
+  members: 12
+  chair: Charles Sousa
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_nddn_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_oggo
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Government Operations and Estimates
+  committee_kind: standing_committee
+  formal_jurisdiction: Central agencies, government operations, federal buying, the Estimates process and Crown corporations
+    not sent to another committee.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Procurement
+  - Estimates process
+  - Crown corporations
+  members: 10
+  chair: Kelly McCauley
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_oggo_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_pacp
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Public Accounts
+  committee_kind: standing_committee
+  formal_jurisdiction: The Public Accounts of Canada and all reports of the Auditor General.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Audit follow-up
+  members: 10
+  chair: John Williamson
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_pacp_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_rnnr
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Natural Resources
+  committee_kind: standing_committee
+  formal_jurisdiction: 'Natural Resources Canada and its portfolio: energy, forests, minerals and metals, and earth sciences.'
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Energy
+  - Critical minerals
+  - Nuclear
+  members: 12
+  chair: Hon. Terry Duguid
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_rnnr_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_srsr
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Science and Research
+  committee_kind: standing_committee
+  formal_jurisdiction: Science and research, including reports of the Chief Science Advisor.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Research funding
+  members: 12
+  chair: Salma Zahid
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_srsr_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_hc_supply
+  congress: 45
+  chamber: House of Commons
+  name: Business of Supply (whole House)
+  committee_kind: appropriations
+  formal_jurisdiction: The House votes the money that the Government asks for. This is a procedure of the whole House and
+    not a committee. The Estimates are sent to standing committees for study first.
+  rule_citation: Standing Order 81 of the House of Commons
+  relevant_policy_functions:
+  - Estimates
+  - Appropriation bills
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_journals_90_page
+      location: Main Estimates referral
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This is a procedure and has no members or chair of its own. Standing Order 81 is cited as quoted in the Journals.
+      The start date is the first day of the current Parliament.
+- committee_id: ca_hc_tran
+  congress: 45
+  chamber: House of Commons
+  name: Standing Committee on Transport, Infrastructure and Communities
+  committee_kind: standing_committee
+  formal_jurisdiction: The transport and infrastructure departments.
+  rule_citation: Standing Orders 104(2) and 108 of the House of Commons
+  relevant_policy_functions:
+  - Infrastructure finance
+  - Transport
+  members: 12
+  chair: Peter Schiefke
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 104(2), 108
+    - source_id: ca_hc_committee_mandates_page
+      location: mandate
+    - source_id: ca_hc_tran_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published mandate still uses an older department name. The start date is the first day of the current
+      Parliament. Members can change at any time.
+- committee_id: ca_joint_regs
+  congress: 45
+  chamber: Joint
+  name: Standing Joint Committee for the Scrutiny of Regulations
+  committee_kind: joint_body
+  formal_jurisdiction: Reviews federal regulations and other statutory instruments.
+  rule_citation: Standing Order 108(4)(b) of the House of Commons
+  relevant_policy_functions:
+  - Regulations
+  members: 15
+  chair: Hon. Yuen Pau Woo (Senator) and Scot Davidson MP, joint chairs
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_hc_standing_orders_ch13_page
+      location: SO 108(4)(b)
+    - source_id: ca_joint_regs_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: It looks at legal form and authority. It does not judge policy. The start date is the first day of the current
+      Parliament. Members can change at any time.
+- committee_id: ca_joint_special_building_canada
+  congress: 45
+  chamber: Joint
+  name: Special Joint Committee on the Exercise of Powers Under the Building Canada Act
+  committee_kind: joint_body
+  formal_jurisdiction: Reviews how Cabinet and the responsible minister use their powers under the Building Canada Act. It
+    must report at least every 180 days while Parliament sits.
+  rule_citation: Building Canada Act, s 24
+  relevant_policy_functions:
+  - Major projects
+  - National interest projects
+  members: 15
+  chair: Hon. Patti LaBoucane-Benson (Senator) and Dean Allison MP, joint chairs
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_bca_statute_text
+      location: s 24
+    - source_id: ca_joint_bcan_page
+      location: mandate
+    - source_id: ca_joint_bcan_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Act calls it the Parliamentary Review Committee. The date it was set up was not found. Members can change
+      at any time.
+- committee_id: ca_sen_aefa
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on Foreign Affairs and International Trade
+  committee_kind: standing_committee
+  formal_jurisdiction: Foreign relations and international trade.
+  rule_citation: Rules of the Senate, 12-7(6)
+  relevant_policy_functions:
+  - Trade agreements
+  members: 6
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(6)
+    - source_id: ca_sen_aefa_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No chair was listed when checked. The rules give this committee 12 seats. The number shown is the members
+      listed when checked. The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_sen_appa
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on Indigenous Peoples
+  committee_kind: standing_committee
+  formal_jurisdiction: Matters about Indigenous peoples.
+  rule_citation: Rules of the Senate, 12-7(15)
+  relevant_policy_functions:
+  - Indigenous participation
+  members: 9
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(15)
+    - source_id: ca_sen_appa_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No chair was listed when checked. The rules give this committee 12 seats. The number shown is the members
+      listed when checked. The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_sen_banc
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on Banking, Commerce and the Economy
+  committee_kind: standing_committee
+  formal_jurisdiction: Banking, trade, commerce and the economy.
+  rule_citation: Rules of the Senate, 12-7(10)
+  relevant_policy_functions:
+  - Foreign investment review
+  - Business finance
+  members: 5
+  chair: Hon. Clément Gignac
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(10)
+    - source_id: ca_sen_banc_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The rules give this committee 12 seats. The number shown is the members listed when checked. The start date
+      is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_sen_enev
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on Energy, the Environment and Natural Resources
+  committee_kind: standing_committee
+  formal_jurisdiction: Energy, environment, natural resources and climate change.
+  rule_citation: Rules of the Senate, 12-7(14)
+  relevant_policy_functions:
+  - Energy
+  - Climate policy
+  members: 7
+  chair: Hon. Mary Coyle
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(14)
+    - source_id: ca_sen_enev_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The rules give this committee 12 seats. The number shown is the members listed when checked. The start date
+      is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_sen_nffn
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on National Finance
+  committee_kind: standing_committee
+  formal_jurisdiction: Federal Estimates, public accounts, Auditor General reports and government finance.
+  rule_citation: Rules of the Senate, 12-7(7)
+  relevant_policy_functions:
+  - Estimates
+  - Budget bills
+  members: 6
+  chair: Hon. Claude Carignan
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(7)
+    - source_id: ca_sen_nffn_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The rules give this committee 12 seats. The number shown is the members listed when checked. The start date
+      is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_sen_secd
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on National Security, Defence and Veterans Affairs
+  committee_kind: standing_committee
+  formal_jurisdiction: National security, defence and veterans affairs.
+  rule_citation: Rules of the Senate, 12-7(17)
+  relevant_policy_functions:
+  - Defence procurement
+  members: 5
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(17)
+    - source_id: ca_sen_secd_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No chair was listed when checked. The rules give this committee 9 seats. The number shown is the members
+      listed when checked. The start date is the first day of the current Parliament. Members can change at any time.
+- committee_id: ca_sen_soci
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on Social Affairs, Science and Technology
+  committee_kind: standing_committee
+  formal_jurisdiction: Social affairs, science and technology.
+  rule_citation: Rules of the Senate, 12-7(11)
+  relevant_policy_functions:
+  - Workforce
+  - Science and technology
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(11)
+    - source_id: ca_legisinfo_44_1_c50_page
+      location: Senate committee stage
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The chair and members are not recorded. The committee studied the sustainable jobs bill in the previous Parliament.
+      The start date is the first day of the current Parliament.
+- committee_id: ca_sen_special_building_canada_strong
+  congress: 45
+  chamber: Senate
+  name: Special Senate Committee on the Building Canada Strong Act
+  committee_kind: special_committee
+  formal_jurisdiction: Study of one bill, the Building Canada Strong Act.
+  rule_citation: Set up for one bill (Bill C-39)
+  relevant_policy_functions:
+  - Major projects
+  - Impact assessment
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_legisinfo_45_1_c39_page
+      location: Senate pre-study and committee stage
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: It studied the subject of the bill from 6 October 2026 and reported on the bill on 15 December 2026. The
+      chair, the members and the date it was set up are not recorded.
+- committee_id: ca_sen_trcm
+  congress: 45
+  chamber: Senate
+  name: Standing Senate Committee on Transport and Communications
+  committee_kind: standing_committee
+  formal_jurisdiction: Transport and communications.
+  rule_citation: Rules of the Senate, 12-7(8)
+  relevant_policy_functions:
+  - Transport infrastructure
+  members: 6
+  chair: Hon. David M. Wells
+  chair_as_of: '2026-12-28'
+  effective_date: null
+  valid_from: '2025-05-26'
+  valid_to: null
+  as_of: '2026-12-28'
+  provenance:
+    sources:
+    - source_id: ca_sen_rules_ch12_page
+      location: 12-7(8)
+    - source_id: ca_sen_trcm_members_page
+      location: members
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The rules give this committee 12 seats. The number shown is the members listed when checked. The start date
+      is the first day of the current Parliament. Members can change at any time.

@@ -1,0 +1,1907 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-27",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "UK-ADCVD-SOLAR-BATTERY-INPUTS",
+      "name": "Anti-dumping duty on aluminium foil from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_dbt", "uk_hmrc", "uk_tra"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_trade_act_2021_remedies",
+          "relation": "governs",
+          "citation": "Taxation (Cross-border Trade) Act 2018 (c. 22) ss 8, 9, 11, 13-15 and schs 4-5A; Trade Act 2021 (c. 10) ss 2, 5-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The NEIS record speaks of solar glass and battery inputs. Official notices show a duty on household foil only. The record name is kept for reference.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-BATTERY-RECYCLING",
+      "name": "Producer responsibility and recycling rules for batteries",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["circularity_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Recovery"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_defra", "uk_environment_agency"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_battery_waste_regs",
+          "relation": "establishes",
+          "citation": "Waste Batteries and Accumulators Regulations 2009 (SI 2009/890) regs 7, 9, 19; Batteries and Accumulators (Placing on the Market) Regulations 2008 (SI 2008/2164) regs 4-8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Later changes to the regulations were not listed one by one.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-BICS",
+      "name": "British Industrial Competitiveness Scheme",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_dbt", "uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_electricity_act_1989",
+          "relation": "governs",
+          "citation": "Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2013",
+          "relation": "governs",
+          "citation": "Energy Act 2013 (c. 32) ss 1, 6-23, 27-33, 57, 77-78, 131",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2008",
+          "relation": "governs",
+          "citation": "Energy Act 2008 (c. 32) ss 2-4, 17-18, 41, 45-46, 88, 100",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_prices_act_2022",
+          "relation": "governs",
+          "citation": "Energy Prices Act 2022 (c. 44) ss 1-13, 16, 18; schs 5, 6",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "{\"date\":null,\"rule\":\"Price reduction schemes were limited to two years from 1 October 2022, with power to extend (sch 6).\"}",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The costs in the Budget table are estimates and not yet voted.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-BOILER-UPGRADE",
+      "name": "Boiler Upgrade Scheme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2008",
+          "relation": "establishes",
+          "citation": "Energy Act 2008 (c. 32) ss 2-4, 17-18, 41, 45-46, 88, 100",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The scheme covers England and Wales only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CAPACITY-MARKET",
+      "name": "Capacity Market",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Gas|Deployment", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_lccc", "uk_neso", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2013",
+          "relation": "establishes",
+          "citation": "Energy Act 2013 (c. 32) ss 1, 6-23, 27-33, 57, 77-78, 131",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CARBON-PRICE-SUPPORT",
+      "name": "Carbon Price Support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["uk_hmrc", "uk_hmt"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_carbon_price_support",
+          "relation": "establishes",
+          "citation": "Finance Act 2000 (c. 17) s 30 and sch 6 paras 24A, 42A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date was not checked. No enacted law that ends the tax was found, so no end date is recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CBAM",
+      "name": "Carbon border adjustment mechanism",
+      "implementation_status": "authorized_not_funded",
+      "existing_statutory_authority": "enacted_not_in_force",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["carbon_pricing", "import_tariff_or_restriction"],
+      "financial_forms": ["tax_other", "trade_measure"],
+      "eligible_cells": ["Green Hydrogen|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["uk_hmrc", "uk_hmt"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_cbam",
+          "relation": "establishes",
+          "citation": "Finance Act 2026 (c. 11) Part 5 (ss 142-158) and schs 16-19",
+          "legal_status": "enacted_not_in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The list of statuses has no value for a tax that is enacted but not in force. The nearest value is used. Refined oil products are planned as a later sector and are not enacted.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CCUS",
+      "name": "Carbon capture and storage clusters",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "foak_commercial_support"],
+      "financial_forms": ["grant", "regulatory", "equity"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_lccc", "uk_nsta", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2023_business_models",
+          "relation": "establishes",
+          "citation": "Energy Act 2023 (c. 52) Parts 1-3 (ss 1-142)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CEIS",
+      "name": "Clean Energy Investment and Scale",
+      "implementation_status": "proposed",
+      "existing_statutory_authority": "no_proposed_only",
+      "required_legislative_changes": "new or renewed authorization required (descriptive; see authorities)",
+      "appropriation_status": "proposed_amounts_only",
+      "eligible_instruments": ["demonstration_funding"],
+      "financial_forms": ["grant", "technical_assistance"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["uk_ukri"],
+      "geographic_scope": "unknown",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "Every value comes from the NEIS record. No official text was found, so the name, the amount and the responsible body need a check.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CFD",
+      "name": "Contracts for Difference",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "price_floor_cfd"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Nuclear|Deployment", "Solar|Deployment", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_lccc", "uk_neso"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2013",
+          "relation": "establishes",
+          "citation": "Energy Act 2013 (c. 32) ss 1, 6-23, 27-33, 57, 77-78, 131",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_subsidy_control_act_2022",
+          "relation": "conditions",
+          "citation": "Subsidy Control Act 2022 (c. 23) ss 9-70 and schs 1-2; SI 2022/1246",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The department report gives GBP 204 million as the first bonus budget; the announcement gives GBP 200 million. Both are kept.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-COAL-PHASEOUT",
+      "name": "End of coal power",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2013",
+          "relation": "governs",
+          "citation": "Energy Act 2013 (c. 32) ss 1, 6-23, 27-33, 57, 77-78, 131",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The announcement of 2021 said that law would follow. No law that sets the end date was found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CRITICAL-MINERALS",
+      "name": "Critical Minerals Strategy and Programme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding", "strategy_or_announcement"],
+      "financial_forms": ["grant", "coordination"],
+      "eligible_cells": ["Batteries|Refining", "Electric Vehicles|Components", "Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["uk_dbt", "uk_ukri"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The targets come from the strategy. They are not set in law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-CROWN-ESTATE-LEASING",
+      "name": "Seabed leasing for offshore wind",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_crown_estate", "uk_crown_estate_scotland"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_crown_estate_acts",
+          "relation": "governs",
+          "citation": "Crown Estate Act 1961 (c. 55) ss 1, 3, 3A, 3B; Crown Estate Act 2025 (c. 7)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is that of the first ScotWind agreements. Earlier leasing rounds were not reviewed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-DRIVE35-ATF",
+      "name": "DRIVE35 and Automotive Transformation Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Assembly", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["uk_apc", "uk_dbt", "uk_ukri"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_industrial_development_act_1982",
+          "relation": "governs",
+          "citation": "Industrial Development Act 1982 (c. 52) ss 7, 8, 10, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_higher_education_research_act_2017",
+          "relation": "governs",
+          "citation": "Higher Education and Research Act 2017 (c. 29) Part 3 (ss 91-103)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_science_technology_act_1965",
+          "relation": "governs",
+          "citation": "Science and Technology Act 1965 (c. 4) s 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the earlier fund was not found in an official text.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-ELECTRIC-CAR-GRANT",
+      "name": "Electric Car Grant",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "performance_standard"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Assembly", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["uk_dft", "uk_ozev", "uk_vca"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The closing date of the earlier plug-in car grant was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-ENERGY-PROFITS-LEVY",
+      "name": "Energy Profits Levy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_hmrc", "uk_hmt"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_profits_levy_act_2022",
+          "relation": "establishes",
+          "citation": "Energy (Oil and Gas) Profits Levy Act 2022 (c. 40) ss 1, 2, 17A",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-03-31; rule: The levy ends on 31 March 2030, or earlier if average oil and gas prices are both at or below their 20-year averages (s 17A).",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-ETS",
+      "name": "UK Emissions Trading Scheme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Gas|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["uk_desnz", "uk_environment_agency", "uk_sub_northern_ireland", "uk_sub_scotland", "uk_sub_wales"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_ets_order_2020",
+          "relation": "establishes",
+          "citation": "Greenhouse Gas Emissions Trading Scheme Order 2020 (SI 2020/1265) arts 4, 9, 16-18, 20, 47",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-12-31; rule: End of the current trading period (art 4).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_climate_change_act_2008",
+          "relation": "establishes",
+          "citation": "Climate Change Act 2008 (c. 27) ss 1, 4, 8, 32-36, 44-46",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The official overview says in one place that the link agreement was concluded and in another that it was signed on 20 November 2026. The joint statement of the summit speaks of the end of negotiations only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-EU-EV-ROO",
+      "name": "Rules of origin for electric vehicles in trade with the European Union",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["domestic_content_rule", "import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure", "domestic_preference"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_dbt", "uk_hmrc"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_trade_act_2021_remedies",
+          "relation": "governs",
+          "citation": "Taxation (Cross-border Trade) Act 2018 (c. 22) ss 8, 9, 11, 13-15 and schs 4-5A; Trade Act 2021 (c. 10) ss 2, 5-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The text of the 2026 decision was not read. The start date and the date of the first extension are not stated on the pages cited. The news item of 21 December 2026 describes the easier rules as extended. The guidance of 22 December 2026 says that stricter rules do start, with exceptions. The guidance is followed here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-EV-CHARGING",
+      "name": "Support and rules for electric vehicle charging",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["enabling_infrastructure", "standards_certification_testing"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_dft", "uk_ozev", "uk_sub_local"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_automated_electric_vehicles_act_2018",
+          "relation": "governs",
+          "citation": "Automated and Electric Vehicles Act 2018 (c. 18) Part 2 (ss 9-18)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_public_charge_point_regs_2023",
+          "relation": "governs",
+          "citation": "Public Charge Point Regulations 2023 (SI 2023/1168)",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The total of the fund for local authorities and the state of the main Rapid Charging Fund were not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-EXPORT-CONTROLS",
+      "name": "Strategic export controls",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_dbt", "uk_ecju", "uk_hmrc"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_export_control_act_2002",
+          "relation": "establishes",
+          "citation": "Export Control Act 2002 (c. 28) ss 1-10; Export Control Order 2008 (SI 2008/3231)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The report also gives 508 refusals when two further licence types are included.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-FARADAY",
+      "name": "Faraday Battery Challenge",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Recovery", "Batteries|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["uk_faraday_institution", "uk_national_labs", "uk_ukri"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_higher_education_research_act_2017",
+          "relation": "governs",
+          "citation": "Higher Education and Research Act 2017 (c. 29) Part 3 (ss 91-103)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The total budget of the successor program was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-FUEL-STOCKS",
+      "name": "Emergency oil stocks",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["strategic_stockpile"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Oil|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_oil_stocking_order_2012",
+          "relation": "establishes",
+          "citation": "Oil Stocking Order 2012 (SI 2012/2862), made under the Energy Act 1976 (c. 76) s 6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-FULL-EXPENSING",
+      "name": "Full expensing and first-year allowances",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["uk_hmrc", "uk_hmt"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_capital_allowances_act_2001",
+          "relation": "establishes",
+          "citation": "Capital Allowances Act 2001 (c. 2) ss 45S, 45U, 52",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The rates apply to all sectors. They are not aimed at clean energy.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-FUSION",
+      "name": "Fusion energy program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant", "procurement"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_desnz", "uk_national_labs"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_science_technology_act_1965",
+          "relation": "funds",
+          "citation": "Science and Technology Act 1965 (c. 4) s 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2023_system",
+          "relation": "governs",
+          "citation": "Energy Act 2023 (c. 52) Parts 5-14 (ss 161-329)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The date is that of the current strategy. Public fusion research is older.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-GAS-SUPPLY-SECURITY",
+      "name": "Security of gas supply",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_desnz", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_gas_act_1986",
+          "relation": "governs",
+          "citation": "Gas Act 1986 (c. 44) ss 4AA, 5, 7, 7A, 7B, 8, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The date is that of the current consultation, not of the older rules.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-GREAT-BRITISH-ENERGY",
+      "name": "Great British Energy investment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "grant", "direct_loan"],
+      "eligible_cells": ["Electric Grid|Components", "Green Hydrogen|Components", "Solar|Deployment", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_gbe"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_gbe_act_2025",
+          "relation": "establishes",
+          "citation": "Great British Energy Act 2025 (c. 16) ss 1-9",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The share of the cut that falls on Great British Energy alone was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-GRID-CONNECTIONS-REFORM",
+      "name": "Grid connections reform",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["interconnection_access_rules"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["uk_desnz", "uk_neso", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_electricity_act_1989",
+          "relation": "governs",
+          "citation": "Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_planning_infrastructure_act_2025",
+          "relation": "amends",
+          "citation": "Planning and Infrastructure Act 2025 (c. 34) ss 1-30, 49-50, 54, 58",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The date of the final Ofgem decision comes from the NEIS policy record; the decision itself was not opened.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-H2-SUPPORT",
+      "name": "Hydrogen production support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "price_floor_cfd"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": ["Green Hydrogen|Components", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_lccc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2023_business_models",
+          "relation": "establishes",
+          "citation": "Energy Act 2023 (c. 52) Parts 1-3 (ss 1-142)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Results came in December 2023; the exact day was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-HEAT-NETWORKS",
+      "name": "Heat networks support and regulation",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "market_design_reform"],
+      "financial_forms": ["grant", "regulatory"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2023_system",
+          "relation": "establishes",
+          "citation": "Energy Act 2023 (c. 52) Parts 5-14 (ss 161-329)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is the clearest one found; earlier steps may exist.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-IETF",
+      "name": "Industrial Energy Transformation Fund",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The fund counts awards and payments in different ways in its reports.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-INVESTMENT-ZONES-FREEPORTS",
+      "name": "Freeports and Investment Zones",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["enabling_infrastructure", "investment_tax_credit", "supplier_development_cluster"],
+      "financial_forms": ["grant", "tax_other"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_hmrc", "uk_hmt", "uk_mhclg", "uk_sub_local"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_freeports_investment_zones",
+          "relation": "governs",
+          "citation": "Finance Act 2021 (c. 26) ss 113-115; Capital Allowances Act 2001 (c. 2) ss 45O, 270BNA; Finance (No. 2) Act 2023 (c. 30) s 332; SI 2024/574",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2034-09-30; rule: Reliefs end on 30 September 2031 for sites linked to English freeports and 30 September 2034 for all others.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_capital_allowances_act_2001",
+          "relation": "governs",
+          "citation": "Capital Allowances Act 2001 (c. 2) ss 45S, 45U, 52",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "In July 2026 local growth policy moved to a new office in the centre of government. The new division of tasks was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-LDES",
+      "name": "Long duration electricity storage cap and floor scheme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["price_floor_cfd"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_planning_infrastructure_act_2025",
+          "relation": "establishes",
+          "citation": "Planning and Infrastructure Act 2025 (c. 34) ss 1-30, 49-50, 54, 58",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_electricity_act_1989",
+          "relation": "governs",
+          "citation": "Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Government gives 7.6 GW and Ofgem 7.65 GW. The length of the support period was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-METHANE",
+      "name": "Flaring and venting rules for oil and gas",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_desnz", "uk_nsta"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_petroleum_act_1998",
+          "relation": "governs",
+          "citation": "Petroleum Act 1998 (c. 17) ss 2, 3, 4A, 9A, 29, 34, 45A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2016",
+          "relation": "amends",
+          "citation": "Energy Act 2016 (c. 20) ss 1, 2, 8, 9, 42, 78-79",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is that of the current strategy. The rule that consent is needed is older.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-NATIONAL-WEALTH-FUND",
+      "name": "National Wealth Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Deployment", "Batteries|Extraction", "Batteries|Refining", "Electric Grid|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["uk_hmt", "uk_nwf"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_infrastructure_bank_act_2023",
+          "relation": "establishes",
+          "citation": "UK Infrastructure Bank Act 2023 (c. 10) ss 1-9",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The loan for Sizewell C is separate and belongs to that project.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-NSI-SCREENING",
+      "name": "National security screening of investment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_dbt", "uk_isu", "uk_no10_cabinet_office"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_nsi_act_2021",
+          "relation": "establishes",
+          "citation": "National Security and Investment Act 2021 (c. 25) ss 1-41, 61",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Figures are for the year to March 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-NUCLEAR-DECOMMISSIONING",
+      "name": "Nuclear decommissioning",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["procurement"],
+      "eligible_cells": ["Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_desnz", "uk_nda", "uk_onr"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2004",
+          "relation": "establishes",
+          "citation": "Energy Act 2004 (c. 20) ss 1-3, 10, 21-22, 51, 84, 95, 105, 124",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is the clearest one found; earlier steps may exist.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-NUCLEAR-FUEL",
+      "name": "Nuclear fuel support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Nuclear|Refining"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_science_technology_act_1965",
+          "relation": "funds",
+          "citation": "Science and Technology Act 1965 (c. 4) s 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-NZIP",
+      "name": "Net Zero Innovation Portfolio",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant", "procurement"],
+      "eligible_cells": ["Batteries|Deployment", "Green Hydrogen|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_science_technology_act_1965",
+          "relation": "funds",
+          "citation": "Science and Technology Act 1965 (c. 4) s 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start is given as 2021 in the sources. The day used here is the start of the financial year.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-OIL-GAS-LICENSING",
+      "name": "Oil and gas licensing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_desnz", "uk_nsta"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_petroleum_act_1998",
+          "relation": "establishes",
+          "citation": "Petroleum Act 1998 (c. 17) ss 2, 3, 4A, 9A, 29, 34, 45A",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2016",
+          "relation": "governs",
+          "citation": "Energy Act 2016 (c. 20) ss 1, 2, 8, 9, 42, 78-79",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The bill was still before the House of Commons in December 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-PLANNING-REFORM",
+      "name": "Planning reform for energy projects",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use", "potential_applicability"],
+      "implementing_institutions": ["uk_desnz", "uk_mhclg", "uk_planning_inspectorate"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_planning_act_2008",
+          "relation": "governs",
+          "citation": "Planning Act 2008 (c. 29) ss 14, 15, 31, 35, 103-105, 114",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_planning_infrastructure_act_2025",
+          "relation": "amends",
+          "citation": "Planning and Infrastructure Act 2025 (c. 34) ss 1-30, 49-50, 54, 58",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_town_country_planning",
+          "relation": "governs",
+          "citation": "Town and Country Planning Act 1990 (c. 8) ss 57, 59, 62A, 70, 77, 106",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-PUBLIC-SECTOR-DECARB",
+      "name": "Public Sector Decarbonisation Scheme",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_environment_act_grants",
+          "relation": "funds",
+          "citation": "Environmental Protection Act 1990 (c. 43) s 153; Energy Act 2023 (c. 52) ss 129, 320",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-RD-TAX-RELIEF",
+      "name": "Research and development tax relief",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_hmrc", "uk_hmt"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_rd_tax_relief",
+          "relation": "establishes",
+          "citation": "Corporation Tax Act 2009 (c. 4) Part 13 ch 1A (ss 1042A-1042O)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The claims are not split by clean energy technology.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-RENEWABLE-HEAT-INCENTIVE",
+      "name": "Renewable Heat Incentive",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2008",
+          "relation": "establishes",
+          "citation": "Energy Act 2008 (c. 32) ss 2-4, 17-18, 41, 45-46, 88, 100",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Start dates and the total still to be paid were not checked. The funding type is an analyst reading.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-RENEWABLES-OBLIGATION",
+      "name": "Renewables Obligation and Feed-in Tariffs",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demand_mandate", "price_floor_cfd"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_desnz", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_electricity_act_1989",
+          "relation": "establishes",
+          "citation": "Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2008",
+          "relation": "establishes",
+          "citation": "Energy Act 2008 (c. 32) ss 2-4, 17-18, 41, 45-46, 88, 100",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_prices_act_2022",
+          "relation": "funds",
+          "citation": "Energy Prices Act 2022 (c. 44) ss 1-13, 16, 18; schs 5, 6",
+          "legal_status": "in_force_phasing_out",
+          "expiration": "{\"date\":null,\"rule\":\"Price reduction schemes were limited to two years from 1 October 2022, with power to extend (sch 6).\"}",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the obligation and the closing date of the Feed-in Tariffs were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-RIIO-NETWORKS",
+      "name": "Network price controls (RIIO)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "market_design_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Grid|Assembly", "Electric Grid|Deployment", "Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "indirect_enabling"],
+      "implementing_institutions": ["uk_desnz", "uk_ofgem"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_electricity_act_1989",
+          "relation": "governs",
+          "citation": "Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_gas_act_1986",
+          "relation": "governs",
+          "citation": "Gas Act 1986 (c. 44) ss 4AA, 5, 7, 7A, 7B, 8, 23",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-SEMICONDUCTORS",
+      "name": "National Semiconductor Strategy and AI Hardware Plan",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["advance_market_commitment", "rd_grant_mission", "strategy_or_announcement", "workforce_skills"],
+      "financial_forms": ["grant", "procurement"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use", "potential_applicability"],
+      "implementing_institutions": ["uk_aria", "uk_dbt", "uk_dsit", "uk_ukri"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_higher_education_research_act_2017",
+          "relation": "governs",
+          "citation": "Higher Education and Research Act 2017 (c. 29) Part 3 (ss 91-103)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The plan counts public and private money together.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-SIZEWELL-RAB",
+      "name": "Sizewell C nuclear power station",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "market_design_reform", "public_equity"],
+      "financial_forms": ["equity", "direct_loan", "regulatory"],
+      "eligible_cells": ["Nuclear|Assembly", "Nuclear|Components", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_lccc", "uk_nwf", "uk_ofgem", "uk_sizewell_c"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_nuclear_energy_financing_act_2022",
+          "relation": "establishes",
+          "citation": "Nuclear Energy (Financing) Act 2022 (c. 15) ss 2, 6-10, 15-19, 40",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_infrastructure_bank_act_2023",
+          "relation": "funds",
+          "citation": "UK Infrastructure Bank Act 2023 (c. 10) ss 1-9",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_nuclear_installations_act_1965",
+          "relation": "conditions",
+          "citation": "Nuclear Installations Act 1965 (c. 57) ss 1, 3, 16, 18, 19",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-SMR-PROGRAMME",
+      "name": "Small modular reactor programme",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["foak_commercial_support", "public_equity"],
+      "financial_forms": ["procurement", "equity", "direct_loan"],
+      "eligible_cells": ["Nuclear|Assembly", "Nuclear|Components", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["uk_desnz", "uk_gben", "uk_nwf", "uk_onr"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2023_system",
+          "relation": "establishes",
+          "citation": "Energy Act 2023 (c. 52) Parts 5-14 (ss 161-329)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_nuclear_installations_act_1965",
+          "relation": "conditions",
+          "citation": "Nuclear Installations Act 1965 (c. 57) ss 1, 3, 16, 18, 19",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_infrastructure_bank_act_2023",
+          "relation": "funds",
+          "citation": "UK Infrastructure Bank Act 2023 (c. 10) ss 1-9",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Two official figures for the budget are kept. The start of the competition was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-STEEL-SUPPORT",
+      "name": "Support for the steel industry",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "import_tariff_or_restriction", "loan_guarantee", "public_equity"],
+      "financial_forms": ["grant", "loan_guarantee", "equity", "trade_measure"],
+      "eligible_cells": ["Wind|Components"],
+      "eligible_cells_basis": ["observed_use", "potential_applicability"],
+      "implementing_institutions": ["uk_dbt", "uk_hmrc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_industrial_development_act_1982",
+          "relation": "governs",
+          "citation": "Industrial Development Act 1982 (c. 52) ss 7, 8, 10, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_steel_industry_act_2025",
+          "relation": "governs",
+          "citation": "Steel Industry (Special Measures) Act 2025 (c. 13) ss 2-8; Steel Industry (Nationalisation) Act 2026 (c. 27) ss 2, 4, 15, 52, 58-60",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2028-07-14; rule: Transfer powers in the 2026 Act last two years beginning with 15 July 2026, the day it was passed, and can be extended (s 3).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_trade_act_2021_remedies",
+          "relation": "governs",
+          "citation": "Taxation (Cross-border Trade) Act 2018 (c. 22) ss 8, 9, 11, 13-15 and schs 4-5A; Trade Act 2021 (c. 10) ss 2, 5-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Total spending on British Steel since April 2025 was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-SUPERCHARGER",
+      "name": "British Industry Supercharger",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["market_design_reform"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["uk_dbt"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_energy_act_2023_system",
+          "relation": "governs",
+          "citation": "Energy Act 2023 (c. 52) Parts 5-14 (ss 161-329)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2013",
+          "relation": "governs",
+          "citation": "Energy Act 2013 (c. 32) ss 1, 6-23, 27-33, 57, 77-78, 131",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_electricity_act_1989",
+          "relation": "governs",
+          "citation": "Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The savings are an estimate from 2024, before the higher rate.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-SUSTAINABLE-FUELS",
+      "name": "Sustainable aviation fuel mandate and revenue support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate", "demonstration_funding", "price_floor_cfd"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_dft"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_saf_act_2026",
+          "relation": "establishes",
+          "citation": "Sustainable Aviation Fuel Act 2026 (c. 9) ss 1, 4, 6",
+          "legal_status": "in_force",
+          "expiration": "date: 2036-03-04; rule: No direction to offer a contract may be given more than 10 years after the Act was passed. Regulations can extend this by up to 5 years at a time (s 1(7) and (8)).",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_energy_act_2004",
+          "relation": "governs",
+          "citation": "Energy Act 2004 (c. 20) ss 1-3, 10, 21-22, 51, 84, 95, 105, 124",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Announced shares are rounded. The Order gives them in another form, as a share of other fuel supplied.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-UKEF-AUTO",
+      "name": "Export Development Guarantees for car makers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee"],
+      "financial_forms": ["loan_guarantee"],
+      "eligible_cells": ["Batteries|Components", "Electric Vehicles|Assembly", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["observed_use", "potential_applicability"],
+      "implementing_institutions": ["uk_dbt", "uk_ukef"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_export_investment_guarantees_act_1991",
+          "relation": "governs",
+          "citation": "Export and Investment Guarantees Act 1991 (c. 67) ss 1-4, 6, 7, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The yearly list and the announcements give different values for the same companies. The value for Nissan is not published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-UKEF-ENERGY-EXPORTS",
+      "name": "UK Export Finance support for energy exports",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee"],
+      "financial_forms": ["loan_guarantee", "insurance", "direct_loan"],
+      "eligible_cells": ["Electric Grid|Components", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["uk_dbt", "uk_ukef"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_export_investment_guarantees_act_1991",
+          "relation": "establishes",
+          "citation": "Export and Investment Guarantees Act 1991 (c. 67) ss 1-4, 6, 7, 13",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Most figures cover all sectors, because energy is not shown apart in the accounts lines.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-VAT-RELIEF",
+      "name": "VAT relief on energy-saving materials",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["uk_hmrc", "uk_hmt"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_vat_energy_saving_relief",
+          "relation": "establishes",
+          "citation": "Value Added Tax Act 1994 (c. 23) sch 8 group 23; sch 7A group 2",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: The zero rate ends on 31 March 2027. The reduced rate applies from 1 April 2027.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-WARM-HOMES",
+      "name": "Warm Homes Plan",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["uk_desnz", "uk_sub_local"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_environment_act_grants",
+          "relation": "funds",
+          "citation": "Environmental Protection Act 1990 (c. 43) s 153; Energy Act 2023 (c. 52) ss 129, 320",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The amounts are those of the plan of January 2026. The split of the later cut between the parts was not published on the pages read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-WIND-GRID-MFG",
+      "name": "Support for offshore wind and grid manufacturing",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "import_tariff_or_restriction"],
+      "financial_forms": ["grant", "trade_measure"],
+      "eligible_cells": ["Electric Grid|Components", "Wind|Components", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["uk_dbt", "uk_desnz"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_supply_appropriation_acts",
+          "relation": "funds",
+          "citation": "Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation and Adjustments) Act 2026 (c. 10)",
+          "legal_status": "in_force",
+          "expiration": "date: 2027-03-31; rule: The amounts are for the financial year 2026-27. A new Act is needed each year.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_trade_act_2021_remedies",
+          "relation": "governs",
+          "citation": "Taxation (Cross-border Trade) Act 2018 (c. 22) ss 8, 9, 11, 13-15 and schs 4-5A; Trade Act 2021 (c. 10) ss 2, 5-6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The date on which the first scheme opened was not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "UK-ZEV-MANDATE",
+      "name": "Zero Emission Vehicle Mandate",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate", "performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Vehicles|Assembly", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["uk_dft", "uk_ozev"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "uk_vehicle_emissions_trading_order_2023",
+          "relation": "establishes",
+          "citation": "Vehicle Emissions Trading Schemes Order 2023 (SI 2023/1394) arts 6, 28, 39, 60, 118 and sch 6",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "uk_climate_change_act_2008",
+          "relation": "governs",
+          "citation": "Climate Change Act 2008 (c. 27) ss 1, 4, 8, 32-36, 44-46",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Order sets targets only up to 2030. A share of 100% by 2035 is government policy and is not in the Order.",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

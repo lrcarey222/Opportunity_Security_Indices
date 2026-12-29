@@ -1,4 +1,4 @@
-# Diagnostics (brief Outputs A–I, anchor role J, battery chain K)
+# Diagnostics (brief Outputs A–I, anchor role J, battery chain K, auto spillovers L)
 
 All outputs are descriptive. None is a score, an index or a recommendation. Each output folder under `outputs/capability_space/diagnostics/` has its own CSVs, PNGs and (auto: A, C, D, E, F, G; grid: A, C, G, H) a README with method notes and caveats. Run everything with `Rscript scripts/67_capability_space_diagnostics.R` after the fetchers, `scripts/50` and `scripts/66`.
 
@@ -33,6 +33,14 @@ No score; nothing causal. |
 - K7: policy and market events by stage.
 
 Packs and battery management have no trade or industry code of their own. Most trade codes are mixed or broad headings, so battery-specific codes are always shown separately. The stage tags are AI-drafted and unreviewed. |
+| L. Auto spillovers | `L_auto_spillovers/` | `diag_spillover_carryover.R`, `diag_spillover_knowledge.R`, `diag_spillover_workers.R`, `diag_spillover_tfp.R`, `diag_spillover_postreview.R`, `diag_spillover_report.R` | Tests, fixed beforehand in `AUTO_SPILLOVER_TEST_PLAN.md`, of whether US auto capabilities carry over to batteries, grid storage, robotics or defense, and whether auto R&D helps other US industries. Every verdict under the plan is "mixed or unsettled".
+- A1 (inventors): autos lead seven comparison industries for batteries (1.77) and defense (1.66), but not the four hardware industries (0.91, 0.98; checked after seeing results). About half of the battery movers appear only on patents held by carmakers or large suppliers.
+- A2 (firms), A3 (workers) and B3 (productivity): too few cases or too little power to tell.
+- B1 (use of auto knowledge): other US fields cite auto patents less than those of comparison industries (0.54). The plan makes this test necessary for the R&D claim, so that claim is not supported.
+- B2 (2008-09 collapse): the first stage failed, so it is not a test.
+- L7: checks chosen after the results were seen. They set no label.
+
+Patent-based and descriptive; shop-floor know-how is not covered. |
 | Extensibility (Phase 6) | `X_extensibility/` | `scripts/68` | Grid power-electronics capability reuse. Korea vs US export RCA and patent specialization. OECD STAN labour-productivity growth (C29, C29_30, C27, C26) and motor vehicles' share of manufacturing, labour share and investment rate against 14 OECD peers, as within-country ratios with no currency conversion (X3, X4). STAN does not publish C29 volumes for KOR or JPN (use the C29_30 panel) or GFCF by activity for KOR. `stan_ratio_coverage.csv` lists the gaps, and `stan_ratios_by_country.csv` flags ratios built from OECD estimates (`ingredient_status`). Architecture validation only. Grid power-electronics data pilot (X5–X7, 2026-12-21): US industry structure, import penetration and partner shares of US imports; see below. |
 
 ## Grid power-electronics data pilot (X5–X7, 2026-12-21)
