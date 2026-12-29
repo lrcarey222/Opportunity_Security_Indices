@@ -6,7 +6,8 @@
 # Tags: [S] sourced, [D] derived, [J] judgement. "Snippet" = seen in a search result, page not opened.
 # Units: supply in `unit`; intensity in `unit` per GWh of cells, or per kt of the downstream material.
 # trusted_us_2035 = expected output of trusted US plants (house probabilities 0.80 / 0.30 / 0.20, or lower where stated).
-# partner_to_us_2035 = allied output that could reach US buyers, beyond what allied makers need themselves.
+# partner_to_us_2035 = allied output that could reach US buyers, beyond what allied makers need themselves. The model then delivers 90%
+#   of it in a cutoff, like all other allied supply (crisis_survival_partner in battery_chain.yml), so 10 kt here counts as 9 kt.
 # partner_china_share = share of the input that allied makers of the downstream product buy from China.
 # Full evidence and plant lists: outputs/portfolio/pilot_us/battery_chain/research/input_{electrolyte,foils,separator,metal_salts}.md
 
@@ -146,12 +147,13 @@ inputs:
       us_policy_plant_intensity: {low: 0, central: 0, high: 0.68, tag: S/J, src: "ICL design uses iron powder (DOE EA-2229); high is a labelled worst case in which funded plants use iron phosphate like the rest"}
       partner_intensity: {low: 0.83, central: 0.83, high: 0.83, tag: D/J, src: "0.976 t per t x 85% of Korean output [J]"}
       partner_china_share: {low: 0.30, central: 0.60, high: 0.90, tag: J, src: "same as the model: battery_chain.yml partner_china_share.1.cam_lfp_iron; research/lfp_partner_iron.md (0.70 describes today, not 2030-35)"}
-      # since 2026-12-28 the stored dataset takes the iron loss off allied LFP cathode (its US_CAM_LFP rows in disruptions.csv). Screening iron on its
-      # own rows replaces that, so those rows are dropped, the general delivery rate stays, and the lithium link gets the lithium share alone
-      reset_link: {link_id: CAML_LI, partner_china_share: 0.15, drop_survival: US_CAM_LFP, tag: D/J, src: "battery_chain.yml partner_china_share.1.cam_lfp_li; research/lfp_partner_iron.md"}
+      # since 2026-12-28 the stored dataset takes the iron loss off allied LFP cathode (its US_CAM_LFP rows in disruptions.csv). Those rows stay, and
+      # the screen adds only a loss BEYOND them: none at low or central, 0.90 instead of 0.60 at high. A lower share than the model's is
+      # a question about the model (its uncertainty draws cover 0.30 to 0.90), not something a further requirement can improve
+      in_model: US_CAM_LFP
     averaged_link:
       US_CAM_LFP:
-        intensity: {low: 0, central: 0.014, high: 0.68, tag: D/J, src: "10.5 x 0.34 / 253.5. The nine funded plants deliver 21.6 kt each in the model, not 27, so 204.9 would be the right divisor; comparison run only"}
+        intensity: {low: 0, central: 0.0114, high: 0.68, tag: D/J, src: "10.5 x 0.34 / 312.9 kt of US cathode in the 80% portfolio: 14 funded plants at 21.6 kt expected each, plus the 10.5 kt pipeline; comparison run only"}
         partner_china_share: {low: 0.30, central: 0.60, high: 0.90, tag: J, src: "as above"}
     trusted_us_2035: {low: 0, central: 2.1, high: 10, tag: J, src: "Innophos has published no tonnage; 10 kt is a placeholder"}
     partner_to_us_2035: {low: 0, central: 1.1, high: 15, tag: J, src: "First Phosphate 10 kt at 0.20; not built, no financing found"}
@@ -167,7 +169,10 @@ sensitivities:
   # DOE EA for ENTEK: 1.4 billion m2 for about 1.4 million EVs [S] = 1,000 m2 each, at 70 to 75 kWh [J] = 13 to 14 m2 per kWh [D]
   sep_more_film: {label: "Film use 13.5 million m2 per GWh, both cell types", input: US_SEPARATOR, intensity: {US_CELLS_NMC: 13.5, US_CELLS_LFP: 13.5}}
   mn_no_us_plant: {label: "No US manganese sulphate plant", input: US_MN_SULPHATE, trusted_us_2035: 0}
-  fepo4_us_only: {label: "Iron phosphate: US plants only, allied cathode as in the stored model", input: US_FEPO4, partner_china_share: 0, keep_link: true}
+  # the funded plants copy the ICL design, which uses iron powder; the model does not check that. Here a share of them uses iron phosphate
+  # (0.976 t per t) and the rest none, so only the plants that use it can stop. 0.35 and 0.70 are the note's central and high shares [J]
+  fepo4_35: {label: "35% of funded US cathode plants use iron phosphate", input: US_FEPO4, us_policy_plant_share: 0.35, intensity_where_used: 0.976}
+  fepo4_70: {label: "70% of funded US cathode plants use iron phosphate", input: US_FEPO4, us_policy_plant_share: 0.70, intensity_where_used: 0.976}
 
 portfolios: {"50%": CELLS50_2035, "80%": CELLS80_2035}
 floors: {"50%": 0.5, "80%": 0.8}

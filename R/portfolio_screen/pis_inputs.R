@@ -48,7 +48,7 @@ pis_resolve <- function(spec, ids, case = "central", change = NULL, averaged = F
               links = lapply(use, function(l) list(a = pis_pick(l$intensity, "burden", cs), sh = pis_pick(l$partner_china_share, "burden", cs))))
     if (!is.null(s$split)) {
       sp <- s$split
-      r$reset <- sp$reset_link
+      r$in_model <- sp$in_model
       if (!averaged) r$split <- list(downstream = sp$downstream, pipeline = sp$pipeline_kt,
         a_pipe = pis_pick(sp$us_pipeline_intensity, "burden", cs), a_new = pis_pick(sp$us_policy_plant_intensity, "burden", cs),
         a_ally = pis_pick(sp$partner_intensity, "burden", cs), sh = pis_pick(sp$partner_china_share, "burden", cs))
@@ -57,8 +57,7 @@ pis_resolve <- function(spec, ids, case = "central", change = NULL, averaged = F
       if (!is.null(change$trusted_us_2035)) r$us <- change$trusted_us_2035
       if (!is.null(change$partner_to_us_2035)) r$ally <- change$partner_to_us_2035
       for (d in names(change$intensity)) r$links[[d]]$a <- change$intensity[[d]]
-      if (!is.null(change$partner_china_share)) r$split$sh <- change$partner_china_share
-      if (isTRUE(change$keep_link)) r$reset <- NULL
+      if (!is.null(change$us_policy_plant_share)) { r$split$new_share <- change$us_policy_plant_share; r$split$a_new <- change$intensity_where_used }
     }
     r
   }), ids)
@@ -68,6 +67,17 @@ pis_resolve <- function(spec, ids, case = "central", change = NULL, averaged = F
   attr(out, "via") <- via
   out
 }
+
+# Share of allied output of `cid` lost for want of Chinese `id`, BEYOND the loss the dataset already takes off that output (its own
+# allied survival row for `cid`, against the general delivery rate). Zero when the dataset's loss is as large: a screen adds
+# requirements, so it can never give allied output back.
+pis_extra_loss <- function(data, d, cid, id, sh) {
+  held <- pm_survival(data, d, cid, "partner") / pm_survival(data, d, "", "partner")
+  max(0, 1 - (1 - sh * (1 - pm_embedded_survival(data, d, id))) / held)
+}
+
+# Trusted supply that arrives in disruption `d`: US output, and allied shipments at the model's delivery rate.
+pis_delivered <- function(data, d, id, us, ally) us * pm_survival(data, d, id, "domestic") + ally * pm_survival(data, d, id, "partner")
 
 # Add resolved inputs to a dataset and scenario. Returns list(data, sc, splits). New stages have no interventions.
 # Demand (used only to scale numbers, never as a target) is the input needed at the downstream stages' full demand, on the
@@ -82,7 +92,9 @@ pis_add_inputs <- function(data, sc, inputs) {
     if (is.null(via)) stop(r$id, " reaches cells through ", r$via, ", which is neither screened nor resolved: use pis_resolve()")
     # allied cell makers lose the electrolyte made with Chinese salt, and nothing else
     via$links <- lapply(via$links, function(l) { l$sh <- r$links[[r$via]]$sh; l })
-    via$us <- 1e5; via$ally <- 0
+    # US mixing is ample; allied electrolyte ships to the US as it does when electrolyte is screened, so that screening electrolyte
+    # as well can only tighten the limit
+    via$us <- 1e5
     inputs[[r$via]] <- via
   }
   # carriers first, so that demand of what they use can be worked out
@@ -108,14 +120,9 @@ pis_add_inputs <- function(data, sc, inputs) {
     row$demand_target <- d30; row$demand_sensitive <- TRUE; row$baseline_scales_with_demand <- FALSE
     row$baseline_domestic <- r$us; row$baseline_partner <- r$ally; row$baseline_adversary <- max(0, d35 - r$us - r$ally)
     caps <- rbind(caps, row); newm[[id]] <- d35 / d30
+    sh <- vapply(dn, function(x) if (identical(x, r$in_model)) pis_extra_loss(data, unlist(sc$security$disruptions)[1], x, id, lk[[x]]$sh) else lk[[x]]$sh, numeric(1))
     if (length(lk)) ln <- rbind(ln, data.frame(link_id = paste0("SCR_", dn, "_", id), downstream = dn, input = id,
-      note = "input screen", intensity = unname(a), partner_china_share = unname(vapply(lk, function(l) l$sh, numeric(1)))))
-    if (!is.null(r$reset)) {
-      ln$partner_china_share[ln$link_id == r$reset$link_id] <- r$reset$partner_china_share
-      # the stored allied survival of this product already holds the loss screened here: fall back to the general delivery rate
-      ds <- data$disruptions
-      data$disruptions <- ds[!(ds$capability_id %in% r$reset$drop_survival & sub(":.*$", "", ds$source_class) %in% c("partner", "sourcing", "joint")), , drop = FALSE]
-    }
+      note = "input screen", intensity = unname(a), partner_china_share = unname(sh)))
     if (!is.null(r$split)) splits[[id]] <- c(r$split, list(us = r$us, ally = r$ally))
   }
   rownames(caps) <- NULL; rownames(ln) <- NULL
@@ -141,20 +148,27 @@ pis_add_row <- function(model, name, vars, coefs, dir, rhs) {
 pis_vid <- function(model, name) { v <- match(name, model$var$name); if (anyNA(v)) stop("No model variable ", name[is.na(v)][1]); v }
 
 # An input whose use differs between US pipeline plants, US policy plants and allied makers (iron phosphate). Adds, for each test:
-#   p <= pipeline output;  e <= other US capacity + p;  allied output y <= (1 - China share) x allied capacity + b;
-#   a_pipe p + a_new (e - p) + a_ally b <= trusted supply (relief is added to this row by pis_add_relief).
+#   p <= pipeline output;  e <= other US capacity + p;  allied output y <= (1 - extra loss) x allied output in the model + b;
+#   a_pipe p + a_new (e - p - q) + a_ally b <= trusted supply delivered (relief is added to this row by pis_add_relief).
+# q is output of US policy plants that do not use the input: q <= (1 - new_share) x their capacity, and p + q <= e. Without a new_share
+# every policy plant uses it at a_new, and q is left out.
+# The extra loss is what the screened China share takes beyond the loss already in the dataset (pis_extra_loss); b restores that part only.
 pis_add_split_link <- function(model, id, s, d, yr) {
   key <- sprintf("%s,%s,%d", s$downstream, d, yr)
   e <- pis_vid(model, sprintf("e[%s]", key)); y <- pis_vid(model, sprintf("y[%s]", key))
   dom <- match(sprintf("chain_dom[%s]", key), model$row$name); par <- match(sprintf("chain_par[%s]", key), model$row$name)
   model <- pis_add_var(model, sprintf("p[%s,%s]", id, key), 0, s$pipeline); p <- nrow(model$var)
   model <- pis_add_var(model, sprintf("b[%s,%s]", id, key)); b <- nrow(model$var)
+  share <- s$new_share %||% 1
+  if (share < 1) { model <- pis_add_var(model, sprintf("q[%s,%s]", id, key)); q <- nrow(model$var) }
   at <- function(row, v) { q <- which(model$A$i == row & model$A$j != v); list(v = model$A$j[q], c = model$A$v[q]) }   # -capacity terms
   cd <- at(dom, e); cp <- at(par, y)
   model <- pis_add_row(model, sprintf("split_us[%s,%s]", id, key), c(e, cd$v, p), c(1, cd$c, -1), "<=", model$row$rhs[dom] - s$pipeline)
-  sh <- s$sh * (1 - pm_embedded_survival(model$data, d, id))
+  if (share < 1) model <- pis_add_row(model, sprintf("split_other[%s,%s]", id, key), c(q, cd$v), c(1, (1 - share) * cd$c), "<=", (1 - share) * (model$row$rhs[dom] - s$pipeline))
+  model <- pis_add_row(model, sprintf("split_whole[%s,%s]", id, key), c(p, if (share < 1) q, e), c(1, if (share < 1) 1, -1), "<=", 0)
+  sh <- pis_extra_loss(model$data, d, s$downstream, id, s$sh)
   model <- pis_add_row(model, sprintf("split_ally[%s,%s]", id, key), c(y, cp$v, b), c(1, (1 - sh) * cp$c, -1), "<=", (1 - sh) * model$row$rhs[par])
-  pis_add_row(model, sprintf("split_pool[%s,%s]", id, key), c(p, e, b), c(s$a_pipe - s$a_new, s$a_new, s$a_ally), "<=", s$us + s$ally)
+  pis_add_row(model, sprintf("split_pool[%s,%s]", id, key), c(p, e, b, if (share < 1) q), c(s$a_pipe - s$a_new, s$a_new, s$a_ally, if (share < 1) -s$a_new), "<=", pis_delivered(model$data, d, id, s$us, s$ally))
 }
 
 # Scenario for the screen: cells only, no floors, one disruption, test year `yr`; budget in $m a year.

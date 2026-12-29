@@ -43,7 +43,7 @@ sources:
   memo_support:    {module: pam,        step: upstream, path: docs/portfolio/pam_battery_memo/data/economics_minimum_support.csv, vintage: {git: true}, holds: "support that gives one plant even odds, by tool"}
   memo_layers:     {module: pam,        step: upstream, path: docs/portfolio/pam_battery_memo/data/economics_layers.csv, vintage: {git: true}, holds: "chance of building one plant as each policy is added"}
 
-# PAM's settings when it made the four stored results above (23 December 2026, stockpile resale and car value settled). Comments are left out
+# PAM's settings when it made the four stored results above (29 December 2026, allied supply and plant limit corrected). Comments are left out
 # of the hash, so a note can be added without a rerun. Step 1 stops if a setting has changed since.
 stored_results_made_with:
   config/portfolio/pilot_us/battery_chain.yml: "md5:ee4d551657f8a53bc88c1e096da82cbe"

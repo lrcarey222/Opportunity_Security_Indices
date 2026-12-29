@@ -105,6 +105,21 @@ pis_order <- function(model, ids, floor, alone, tol = 1e-4) {
   do.call(rbind, out)
 }
 
+# Results that break the one rule every screen must keep: more requirements never raise coverage. `x` has the columns in `by`, plus
+# inputs ("(none)", one input, or "ALL"), case and `value`. Returns the offending rows (none = fine).
+pis_monotone_problems <- function(x, by, value = "lowest_coverage", tol = 1e-6) {
+  g <- interaction(x[by], drop = TRUE); bad <- logical(nrow(x))
+  for (k in levels(g)) {
+    i <- which(g == k); none <- x[[value]][i][x$inputs[i] == "(none)"]
+    if (length(none)) bad[i] <- bad[i] | x[[value]][i] > none[1] + tol
+    for (cs in unique(x$case[i])) {
+      all9 <- x[[value]][i][x$inputs[i] == "ALL" & x$case[i] == cs]
+      if (length(all9)) bad[i] <- bad[i] | (x$case[i] == cs & x[[value]][i] < all9[1] - tol)
+    }
+  }
+  x[bad, , drop = FALSE]
+}
+
 # Highest lowest-coverage any mix of the model's own options can reach at the scenario's budget. m is capped at 1. When the time limit
 # stops the search, `coverage` is what was found and `bound` what it cannot exceed.
 pis_reach <- function(model, time_limit_s = 300) {

@@ -82,11 +82,11 @@ Updated 2026-12-13 after a cross-check against the NAATBatt/NLR facility databas
 |---|---|---|---|
 | Lithium | 80 → 123 kt LCE (76 → 101) | 16 kt (Chile/Argentina, trusted owners) | 28 → 60 |
 | pCAM | 0 → 1 kt (7.6 → 8.1; Ascend Apex 1 sold in bankruptcy) | none on record (85 → 110 kt until 2026-12-23, which was precursor already inside partner NMC CAM) | 0 → 0 |
-| NMC CAM | 74 → 96 kt (75 → 97) | 140 → 170 kt | 38 → 50 |
+| NMC CAM | 74 → 96 kt (75 → 97) | 136 → 166 kt | 38 → 50 |
 | LFP CAM | 8.8 → 10.5 kt (4.6 → 4.9) | 65 → 100 kt | 0 → 2.5 |
-| Graphite | 30 → 45 kt (28 → 42) | 74 kt | 5 → 15 |
-| NMC cells | 90% of demand (pipeline output, 224 GWh in 2030, exceeds NMC demand) | 5% | 65% |
-| LFP cells | 93 → 102 GWh (81 → 89; StarPlus Kokomo and Samsung SDI New Carlisle converted to LFP for storage) | 5 GWh | 62 → 74 |
+| Graphite | 30 → 45 kt (28 → 42) | 84 kt (74 kt of recorded 2024 imports, plus 10.5 kt with no derivation on file) | 5 → 15 |
+| NMC cells | 90% of demand (pipeline output, 224 GWh in 2030, exceeds NMC demand) | 6% | 65% |
+| LFP cells | 93 → 102 GWh (81 → 89; StarPlus Kokomo and Samsung SDI New Carlisle converted to LFP for storage) | 7.2 GWh | 62 → 74 |
 
 The 2031–35 additions are committed capacity at zero additional cost. They are forced on, and online from 2031.
 
@@ -113,7 +113,7 @@ The 2031–35 additions are committed capacity at zero additional cost. They are
 
 ## Changes of 2026-12-28: allied supply in a cutoff, and no cathode plant limit
 
-**All results were rebuilt on 2026-12-29 on this correction, except the joint uncertainty runs.** Method, choices and before-and-after tables: [ALLIED_SUPPLY_CORRECTED.md](ALLIED_SUPPLY_CORRECTED.md).
+**All results were rebuilt on 2026-12-29 on this correction, including the joint uncertainty runs.** Method, choices and before-and-after tables: [ALLIED_SUPPLY_CORRECTED.md](ALLIED_SUPPLY_CORRECTED.md).
 
 What changed:
 
@@ -170,7 +170,7 @@ Federal cost, PV, untariffed:
 | $1,000m | 73% | 67% |
 | $2,000m | 97% | 85% |
 
-Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets ($bn PV). These replace the 2026-12-20 table under "Joint uncertainty":
+Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets ($bn PV). These replaced the 2026-12-20 run and are themselves superseded:
 
 | | No tariffs, before | No tariffs, after | Current duties, before | Current duties, after |
 |---|---|---|---|---|
@@ -178,13 +178,11 @@ Joint uncertainty, 100 draws of 40 inputs, p05–p95 with the median in brackets
 | 80% cells: federal cost, where reachable | 8.0–25.5 (15.7) | 10.3–35.4 (22.2) | 1.0–11.7 (5.9) | 2.2–17.0 (7.9) |
 | 50% cells: federal cost | 1.6–14.0 (4.1) | 1.8–18.7 (4.9) | 0.1–4.4 (0.9) | 0.1–5.9 (1.0) |
 
-<!-- PENDING: uncertainty -->
-- **The central run is on the low side.** Untariffed, 80% cells cost $20.0bn at central values and $23.9bn in the median draw.
-- **Duties still save the government far less than they cost buyers.** In the same draw they save $7.2–21.2bn (median $15.3bn) on 80% cells; buyers pay $49–106bn (median $75bn).
-- **Demand is the largest driver** of cost and of whether 80% can be reached: storage demand most of all for the latter.
+The current draws, and what drives them, are under [Joint uncertainty](#joint-uncertainty).
+
 - **What to buy first was unchanged by these fixes:** LFP cathode and graphite, then LFP cells.
 - **A ten-year 45X at full rate** cuts the other support needed for 80% cells to $13.2bn (rerun 2026-12-29; $10.2bn before), but adds about $78bn in credits, mostly to plants already coming.
-- **Everything was rebuilt on 2026-12-23** and again on 2026-12-29 (joint uncertainty still to follow), including the side cases, the per-regime folders, `trade_sensitivity*.csv` and the political profile.
+- **Everything was rebuilt on 2026-12-23** and again on 2026-12-29, including the joint uncertainty runs, the side cases, the per-regime folders, `trade_sensitivity*.csv` and the political profile.
 - **Magnets pilot:** its builder (`scripts/60`) had the same learning, contract and 45X faults. It was fixed and rerun on the same day; see [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md).
 - **Remaining limits:** learning counts from the first supported plant, although US LFP cell plants are already being built. Material plants last 20 years, so the few started in 2027 are credited slightly past their retirement in the 2045 test.
 
@@ -314,16 +312,56 @@ Minimum federal cost ($bn PV) for each pair of floors, 1-year cutoff, with the 3
 
 ### Joint uncertainty
 
-<!-- PENDING: uncertainty -->
-*The figures here are from 2026-12-23 and predate the correction of 2026-12-28. The new draws are still running.*
+*Rerun 2026-12-29 on the correction of 2026-12-28.* `scripts/64_portfolio_uncertainty.R` draws 42 inputs together, 100 times, and solves each draw without duties and with today's duties. Inputs in one group move together, so 21 values are drawn independently. All 600 solves finished: none failed to build and none stopped at the time limit.
 
-100 draws of 40 inputs, p05–p95 with the median in brackets ($bn PV):
+p05–p95 with the median in brackets, $bn PV unless stated. The second line of each row is the run of 2026-12-23. The random draws are the same in both runs, so the two lines compare like with like.
 
 | | No tariffs | Current duties |
 |---|---|---|
-| 80% cells: draws where the floor can be reached | 66 | 76 |
-| 80% cells: federal cost, where reachable | 10.9–34.3 (23.9) | 2.4–18.3 (9.3) |
-| 50% cells: federal cost | 1.9–19.8 (5.4) | 0.1–6.3 (1.2) |
+| 80% cells: draws where the floor can be reached | **62 of 100** | **76 of 100** |
+| … 2026-12-23 | 66 | 76 |
+| 80% cells: federal cost, where reachable | **13.3–37.4 (26.7)** | **3.5–20.0 (10.5)** |
+| … 2026-12-23 | 10.9–34.3 (23.9) | 2.4–18.3 (9.3) |
+| 50% cells: federal cost (always reachable) | **4.6–22.5 (9.3)** | **0.8–8.5 (2.5)** |
+| … 2026-12-23 | 1.9–19.8 (5.4) | 0.1–6.3 (1.2) |
+| No new money: lowest cell coverage, 2035 | **6–14% (10%)** | **7–22% (13%)** |
+| … 2026-12-23 | 16–29% (22%) | 20–36% (25%) |
+| Buyer cost of the duties | – | 49–106 (75) |
+| Deployment lost, 2035 | – | 15–41 GWh (25) |
+| Emissions from lost deployment, 2035 | – | 3.0–9.3 Mt (5.2) |
+
+**The cost range for 80% leaves out the hardest draws.** It covers only draws where 80% can be reached. Without duties, those have a median LFP demand of 221 GWh; the 38 left out have 271 GWh. If the 38 count as dearer than all the others, the middle draw costs about $31.9bn, not $26.7bn. The 50% row has no such bias.
+
+**What decides whether 80% can be reached: demand for LFP cells against the limits on LFP cells.**
+
+- **Demand separates the draws almost cleanly.** Without duties, every draw with more than 253 GWh of LFP demand in 2035 fails, and every draw below 232 GWh succeeds. The central case has 225 GWh. Storage demand matters most (rank correlation with failure 0.65), then EV demand (0.43).
+- **The binding limits are the ten US LFP cell plants and the 20 GWh of Korean LFP cells.** This is inferred: the results store only a total shortfall, not which stage falls short. The most trusted LFP cells the settings allow are the pipeline, 76.5 GWh from ten plants, and 27.2 GWh of allied cells (7.2 existing, 20 new Korean) times the delivery rate. At central values that is 203 GWh, which reproduces the 98.2% ceiling above. Where 80% of LFP demand is above this line, 80% should fail. The rule picks out 36 of the 38 failures and no others. The other two have the highest NMC demand of all 100 draws.
+- **Removing the limit on US LFP cathode plants therefore rescued no draw.** All 34 draws that failed before still fail. Four more now fail because allied cells are delivered at 75–100% and not always in full: with full delivery, all four pass the same test.
+- **With today's duties the same 24 draws fail as before.** The rule explains 18. One of the other six has very high NMC demand. The cause of the other five is not established.
+- **Duties make 80% reachable in 17 more draws and unreachable in three.** They help mostly by cutting deployment (15–41 GWh). In the three, US LFP cell plants are cheaper than in any other draw. A likely reason is that the market would then build some of the ten candidate plants anyway, so support adds less. Read this as a reason to look again at the LFP cell limits, not as a case for duties.
+
+**What decides the cost.** Figures are weights from a regression on ranks (0 = no effect, about 1 = decides everything; it explains 88–94% of the variation in ranks). 2026-12-23 in brackets.
+
+| Input | 80%, no tariffs | 50%, no tariffs | 80%, current duties | 50%, current duties |
+|---|---|---|---|---|
+| EV demand | 0.89 (0.85) | 0.62 (0.65) | 0.71 (0.74) | 0.57 (0.70) |
+| Storage demand | 0.59 (0.60) | 0.53 (0.61) | 0.45 (0.52) | 0.28 (0.44) |
+| **US LFP cathode plant cost** | **0.29 (0.17)** | **0.43 (0.24)** | **0.34 (0.25)** | **0.74 (0.49)** |
+| US cell plant cost | 0.36 (0.39) | small | 0.33 (0.33) | small |
+| EV LFP share | 0.29 (0.30) | 0.23 (0.24) | 0.18 (0.22) | 0.25 (0.29) |
+| Chinese prices | −0.25 (−0.21) | small | −0.35 (−0.32) | small |
+
+- **Demand is still the largest driver, with one exception.** For 50% under today's duties, the cost of US LFP cathode plants now matters more than either kind of demand.
+- **Cathode plant cost matters more everywhere,** because the portfolios now build cathode and do not buy it from Korea.
+- **The two new or changed judgements move cost little within their ranges.** The share of Chinese iron phosphate at Korean makers has a weight of 0.09 for 50% cells without duties and is lost in the noise for 80%. The delivery rate is about −0.1.
+
+**Where the central case sits.** On the same no-tariff basis it costs $28.0bn for 80% and $7.9bn for 50%.
+
+- **For 50% it is on the low side:** the median draw costs $9.3bn. The draws are centred on harder conditions than the central case. Most ranges stretch further up than down (EV demand 75–230–460 GWh, storage 100–150–220 GWh), and two can only or mostly get worse: US NMC cathode output (79–96 kt, central 96) and allied delivery (75–100%, central 90%). The median draw has 234 GWh of LFP demand, not 225.
+- **For 80% it is slightly above the median of the reachable draws ($26.7bn),** but only because the hardest draws have dropped out. Against all 100 draws it too is on the low side: 33 are cheaper.
+- **With today's duties** both are on the low side: $9.3bn against $10.5bn, and $1.8bn against $2.5bn.
+
+**The federal saving from duties is always far below what buyers pay.** In the same draw, duties save $9.3–22.8bn (median $16.8bn) on 80% cells, over the 59 draws where both can be solved, and $3.6–15.8bn ($6.5bn) on 50%. Buyers pay at least 2.8 times the 80% saving in every one of the 59.
 
 ## Correction of 2026-12-23: partner precursor counted once
 
@@ -509,33 +547,9 @@ Limits:
 - **Some rents are not counted.** Duty-driven rents on allied joint-venture output (`CAMN_ALLY_JV`) are not netted precisely.
 - **The ranking holds with the judgement parameters at their central values.** The parameters were tested one at a time in phase 1, but the regime menu has not been run across them.
 
-#### Joint uncertainty (`scripts/64`, 100 draws, rerun 2026-12-20)
+#### Joint uncertainty (`scripts/64`)
 
-<!-- PENDING: uncertainty -->
-*2026-12-29: this run is superseded. It predates all four corrections since 2026-12-22, including the removal of the cathode plant limit. New draws are still running.*
-
-`scripts/64_portfolio_uncertainty.R` draws 37 parameters together (triangular; parameters in a group move together) and solves no tariffs and current duties under each draw.
-- **Inputs.** The rerun uses the US-assembled EV demand (draws 65–270 / 75–460 GWh), the corrected duties and the NMC cell plant's cost and price.
-- **Solves.** 600 solves, with no failed builds and none at the time limit.
-
-Ranges are p05–p95 with the median in brackets ($bn PV). The 2026-12-18 run on the sales-based demand is in square brackets.
-
-| | No tariffs | Current duties |
-|---|---|---|
-| 80% cells: draws where the floor can be reached | 67 of 100 [63] | 84 of 100 [80] |
-| 80% cells: federal cost, where reachable | 8.0–25.5 (15.7) | 1.0–11.7 (5.9) |
-| 50% cells: federal cost (always reachable) | 1.6–14.0 (4.1) | 0.1–4.4 (0.9) |
-| No new money: lowest cell coverage, 2035 | 16–29% (22%) | 21–38% (26%) |
-| Buyer cost of the duties | – | 49–106 (75) [46–85 (64)] |
-| Deployment lost, 2035 | – | 15–41 GWh (25) |
-| Emissions from lost deployment, 2035 | – | 3.0–9.3 Mt (5.2) |
-
-The federal saving from duties, in the same draw, is $6.3–15.1bn (median $10.1bn) for 80% cells and $1.2–9.6bn ($3.1bn) for 50%.
-
-What it adds:
-- **The federal saving from duties is always far below what buyers pay.** In every draw buyers pay $49bn or more, against a federal saving of $15bn or less.
-- **80% cells by 2035 is out of reach in a third of draws without tariffs.** The cause is high LFP demand: high storage demand and a high EV LFP share push the LFP programmes to their plant limits. Current duties make the floor reachable in 17 more draws, but mostly by cutting deployment (15–41 GWh), so there is less demand to cover. Read it as a reason to look again at the LFP plant limits (`max_plants`), not as a case for tariffs.
-- **The regime menu and national cost were not run across the draws.** The national-cost ranking above remains a central-values result.
+Rerun 2026-12-29: see [Joint uncertainty](#joint-uncertainty) under Current results. The run of 2026-12-20 that stood here is superseded and remains in the file's git history. The regime menu and national cost were not run across the draws, so the ranking above remains a central-values result.
 
 ### EV assembly at risk: a valued outcome (2026-12-20)
 
@@ -629,11 +643,11 @@ The trade-offs (updated 2026-12-29):
 
 - **LFP shares and storage demand.** The EV LFP share (15%/30%; at the rebased 150 GWh the 2030 share could be nearer 25%) and the storage GWh are judgements; S&P implies a lower North American LFP share. Storage duration (3.8 h) is high against the 2025 average of 2.7 h. The LFP result is sensitive to all three. In the memo's stress runs, 80% costs $5.3bn if EV and storage demand are both low, and is out of reach by 20 points if both are high (`pam_battery_memo/data/stress.csv`). A lower EV LFP share on its own is the next sensitivity to add.
 - **Survival factors** for partner inputs are judgements calibrated on 2025 trade, which is partly destocking. With 2024 trade they would be lower.
-  - Electrolyte (LiPF6), separators, copper foil and nickel/cobalt sulphates are not traced, and neither is the iron phosphate that US cathode plants would use. [INPUT_SCREEN.md](INPUT_SCREEN.md) tests them on a side copy of the model. <!-- PENDING: screen -->
+  - Electrolyte (LiPF6), separators, copper foil and nickel/cobalt sulphates are not traced, and neither is the iron phosphate that US cathode plants would use. [INPUT_SCREEN.md](INPUT_SCREEN.md) tests them on a side copy of the model (rerun 29 December): with all of them required, the 80% portfolio covers about 42% at central values (3% to 80%). Salt and separator limit it most.
   - Chinese ownership of Indonesian nickel intermediates is folded into the pCAM factor only.
-- **Partner baselines** (LFP CAM 65 kt, NMC CAM 140 kt to the US, no pCAM for US cathode plants) are judgements; no dataset tracks them. Zero pCAM is the strict reading: Korea makes more non-China pCAM than its US-bound cathode needs (about 103 kt against 47 kt), but no record shows any of it open to US cathode plants.
+- **Partner baselines** (LFP CAM 65 kt, NMC CAM 136 kt to the US, no pCAM for US cathode plants) are judgements; no dataset tracks them. Zero pCAM is the strict reading: Korea makes more non-China pCAM than its US-bound cathode needs (about 103 kt against 47 kt), but no record shows any of it open to US cathode plants.
 - **US plants that depend on Chinese inputs** do not qualify for 45X after the material-assistance thresholds rise (60% in 2026, 85% from 2030). The model assumes CfD plants comply. Compliant inputs may cost more than assumed.
-- **Programme caps** (10 LFP cell plants, 20 GWh of Korean LFP cells) set the coverage ceiling. They are throughput judgements. US LFP cathode plants have no cap, and nothing in the model slows a building programme.
+- **Programme caps** (10 LFP cell plants, 20 GWh of Korean LFP cells) set the coverage ceiling and, by inference, stop 80% in most of the uncertainty draws that fail. They are throughput judgements. US LFP cathode plants have no cap, and nothing in the model slows a building programme.
 - **Lithium.** Hydroxide-ready supply is tighter than total lithium: about 20 kt of the allied surplus. The model has one lithium stage.
 - **Stockpiles** assume the material stays usable. Holding costs are judgements.
 - **Plant data** for pCAM and LFP cathode come partly from snippets (EA-2229 is primary). See the research notes.

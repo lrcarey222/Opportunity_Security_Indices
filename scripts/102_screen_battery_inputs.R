@@ -41,6 +41,10 @@ ids <- names(spec$inputs); cells <- unlist(spec$cells); yr <- as.integer(spec$ye
 stored_dir <- file.path(repo_root, "outputs", "portfolio", "pilot_battery_chain")
 stored <- function(s) utils::read.csv(file.path(stored_dir, sprintf("portfolio_%s.csv", s)))
 bind <- function(l) { r <- do.call(rbind, l); rownames(r) <- NULL; r }
+monotone <- function(x, by, value = "lowest_coverage") {
+  b <- pis_monotone_problems(x, by, value)
+  if (nrow(b)) { print(b); stop("More requirements raised coverage: the screen has a fault.") }
+}
 on_workers <- function(jobs, f) {
   cl <- parallel::makePSOCKcluster(min(workers, length(jobs))); on.exit(parallel::stopCluster(cl))
   parallel::clusterCall(cl, load_all, repo_root)
@@ -82,7 +86,7 @@ if (part %in% c("all", "fixed")) {
       z <- inp; z[[1]]$us <- 0; z[[1]]$ally <- 0
       need <- pis_gap(build(z, port = ports[[p]]), spec$floors[[p]])
       gap_rows[[length(gap_rows) + 1]] <- data.frame(target = p, case = cs, input_id = s, basis = "alone", need = if (is.null(need)) NA else need,
-                                                     supply = inp[[1]]$us + inp[[1]]$ally, gap = if (is.null(g)) NA else g)
+                                                     supply = pis_delivered(data0, spec$disruption, s, inp[[1]]$us, inp[[1]]$ally), gap = if (is.null(g)) NA else g)
     }
     cat("fixed purchases", p, "done\n")
   }
@@ -92,11 +96,7 @@ if (part %in% c("all", "fixed")) {
     m <- build(pis_resolve(spec, "US_FEPO4", cs, averaged = TRUE), port = ports[[p]])
     cv <- rbind(cv, cbind(data.frame(portfolio = p, inputs = "US_FEPO4 (one averaged intensity)", case = cs, fiscal_pv = pis_fiscal(m)), pis_coverage(m)))
   }
-  # everything together, but allied LFP cathode kept as the stored model has it (US lithium restores all of it)
-  for (p in names(ports)) {
-    m <- build(pis_resolve(spec, ids, "central", change = spec$sensitivities$fepo4_us_only), port = ports[[p]])
-    cv <- rbind(cv, cbind(data.frame(portfolio = p, inputs = "ALL (allied LFP cathode as in the stored model)", case = "central", fiscal_pv = pis_fiscal(m)), pis_coverage(m)))
-  }
+  monotone(cv[cv$inputs %in% c("(none)", names(sets)), ], "portfolio")
   wcsv(cv[cv$portfolio == "$0", ], "coverage_no_money.csv"); wcsv(cv[cv$portfolio != "$0", ], "fixed_portfolio.csv")
 
   gp <- bind(gap_rows)
@@ -128,14 +128,14 @@ if (part %in% c("all", "fixed")) {
     inp <- if (s == "(none)") list() else pis_resolve(spec, sets[[s]], cs)
     uo[[length(uo) + 1]] <- cbind(data.frame(portfolio = pf, inputs = s, case = cs), pis_coverage(build(inp, d = spec$us_only$disruption, port = stored(pf))))
   }
-  wcsv(bind(uo), "us_only.csv")
+  uo <- bind(uo); monotone(uo, "portfolio"); wcsv(uo, "us_only.csv")
 
   par <- list()
   for (cs in pis_cases) for (r in pis_resolve(spec, ids, cs)) {
     l <- if (!is.null(r$split)) data.frame(downstream = c("US_CAM_LFP pipeline plants", "US_CAM_LFP funded plants", "US_CAM_LFP allied makers"),
         intensity = c(r$split$a_pipe, r$split$a_new, r$split$a_ally), partner_china_share = c(NA, NA, r$split$sh))
       else bind(lapply(names(r$links), function(d) data.frame(downstream = d, intensity = r$links[[d]]$a, partner_china_share = r$links[[d]]$sh)))
-    par[[length(par) + 1]] <- cbind(data.frame(input_id = r$id, case = cs, unit = r$unit, trusted_us = r$us, partner_to_us = r$ally), l)
+    par[[length(par) + 1]] <- cbind(data.frame(input_id = r$id, case = cs, unit = r$unit, trusted_us = r$us, partner_to_us = r$ally, trusted_delivered = pis_delivered(data0, spec$disruption, r$id, r$us, r$ally)), l)
   }
   wcsv(bind(par), "parameters.csv"); cat("fixed part done\n")
 }
@@ -152,6 +152,7 @@ if (part %in% c("all", "reach")) {
   }
   environment(one) <- globalenv()
   rc <- bind(on_workers(jobs, one))
+  monotone(rc, "disruption", "coverage")
   # a stopped search still proves a floor is reachable if it found a plan above it, and unreachable if its bound is below it
   can <- function(f) ifelse(!is.na(rc$coverage) & rc$coverage >= f - 1e-6, "yes", ifelse(!is.na(rc$bound) & rc$bound < f - 1e-6, "no", "not settled"))
   rc$reaches_50 <- can(spec$floors[["50%"]]); rc$reaches_80 <- can(spec$floors[["80%"]])

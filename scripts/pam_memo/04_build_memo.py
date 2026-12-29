@@ -115,7 +115,7 @@ F["ev_lost0"] = bn(num(O["B0_2035"]["ev_value_lost_usd_m"])); F["ev_prot"] = bn(
 o8 = O["CELLS80_2035"]; F["inv80"], F["priv80"] = bn(num(o8["investment_usd_m"])), bn(num(o8["investment_private_usd_m"])); F["loan80"] = bn(num(o8["investment_usd_m"]) - num(o8["investment_private_usd_m"])); F["jobs80"] = f'{round(num(o8["jobs_operating"]),-2):,.0f}'
 F["res80"] = bn(num(ST[("all", "floor:0.8")]["resource_pv"])); _us = sum(num(r["fiscal_pv"]) for r in rd(os.path.join(cen, "portfolio_CELLS80_2035.csv")) if "_DOM_CFD" in r["intervention_id"]); F["fed_us80"], F["fed_oth80"] = bn(_us), bn(fp("CELLS80_2035") - _us); F["ratio80"] = f'{_us/num(o8["investment_usd_m"]):.2f}'
 cap = lambda c: sum(num(r["fiscal_pv"]) for r in rd(os.path.join(cen, "portfolio_CELLS80_2035.csv")) if r["capability_id"] == c and "_DOM_CFD" in r["intervention_id"]); F["fed_cell80"], F["fed_cath80"] = bn(cap("US_CELLS_LFP")), bn(cap("US_CAM_LFP")); assert cap("US_CELLS_LFP") > cap("US_CAM_LFP")   # exhibit 7: cell plants are the costliest step
-F["cost80_domonly"] = bn(fp("CELLS80_2035_domestic_only")); F["ally_worth"] = bn(fp("CELLS80_2035_domestic_only") - fp("CELLS80_2035")); F["stock_cash"] = bn(10 * B80["GRA_STOCKPILE"] * num(re.search(r"GRA_STOCKPILE: \{[^}]*value_per_unit: (\d+)", YB).group(1)) / 1e6)   # 10 kt a tranche
+F["cost80_domonly"] = bn(fp("CELLS80_2035_domestic_only")); F["ally_worth"] = bn(fp("CELLS80_2035_domestic_only") - fp("CELLS80_2035"), 0); F["stock_cash"] = bn(10 * B80["GRA_STOCKPILE"] * num(re.search(r"GRA_STOCKPILE: \{[^}]*value_per_unit: (\d+)", YB).group(1)) / 1e6)   # 10 kt a tranche
 fc = [r for r in rd(os.path.join(cen, "fiscal_by_category.csv")) if r["scenario"] == "CELLS80_2035"]; tot = {}
 for r in fc: tot[r["category"]] = tot.get(r["category"], 0) + num(r["amount"]) * 1.03 ** -(int(r["year"]) - 2027)
 F["cfd80"] = bn(tot["procurement_incremental"]); F["tax80"] = bn(tot["tax_expenditure"]); F["loansub80"] = bn(tot["credit_subsidy"])
@@ -130,13 +130,18 @@ _sw = [num(sx(c)["fiscal_pv"]) for c in ("us_cost_up", "us_cost_down", "china_pr
 F["cell_short"] = f'{100*num(LO[("CELLS80_2035", "CELLL_DOM_CFD")]["shortfall"]):.0f}'; F["pcam_short"] = f'{100*num(LO[("CELLS80_2035", "PCAM_DOM_CFD")]["shortfall"]):.0f}'; assert all(LO[("CELLS80_2035", k)]["status"] == "infeasible" for k in ("CAML_DOM_CFD", "CELLL_DOM_CFD", "PCAM_DOM_CFD")) and all(LO[("CELLS80_2035", k)]["status"] == "optimal" for k in ("CAML_ALLY_OFFTAKE", "CELLL_ALLY_OFFTAKE", "GRA_ALLY", "GRA_STOCKPILE"))   # section 5: three plant types are essential, the rest only save money
 F["n_cell500"] = WN[pick("CELLL_DOM_CFD", "B500_2035")]
 rng = [num(SX[(c, "CELLS80_2035")]["fiscal_pv"]) for c in cases if SX[(c, "CELLS80_2035")]["status"] == "optimal"]; F["smin"], F["smax"] = bn(min(rng)), bn(max(rng))
-# PENDING: uncertainty (scripts/64 is rerunning; these facts and the sentences marked in template.html still describe the draws made before 28 December)
+# ---- joint uncertainty (scripts/64, no duties) ----
 U = {(r["regime"], r["scenario"], r["metric"]): r for r in rd(os.path.join(OUT, "pilot_us", "battery_chain", "uncertainty_summary.csv"))}; u = U[("none", "CELLS80_2035", "fiscal_pv")]
 F["u05"], F["u50"], F["u95"], F["un"] = bn(num(u["p05"])), bn(num(u["p50"])), bn(num(u["p95"])), u["n_ok"]
 T = {(r["regime"], r["scenario"]): r for r in rd(os.path.join(OUT, "pilot_us", "battery_chain", "trade_choice.csv"))}; tc, tn = T[("current", "CELLS80_2035")], T[("none", "CELLS80_2035")]
 F["duty_save"] = bn(num(tn["fiscal_pv"]) - num(tc["fiscal_pv"]), 0); F["duty_buyers"] = bn(num(tc["buyer_cost_pv"]), 0); F["duty_rev"] = bn(num(tc["trade_revenue_pv_usd_m"]), 0); F["duty_nat"] = bn(num(tc["national_cost_pv"]) - num(tn["national_cost_pv"]), 0); F["duty_gwh"] = f'{num(tc["trade_gwh_lost_2035"]):.0f}'; F["duty_cov"] = f'{100*num(T[("current","B0_2035")]["coverage_min"]):.0f}%'
 F["duty_fed80"], F["none80"] = bn(num(tc["fiscal_pv"])), bn(num(tn["fiscal_pv"]))
-F["u_vs"] = "above" if num(u["p50"]) > num(tn["fiscal_pv"]) else "below"   # the draws are priced without duties and with the demand that goes with that, so compare them with that estimate
+_ud = {r["draw"]: r for r in rd(os.path.join(OUT, "pilot_us", "battery_chain", "uncertainty_draws.csv"))}; _ur = {r["draw"]: r for r in rd(os.path.join(OUT, "pilot_us", "battery_chain", "uncertainty_results.csv")) if (r["regime"], r["scenario"]) == ("none", "CELLS80_2035")}
+_md = lambda v: (lambda s: (s[(len(s) - 1) // 2] + s[len(s) // 2]) / 2)(sorted(v)); _bad = {k for k, r in _ur.items() if r["status"] == "infeasible"}; assert len(_ur) == 100 and len(_bad) == 100 - int(F["un"])
+F["u50all"] = bn(_md([num(r["fiscal_pv"]) if k not in _bad else float("inf") for k, r in _ur.items()])); assert num(u["p50"]) < num(tn["fiscal_pv"]) < 1000 * num(F["u50all"][1:-2])   # section 5: the single estimate is above the median of the reachable draws and below that of all draws; both are without duties
+_ev, _st = "segments.ev.gwh.2035.central", "segments.storage.gwh.2035.central"; _me, _ms = (_md([num(r[c]) for r in _ud.values()]) for c in (_ev, _st))
+_hh = {k for k, r in _ud.items() if num(r[_ev]) > _me and num(r[_st]) > _ms}; _ll = {k for k, r in _ud.items() if num(r[_ev]) <= _me and num(r[_st]) <= _ms}
+F["u_hh"], F["u_hhf"], F["u_ll"], F["u_llf"] = str(len(_hh)), str(len(_hh & _bad)), str(len(_ll)), WN[len(_ll & _bad)]; assert F["u_llf"] == "one"   # section 5: "one fails"
 F["n_inputs"] = str(YB[YB.index("\nuncertainty:"):YB.index("\n# ---- named settings cases")].count("{path:"))
 C = {r["capability_id"]: r for r in rd(os.path.join(ROOT, "config", "portfolio", "pilot_battery_chain", "capabilities.csv"))}
 F["x45_2030"] = bn((num(C["US_CELLS_NMC"]["baseline_domestic"]) + num(C["US_CELLS_LFP"]["baseline_domestic"])) * 35 * 0.75)

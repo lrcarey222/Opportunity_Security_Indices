@@ -2,9 +2,9 @@
 
 28 December 2026. Applies on top of [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md). Costs are federal, present value 2027–52. Tags: [S] sourced, [D] derived, [J] judgement.
 
-**Status, 29 December 2026: the stored results are rebuilt.** That covers every `outputs/portfolio/pilot_battery_chain*` folder, the duty comparison and its sensitivity cases, the political profile, the GDP, jobs and trade results, and the memo's data tables. They agree with the test runs below. Current figures are in [BATTERY_CHAIN.md](BATTERY_CHAIN.md).
+**Status, 29 December 2026: the stored results are rebuilt.** That covers every `outputs/portfolio/pilot_battery_chain*` folder, the duty comparison and its sensitivity cases, the joint uncertainty draws, the political profile, the GDP, jobs and trade results, and the memo's data tables. They agree with the test runs below. Current figures are in [BATTERY_CHAIN.md](BATTERY_CHAIN.md).
 
-**Not yet rebuilt:** the joint uncertainty draws <!-- PENDING: uncertainty -->, the input screen <!-- PENDING: screen --> and the NEIS integration <!-- PENDING: neis -->. Do not quote those next to the figures here.
+**Not yet rebuilt:** the NEIS integration <!-- PENDING: neis -->. Do not quote it next to the figures here. The input screen was rerun on 29 December: [INPUT_SCREEN.md](INPUT_SCREEN.md).
 
 ## Main result
 
@@ -141,9 +141,21 @@ The other datasets, 2035, 1-year cutoff unless stated:
 
 These limits are also judgements, and were **not** changed. Coverage above 100% means supply beyond demand.
 
-- **At 80% the cell-plant limit does not bind** (six of ten are used, nine with the slower pipeline). The 60 kt of Korean LFP cathode does not bind either; the plan buys 10 kt.
+- **At 80% the cell-plant limit does not bind at central values** (six of ten are used, nine with the slower pipeline). The 60 kt of Korean LFP cathode does not bind either; the plan buys 10 kt.
 - **What is used up at 80%:** the graphite stockpile, 15 of 15 tranches, in most datasets; natural-graphite plants, 4 of 4, in the 3-year and no-stockpile cases; Korean LFP cells under most duty regimes.
 - **Net-zero demand:** doubling the cell plants is not enough for 50%.
+
+**In the uncertainty draws, the same two limits stop 80%.** All figures are without duties unless stated.
+
+| 100 draws, 2035 | Old | **Now** |
+|---|---|---|
+| Draws where 80% can be reached: no duties / today's duties | 66 / 76 | **62 / 76** |
+| 80%, federal cost where reachable, p05–p95 (median) | $10.9–34.3bn (23.9) | **$13.3–37.4bn (26.7)** |
+| 50%, federal cost | $1.9–19.8bn (5.4) | **$4.6–22.5bn (9.3)** |
+
+- **Removing the cathode plant limit rescued no draw.** All 34 old failures still fail. Four more fail because allied cells now arrive at the delivery rate and not in full.
+- **LFP cell supply explains 36 of the 38 failures.** This is inferred by arithmetic from the settings; the results do not store which stage falls short.
+- **The cost range leaves out the 38 hardest draws.** Counting them as dearer than the rest, the middle draw costs about $31.9bn. Details: [BATTERY_CHAIN.md](BATTERY_CHAIN.md#joint-uncertainty).
 
 ## Is it realistic?
 

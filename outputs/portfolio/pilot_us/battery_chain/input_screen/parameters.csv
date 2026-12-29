@@ -1,46 +1,46 @@
-"input_id","case","unit","trusted_us","partner_to_us","downstream","intensity","partner_china_share"
-"US_ELYTE","favourable","kt/yr",325,70,"US_CELLS_NMC",0.35,0.57
-"US_ELYTE","favourable","kt/yr",325,70,"US_CELLS_LFP",0.95,0.57
-"US_LIPF6","favourable","kt/yr",13.5,22,"US_ELYTE",0.115,0.55
-"US_CU_FOIL","favourable","kt/yr",15,160,"US_CELLS_NMC",0.19,0.05
-"US_CU_FOIL","favourable","kt/yr",15,160,"US_CELLS_LFP",0.35,0.06
-"US_AL_FOIL","favourable","kt/yr",46,95,"US_CELLS_NMC",0.1,0.25
-"US_AL_FOIL","favourable","kt/yr",46,95,"US_CELLS_LFP",0.19,0.35
-"US_SEPARATOR","favourable","million m2/yr",1691,1947,"US_CELLS_NMC",7.5,0.35
-"US_SEPARATOR","favourable","million m2/yr",1691,1947,"US_CELLS_LFP",9,0.45
-"US_NI_SULPHATE","favourable","kt nickel/yr",15,45,"US_PCAM",0.39,0.01
-"US_CO_SULPHATE","favourable","kt cobalt/yr",4,8,"US_PCAM",0.032,0.15
-"US_MN_SULPHATE","favourable","kt manganese/yr",30,12,"US_PCAM",0.03,0.7
-"US_FEPO4","favourable","kt/yr",10,15,"US_CAM_LFP pipeline plants",0,
-"US_FEPO4","favourable","kt/yr",10,15,"US_CAM_LFP funded plants",0,
-"US_FEPO4","favourable","kt/yr",10,15,"US_CAM_LFP allied makers",0.83,0.45
-"US_ELYTE","central","kt/yr",255,30,"US_CELLS_NMC",0.5,0.79
-"US_ELYTE","central","kt/yr",255,30,"US_CELLS_LFP",1.15,0.79
-"US_LIPF6","central","kt/yr",7,10,"US_ELYTE",0.13,0.75
-"US_CU_FOIL","central","kt/yr",4,85,"US_CELLS_NMC",0.26,0.15
-"US_CU_FOIL","central","kt/yr",4,85,"US_CELLS_LFP",0.5,0.18
-"US_AL_FOIL","central","kt/yr",29,55,"US_CELLS_NMC",0.13,0.46
-"US_AL_FOIL","central","kt/yr",29,55,"US_CELLS_LFP",0.25,0.6
-"US_SEPARATOR","central","million m2/yr",936,925,"US_CELLS_NMC",9.5,0.55
-"US_SEPARATOR","central","million m2/yr",936,925,"US_CELLS_LFP",11.5,0.65
-"US_NI_SULPHATE","central","kt nickel/yr",3.4,12.4,"US_PCAM",0.519,0.05
-"US_CO_SULPHATE","central","kt cobalt/yr",0.9,3.5,"US_PCAM",0.065,0.35
-"US_MN_SULPHATE","central","kt manganese/yr",6.3,3.4,"US_PCAM",0.061,0.85
-"US_FEPO4","central","kt/yr",2.1,1.1,"US_CAM_LFP pipeline plants",0.34,
-"US_FEPO4","central","kt/yr",2.1,1.1,"US_CAM_LFP funded plants",0,
-"US_FEPO4","central","kt/yr",2.1,1.1,"US_CAM_LFP allied makers",0.83,0.7
-"US_ELYTE","adverse","kt/yr",150,10,"US_CELLS_NMC",0.8,0.93
-"US_ELYTE","adverse","kt/yr",150,10,"US_CELLS_LFP",1.45,0.93
-"US_LIPF6","adverse","kt/yr",3,2,"US_ELYTE",0.15,0.9
-"US_CU_FOIL","adverse","kt/yr",0,40,"US_CELLS_NMC",0.36,0.3
-"US_CU_FOIL","adverse","kt/yr",0,40,"US_CELLS_LFP",0.63,0.35
-"US_AL_FOIL","adverse","kt/yr",8,25,"US_CELLS_NMC",0.19,0.7
-"US_AL_FOIL","adverse","kt/yr",8,25,"US_CELLS_LFP",0.33,0.85
-"US_SEPARATOR","adverse","million m2/yr",365,286,"US_CELLS_NMC",12,0.75
-"US_SEPARATOR","adverse","million m2/yr",365,286,"US_CELLS_LFP",15,0.85
-"US_NI_SULPHATE","adverse","kt nickel/yr",0,4,"US_PCAM",0.58,0.05
-"US_CO_SULPHATE","adverse","kt cobalt/yr",0,1.5,"US_PCAM",0.131,0.65
-"US_MN_SULPHATE","adverse","kt manganese/yr",0,0.4,"US_PCAM",0.122,0.95
-"US_FEPO4","adverse","kt/yr",0,0,"US_CAM_LFP pipeline plants",0.68,
-"US_FEPO4","adverse","kt/yr",0,0,"US_CAM_LFP funded plants",0.68,
-"US_FEPO4","adverse","kt/yr",0,0,"US_CAM_LFP allied makers",0.83,0.95
+"input_id","case","unit","trusted_us","partner_to_us","trusted_delivered","downstream","intensity","partner_china_share"
+"US_ELYTE","favourable","kt/yr",325,70,388,"US_CELLS_NMC",0.35,0.57
+"US_ELYTE","favourable","kt/yr",325,70,388,"US_CELLS_LFP",0.95,0.57
+"US_LIPF6","favourable","kt/yr",13.5,22,33.3,"US_ELYTE",0.115,0.55
+"US_CU_FOIL","favourable","kt/yr",15,160,159,"US_CELLS_NMC",0.19,0.05
+"US_CU_FOIL","favourable","kt/yr",15,160,159,"US_CELLS_LFP",0.35,0.06
+"US_AL_FOIL","favourable","kt/yr",46,95,131.5,"US_CELLS_NMC",0.1,0.25
+"US_AL_FOIL","favourable","kt/yr",46,95,131.5,"US_CELLS_LFP",0.19,0.35
+"US_SEPARATOR","favourable","million m2/yr",1691,1947,3443.3,"US_CELLS_NMC",7.5,0.35
+"US_SEPARATOR","favourable","million m2/yr",1691,1947,3443.3,"US_CELLS_LFP",9,0.45
+"US_NI_SULPHATE","favourable","kt nickel/yr",15,45,55.5,"US_PCAM",0.39,0.01
+"US_CO_SULPHATE","favourable","kt cobalt/yr",4,8,11.2,"US_PCAM",0.032,0.15
+"US_MN_SULPHATE","favourable","kt manganese/yr",30,12,40.8,"US_PCAM",0.03,0.7
+"US_FEPO4","favourable","kt/yr",10,15,23.5,"US_CAM_LFP pipeline plants",0,
+"US_FEPO4","favourable","kt/yr",10,15,23.5,"US_CAM_LFP funded plants",0,
+"US_FEPO4","favourable","kt/yr",10,15,23.5,"US_CAM_LFP allied makers",0.83,0.3
+"US_ELYTE","central","kt/yr",255,30,282,"US_CELLS_NMC",0.5,0.79
+"US_ELYTE","central","kt/yr",255,30,282,"US_CELLS_LFP",1.15,0.79
+"US_LIPF6","central","kt/yr",7,10,16,"US_ELYTE",0.13,0.75
+"US_CU_FOIL","central","kt/yr",4,85,80.5,"US_CELLS_NMC",0.26,0.15
+"US_CU_FOIL","central","kt/yr",4,85,80.5,"US_CELLS_LFP",0.5,0.18
+"US_AL_FOIL","central","kt/yr",29,55,78.5,"US_CELLS_NMC",0.13,0.46
+"US_AL_FOIL","central","kt/yr",29,55,78.5,"US_CELLS_LFP",0.25,0.6
+"US_SEPARATOR","central","million m2/yr",936,925,1768.5,"US_CELLS_NMC",9.5,0.55
+"US_SEPARATOR","central","million m2/yr",936,925,1768.5,"US_CELLS_LFP",11.5,0.65
+"US_NI_SULPHATE","central","kt nickel/yr",3.4,12.4,14.56,"US_PCAM",0.519,0.05
+"US_CO_SULPHATE","central","kt cobalt/yr",0.9,3.5,4.05,"US_PCAM",0.065,0.35
+"US_MN_SULPHATE","central","kt manganese/yr",6.3,3.4,9.36,"US_PCAM",0.061,0.85
+"US_FEPO4","central","kt/yr",2.1,1.1,3.09,"US_CAM_LFP pipeline plants",0.34,
+"US_FEPO4","central","kt/yr",2.1,1.1,3.09,"US_CAM_LFP funded plants",0,
+"US_FEPO4","central","kt/yr",2.1,1.1,3.09,"US_CAM_LFP allied makers",0.83,0.6
+"US_ELYTE","adverse","kt/yr",150,10,159,"US_CELLS_NMC",0.8,0.93
+"US_ELYTE","adverse","kt/yr",150,10,159,"US_CELLS_LFP",1.45,0.93
+"US_LIPF6","adverse","kt/yr",3,2,4.8,"US_ELYTE",0.15,0.9
+"US_CU_FOIL","adverse","kt/yr",0,40,36,"US_CELLS_NMC",0.36,0.3
+"US_CU_FOIL","adverse","kt/yr",0,40,36,"US_CELLS_LFP",0.63,0.35
+"US_AL_FOIL","adverse","kt/yr",8,25,30.5,"US_CELLS_NMC",0.19,0.7
+"US_AL_FOIL","adverse","kt/yr",8,25,30.5,"US_CELLS_LFP",0.33,0.85
+"US_SEPARATOR","adverse","million m2/yr",365,286,622.4,"US_CELLS_NMC",12,0.75
+"US_SEPARATOR","adverse","million m2/yr",365,286,622.4,"US_CELLS_LFP",15,0.85
+"US_NI_SULPHATE","adverse","kt nickel/yr",0,4,3.6,"US_PCAM",0.58,0.05
+"US_CO_SULPHATE","adverse","kt cobalt/yr",0,1.5,1.35,"US_PCAM",0.131,0.65
+"US_MN_SULPHATE","adverse","kt manganese/yr",0,0.4,0.36,"US_PCAM",0.122,0.95
+"US_FEPO4","adverse","kt/yr",0,0,0,"US_CAM_LFP pipeline plants",0.68,
+"US_FEPO4","adverse","kt/yr",0,0,0,"US_CAM_LFP funded plants",0.68,
+"US_FEPO4","adverse","kt/yr",0,0,0,"US_CAM_LFP allied makers",0.83,0.9
