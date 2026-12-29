@@ -32,25 +32,34 @@ intensity:
 # ---- embedded China content of partner (Korea/Japan) supply: share of each input their makers take from China.
 # Used with min-over-inputs (Leontief, inputs fungible within a country); research/china_content.md (verified).
 # Calibrated so the binding input reproduces the verified survival: partner NMC CAM 0.55 (1-yr) / 0.80 (3-yr),
-# partner cells 0.25 / 0.50. The US can backfill partners with trusted input (model variable x).
+# partner cells 0.25 / 0.50. The US can backfill partners with trusted input (model variable x), except for iron precursor.
+# cam_lfp_iron is not a chain link: no trusted iron phosphate for sale was found that the US could send, so scripts/61 takes it off
+# allied LFP cathode directly (survival 1 - share) and leaves on the lithium link only what lithium costs beyond that, which is
+# nothing while the lithium share is the smaller one. Before 2026-12-28 one share (0.60 / 0.35) sat on the lithium link and spare US
+# lithium restored all of it (case cathode_iron_as_lithium). research/lfp_partner_iron.md
 partner_china_share:
   "1":   # 1-year cutoff (2025 trade, adjusted for destocking)
     cam_nmc_pcam: 0.25    # [D] KOR 0.53 x 0.41 + JPN 0.02 x 0.59 (Comtrade 2825.90 + domestic pCAM [J])
     cam_nmc_li: 0.45      # [D/J] KOR LiOH ~0.50, JPN ~0.45 effective (non-China LiOH covers ~55% of US-bound NCA)
-    cam_lfp_li: 0.60      # [J] Korean LFP CAM: Chinese LiOH/carbonate and FePO4 precursor (FePO4 not modelled)
+    cam_lfp_iron: 0.60    # [J] range 0.30-0.90: Chinese iron phosphate, and Chinese phosphoric acid used with iron oxide, at Korean LFP makers, 2030-35
+    cam_lfp_li: 0.15      # [D/J] range 0.03-0.50: lithium alone. Chinese carbonate 2.6% of Korean imports in 2025 [D]; lithium inside Chinese half-finished material 0.10 and competition for supply 0.02 [J]
     cells_nmc_cam: 0.70   # [D] China share of CAM bought by KOR/JPN cell plants incl. embedded pCAM/LiOH (0.74 / 0.64)
     cells_lfp_cam: 0.90   # [J] Korean LFP cell lines buy Chinese LFP CAM
     cells_aam: 0.75       # [D/J] China share of graphite use KOR 0.87 / JPN 0.74 (0.82 weighted); +0.07 inventory/prioritisation -> survival 0.25
   "3":   # 3-year cutoff (partners' ramp: PPLS, Saemangeum spherical graphite 2027, EcoPro/KPC pCAM)
     cam_nmc_pcam: 0.15
     cam_nmc_li: 0.20      # [J] -> partner NMC CAM survival 0.80
-    cam_lfp_li: 0.35
+    cam_lfp_iron: 0.40    # [J] range 0.15-0.70
+    cam_lfp_li: 0.08      # [J] range 0.02-0.25
     cells_nmc_cam: 0.40
     cells_lfp_cam: 0.60
     cells_aam: 0.50       # [J] -> partner cell survival 0.50
 # partner pCAM: nickel/cobalt intermediates (largely Chinese-owned Indonesian MHP/matte) are not modelled as a stage
 pcam_partner_survival: {"1": 0.80, "3": 0.90}   # [J] research/china_content.md gaps
-crisis_survival_partner: 0.9   # [J] share of US-contracted allied output delivered in a crisis (political)
+crisis_survival_partner: 0.9   # [J] share of allied output due to the US that is delivered in a crisis (political), on top of any loss of Chinese inputs
+allied_delivery_scope: all     # [J] what that share applies to. all = everything allies send, existing trade and new purchases alike;
+                               # contracts = only what the US signs for (purchases and co-funded plants); co_funded = co-funded plants only, which is
+                               # what the model did until 2026-12-28 by mistake: the rule was filed under a name that purchase contracts never matched
 
 # ---- baselines: expected TRUSTED US output from the plant-by-plant pipeline (research/pipeline.md, verified), 2030 and 2035.
 # Updated 2026-12-13 after the NAATBatt Sept-2026 cross-check (scripts/62; research/naatbatt.md, naatbatt_pipeline_edits.csv).
@@ -215,10 +224,16 @@ institutions:
 existing_budget_by_year: {"2027": 671, "2028": 463, "2029": 438, "default": 100}
 
 programmes:   # CfD programmes (strike at 90% investment probability), domestic with cross-plant learning
+  # max_plants: most plants the US may support [J]. "demand" = no limit: scripts/61 gives the solver the number of plants that would meet all
+  # demand for the product in that dataset with no other supply, even in their first, one-third year, so the bound can never matter.
+  # market_candidate_plants: how many plants the market might build without support, when duties or credits change or once supported plants
+  # have cut costs [J]; max_plants if not given.
+  # CAML_DOM_CFD: the limit of 12 was removed on 2026-12-28 (user decision; no source gave 12). The market number stays 12, so that lifting a
+  # limit on what the US may pay for does not add plants nobody pays for. docs/portfolio/ALLIED_SUPPLY_CORRECTED.md
   LI_DOM_CFD:   {plant: lithium_us,     capability: US_LI_CHEM,  pol: loan_li,    cf: counterfactual_li,    kind: materials, max_plants: 8,  unit_div: 1000}
   PCAM_DOM_CFD: {plant: pcam_us,        capability: US_PCAM,     pol: loan_eam,   cf: counterfactual_eam,   kind: materials, max_plants: 8,  unit_div: 1000}
   CAMN_DOM_CFD: {plant: cathode_us,     capability: US_CAM_NMC,  pol: loan_eam,   cf: counterfactual_eam,   kind: materials, max_plants: 10, unit_div: 1000}
-  CAML_DOM_CFD: {plant: cathode_lfp_us, capability: US_CAM_LFP,  pol: loan_eam,   cf: counterfactual_eam,   kind: materials, max_plants: 12, unit_div: 1000}
+  CAML_DOM_CFD: {plant: cathode_lfp_us, capability: US_CAM_LFP,  pol: loan_eam,   cf: counterfactual_eam,   kind: materials, max_plants: demand, market_candidate_plants: 12, unit_div: 1000}
   CELLL_DOM_CFD: {plant: cells_lfp_us,  capability: US_CELLS_LFP, pol: loan_cells, cf: counterfactual_cells, kind: cells,     max_plants: 10, unit_div: 1}
   CELLN_DOM_CFD: {plant: cells_nmc_us,  capability: US_CELLS_NMC, pol: loan_cells, cf: counterfactual_cells, kind: cells,     max_plants: 6,  unit_div: 1}   # scenario lever: pipeline exceeds central NMC demand
 
@@ -340,6 +355,7 @@ trade:
     aam: 0.7           # China ~90% of anode supply
     cells_nmc: 0.1     # 96% of US EV cells are NMC/NCA from Korean/Japanese-owned US plants (ICCT 2026)
     cells_lfp: 0.8     # storage cells largely imported from China
+  market_cuts_nmc_cell_duty: true   # NMC cells that market-built US plants replace pay no duty, as at every other stage. false = the error corrected on 2026-12-28 (case nmc_cell_duty_gross)
   border_pass_through: 0.94     # [S] tariff to duty-inclusive import price (Gopinath-Neiman NBER w34620)
   demand_anchor: current        # the segment GWh above (IEA STEPS 2026, SEIA/WoodMac) are projected under today's duties
   graphite_dataset:             # graphite options priced at the regime's US AAM price (graphite_plants.yml price_scenarios)
@@ -444,9 +460,13 @@ uncertainty:
     - {path: trade.price_setting_share.cells_nmc, low: 0.05, mode: 0.1, high: 0.25, group: price_setting}
     - {path: trade.price_setting_share.cells_lfp, low: 0.5, mode: 0.8, high: 1.0, group: price_setting}
     - {path: trade.market_response_scale, low: 0, mode: 1, high: 2}
+    # added 2026-12-28, at the end so that every input above draws the same values as before
+    - {path: partner_china_share.1.cam_lfp_iron, low: 0.30, mode: 0.60, high: 0.90}
+    - {path: partner_china_share.1.cam_lfp_li, low: 0.03, mode: 0.15, high: 0.50}   # changes a result only where it is drawn above the iron share
 
 # ---- named settings cases (scripts/61 --case=<name>): dotted config paths -> values, applied before anything else, so the case
 # is the configured world and not a change to it (no market response, unlike --override). The dataset name ends in the case name.
+# Several cases can be applied together: --case=precursor_twice,stockpile_undiscounted.
 settings_cases:
   precursor_twice:   # the partner-precursor treatment used until 2026-12-23, on its own
     label: "Partner precursor counted twice: inside partner cathode, and again as supply for US cathode plants"
@@ -454,6 +474,24 @@ settings_cases:
   stockpile_undiscounted:   # the stockpile treatment used until 2026-12-23, on its own: 90% of the price back on the day of purchase
     label: "Stockpile resale counted at 90% of the price, on the day of purchase"
     set: {stockpiles.LI_STOCKPILE.resale_share: 0.9, stockpiles.LI_STOCKPILE.hold_years: 0, stockpiles.GRA_STOCKPILE.resale_share: 0.9, stockpiles.GRA_STOCKPILE.hold_years: 0}
-  before_2026_12_23:   # both: reproduces results published before then, such as the first battery memo
-    label: "PAM before 23 December 2026: partner precursor counted twice, stockpile resale undiscounted"
-    set: {baseline.central.pcam.par.2030: 85, baseline.central.pcam.par.2035: 110, allied.PCAM_ALLY_OFFTAKE.enabled: true, stockpiles.LI_STOCKPILE.resale_share: 0.9, stockpiles.LI_STOCKPILE.hold_years: 0, stockpiles.GRA_STOCKPILE.resale_share: 0.9, stockpiles.GRA_STOCKPILE.hold_years: 0}
+  cathode_iron_as_lithium:   # the allied LFP cathode treatment used until 2026-12-28, on its own
+    label: "Chinese iron phosphate at Korean LFP cathode makers counted as lithium, so spare US lithium restores it"
+    set: {partner_china_share.1.cam_lfp_iron: 0, partner_china_share.1.cam_lfp_li: 0.60, partner_china_share.3.cam_lfp_iron: 0, partner_china_share.3.cam_lfp_li: 0.35}
+  delivery_rate_co_funded_only:   # the crisis delivery treatment used until 2026-12-28, on its own
+    label: "Crisis delivery rate applied to co-funded allied plants only, so purchase contracts always deliver in full"
+    set: {allied_delivery_scope: co_funded}
+  delivery_rate_contracts_only:   # a variant, not an old treatment
+    label: "Crisis delivery rate applied to what the US signs for, not to existing allied trade"
+    set: {allied_delivery_scope: contracts}
+  cathode_plant_limit_12:   # the limit used until 2026-12-28, on its own
+    label: "At most 12 supported US LFP cathode plants"
+    set: {programmes.CAML_DOM_CFD.max_plants: 12}
+  nmc_cell_duty_gross:   # the duty revenue error corrected on 2026-12-28, on its own; changes reported revenue only, no portfolio
+    label: "Duty also counted on the Chinese NMC cells that new market-built US plants replace"
+    set: {trade.market_cuts_nmc_cell_duty: false}
+  before_2026_12_28:   # all four changes of that day undone: rebuilds the datasets of 2026-12-23 to 2026-12-28 exactly
+    label: "PAM before 28 December 2026: allied iron phosphate counted as lithium, delivery rate on co-funded plants only, at most 12 LFP cathode plants, duty counted on replaced NMC cells"
+    set: {partner_china_share.1.cam_lfp_iron: 0, partner_china_share.1.cam_lfp_li: 0.60, partner_china_share.3.cam_lfp_iron: 0, partner_china_share.3.cam_lfp_li: 0.35, allied_delivery_scope: co_funded, programmes.CAML_DOM_CFD.max_plants: 12, trade.market_cuts_nmc_cell_duty: false}
+  before_2026_12_23:   # all six: reproduces results published before then, such as the first battery memo
+    label: "PAM before 23 December 2026: partner precursor counted twice, stockpile resale undiscounted, and the four changes of 28 December"
+    set: {baseline.central.pcam.par.2030: 85, baseline.central.pcam.par.2035: 110, allied.PCAM_ALLY_OFFTAKE.enabled: true, stockpiles.LI_STOCKPILE.resale_share: 0.9, stockpiles.LI_STOCKPILE.hold_years: 0, stockpiles.GRA_STOCKPILE.resale_share: 0.9, stockpiles.GRA_STOCKPILE.hold_years: 0, partner_china_share.1.cam_lfp_iron: 0, partner_china_share.1.cam_lfp_li: 0.60, partner_china_share.3.cam_lfp_iron: 0, partner_china_share.3.cam_lfp_li: 0.35, allied_delivery_scope: co_funded, programmes.CAML_DOM_CFD.max_plants: 12, trade.market_cuts_nmc_cell_duty: false}

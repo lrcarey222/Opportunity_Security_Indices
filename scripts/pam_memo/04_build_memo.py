@@ -63,7 +63,7 @@ F["cath_45x_cut"] = f'{100*(1 - g("LFP cathode","untariffed","45X","breakeven")/
 _gc = (g("LFP cathode","duties","45X","market_price") - g("LFP cathode","untariffed","45X","market_price")) / (mm("LFP cathode","untariffed",LP,"setting") - g("LFP cathode","untariffed","45X","market_price")); assert 0.52 < _gc < 0.62, _gc; F["gap_closed"] = "just over half"
 F["icl_d"] = f'{100*num(rd(os.path.join(D, "icl_check.csv"))[1]["p_invest"]):.0f}%'; F["us_more"] = f'{round(100*(num(ST[("us_build", "floor:0.8")]["fiscal_pv"])/fp("CELLS80_2035") - 1), -1):.0f}%'; F["old80"], F["old500"] = "$12.8bn", "59%"   # same runs at commit 11afa2d9
 F["twice80"], F["twice_car"] = "$17.9bn", "$0.2bn"   # same runs at commit 001804dd, with partner precursor counted twice; rebuild with script 61 --case=before_2026_12_23
-F["once80"], F["once_car"] = "$19.6bn", "$2.6bn"   # precursor fixed, stockpile still at 10% of its price; rebuild with script 61 --case=stockpile_undiscounted
+F["once80"], F["once_car"] = "$19.6bn", "$2.6bn"   # precursor fixed, stockpile still at 10% of its price; rebuild with script 61 --case=stockpile_undiscounted,before_2026_12_28
 F["n_runs"] = str(len(ST) + len(SX) + len(LO))
 assert all(r["time_limited"] == "FALSE" for q in (ST, SX, LO) for r in q.values())
 F["cell_45x"] = bn(mm("LFP cells", "untariffed", LP, "fed_45x_law_m"))
@@ -75,7 +75,7 @@ for r in fc: tot[r["category"]] = tot.get(r["category"], 0) + num(r["amount"]) *
 F["cfd80"] = bn(tot["procurement_incremental"]); F["tax80"] = bn(tot["tax_expenditure"]); F["loansub80"] = bn(tot["credit_subsidy"])
 sx = lambda c, s="CELLS80_2035": SX[(c, s)]; F["dlow"] = bn(num(sx("demand_low")["fiscal_pv"])); F["plow"], F["phigh"] = bn(num(sx("china_price_low")["fiscal_pv"])), bn(num(sx("china_price_high")["fiscal_pv"])); F["cup"], F["cdown"] = bn(num(sx("us_cost_up")["fiscal_pv"])), bn(num(sx("us_cost_down")["fiscal_pv"]))
 F["dhigh_short"] = f'{100*num(sx("demand_high")["shortfall"]):.0f}%'; F["ten80"], F["ten_credit"] = bn(num(sx("credit_45x_ten_years")["fiscal_pv"])), bn(num(sx("credit_45x_ten_years")["credit_change_pv"]), 0); assert abs(cv(sx("credit_45x_ten_years", "B0_2035")) - cv(S["B0_2035"])) < 0.5; F["ally_half0"] = f'{cv(sx("allied_supply_half","B0_2035")):.0f}%'
-cases = [c for c, _ in X.CASES] + ["central"]; pick = lambda i, s: sum(i in SX[(c, s)]["selected"] for c in cases if SX[(c, s)]["status"] == "optimal")
+cases = [c for c, _ in X.CASES if (c, "CELLS80_2035") in SX] + ["central"]; pick = lambda i, s: sum(i in SX[(c, s)]["selected"] for c in cases if SX[(c, s)]["status"] == "optimal")
 F["n_cases"] = str(len(cases)); F["n_feas80"] = str(sum(SX[(c, "CELLS80_2035")]["status"] == "optimal" for c in cases))
 assert pick("CAML_DOM_CFD", "CELLS80_2035") == pick("GRA_STOCKPILE", "CELLS80_2035") == int(F["n_feas80"]) and pick("CAML_DOM_CFD", "B500_2035") == pick("GRA_STOCKPILE", "B500_2035") == len(cases)
 F["n_cell500"] = str(pick("CELLL_DOM_CFD", "B500_2035"))

@@ -1,4 +1,4 @@
-# NEIS integration, step 5: what each PAM correction of 2026-12-22 and 2026-12-23 changed, one fault at a time.
+# NEIS integration, step 5: what each PAM correction of 2026-12-22, 2026-12-23 and 2026-12-28 changed, one fault at a time.
 # The first four fixes landed in one commit (11ae8eaf), so no intermediate version exists. This script copies today's engine, config and
 # builders to a scratch tree, puts ONE OR MORE old behaviours back, rebuilds the battery dataset and solves it. The legacy
 # pieces are read from git (11afa2d9), never kept in R/portfolio.
@@ -10,6 +10,8 @@
 #   scoring    45X was charged in full for supported plants, including the part unsupported plants would have claimed anyway
 #   precursor  partner precursor counted twice: inside partner cathode, and as supply for US cathode plants (PAM's named case precursor_twice)
 #   stockpile  90% of a stockpile's price came back on the day of purchase (PAM's named case stockpile_undiscounted)
+#   allied     the changes of 28 December together: allied iron phosphate counted as lithium, purchase contracts always delivered in full, and at most
+#              12 US LFP cathode plants (PAM's named case before_2026_12_28). The first two make 80% cost more, lifting the limit makes it reachable
 # Tested on their own, because they cannot move the central cost of a coverage floor:
 #   timing     cutoff protection counted from 2031 (EVVALUE_EXPECTED scenario only)
 #   market     plants the market builds under a better 45X were not added (only when the credit is changed, --override)
@@ -85,8 +87,8 @@ old_packages <- function(path, file) {
   new <- readLines(file, warn = FALSE); old <- git_file(path); i <- block(new); j <- block(old)
   writeLines(c(new[seq_len(i[1] - 1)], old[j[1]:j[2]], new[-seq_len(i[2])]), file, useBytes = TRUE)
 }
-old_case <- function(st) if (st$precursor && st$stockpile) "before_2026_12_23" else if (st$precursor) "precursor_twice" else if (st$stockpile) "stockpile_undiscounted" else ""
-ds_name <- function(st) paste0("pilot_battery_chain", if (nzchar(old_case(st))) paste0("_", old_case(st)) else "")   # scripts/61 adds the case to the name
+old_case <- function(st) paste(c("precursor_twice", "stockpile_undiscounted", "before_2026_12_28")[c(st$precursor, st$stockpile, st$allied)], collapse = ",")
+ds_name <- function(st) paste0("pilot_battery_chain", if (nzchar(old_case(st))) paste0("_", gsub(",", "_", old_case(st))) else "")   # scripts/61 adds the cases to the name
 build_state <- function(root, st, args = character(0)) {
   copy_tree(root); if (nzchar(old_case(st))) args <- c(args, paste0("--case=", old_case(st)))
   if (st$contract) append_text(file.path(root, "R/portfolio/pm_econ.R"), pieces$cashflows)
@@ -121,7 +123,7 @@ pieces <- local({
   p
 })
 
-FAC <- c("learning", "contract", "credit45x", "scoring", "precursor", "stockpile"); NF <- length(FAC)
+FAC <- c("learning", "contract", "credit45x", "scoring", "precursor", "stockpile", "allied"); NF <- length(FAC)
 grid <- expand.grid(rep(list(c(FALSE, TRUE)), NF)); names(grid) <- FAC
 key <- function(st) if (any(unlist(st))) paste(FAC[unlist(st)], collapse = "+") else "corrected"
 scen <- c("CELLS50_2035", "CELLS80_2035", "B500_2035")

@@ -64,9 +64,10 @@ The formula is GWh = [LDV sales × EV share × (1 − import share) + exports] �
 |---|---|---|---|
 | Partner NMC cathode | 0.55 | 0.80 | LiOH in Japan, pCAM in Korea |
 | Partner cells | 0.25 | 0.50 | graphite: China supplies 87% of Korea's graphite and 74% of Japan's |
-| Partner LFP cathode | 0.40 | 0.65 | Chinese lithium and FePO4 `[J]` |
+| Partner LFP cathode | 0.40 | 0.60 (0.65 until 2026-12-28) | Chinese iron phosphate, which the US cannot replace `[J]` |
 | Partner pCAM (no effect while the partner baseline is zero) | 0.80 | 0.90 | Chinese-owned Indonesian nickel `[J]` |
 
+- **Delivery in a crisis:** all allied supply is also multiplied by 0.90 `[J]`, in both cutoffs (since 2026-12-28; before that only co-funded plants were).
 - **Two disruptions:**
   - `ADV_CUTOFF`: the cutoff reaches partners' Chinese inputs. This is the main case; China controlled precursors, graphite anode and cells in October 2025 (Decision 58, suspended to January 2027).
   - `ADV_US_ONLY`: China cuts off the US only, and partners keep their inputs.
@@ -109,6 +110,10 @@ The 2031–35 additions are committed capacity at zero additional cost. They are
 | LFP CAM | ICL-scale plant CfD ($494m, EA-2229; strike $11.7k vs $8k/t); Korean offtake |
 | Graphite | From the graphite pilot (learning, data-based allied access) |
 | Cells | 10 GWh LFP plant CfD (strike $64.7 vs $50/kWh); Korean/Japanese NMC and LFP cell offtake |
+
+## Changes of 2026-12-28: allied supply in a cutoff, and no cathode plant limit
+
+**The result tables in this document predate this correction and are too favourable.** Allied LFP cathode short of Chinese iron phosphate was restored with US lithium, and purchase contracts always delivered in full. The limit of 12 supported US LFP cathode plants, which had no source, was removed the same day. Now 80% of cells by 2035 costs $24.5bn, not $20.0bn, and needs 14 such plants; 50% costs $6.7bn, not $3.3bn. Without lifting the limit 80% would be out of reach. No US LFP cathode plant is known to be under construction. Tables, choices and status: [ALLIED_SUPPLY_CORRECTED.md](ALLIED_SUPPLY_CORRECTED.md).
 
 ## Corrections of 2026-12-22
 

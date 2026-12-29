@@ -1,0 +1,4 @@
+"scenario","status","time_limited","fiscal_pv","coverage_min","stored_fiscal_pv","stored_coverage_min","match"
+"B0_2035","optimal",FALSE,0,0.25199760951521,0,0.25199760951521,TRUE
+"CELLS50_2035","optimal",FALSE,3305.32970714101,,3305.32970714101,,TRUE
+"CELLS80_2035","optimal",FALSE,20028.4675748126,,20028.4675748126,,TRUE

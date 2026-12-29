@@ -48,7 +48,7 @@ No evidence can settle this one, so quote break-even odds next to any result tha
 
 ## Checks
 
-- `--case=stockpile_undiscounted` rebuilds the dataset from before this change exactly, file for file. `--case=before_2026_12_23` does the same for the dataset before the precursor fix.
+- `--case=stockpile_undiscounted` rebuilt the dataset from before this change exactly, file for file; since the [correction of 28 December](ALLIED_SUPPLY_CORRECTED.md) use `--case=stockpile_undiscounted,before_2026_12_28`. `--case=before_2026_12_23` does the same for the dataset before the precursor fix.
 - In the new dataset only the two stockpile rows differ.
 - A hand calculation of the 65 kt stockpile gives $468m against PAM's $458m; PAM starts holding costs slightly later.
 

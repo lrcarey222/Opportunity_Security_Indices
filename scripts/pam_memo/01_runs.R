@@ -97,7 +97,9 @@ if (part == "strategies") {
     china_content_up = list(ov = stats::setNames(lapply(cc, function(x) min(1, x + 0.15)), paste0("partner_china_share.1.", names(cc)))),
     response_steep = list(ov = list(response.sigma = 0.05)), response_flat = list(ov = list(response.sigma = 0.2)),
     risk_premium_low = list(ov = list(response.risk_premium = 0.25)), risk_premium_high = list(ov = list(response.risk_premium = 0.75)),
-    lfp_plant_caps_double = list(ov = list(programmes.CELLL_DOM_CFD.max_plants = 20, programmes.CAML_DOM_CFD.max_plants = 24)))
+    # US LFP cathode plants have no limit since 2026-12-28; until then one case (lfp_plant_caps_double) doubled both limits
+    lfp_cell_plants_double = list(ov = list(programmes.CELLL_DOM_CFD.max_plants = 2 * bc$programmes$CELLL_DOM_CFD$max_plants)),
+    lfp_cathode_plants_12 = list(ov = list(programmes.CAML_DOM_CFD.max_plants = 12)))
   jobs <- lapply(names(cases), function(n) c(list(kind = "stress", case = n), cases[[n]]))
 }
 
