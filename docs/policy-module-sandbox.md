@@ -25,7 +25,7 @@ no link from the Explorer. It asks one question: **is industrial policy where th
 ## Measures and goals
 
 The **measure** is policy strength (need-weighted coverage of the cell's constraints) or support intensity (how
-much active support reaches the cell, whatever its fit). Both come from the policy-strength module (methodology 0.9.0,
+much active support reaches the cell, whatever its fit). Both come from the policy-strength module (methodology 0.10.0,
 `docs/industrial-policy-strength-methodology.md`).
 
 Each **goal lens** turns another module's goal into a required level on the same 0-100 scale

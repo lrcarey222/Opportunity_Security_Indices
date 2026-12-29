@@ -1,7 +1,7 @@
 # Industrial Policy Strength 0.10.0: methodology review against the Evidence Base
 
-*Draft for NEIS review, 2026-12-13. Branch `feat/ips-method-revision`. Methodology 0.9.0 (main) stays the production
-version until NEIS accepts this revision.*
+*Draft for NEIS review, 2026-12-13. The code merged on 2026-12-23 (#420). On 2026-12-28 the project lead chose to move all 19
+published sets to 0.10.0 (`docs/industrial_policy_strength_0_10_0_switch.md`). The questions in this note are still open.*
 
 This note records three things: an audit of the 0.9.0 methodology, what the NEIS Industrial Policy Evidence Base
 (commit `14e8f039`, 235 studies, 965 findings, all AI-provisional) says about each element, and every 0.10.0 decision

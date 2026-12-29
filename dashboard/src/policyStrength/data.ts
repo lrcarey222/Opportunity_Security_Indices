@@ -1,6 +1,6 @@
 // Policy strength in the Explorer's Country and Sector policy sections (2026-12-04). The slices written by
 // scripts/46_build_policy_module.R (R/policy_module/pmod_explorer.R) into data/policy-strength/explorer/: an index, one
-// file per economy and one per technology, from the Industrial Policy Strength module (methodology 0.9.0; G20 economies
+// file per economy and one per technology, from the Industrial Policy Strength module (methodology 0.10.0; G20 economies
 // only). Each cell carries its policy strength (need-weighted coverage of what the step still needs, with the range
 // unknown evidence allows), its support intensity (how much active support reaches it, whatever its fit), and the
 // level of policy each goal asks for: the Country module's choice and need, competitiveness, and the AIB roles.
