@@ -1,46 +1,48 @@
-# GDP, supplier jobs and trade balance (reporting layer, 2026-12-23)
+# GDP, supplier jobs and trade balance (reporting layer, updated 2026-12-29)
 
 This layer estimates how much US GDP and how many jobs come from the US plants each solved battery portfolio funds, and what the portfolio does to the US battery trade balance. **It is reporting only:** nothing here feeds the optimiser.
 
-**Model version.** These results use the model as settled on 2026-12-23: the [corrections of 2026-12-22](BATTERY_CHAIN.md), [partner precursor counted once](PRECURSOR_COUNTED_ONCE.md) and [the stockpile resale and car value](STOCKPILE_AND_CAR_VALUE.md). Against the first version of this page, 80% cells cost $20.0bn instead of $17.9bn and need one US precursor plant as well as 5 cell and 9 cathode plants. The scripts refuse any dataset built before 2026-12-22.
+**Model version.** These results use the battery model as rebuilt on 2026-12-29, after the [correction to allied supply](ALLIED_SUPPLY_CORRECTED.md). 80% cells now cost $24.5bn, not $20.0bn. The portfolio needs 14 US LFP cathode plants, not nine, plus six LFP cell plants and two precursor plants. It buys less from allies.
 
-## Results: 80% cells by 2035, 1-year cutoff ($20.0bn federal PV)
+**What that does to this page.** GDP, jobs, investment and the trade gain are all about 35 to 75% larger than on 2026-12-23. That is because the plan pays for more US plants, not because each plant does more. The figures assume all 14 cathode plants get built. That is about five times the announced capacity that is not Chinese-owned, and the model does not check where their iron phosphate comes from. Read them as a best case.
+
+## Results: 80% cells by 2035, 1-year cutoff ($24.5bn federal PV)
 
 | Per year, plants at maturity | Central | Range across US-content cases |
 |---|---|---|
-| Output value | $3.7bn | – |
-| GDP, total | **$1.11bn** | $0.99–1.29bn |
-| … at the funded plants | $0.32bn | – |
-| … at their US suppliers | $0.79bn | $0.67–0.97bn |
-| Jobs, total (gross) | **6,300** | 5,800–7,000 |
-| … at the funded plants | 3,300 | – |
-| … at their US suppliers | 3,000 | 2,500–3,700 |
-| One-off construction: GDP | $4.2bn | $3.8–4.7bn |
-| One-off construction: job-years | 22,900 | 20,600–25,600 |
+| Output value | $5.3bn | – |
+| GDP, total | **$1.63bn** | $1.47–1.88bn |
+| … at the funded plants | $0.54bn | – |
+| … at their US suppliers | $1.09bn | $0.93–1.34bn |
+| Jobs, total (gross) | **8,500** | 7,900–9,500 |
+| … at the funded plants | 4,400 | – |
+| … at their US suppliers | 4,100 | 3,500–5,100 |
+| One-off construction: GDP | $5.9bn | $5.3–6.6bn |
+| One-off construction: job-years | 31,900 | 28,500–35,700 |
 
-- **Net jobs.** At Bartik's average share, about 980 of the 3,300 direct jobs are a net national gain (range 160–2,300). The rest are filled by people who would otherwise work elsewhere. See "Macro conditions" for the effect of location.
+- **Net jobs.** At Bartik's average share, about 1,320 of the 4,400 direct jobs are a net national gain (range 220–3,100). The rest are filled by people who would otherwise work elsewhere. See "Macro conditions" for the effect of location.
 - **Other portfolios** (central, per year):
 
   | Portfolio | Federal cost (PV) | GDP | Gross jobs |
   |---|---|---|---|
-  | 50% cells by 2035 | $3.3bn | $0.18bn | 860 |
-  | $1bn a year | $9.9bn | $0.45bn | 2,400 |
-  | Expected-value EV optimum | $3.3bn | $0.46bn | 1,300 |
+  | 50% cells by 2035 | $6.7bn | $0.49bn | 2,200 |
+  | $1bn a year | $9.9bn | $0.61bn | 2,800 |
+  | Expected-value EV optimum | $3.1bn | $0.46bn | 1,300 |
 
-  The EV optimum funds five US precursor plants and a graphite stockpile. Before the precursor correction it funded no US plants.
+  The 50% portfolio now funds eight US cathode plants instead of three, so its GDP and jobs are more than twice as large. The EV optimum still funds five US precursor plants and a graphite stockpile.
 
 ### Other cases: 80% cells by 2035
 
 | | Central | 3-year cutoff | Pipeline slips | More EV exports |
 |---|---|---|---|---|
-| Federal cost (PV) | $20.0bn | $21.8bn | $27.5bn | $22.8bn |
-| GDP per year | $1.11bn | $1.22bn | $1.59bn | $1.31bn |
-| Gross jobs | 6,300 | 7,000 | 9,300 | 7,200 |
-| … of which at the plants | 3,300 | 3,700 | 5,100 | 3,800 |
-| Net jobs, average economy, today's sites | 1,200 | 1,340 | 1,880 | 1,400 |
-| Change in battery trade balance per year | +$0.9bn | +$1.0bn | +$1.2bn | +$1.0bn |
-| Change in imports from China per year | −$3.6bn | −$4.0bn | −$5.9bn | −$3.9bn |
-| Equipment imports, one-off | $3.6bn | $4.0bn | $5.4bn | $4.2bn |
+| Federal cost (PV) | $24.5bn | $26.3bn | $31.5bn | $26.4bn |
+| GDP per year | $1.63bn | $1.66bn | $2.00bn | $1.89bn |
+| Gross jobs | 8,500 | 9,000 | 10,900 | 9,400 |
+| … of which at the plants | 4,400 | 4,700 | 5,800 | 4,900 |
+| Net jobs, average economy, today's sites | 1,620 | 1,710 | 2,140 | 1,760 |
+| Change in battery trade balance per year | +$1.5bn | +$1.6bn | +$1.6bn | +$1.8bn |
+| Change in imports from China per year | −$3.7bn | −$4.0bn | −$6.4bn | −$4.1bn |
+| Equipment imports, one-off | $4.9bn | $5.1bn | $6.2bn | $5.3bn |
 
 - **The cases with the most jobs are the ones that cost most.** If the pipeline slips, federal support has to pay for plants the market was expected to build. More jobs in that case means more subsidised jobs, not a better outcome.
 - **The slip case starts from a worse position:** without new policy, imports from China are $11.6bn a year in 2035, against $6.8bn in the central case.
@@ -51,9 +53,9 @@ GDP at the plants is the most uncertain part, because these plants sell at about
 
 | Case | At the plants | At suppliers | Total |
 |---|---|---|---|
-| First-plant costs, no learning | −$0.16bn | $1.00bn | $0.84bn |
-| **Central: import-parity prices, learned costs** | $0.32bn | $0.79bn | $1.11bn |
-| US prices under current duties | $1.19bn | $0.79bn | $1.98bn |
+| First-plant costs, no learning | −$0.20bn | $1.40bn | $1.20bn |
+| **Central: import-parity prices, learned costs** | $0.54bn | $1.09bn | $1.63bn |
+| US prices under current duties | $1.76bn | $1.09bn | $2.85bn |
 
 - **How to word the first-plant case.** At untariffed import prices and first-plant costs, the plants' output is worth slightly less than the inputs they buy. Policy support covers the gap, and support is not GDP. Do not write that the plants "reduce GDP".
 - **The duty case is mostly higher prices,** paid by battery buyers, not more production. BEA would record it, because it measures output at actual US prices.
@@ -64,29 +66,31 @@ US battery trade in 2035, $bn a year (central, 1-year cutoff):
 
 | | No new policy | 80% cells by 2035 | 50% cells by 2035 |
 |---|---|---|---|
-| Battery trade balance | −12.3 | **−11.4** | −12.1 |
-| Imports from China | 6.8 | **3.3** | 6.0 |
-| Imports from allies | 5.5 | 6.4 | 5.9 |
-| Precursor imports, origin unknown | 1.2 | 0.9 | 1.2 |
+| Battery trade balance | −12.3 | **−10.8** | −11.7 |
+| Imports from China | 6.8 | **3.2** | 6.0 |
+| Imports from allies | 5.5 | 5.4 | 5.0 |
+| Precursor imports, origin unknown | 1.2 | 0.6 | 1.2 |
 
-How the 80% portfolio gets from −$12.3bn to −$11.4bn:
+How the 80% portfolio gets from −$12.3bn to −$10.8bn:
 
 | Step | $bn a year |
 |---|---|
-| Fewer LFP cell imports | +1.9 |
-| Fewer LFP cathode imports (US output up 194 kt, US cell plants need 82 kt more) | +0.9 |
-| Fewer precursor imports, from the one US precursor plant | +0.3 |
+| Fewer LFP cell imports | +2.3 |
+| Fewer LFP cathode imports (US output up 302 kt, US cell plants need 99 kt more) | +1.6 |
+| Fewer precursor imports, from the two US precursor plants | +0.6 |
 | More graphite imports for the new cell plants | −0.2 |
-| Fewer lithium exports, because US cathode plants use it | −0.7 |
-| Other imported inputs (foil, separator, electrolyte, metal sulphates and so on) | −1.0 |
-| Premium paid to allied suppliers | −0.4 |
-| **Net change** | **+0.9** |
+| Fewer lithium exports, because US cathode plants use it | −1.1 |
+| Other imported inputs (foil, separator, electrolyte, metal sulphates and so on) | −1.4 |
+| Premium paid to allied suppliers | −0.3 |
+| **Net change** | **+1.5** |
 
-- **Imports from China fall by $3.6bn, but the deficit falls by only $0.9bn (7%).** New plants import much of what they use, and allied purchases replace Chinese imports rather than removing them.
-- **State the fall in dollars, not as a share.** The US also buys cathode precursor that no contract covers: $1.2bn without new policy, $0.9bn with it. If all of it is Chinese, imports from China fall by 48%; if none is, by 52%.
-- **Building the plants costs imports first:** about $3.6bn of equipment, one-off, or about four years of the annual gain.
-- **The first wave of plants moves the 2030 balance by $0.2bn.**
-- **The expected-value EV optimum cuts the deficit by $0.5bn and leaves Chinese imports of finished battery goods unchanged.** Its five precursor plants replace $1.2bn of precursor imports and export another $0.2bn, but import $0.9bn of inputs such as nickel and cobalt sulphate.
+- **Imports from China fall by $3.7bn, but the deficit falls by only $1.5bn (12%).** New plants import much of what they use.
+- **New US output now replaces allied imports as well as Chinese ones.** US cathode plants would supply nearly all US demand for LFP cathode in normal times, so Korean cathode imports almost disappear. In the 2026-12-23 results, imports from allies rose instead.
+- **The gain may be overstated.** The cost recipe assumes the new cathode plants use iron powder and phosphoric acid, as the ICL design does. If they buy iron phosphate abroad instead, the gain is smaller, and part of the spending may go back to China.
+- **State the fall in dollars, not as a share.** The US also buys cathode precursor that no contract covers: $1.2bn without new policy, $0.6bn with it. If all of it is Chinese, imports from China fall by 53%; if none is, by 54%.
+- **Building the plants costs imports first:** about $4.9bn of equipment, one-off, or about three years of the annual gain.
+- **The first wave of plants moves the 2030 balance by about $0.25bn.**
+- **The expected-value EV optimum cuts the deficit by $0.5bn and leaves Chinese imports of finished battery goods unchanged.** Its precursor plants replace $1.2bn of precursor imports and export another $0.2bn, but import $1.0bn of inputs such as nickel and cobalt sulphate.
 
 **Method** (`R/economy/pm_trade_balance.R`). US demand for cells is fixed. At each stage, imports are what US plants downstream use less what US plants make; a surplus is exported at the world price. Allied purchases displace Chinese imports first. Prices exclude US duties, as customs values do. As a check, the trade gain before the allied premium equals the GDP the plants and suppliers add, apart from unallocated costs. Allied precursor in the model is already inside imported cathode, so it is not counted as a supply for US cathode plants.
 
@@ -96,15 +100,15 @@ How the 80% portfolio gets from −$12.3bn to −$11.4bn:
 
 The headline outputs assume an average economy. `scripts/82_portfolio_macro_scenarios.R` re-runs them under other conditions, using the assumptions in `config/portfolio/pilot_us/economy/macro.yml`. Results below are for 80% cells by 2035, 1-year cutoff.
 
-### Labour market: net jobs from 3,300 direct jobs
+### Labour market: net jobs from 4,400 direct jobs
 
 | Where the plants go | Tight national economy | Average | Slack |
 |---|---|---|---|
-| Today's battery clusters | 400 | **1,200** | 1,590 |
-| Highest-unemployment existing sites | 710 | 2,160 | 2,250 |
+| Today's battery clusters | 540 | **1,620** | 2,150 |
+| Highest-unemployment existing sites | 950 | 2,890 | 3,020 |
 
-- **Location matters as much as the business cycle.** In an average economy, moving the same plants to the highest-unemployment sites nearly doubles net jobs. In a slack economy the gain is smaller, because the net share is capped at 70%.
-- **1,200 replaces 980 when location is known.** The 980 in the results uses Bartik's average share of 30%. About a quarter of the jobs would go to high-unemployment areas (for example Kankakee, IL and Washington Court House, OH), which lifts the average share to 37%.
+- **Location matters as much as the business cycle.** In an average economy, moving the same plants to the highest-unemployment sites raises net jobs by about 80%. In a slack economy the gain is smaller, because the net share is capped at 70%.
+- **1,620 replaces 1,320 when location is known.** The 1,320 in the results uses Bartik's average share of 30%. About a quarter of the jobs would go to high-unemployment areas (for example Kankakee, IL and Washington Court House, OH), which lifts the average share to 37%.
 - **Method.** Each plant site gets a tier from its commuting zone's unemployment (USDA ERS, mean of 2018, 2019, 2022 and 2023), ranked against all US commuting zones by labour force. Net shares by tier follow Bartik: 10% tight (lowest fifth), 30% average, 50% distressed (top fifth) and 68% severe (top tenth). National conditions scale the share by 0.33, 1 or 1.5, within 5–70%.
 
 ### Interest rates and who lends
@@ -113,18 +117,19 @@ Private debt, private equity and the federal loan rate move together by 2 points
 
 | Rates | Lender | Federal cost (PV) | Private investment per federal $: supported plants | … counting plants the market then builds unaided |
 |---|---|---|---|---|
-| Low | Federal loan | $17.7bn | 0.18 | **0.30** |
-| Low | Private only | $19.3bn | 0.54 | 0.65 |
-| **Base** | **Federal loan** | **$20.0bn** | **0.15** | **0.15** |
-| Base | Private only | $22.4bn | 0.45 | 0.45 |
-| High | Federal loan | $22.5bn | 0.13 | 0.13 |
-| High | Private only | $25.7bn | 0.38 | 0.38 |
+| Low | Federal loan | $21.1bn | 0.20 | **0.28** |
+| Low | Private only | $23.5bn | 0.57 | 0.66 |
+| **Base** | **Federal loan** | **$24.5bn** | **0.16** | **0.16** |
+| Base | Private only | $27.8bn | 0.47 | 0.47 |
+| High | Federal loan | $28.0bn | 0.14 | 0.14 |
+| High | Private only | $32.5bn | 0.39 | 0.39 |
 
-- **Low rates roughly double private leverage** with a federal loan, from 0.15 to 0.30. Most of the gain is about $1.6bn of plants the market builds without support: 6.9 GWh a year of NMC cells and 5.9 kt of lithium chemicals. They would claim about $0.16bn of 45X credits, which is not in the federal cost column.
-- **Low rates also cut the federal cost,** by $2.3bn against the base case. High rates add $2.5bn.
-- **Private lending triples private leverage but costs the government more,** at every rate level: $1.6bn more at low rates, $2.3bn at base and $3.2bn at high. Without the cheap federal loan, each plant needs a higher contract price. A high leverage ratio is therefore not a sign of a cheaper programme.
+- **Low rates raise private leverage by about three quarters** with a federal loan, from 0.16 to 0.28. Most of the gain is about $1.6bn of plants the market builds without support: 6.9 GWh a year of NMC cells and 5.9 kt of lithium chemicals. They would claim about $0.16bn of 45X credits, which is not in the federal cost column.
+- **Low rates also cut the federal cost,** by $3.4bn against the base case. High rates add $3.5bn.
+- **Private lending roughly triples private leverage but costs the government more,** at every rate level: $2.3bn more at low rates, $3.3bn at base and $4.5bn at high. Without the cheap federal loan, each plant needs a higher contract price. A high leverage ratio is therefore not a sign of a cheaper programme.
 - **Federal loans are worth most when rates are high.**
-- **The supported plants barely change:** 5 cell, 9 cathode and 1 precursor plant, plus a second precursor plant at low rates with a federal loan. At low rates the market then builds 6–7 more precursor plants unaided.
+- **Rates matter more than they did,** because the portfolio now holds more plants.
+- **The supported plants barely change:** 6 cell, 14 cathode and 2 precursor plants, plus a third precursor plant at low rates. At low rates the portfolio also counts on five more precursor sites the market might then build unaided, and on eight cathode sites if lending is private.
 
 ### Limits
 
@@ -134,7 +139,7 @@ Private debt, private equity and the federal loan rate move together by 2 points
 - **Investment in market-built plants is implied** from their capacity and plant cost, not solved. The model does not capture the reverse: planned plants that high rates would stop.
 - **Private debt shares are assumed** (60%, 50% and 40% of capex at low, base and high rates).
 - **The federal credit-subsidy rate is held at 7.8%** at every rate level.
-- **Graphite plants keep base-rate financing.** The 1-year 50% and 80% portfolios fund none.
+- **Graphite plants keep base-rate financing.** The central 50% and 80% portfolios fund none.
 
 ## Method
 

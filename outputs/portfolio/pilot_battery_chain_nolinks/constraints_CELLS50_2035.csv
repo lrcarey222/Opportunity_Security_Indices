@@ -1254,7 +1254,7 @@
 "programme_plants[LI_DOM_CFD]","tranche","<=",8,0,8,FALSE,0
 "programme_plants[PCAM_DOM_CFD]","tranche","<=",8,0,8,FALSE,0
 "programme_plants[CAMN_DOM_CFD]","tranche","<=",10,0,10,FALSE,0
-"programme_plants[CAML_DOM_CFD]","tranche","<=",12,0,12,FALSE,0
+"programme_plants[CAML_DOM_CFD]","tranche","<=",66,0,66,FALSE,0
 "programme_plants[CELLL_DOM_CFD]","tranche","<=",10,0,10,FALSE,0
 "programme_plants[CELLN_DOM_CFD]","tranche","<=",6,0,6,FALSE,0
 "programme_plants[GRA_SYN_CFD]","tranche","<=",15,0,15,FALSE,0
@@ -1313,7 +1313,7 @@
 "inst_starts[DOD_IBF,2031]","institution","<=",4,0,4,FALSE,0
 "inst_starts[DOD_IBF,2032]","institution","<=",4,0,4,FALSE,0
 "inst_starts[DOD_IBF,2033]","institution","<=",4,0,4,FALSE,0
-"resilience[US_CELLS_NMC,ADV_CUTOFF,2035]","resilience",">=",-79.57724,0,79.57724,FALSE,0
-"resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",">=",3.39939999999999,9.3,5.90060000000001,FALSE,0
-"vehicle_cap[US_CELLS_NMC,ADV_CUTOFF,2035]","chain","<=",166.07424,0,166.07424,FALSE,0
-"vehicle_cap[US_CELLS_LFP,ADV_CUTOFF,2035]","chain","<=",100.1,-9.3,109.4,FALSE,0
+"resilience[US_CELLS_NMC,ADV_CUTOFF,2035]","resilience",">=",-78.539276,0,78.539276,FALSE,0
+"resilience[US_CELLS_LFP,ADV_CUTOFF,2035]","resilience",">=",4.11939999999998,9.3,5.18060000000002,FALSE,0
+"vehicle_cap[US_CELLS_NMC,ADV_CUTOFF,2035]","chain","<=",165.036276,0,165.036276,FALSE,0
+"vehicle_cap[US_CELLS_LFP,ADV_CUTOFF,2035]","chain","<=",99.38,-9.3,108.68,FALSE,0

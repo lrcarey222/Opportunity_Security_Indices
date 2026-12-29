@@ -73,25 +73,26 @@ Members are as of the download date. Re-run scripts/66 after special elections. 
 
 ## Results (central dataset `pilot_battery_chain`, 1-year cutoff, 2035)
 
-Updated 2026-12-24 for the settled battery model ([STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md)).
+Updated 2026-12-29 after the correction to allied supply ([ALLIED_SUPPLY_CORRECTED.md](ALLIED_SUPPLY_CORRECTED.md)). The 80% portfolio now funds 14 US LFP cathode plants, not nine. **That is a best case:** it is about five times the announced capacity that is not Chinese-owned, and no such plant is known to be under construction. The sites below are placed by rule, not by any company's plan.
 
-### Who gains: 80% cells by 2035 ($20.0bn federal PV)
+### Who gains: 80% cells by 2035 ($24.5bn federal PV)
 
 | | `cluster` (central) | `spread` | `concentrated` |
 |---|---|---|---|
 | States with a funded US plant | 12 | 14 | 3 |
 | Districts | 20 | 23 | 3 |
-| Top state (share of investment) | MI (24%) | MI (22%) | OH (51%) |
-| Investment in Republican-held districts | 83% | 77% | 100% |
+| Top state (share of investment) | MI (23%) | MI (21%) | NC (49%) |
+| Investment in Republican-held districts | 82% | 76% | 100% |
 | Investment in Democratic-held districts | 2% | 14% | 0% |
-| Investment sited only to a state | 14% | 9% | 0% |
+| Investment sited only to a state | 16% | 10% | 0% |
 | Senators from states with a plant (D / R) | 9 / 15 | 11 / 17 | 1 / 5 |
 
-- **What the money buys at home.** $16.1bn of the $20.0bn is US-sited, buying about $8.3bn of investment and 3,300 direct jobs. The remaining $4.0bn is allied offtake and stockpiles.
-- **Where it lands.** Michigan, North Carolina, South Carolina, Ohio and Indiana take 75% of the investment. The largest districts are NC-10, OH-15 and MI-07, all Republican-held.
-- **The state-only share is South Carolina.** An unidentified LFP cathode project there (GCIM F000414) has no city, so that investment counts for SC but not for any district.
-- **By Senate delegation:** 61% of the investment is in states with two Republican senators, 30% in states with two Democratic senators and 10% in split states.
-- **Smaller portfolios reach fewer states.** 50% cells by 2035 reaches 4 states. The expected-value EV optimum ($3.3bn) funds US precursor plants in one state, Kentucky, plus a stockpile.
+- **What the money buys at home.** $20.9bn of the $24.5bn is US-sited, buying about $11.3bn of investment and 4,400 direct jobs. The remaining $3.6bn is allied offtake and stockpiles.
+- **Where it lands.** Michigan, North Carolina, South Carolina, Kentucky and Ohio take 76% of the investment. Indiana is level with Ohio. The largest districts are NC-10, OH-15 and KY-01, all Republican-held.
+- **The state-only share is South Carolina.** An unidentified LFP cathode project there (GCIM F000414) has no city, so that investment counts for SC but not for any district. With more cathode plants, more of the result now hangs on this one unidentified project.
+- **By Senate delegation:** 64% of the investment is in states with two Republican senators, 27% in states with two Democratic senators and 8% in split states.
+- **The larger portfolio does not reach more states.** It puts more plants in the same 12.
+- **Smaller portfolios reach fewer states.** 50% cells by 2035 reaches 4 states: North Carolina, South Carolina, Michigan and Texas. $1bn a year reaches the same 4, not 12 as before, because it now buys cathode plants and no US cell plants. The expected-value EV optimum ($3.1bn) funds US precursor plants in one state, Kentucky, plus a stockpile.
 
 ### Who pays: tariff buyer cost (PV, 2027–52)
 
@@ -105,9 +106,10 @@ Updated 2026-12-24 for the settled battery model ([STOCKPILE_AND_CAR_VALUE.md](S
 - **It is mostly storage buyers in the Sun Belt grids.** Texas, California and Arizona hold 72% of storage capacity.
 - **By Senate delegation,** 61% of the current-duty cost falls in states with two Democratic senators and 36% in states with two Republican senators.
 
-### Who is exposed: EV value lost in a cutoff, with no new policy ($15.1bn)
+### Who is exposed: EV value lost in a cutoff, with no new policy ($17.2bn)
 
-- **By state:** California $6.3bn (Fremont), Texas $3.0bn (Austin), Georgia $1.3bn, Michigan $1.2bn, Illinois $0.8bn, South Carolina $0.7bn.
+- **More is exposed than before the correction ($15.1bn),** in the same places and the same proportions. Less allied cathode arrives in a cutoff.
+- **By state:** California $7.2bn (Fremont), Texas $3.4bn (Austin), Georgia $1.5bn, Michigan $1.4bn, Illinois $0.9bn, South Carolina and Tennessee $0.8bn each.
 - **By district:** 81% of the exposed value is in Democratic-held districts, led by CA-14 (Tesla Fremont), TX-37 (Tesla Austin), MI-13 and IL-17. The rest is in Republican-held districts in Georgia, South Carolina and Tennessee.
 
 ### What it says
@@ -117,7 +119,7 @@ Updated 2026-12-24 for the settled battery model ([STOCKPILE_AND_CAR_VALUE.md](S
 - **Costs:** tariff costs fall mostly on storage and EV buyers in California, Texas and Arizona.
 - **Cutoff exposure:** the EV output at risk is concentrated in a few Democratic-held districts with Tesla plants, plus the Southeast.
 
-So a subsidy-led portfolio (CfDs for cells and cathode) builds a broad Republican-district constituency of about 12 states, while tariffs spread their cost over large states and concentrate it on storage buyers. The cheapest EV-protection portfolio (US precursor plants and a stockpile) protects mostly Democratic-district assembly lines but builds in only one state. That makes it fiscally efficient but politically thin.
+So a subsidy-led portfolio (CfDs for cells and cathode) builds a broad Republican-district constituency of about 12 states, while tariffs spread their cost over large states and concentrate it on storage buyers. Cathode and precursor plants are now a larger part of that portfolio, which moves it slightly towards the Carolinas and Kentucky. The cheapest EV-protection portfolio (US precursor plants and a stockpile) protects mostly Democratic-district assembly lines but builds in only one state. That makes it fiscally efficient but politically thin.
 
 ## Caveats
 

@@ -1,6 +1,6 @@
 """PAM battery memo, step 3: exhibits. Reads the CSVs written by 01_runs.R and 02_economics.R plus existing model outputs and
 returns static SVG/HTML fragments (theme-aware through CSS variables). No numbers are typed here except labels."""
-import csv, json, os, html
+import csv, json, math, os, html
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 D = os.path.join(ROOT, "docs", "portfolio", "pam_battery_memo", "data")
 OUT = os.path.join(ROOT, "outputs", "portfolio")
@@ -56,9 +56,10 @@ SER = [("all", "US plants, allied purchases and stockpiles", "blue"), ("us_plus_
 def frontier():
     R = rd(os.path.join(D, "strategies.csv")) + rd(os.path.join(D, "path.csv")); base = num(next(r for r in rd(os.path.join(OUT, "pilot_battery_chain", "scenario_summary.csv")) if r["scenario"] == "B0_2035")["coverage_min"])
     W, H, l, r_, tp, bt = 1080, 400, 52, 800, 20, 46
-    X = lambda v: l + v / 35 * (r_ - l); Y = lambda v: H - bt - v * (H - bt - tp)
+    top = max(num(q["fiscal_pv"]) / 1000 for q in R if q["status"] == "optimal"); hi = 5 * math.ceil(top / 5); step = 5 if hi <= 35 else 10   # the axis follows the dearest portfolio
+    X = lambda v: l + v / hi * (r_ - l); Y = lambda v: H - bt - v * (H - bt - tp)
     b = "".join(ln(l, Y(g / 100), r_, Y(g / 100)) + t(l - 8, Y(g / 100) + 4, f"{g}%", "ax", "end") for g in (0, 20, 40, 60, 80, 100))
-    b += "".join(t(X(g), H - bt + 18, f"${g}bn", "ax", "middle") for g in range(0, 36, 5)) + t((l + r_) / 2, H - 6, "Federal cost, present value 2027–52", "ax", "middle")
+    b += "".join(t(X(g), H - bt + 18, f"${g}bn", "ax", "middle") for g in range(0, hi + 1, step)) + t((l + r_) / 2, H - 6, "Federal cost, present value 2027–52", "ax", "middle")
     ends = []
     for k, nm, cl in SER:
         pts = sorted({(round(num(q["fiscal_pv"]) / 1000, 3), round(num(q["coverage_min"]), 4)) for q in R if q["strategy"] == k and q["status"] == "optimal"} | {(0.0, base)})
@@ -90,7 +91,7 @@ def stress():
     H = tp + rh * len(rows) + 6; b = "".join(ln(X(g), tp - 8, X(g), H - 6) + t(X(g), tp - 14, f"${g}bn", "ax", "middle") for g in range(0, int(hi) + 1, 5)) + t(1070, tp - 14, "Coverage at $500m a year", "ax", "end")
     for i, (nm, v, sh, c5) in enumerate(rows):
         y = tp + i * rh + 8; b += t(0, y + 4, nm, "lab2")
-        if v is None: b += t(l, y + 4, f"cannot reach 80%: {100*sh:.0f}% short" if sh else "cannot reach 80%", "no")
+        if v is None: b += t(l, y + 4, f"cannot reach 80%: {100*sh:.0f} points short" if sh else "cannot reach 80%", "no")
         else: b += ln(X(min(v, c0)), y, X(max(v, c0)), y, "bar2") + f'<circle cx="{X(v):.1f}" cy="{y}" r="5.5" class="{"blue" if v <= c0 else "or"}"><title>{E(nm)}: ${v:.1f}bn</title></circle>' + t(X(v) + (10 if v >= c0 else -10), y + 4, f"{v:.1f}", "val", "start" if v >= c0 else "end")
         b += t(1070, y + 4, f"{100*c5:.0f}%", "val", "end")
     b += ln(X(c0), tp - 8, X(c0), H - 6, "mkt")

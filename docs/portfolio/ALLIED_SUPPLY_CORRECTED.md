@@ -2,7 +2,9 @@
 
 28 December 2026. Applies on top of [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md). Costs are federal, present value 2027–52. Tags: [S] sourced, [D] derived, [J] judgement.
 
-**Status: only the settings, the builder and the central dataset (`config/portfolio/pilot_battery_chain`) are corrected. Every stored result under `outputs/` is still the old one.** The numbers below come from test runs.
+**Status, 29 December 2026: the stored results are rebuilt.** That covers every `outputs/portfolio/pilot_battery_chain*` folder, the duty comparison and its sensitivity cases, the political profile, the GDP, jobs and trade results, and the memo's data tables. They agree with the test runs below. Current figures are in [BATTERY_CHAIN.md](BATTERY_CHAIN.md).
+
+**Not yet rebuilt:** the joint uncertainty draws <!-- PENDING: uncertainty -->, the input screen <!-- PENDING: screen --> and the NEIS integration <!-- PENDING: neis -->. Do not quote those next to the figures here.
 
 ## Main result
 

@@ -145,14 +145,14 @@ inputs:
       us_pipeline_intensity: {low: 0, central: 0.34, high: 0.68, tag: D/J, src: "0.976 t per t x 35% of plants [J]; routes at Mitra Chem, Wildcat and the South Carolina plant are not published"}
       us_policy_plant_intensity: {low: 0, central: 0, high: 0.68, tag: S/J, src: "ICL design uses iron powder (DOE EA-2229); high is a labelled worst case in which funded plants use iron phosphate like the rest"}
       partner_intensity: {low: 0.83, central: 0.83, high: 0.83, tag: D/J, src: "0.976 t per t x 85% of Korean output [J]"}
-      partner_china_share: {low: 0.45, central: 0.70, high: 0.95, tag: J, src: "82% bought from China x 85% of Korean output using it"}
+      partner_china_share: {low: 0.30, central: 0.60, high: 0.90, tag: J, src: "same as the model: battery_chain.yml partner_china_share.1.cam_lfp_iron; research/lfp_partner_iron.md (0.70 describes today, not 2030-35)"}
       # since 2026-12-28 the stored dataset takes the iron loss off allied LFP cathode (its US_CAM_LFP rows in disruptions.csv). Screening iron on its
       # own rows replaces that, so those rows are dropped, the general delivery rate stays, and the lithium link gets the lithium share alone
       reset_link: {link_id: CAML_LI, partner_china_share: 0.15, drop_survival: US_CAM_LFP, tag: D/J, src: "battery_chain.yml partner_china_share.1.cam_lfp_li; research/lfp_partner_iron.md"}
     averaged_link:
       US_CAM_LFP:
         intensity: {low: 0, central: 0.014, high: 0.68, tag: D/J, src: "10.5 x 0.34 / 253.5. The nine funded plants deliver 21.6 kt each in the model, not 27, so 204.9 would be the right divisor; comparison run only"}
-        partner_china_share: {low: 0.45, central: 0.70, high: 0.95, tag: J, src: "as above"}
+        partner_china_share: {low: 0.30, central: 0.60, high: 0.90, tag: J, src: "as above"}
     trusted_us_2035: {low: 0, central: 2.1, high: 10, tag: J, src: "Innophos has published no tonnage; 10 kt is a placeholder"}
     partner_to_us_2035: {low: 0, central: 1.1, high: 15, tag: J, src: "First Phosphate 10 kt at 0.20; not built, no financing found"}
 

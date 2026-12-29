@@ -10,8 +10,8 @@ A constrained resource-allocation model. It chooses which policy interventions t
 | [GRAPHITE_NEIS_DECISIONS.md](GRAPHITE_NEIS_DECISIONS.md) | Judgement calls NEIS must make before graphite can be calibrated |
 | [BATTERY_CHAIN.md](BATTERY_CHAIN.md) | Linked battery supply chain (lithium, pCAM, NMC/LFP cathode, graphite, NMC/LFP cells): embedded China content, plant-pipeline baselines, current-law options, cell floors and budget curve (provisional) |
 | [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md) | Settled battery assumptions: what a stockpile really costs, what a lost car is worth, and the cutoff odds that stay a judgement |
-| [ALLIED_SUPPLY_CORRECTED.md](ALLIED_SUPPLY_CORRECTED.md) | Correction of 2026-12-28: allied iron phosphate counted as lithium, and purchases that always delivered in full. Limit of 12 US LFP cathode plants removed. 80% of cells costs $24.5bn and needs 14 such plants |
-| [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md) | Correction of 2026-12-23: allied battery precursor was counted twice |
+| [ALLIED_SUPPLY_CORRECTED.md](ALLIED_SUPPLY_CORRECTED.md) | Correction of 2026-12-28: allied iron phosphate counted as lithium, and purchases that always delivered in full. Limit of 12 US LFP cathode plants removed. 80% of cells costs $24.5bn and needs 14 such plants. That is a best case: about five times the announced capacity that is not Chinese-owned, with iron phosphate supply unchecked |
+| [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md) | Correction of 2026-12-23: allied battery precursor was counted twice (figures superseded by the row above) |
 | [OUTCOMES.md](OUTCOMES.md) | Investment, jobs (Bartik job accounting) and emissions (production location; transition potential and efficiency) for every scenario (provisional) |
 | [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md) | Rare-earth magnets pilot: committed DoD-MP capacity, stockpiles, direct vs consumption demand (provisional) |
 | [GRAPHITE_FRONTIER.md](GRAPHITE_FRONTIER.md) | First optimiser run on graphite: minimum federal cost of 25/50/80% trusted-supply floors (provisional) |
