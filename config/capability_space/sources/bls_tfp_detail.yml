@@ -1,0 +1,23 @@
+# BLS total factor productivity, 4-digit NAICS manufacturing industries (Output L6, test B3), with the BEA R&D price index.
+source:
+  source_id: bls_tfp_detail
+  name: "BLS Total Factor Productivity for Detailed Industries, 4-digit manufacturing (BLS Public Data API)"
+  publisher: "US Bureau of Labor Statistics (Office of Productivity and Technology)"
+  url: "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+  access: api_key_free
+  licence: "Public domain (US Government work)"
+  redistribution: open
+  citation: "US Bureau of Labor Statistics, Industry Productivity and Costs, total factor productivity index (2017=100), series IPUEN<naics>__M000000000, via the BLS Public Data API. Retrieved 2026-12-28. US Bureau of Economic Analysis, NIPA Table 5.6.4, price indexes for private fixed investment in research and development, via the BEA API. Retrieved 2026-12-28."
+  acquisition_script: scripts/capability_space/fetch_bls_tfp_detail.R
+  coverage: "USA national; annual, 1987-2023; 4-digit NAICS manufacturing industries for which BLS publishes total factor productivity. R&D price index: 1929 (total) or 1959 (industry lines) to 2025."
+  workstream: "L auto spillovers (L6 industry productivity, test B3)"
+  status: acquired
+  notes: >-
+    No observations are written: the same BLS series are already in observations/bls_ip_via_fred (FRED mirror,
+    indicator bls_ip.tfp). This copy comes straight from BLS so that each series id can be checked against BLS's own
+    catalog title; the two copies are compared value by value and the result is in the acquisition log. Series id =
+    IPUEN + NAICS code padded with underscores to six characters + M00 (total factor productivity) + 0 (index) + 00000.
+    The BEA price index (Table 5.6.4, 2017=100) has the same R&D-by-funder lines as Table 5.6.5
+    (bea_nipa_rd_investment) and turns that table's current-dollar R&D into constant 2017 dollars.
+    Total factor productivity is a residual: it also absorbs changes in capacity use, markups and measurement error.
+indicators: []
