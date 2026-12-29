@@ -6,10 +6,12 @@ crosswalked against the records (2 programmes added), and every maturity and com
 proposed change the same day; they are listed in `docs/industrial_policy_strength_decision_sheet_4set.md` (cells overridden there
 carry `position_source = analyst` and the item number in `context_note`).
 
+**Corrections (2026-12-28): not yet reviewed.** The changes of that date were checked at source by AI agents, not by a researcher.
+
 | File | What it holds |
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Canada's capability, not the technology, all low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
-| `records.yml` | 48 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
+| `records.yml` | 49 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`), and 46 records corrected or annotated 2026-12-28 (AI source checks; `docs/industrial_policy_strength_can_corrections.md`). |
 | `nipo_screen.csv` | All 190 Canada NIPO measures linked to these cells (January 2027 extract): 106 folded, 84 excluded. |
 | `pams_screen.csv` | All 131 IEA PAMS candidates: 52 folded, 79 excluded. |
 
