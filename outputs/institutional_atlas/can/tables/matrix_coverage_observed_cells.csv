@@ -1,0 +1,19 @@
+"tech","All","Assembly","Components","Deployment","Extraction","Recovery","Refining"
+"Batteries",0,5,5,5,6,1,6
+"Bioenergy and fuels",4,0,0,0,0,0,0
+"Buildings efficiency",0,0,0,6,0,0,0
+"Coal",0,0,0,1,0,0,0
+"Critical minerals (other)",0,0,0,1,2,0,3
+"Cross-cutting energy",5,0,0,0,0,0,0
+"Electric Grid",0,1,1,10,3,0,4
+"Electric Vehicles",0,5,3,8,0,0,1
+"Gas",0,0,1,5,0,1,2
+"Geothermal",0,0,0,2,0,0,0
+"Green Hydrogen",0,0,1,5,0,0,1
+"Hydropower",0,0,0,7,0,0,0
+"Industrial decarbonisation",4,0,0,0,0,0,0
+"Nuclear",0,1,1,7,0,1,0
+"Oil",0,0,1,5,1,0,1
+"Solar",0,0,0,6,0,0,0
+"Transport (non-EV)",3,0,0,0,0,0,0
+"Wind",0,0,1,7,0,0,1

@@ -1,0 +1,6 @@
+# GitHub Pages publishes this repository from the root of main. Paths listed here stay in the repository but are left off that
+# site. The page address is https://<owner>.github.io/<repository>/<path>.
+exclude:
+  # Drafts for NEIS review
+  - docs/how_neis_thinks_batteries
+  - docs/industrial_policy_strength_us_battery_correction.md

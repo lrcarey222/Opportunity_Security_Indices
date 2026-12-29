@@ -1,0 +1,532 @@
+record_id,ledger_policy_id,program_id,fiscal_measure,reason
+CAN-000,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-001,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-002,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-005,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-006,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-007,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-008,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-009,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-010,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-011,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-012,,CAN-SIF-EV-SUPPLY-CHAIN,loan_principal,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-013,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-014,,CAN-CRITICAL-MINERALS-PROGRAMS,loan_principal,"Strategic Innovation Fund agreement for a copper and zinc mine, at the value of the agreement."
+CAN-015,,CAN-STEEL-MEASURES,loan_principal,"Strategic Innovation Fund agreement for steelmaking, at the value of the agreement. The contribution is repayable."
+CAN-016,,CAN-STEEL-MEASURES,loan_principal,"Strategic Innovation Fund agreement for steelmaking, at the value of the agreement. The contribution is repayable."
+CAN-017,,CAN-ALUMINIUM-SUPPORT,loan_principal,"Strategic Innovation Fund agreement for aluminium smelting technology, at the value of the agreement."
+CAN-018,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-019,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-020,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-021,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-022,,CAN-STRATEGIC-RESPONSE-FUND,loan_principal,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-023,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-024,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-025,,CAN-SMR-SUPPORT,loan_principal,"Strategic Innovation Fund agreement for the development of a small reactor, at the value of the agreement."
+CAN-026,,CAN-SMR-SUPPORT,loan_principal,"Strategic Innovation Fund agreement for the development of a small reactor, at the value of the agreement."
+CAN-027,,CAN-SMR-SUPPORT,loan_principal,"Strategic Innovation Fund agreement for the development of a small reactor, at the value of the agreement."
+CAN-028,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-029,,CAN-GRID-EQUIPMENT-SUPPORT,obligated,"Strategic Innovation Fund agreement for grid equipment, at the value of the agreement."
+CAN-030,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-031,,CAN-SIF-EV-SUPPLY-CHAIN,loan_principal,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-032,,CAN-SIF-EV-SUPPLY-CHAIN,loan_principal,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-033,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Strategic Innovation Fund agreement in vehicles, batteries or battery and electric motor minerals, at the value of the agreement."
+CAN-034,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-035,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-036,,CAN-STRATEGIC-RESPONSE-FUND,loan_principal,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-037,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Strategic Innovation Fund agreement outside vehicles, aluminium and steel pipe, at the value of the agreement."
+CAN-038,,CAN-BATTERY-PRODUCTION-SUBSIDIES,outlaid,"Federal share of the production incentive, at the amount paid so far. The ceiling of the agreement is not counted."
+CAN-046,,CAN-STEEL-MEASURES,obligated,"Steel project of the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-047,,CAN-STEEL-MEASURES,obligated,"Steel project of the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-048,,CAN-STEEL-MEASURES,obligated,"Steel project of the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-049,,CAN-STEEL-PIPE-SUPPORT,loan_principal,"Pipe and tube producer in the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-050,,CAN-STEEL-MEASURES,obligated,"Steel project of the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-051,,CAN-ALUMINIUM-SUPPORT,obligated,"Aluminium project of the Strategic Innovation Fund or Strategic Response Fund, at the value of the agreement."
+CAN-052,,CAN-ALUMINIUM-SUPPORT,obligated,"Aluminium project of the Strategic Innovation Fund or Strategic Response Fund, at the value of the agreement."
+CAN-053,,CAN-STEEL-MEASURES,obligated,"Steel project of the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-054,,CAN-STEEL-PIPE-SUPPORT,obligated,"Pipe and tube producer in the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-055,,CAN-STEEL-MEASURES,obligated,"Steel project of the 2018-19 steel and aluminium stream of the Strategic Innovation Fund, at the value of the agreement."
+CAN-056,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Agreement of 2026 listed under the Strategic Response Fund, in vehicles, batteries or battery minerals, at the value of the agreement."
+CAN-057,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Agreement of 2026 listed under the Strategic Response Fund, in vehicles, batteries or battery minerals, at the value of the agreement."
+CAN-058,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Agreement of 2026 listed under the Strategic Response Fund, in vehicles, batteries or battery minerals, at the value of the agreement."
+CAN-059,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Agreement of 2026 listed under the Strategic Response Fund, in vehicles, batteries or battery minerals, at the value of the agreement."
+CAN-060,,CAN-STRATEGIC-RESPONSE-FUND,obligated,"Agreement of 2026 for iron ore pellets listed under the Strategic Response Fund, at the value of the agreement."
+CAN-061,,CAN-ALUMINIUM-SUPPORT,obligated,"Aluminium project of the Strategic Innovation Fund or Strategic Response Fund, at the value of the agreement."
+CAN-062,,CAN-ALUMINIUM-SUPPORT,obligated,"Aluminium project of the Strategic Innovation Fund or Strategic Response Fund, at the value of the agreement."
+CAN-063,,CAN-ALUMINIUM-SUPPORT,obligated,"Aluminium project of the Strategic Innovation Fund or Strategic Response Fund, at the value of the agreement."
+CAN-064,,CAN-SIF-EV-SUPPLY-CHAIN,obligated,"Agreement of 2026 listed under the Strategic Response Fund, in vehicles, batteries or battery minerals, at the value of the agreement."
+CAN-066,,CAN-CLEAN-TECH-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-067,,CAN-CLEAN-TECH-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-068,,CAN-CLEAN-TECH-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-071,,CAN-CTM-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-072,,CAN-CTM-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-075,,CAN-CLEAN-ELECTRICITY-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-076,,CAN-CLEAN-ELECTRICITY-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-079,,CAN-CCUS-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-080,,CAN-CCUS-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-081,,CAN-CCUS-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-082,,CAN-CCUS-ITC,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-090,,CAN-CCA-CLEAN-ENERGY,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-091,,CAN-CCA-CLEAN-ENERGY,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-092,,CAN-CCA-CLEAN-ENERGY,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-093,,CAN-CCA-CLEAN-ENERGY,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-094,,CAN-CCA-CLEAN-ENERGY,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-095,,CAN-CCA-CLEAN-ENERGY,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-096,,CAN-CCA-CLEAN-ENERGY,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-099,,CAN-ZET-RATE-REDUCTION,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-100,,CAN-ZET-RATE-REDUCTION,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-101,,CAN-ZET-RATE-REDUCTION,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-102,,CAN-ZET-RATE-REDUCTION,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-105,,CAN-CMETC,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-106,,CAN-CMETC,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-107,,CAN-CMETC,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-108,,CAN-CMETC,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-111,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-112,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-113,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-114,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-115,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-116,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-117,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-118,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-121,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-122,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-123,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-124,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-125,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-126,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-127,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-128,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company."
+CAN-131,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-132,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-133,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-134,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-135,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-136,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-137,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-138,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It is an older corporate exploration credit that has been phased out."
+CAN-142,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-143,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-144,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-145,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-146,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-147,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-149,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-150,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-151,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-152,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-153,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-154,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-155,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-156,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-157,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-158,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-159,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-160,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-161,,CAN-CIB,equity_exposure,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-162,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-163,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-164,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-165,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-166,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-167,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-168,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-169,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-170,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-171,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-172,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-173,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-174,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-175,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-176,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-177,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-178,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-179,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-180,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-181,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-182,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-183,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-184,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-185,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-186,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-187,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-188,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-189,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-190,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-191,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-192,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-193,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-194,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-195,,CAN-DARLINGTON-SMR,loan_principal,"Loan of the Canada Infrastructure Bank for early works of the reactor project, at the committed amount."
+CAN-196,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-197,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-198,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-199,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-200,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-201,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-202,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-203,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-204,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-205,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-206,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-207,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-208,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-209,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-210,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-211,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-214,,CAN-CIB,loan_principal,"Investment commitment of the Canada Infrastructure Bank, at the committed amount."
+CAN-215,,CAN-CANADA-GROWTH-FUND,loan_principal,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-218,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-219,,CAN-CANADA-GROWTH-FUND,loan_principal,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-220,,CAN-CANADA-GROWTH-FUND,loan_principal,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-221,,CAN-CANADA-GROWTH-FUND,loan_principal,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-222,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-223,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-224,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-226,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-227,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-228,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-230,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-232,,CAN-CANADA-GROWTH-FUND,equity_exposure,"Investment of the Canada Growth Fund, at the amount committed. Amounts in US dollars are converted in the ledger."
+CAN-234,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-235,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-236,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-237,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-238,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-239,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-240,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-241,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-242,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-243,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-244,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-245,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-246,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-247,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-248,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-249,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-250,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-251,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-252,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-253,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-254,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-255,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-256,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-257,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-258,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-259,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-260,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-261,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-262,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-263,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-264,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-265,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-266,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-267,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-268,,CAN-SREPS,obligated,"Agreement of the smart renewables program, at the value of the agreement."
+CAN-269,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-270,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-271,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-272,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-273,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-274,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-275,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-276,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-277,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-278,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-279,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-280,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-281,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-282,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-283,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-284,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-285,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-286,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-287,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-288,,CAN-CLEAN-FUELS-FUND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-289,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-290,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-291,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-292,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-293,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-294,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-295,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-296,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-297,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-298,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-299,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-300,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-301,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement. It covers vehicle charging demonstrations and alternative fuels."
+CAN-302,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement. It covers vehicle charging demonstrations and alternative fuels."
+CAN-303,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement. It covers vehicle charging demonstrations and alternative fuels."
+CAN-304,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement. It covers vehicle charging demonstrations and alternative fuels."
+CAN-305,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement. It covers vehicle charging demonstrations and alternative fuels."
+CAN-306,,CAN-ZEVIP,obligated,"Agreements of the program that start in the year named, at the value of the agreement. It covers vehicle charging demonstrations and alternative fuels."
+CAN-307,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-308,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-309,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-310,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-311,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-312,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-313,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-314,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-315,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-316,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-317,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-318,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-319,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-320,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-321,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-322,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-323,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-324,,CAN-CRITICAL-MINERALS-PROGRAMS,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-325,,CAN-ELECTRICITY-PREDEVELOPMENT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-326,,CAN-ELECTRICITY-PREDEVELOPMENT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-327,,CAN-ELECTRICITY-PREDEVELOPMENT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-328,,CAN-ELECTRICITY-PREDEVELOPMENT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-329,,CAN-ELECTRICITY-PREDEVELOPMENT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-330,,CAN-ELECTRICITY-PREDEVELOPMENT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-331,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-332,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-333,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-334,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-335,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-336,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-337,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-338,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-339,,CAN-RURAL-REMOTE-ENERGY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-340,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement. The program supported first-of-a-kind geothermal and other renewable power."
+CAN-341,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement. The program supported first-of-a-kind geothermal and other renewable power."
+CAN-342,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement. The program supported first-of-a-kind geothermal and other renewable power."
+CAN-343,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement. The program supported first-of-a-kind geothermal and other renewable power."
+CAN-344,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement. The program supported first-of-a-kind geothermal and other renewable power."
+CAN-345,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement. The program supported first-of-a-kind geothermal and other renewable power."
+CAN-346,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement. The program supported first-of-a-kind geothermal and other renewable power."
+CAN-347,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-348,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-349,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-350,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-351,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-352,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-353,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-354,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-355,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-356,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-357,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-358,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-359,,CAN-SMR-SUPPORT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-360,,CAN-SMR-SUPPORT,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-361,,CAN-OFFSHORE-WIND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-362,,CAN-OFFSHORE-WIND,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-367,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-368,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-369,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-370,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-371,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-372,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-374,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-375,,CAN-ENERGY-EFFICIENCY-INDUSTRY,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-376,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-377,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-378,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-379,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-380,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-381,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-382,,CAN-NRCAN-RDD,obligated,"Agreements of the program that start in the year named, at the value of the agreement."
+CAN-388,,CAN-METHANE,obligated,"Agreements of the Emissions Reduction Fund that start in the year named, at the value of the agreement."
+CAN-389,,CAN-METHANE,obligated,"Agreements of the Emissions Reduction Fund that start in the year named, at the value of the agreement."
+CAN-390,,CAN-METHANE,obligated,"Agreements of the Emissions Reduction Fund that start in the year named, at the value of the agreement."
+CAN-391,,CAN-METHANE,obligated,"Agreements of the Emissions Reduction Fund that start in the year named, at the value of the agreement."
+CAN-392,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-393,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-394,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-395,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-396,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-397,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-398,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-399,,CAN-ZETF,obligated,"Funding agreement for zero emission buses and depots, at the value of the agreement."
+CAN-400,,CAN-IZEV,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-401,,CAN-IZEV,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-402,,CAN-IZEV,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-403,,CAN-IZEV,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-404,,CAN-IZEV,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-405,,CAN-IZEV,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-406,,CAN-IZEV,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-407,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-408,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-409,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-410,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-411,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-412,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-413,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-414,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-415,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-416,,CAN-GREENER-HOMES,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-417,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-418,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-419,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-420,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-421,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-422,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-423,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-424,,CAN-LOW-CARBON-ECONOMY-FUND,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named.
+CAN-425,,CAN-SDTC,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. The foundation then funded companies.
+CAN-426,,CAN-SDTC,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. The foundation then funded companies.
+CAN-427,,CAN-SDTC,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. The foundation then funded companies.
+CAN-428,,CAN-SDTC,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. The foundation then funded companies.
+CAN-429,,CAN-SDTC,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. The foundation then funded companies.
+CAN-430,,CAN-SDTC,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. The foundation then funded companies.
+CAN-431,,CAN-SDTC,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. The foundation then funded companies.
+CAN-432,,CAN-GREENER-HOMES,loan_principal,"Interest-free loans to homeowners committed from 2022 to 2025, shown in one year."
+CAN-434,,CAN-PIPELINE-SUPPORT,equity_exposure,"Purchase of the Trans Mountain pipeline and its expansion project in 2018, at the purchase price."
+CAN-437,,CAN-PIPELINE-SUPPORT,loan_principal,Government loan of December 2024 that refinanced the debt of the Trans Mountain project.
+CAN-438,,CAN-LNG-SUPPORT,obligated,"Strategic Innovation Fund agreement for a liquefied natural gas project, at the value of the agreement."
+CAN-439,,CAN-LNG-SUPPORT,loan_principal,"Strategic Innovation Fund agreement for a liquefied natural gas project, at the value of the agreement."
+CAN-444,,CAN-PIPELINE-SUPPORT,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. They go to Indigenous communities along the Trans Mountain line.
+CAN-445,,CAN-PIPELINE-SUPPORT,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. They go to Indigenous communities along the Trans Mountain line.
+CAN-446,,CAN-PIPELINE-SUPPORT,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. They go to Indigenous communities along the Trans Mountain line.
+CAN-447,,CAN-PIPELINE-SUPPORT,outlaid,Yearly payments of the program from the Public Accounts. The fiscal year starts in the year named. They go to Indigenous communities along the Trans Mountain line.
+CAN-448,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN-449,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN-450,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN-451,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN-452,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN-453,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN-454,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN-455,,CAN-MINERAL-EXPLORATION-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Department of Finance. It is not a payment to a named company. It covers flow-through shares for oil, gas and coal."
+CAN_SUB-000,,CAN-ONTARIO-AUTO-INVESTMENT,obligated,"Ontario capital contribution to a battery plant, separate from the federal one, at the announced value."
+CAN_SUB-001,,CAN-BATTERY-PRODUCTION-SUBSIDIES,outlaid,"Ontario share of the production incentive, at the amount paid so far."
+CAN_SUB-002,,CAN-ONTARIO-AUTO-INVESTMENT,obligated,"Ontario capital contribution to a battery plant, separate from the federal one, at the announced value."
+CAN_SUB-012,,CAN-ONTARIO-AUTO-INVESTMENT,obligated,"Ontario contribution to a vehicle plant, separate from the federal one, at the announced value."
+CAN_SUB-015,,CAN-ONTARIO-AUTO-INVESTMENT,obligated,"Ontario contribution to a vehicle plant, separate from the federal one, at the announced value."
+CAN_SUB-016,,CAN-ONTARIO-AUTO-INVESTMENT,obligated,"Ontario contribution to a vehicle plant, separate from the federal one, at the announced value."
+CAN_SUB-017,,CAN-ONTARIO-AUTO-INVESTMENT,obligated,"Ontario contribution to a vehicle plant, separate from the federal one, at the announced value."
+CAN_SUB-039,,CAN-ONTARIO-MINING-TAX-MEASURES,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Government of Ontario."
+CAN_SUB-040,,CAN-ONTARIO-MINING-TAX-MEASURES,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Government of Ontario."
+CAN_SUB-041,,CAN-ONTARIO-MINING-TAX-MEASURES,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Government of Ontario."
+CAN_SUB-042,,CAN-ONTARIO-MINING-TAX-MEASURES,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Government of Ontario."
+CAN_SUB-043,,CAN-ONTARIO-MINING-TAX-MEASURES,tax_expenditure_revenue_loss,"Revenue forgone in the calendar year named, as estimated by the Government of Ontario."
+CAN_SUB-044,,CAN-ONTARIO-MINING-TAX-MEASURES,tax_expenditure_outlays,Refundable Ontario exploration credit. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-049,,CAN-ONTARIO-AUTO-INVESTMENT,outlaid,Yearly payments of the Ontario Vehicle Innovation Network.
+CAN_SUB-052,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-055,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-056,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-057,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-060,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-061,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-062,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-063,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-064,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-065,,CAN-QUEBEC-BATTERY-MINERALS,guarantee_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-067,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-068,,CAN-QUEBEC-BATTERY-MINERALS,equity_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-069,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-070,,CAN-QUEBEC-BATTERY-MINERALS,obligated,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-071,,CAN-QUEBEC-BATTERY-MINERALS,equity_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-072,,CAN-QUEBEC-BATTERY-MINERALS,equity_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-073,,CAN-QUEBEC-BATTERY-MINERALS,equity_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-074,,CAN-QUEBEC-BATTERY-MINERALS,equity_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-075,,CAN-QUEBEC-BATTERY-MINERALS,equity_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-077,,CAN-QUEBEC-BATTERY-MINERALS,equity_exposure,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-078,,CAN-QUEBEC-BATTERY-MINERALS,loan_principal,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-079,,CAN-QUEBEC-ECONOMIC-DEVELOPMENT-FUND,loan_principal,"Quebec government mandate for aviation research, at the authorised amount."
+CAN_SUB-080,,CAN-QUEBEC-BATTERY-MINERALS,obligated,"Quebec government mandate or investment of Investissement Quebec in the battery and battery minerals chain, at the authorised amount."
+CAN_SUB-081,,CAN-QUEBEC-EV-REBATES,outlaid,Vehicle rebates paid in the calendar year named.
+CAN_SUB-082,,CAN-QUEBEC-EV-REBATES,outlaid,Home charger rebates paid in the calendar year named.
+CAN_SUB-083,,CAN-QUEBEC-EV-REBATES,outlaid,Vehicle rebates paid in the calendar year named.
+CAN_SUB-084,,CAN-QUEBEC-EV-REBATES,outlaid,Home charger rebates paid in the calendar year named.
+CAN_SUB-085,,CAN-QUEBEC-EV-REBATES,outlaid,Vehicle rebates paid in the calendar year named.
+CAN_SUB-086,,CAN-QUEBEC-EV-REBATES,outlaid,Home charger rebates paid in the calendar year named.
+CAN_SUB-087,,CAN-QUEBEC-EV-REBATES,outlaid,Vehicle rebates paid in the calendar year named.
+CAN_SUB-088,,CAN-QUEBEC-EV-REBATES,outlaid,Home charger rebates paid in the calendar year named.
+CAN_SUB-089,,CAN-QUEBEC-EV-REBATES,outlaid,Rebates paid from January to March 2022.
+CAN_SUB-090,,CAN-QUEBEC-EV-REBATES,outlaid,Estimate of the ledger for the fiscal year that ends in the year named: number of rebates times an average amount.
+CAN_SUB-091,,CAN-QUEBEC-EV-REBATES,outlaid,Estimate of the ledger for the fiscal year that ends in the year named: number of rebates times an average amount.
+CAN_SUB-092,,CAN-QUEBEC-EV-REBATES,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-093,,CAN-QUEBEC-EV-REBATES,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-094,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-095,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-096,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-097,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-098,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-099,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-100,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-101,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-102,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-103,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-104,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-105,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-106,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-107,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-108,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-109,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-110,,CAN-QUEBEC-CLIMATE-FUND,outlaid,Payments of the fiscal year 2024-25 from the Quebec climate fund.
+CAN_SUB-111,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-112,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-113,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-114,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-115,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-116,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-117,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-118,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-119,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-120,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-121,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-122,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-123,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-124,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-125,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-126,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-127,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-128,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-129,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_outlays,"Refundable credit: tax forgone or paid out in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-130,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-131,,CAN-QUEBEC-TAX-CREDITS,tax_expenditure_revenue_loss,"Revenue forgone in the year named, as estimated by the Government of Quebec. The ledger counts only the assumed share for minerals in its scope."
+CAN_SUB-135,,CAN-ALBERTA-TIER,outlaid,Yearly grant expense of the Alberta carbon fund. The ledger counts only the assumed share for clean technology.
+CAN_SUB-136,,CAN-ALBERTA-TIER,outlaid,Yearly grant expense of the Alberta carbon fund. The ledger counts only the assumed share for clean technology.
+CAN_SUB-137,,CAN-ALBERTA-TIER,outlaid,Yearly grant expense of the Alberta carbon fund. The ledger counts only the assumed share for clean technology.
+CAN_SUB-138,,CAN-ALBERTA-TIER,outlaid,Yearly grant expense of the Alberta carbon fund. The ledger counts only the assumed share for clean technology.
+CAN_SUB-139,,CAN-ALBERTA-TIER,outlaid,Yearly grant expense of the Alberta carbon fund. The ledger counts only the assumed share for clean technology.
+CAN_SUB-140,,CAN-ALBERTA-TIER,outlaid,Yearly grant expense of the Alberta carbon fund. The ledger counts only the assumed share for clean technology.
+CAN_SUB-141,,CAN-ALBERTA-TIER,outlaid,Yearly grant expense of the Alberta carbon fund. The ledger counts only the assumed share for clean technology.
+CAN_SUB-144,,CAN-ALBERTA-PETROCHEMICALS,outlaid,Yearly grant payments of the program.
+CAN_SUB-145,,CAN-ALBERTA-PETROCHEMICALS,outlaid,Yearly grant payments of the program.
+CAN_SUB-147,,CAN-ALBERTA-ROYALTY-PROGRAMS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-148,,CAN-ALBERTA-ROYALTY-PROGRAMS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-149,,CAN-ALBERTA-ROYALTY-PROGRAMS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-150,,CAN-ALBERTA-ROYALTY-PROGRAMS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-151,,CAN-ALBERTA-ROYALTY-PROGRAMS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-152,,CAN-ALBERTA-ROYALTY-PROGRAMS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-153,,CAN-ALBERTA-ROYALTY-PROGRAMS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-161,,CAN-ALBERTA-MARKET-ACCESS,equity_exposure,"Equity of Alberta in the cancelled Keystone XL expansion, at the committed amount. The related loan guarantee is not counted."
+CAN_SUB-162,,CAN-ALBERTA-MARKET-ACCESS,outlaid,Cost booked for the crude by rail contracts and their termination in the fiscal year that ends in the year named.
+CAN_SUB-163,,CAN-ALBERTA-MARKET-ACCESS,outlaid,Cost booked for the crude by rail contracts and their termination in the fiscal year that ends in the year named.
+CAN_SUB-164,,CAN-ALBERTA-MARKET-ACCESS,outlaid,Cost booked for the crude by rail contracts and their termination in the fiscal year that ends in the year named.
+CAN_SUB-165,,CAN-ALBERTA-MARKET-ACCESS,outlaid,Cost booked for the crude by rail contracts and their termination in the fiscal year that ends in the year named.
+CAN_SUB-166,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-167,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-168,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-169,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-170,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-171,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-172,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-173,,CAN-ALBERTA-COAL-PAYMENTS,outlaid,Yearly payment to coal power companies.
+CAN_SUB-181,,CAN-BC-ROYALTY-CREDITS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-182,,CAN-BC-ROYALTY-CREDITS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-183,,CAN-BC-ROYALTY-CREDITS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-184,,CAN-BC-ROYALTY-CREDITS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-185,,CAN-BC-ROYALTY-CREDITS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-186,,CAN-BC-ROYALTY-CREDITS,tax_expenditure_revenue_loss,Royalty revenue forgone in the fiscal year that ends in the year named.
+CAN_SUB-187,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-188,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-189,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-190,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-191,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-192,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-193,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-194,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-195,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-196,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-197,,CAN-BC-MINING-CREDITS,tax_expenditure_revenue_loss,Revenue forgone as estimated by the Government of British Columbia. The ledger counts only the assumed share for minerals in its scope.
+CAN_SUB-198,,CAN-BC-EV-SUPPORT,budget_estimate,"Budget allocation, not confirmed as paid."
+CAN_SUB-199,,CAN-BC-EV-SUPPORT,budget_estimate,"Budget allocation, not confirmed as paid."
+CAN_SUB-205,,CAN-NEWFOUNDLAND-ENERGY-SUPPORT,outlaid,Payment of the province to keep the cost of Muskrat Falls off power bills.
