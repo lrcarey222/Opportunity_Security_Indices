@@ -4,3 +4,4 @@ exclude:
   # Drafts for NEIS review
   - docs/how_neis_thinks_batteries
   - docs/industrial_policy_strength_us_battery_correction.md
+  - docs/capability_space/briefs

@@ -64,7 +64,7 @@ Autos are the largest investing industry in BEA's metalworking-machinery asset t
 | At least 25% | 158 (144) |
 | At least 50% | 33 (21) |
 
-The 158 counties at 25%+ held at least 288,000 auto jobs, against about 902,000 nationally in CBP (3361-3363), so at least a third of US auto employment sits in counties where autos are a quarter or more of manufacturing jobs.
+The 158 counties at 25%+ held at least 288,000 auto jobs, against about 902,000 nationally in CBP (3361-3363), so at least 32% of US auto employment sits in counties where autos are a quarter or more of manufacturing jobs.
 
 **Commuting zones (labour markets).**
 - **Method.** Counties are mapped to the USDA ERS 2020 commuting zones (`data/capability_space/concordances/county_cz2020.csv`).
@@ -133,7 +133,7 @@ Matched units per event are in `J4_matched_matches.csv`. Events that could not b
 *Closures (about 12-13 events with data)*
 - **All-industry employment** was 3-5 index points below matched counties at one to five years (-3.1, -4.1, -4.8). This is outside the placebo band (for example [-2.9, +3.8] at three years). It holds in every matched design (-3.4 to -4.5 at three years) and includes the plant's own jobs.
 - **Manufacturing employment** fell about 9 points in the first year, outside the band [-4.8, +4.3]. Later years (-6 to -9) are mostly inside a wider band.
-- **Non-auto manufacturing establishments** (spillover to other manufacturers) are within the placebo band through five years (-0.6, -3.3, -2.6). At eight years the gap is -5.8, just outside the band, on 9 events. For CZ-clean events only (design (e)) the gap is about 0 until -4.5 at eight years. The earlier, larger same-state reading (-1.4 at three years in 12 of 13 events) reflected the pre-trend and four metro closures with other plant events nearby.
+- **Non-auto manufacturing establishments** (spillover to other manufacturers) give a mixed picture. The gap is inside the placebo band at one, two, three and five years (-0.6, -3.3, -2.6 at one, three and five) but below it at four years (-4.6) and at six to eight years (-5.2, -4.8, -5.8, on 9 events by year eight). For CZ-clean events only (design (e)) the gap is about 0 through five years and inside the band in every year (-4.5 at eight years). The earlier, larger same-state reading (-1.4 at three years in 12 of 13 events) reflected the pre-trend and four metro closures with other plant events nearby.
 - **Auto-parts establishments** show no consistent change.
 
 *Openings (8 events at one year, 4-5 later)*
@@ -141,7 +141,7 @@ Matched units per event are in `J4_matched_matches.csv`. Events that could not b
 - **All-industry employment** was +6.7 at one year (outside the band) and +5 to +9 later.
 - **Non-auto manufacturing establishments** did not rise.
 
-**Reading.** At county level, closing an assembly plant is followed by a total-employment shortfall of a few percent that exceeds what similar counties show by chance. This includes the plant's own jobs. Openings are followed by large manufacturing gains. Spillover to other local manufacturers' establishment counts is too small or too noisy to detect with about a dozen events. The literature (Gathmann et al. 2020; Jofre-Monseny et al. 2018) remains the main evidence on spillovers.
+**Reading.** At county level, closing an assembly plant is followed by a total-employment shortfall of a few percent that exceeds what similar counties show by chance. This includes the plant's own jobs. Openings are followed by large manufacturing gains. The evidence on spillover to other local manufacturers' establishment counts is mixed: it depends on which of about a dozen events are kept. The literature (Gathmann et al. 2020; Jofre-Monseny et al. 2018) remains the main evidence on spillovers.
 
 **What this does not show.**
 - **No causal effect.** Siting and closures are not random; matching on pre-trends removes only what the pre-period predicts.
