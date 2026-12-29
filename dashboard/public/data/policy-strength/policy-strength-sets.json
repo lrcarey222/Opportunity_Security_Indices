@@ -52,8 +52,8 @@
       "file": "policy-strength-can.json",
       "records": 49,
       "cells": 66,
-      "mean_strength": 16,
-      "mean_intensity": 31,
+      "mean_strength": 19.5,
+      "mean_intensity": 41.2,
       "methodology_version": "0.9.0"
     },
     {
