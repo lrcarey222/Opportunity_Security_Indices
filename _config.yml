@@ -6,3 +6,6 @@ exclude:
   - docs/industrial_policy_strength_us_battery_correction.md
   - docs/industrial_policy_strength_can_corrections.md
   - docs/capability_space/briefs
+  # Battery memos
+  - docs/integration/us_battery_assessment
+  - docs/portfolio/pam_battery_memo
