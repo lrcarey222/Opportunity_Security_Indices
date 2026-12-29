@@ -31,7 +31,8 @@ export function CostMakeup({ m }: { m: ModelBundle }) {
       <p className="max-w-3xl text-sm text-paper-dim">
         Materials and parts are most of the cost for most products. Energy is the largest cost in polysilicon and wafers. A share does not show
         how much an input adds to the gap with China. Each step counts its own costs only. Battery cells and the whole solar module count every
-        step before them, except that cathode precursor counts as a bought material.
+        step before them, except that cathode precursor counts as a bought material. For wind nacelles, the gearbox, generator and other parts
+        count as bought, so the labour in them does not show.
       </p>
       <div className="panel px-4 py-4">
         <ul className="mb-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-paper-dim">
@@ -116,10 +117,20 @@ export function ModelTest({ m }: { m: ModelBundle }) {
           figures, not from a better estimate, and it turns on one comparison out of ten. The first results were known by then, so it is not a
           fresh test.
         </p>
+        <p>
+          A third run added two published gaps, Roland Berger's for battery cells and solar modules in the EU. The cost ranges above do not count
+          them, because they leave plant cost out. The test uses them, also in the published ranges it checks against. No verdict changed, and the battery pass still turns on one comparison. With only wages, energy and financing, the model came 10 points above the new solar gap and about 8
+          below the new battery gap. The battery result is close for the wrong reason: the model puts most of the gap in labour, and Roland Berger
+          puts most of it in materials. The fuller version came 35 points above on solar and 6 above on batteries. One new gap for each group is
+          too few for a fresh test, which needs five.
+        </p>
+        <p>
+          The wind gaps on this page are not part of the test. Only one of them is recent and independent of the model's inputs, and the test needs five.
+        </p>
         <p>This page therefore shows no modelled costs. Showing them would take new published figures to test against.</p>
       </div>
       {m.runs.map((r) => <div key={r.id} className="panel px-4 py-4"><RunTable run={r} /></div>)}
-      <p className="max-w-3xl text-xs text-paper-mute">Points are points of the cost in China: a gap of 20 points means 20% dearer than China.</p>
+      <p className="max-w-3xl text-xs text-paper-mute">Points are points of the cost in China: a gap of 20 points means 20% dearer than China. Roland Berger leaves plant cost out, so its two gaps are compared with the model without plant cost.</p>
     </section>
   );
 }

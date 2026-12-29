@@ -152,21 +152,67 @@ cm_gap_parts_at_china_price <- function(shares, product, economies, ratios_for) 
   cm_gap(shares, list(shares = product$shares, chain = TRUE), economies, only_this)
 }
 
+#' Cost shares with the return on and of the plant (capex) taken out of every step, so that each product's shares sum to 1
+#' again and an upstream step weighs what it costs without its own plant. Upkeep and overhead stay.
+cm_without_plant <- function(shares) {
+  is_up <- grepl("^upstream:", shares$component)
+  kept <- function(product) {   # what is left of one unit of cost
+    s <- shares$product == product
+    u <- which(s & is_up)
+    sum(shares$share[s & !is_up & shares$component != "capex"]) +
+      sum(vapply(u, function(i) shares$share[i] * kept(sub("^upstream:", "", shares$component[i])), numeric(1)))
+  }
+  left <- vapply(unique(shares$product), kept, numeric(1))
+  shares$share[is_up] <- shares$share[is_up] * left[sub("^upstream:", "", shares$component[is_up])]
+  shares$share <- shares$share / left[shares$product]
+  shares[shares$component != "capex", , drop = FALSE]
+}
+
+#' The model's gap for each published comparison, on the publisher's scope (matching: without_plant_cost).
+#' @param d rows of cm_comparisons whose product the model has
+cm_estimates <- function(d, shares, cfg, ratios_for) {
+  no_plant <- cm_without_plant(shares)
+  vapply(seq_len(nrow(d)), function(i) {
+    s <- if (d$row_id[i] %in% unlist(cfg$matching$without_plant_cost)) no_plant else shares
+    cm_gap(s, cfg$products[[d$product[i]]], unlist(cfg$matching$economies[[d$economy[i]]]), ratios_for)
+  }, numeric(1))
+}
+
+#' The model's figure for each check that does not count towards the test (secondary_checks.csv): a gap, a gap with
+#' bought-in parts at their price in China, or the points one or more causes add. Several economies give their mean.
+#' @param sec rows with kind, product, economies (space between), version and cause (+ between)
+#' @param ratios_for function(version) returning what cm_gap takes as ratios_for
+cm_side_checks <- function(sec, shares, cfg, ratios_for) {
+  vapply(seq_len(nrow(sec)), function(i) {
+    ratios <- ratios_for(sec$version[i]); product <- cfg$products[[sec$product[i]]]; economies <- strsplit(sec$economies[i], " ")[[1]]
+    if (sec$kind[i] == "gap") return(cm_gap(shares, product, economies, ratios))
+    if (sec$kind[i] == "gap_parts_at_china_price") return(cm_gap_parts_at_china_price(shares, product, economies, ratios))
+    causes <- strsplit(sec$cause[i], "+", fixed = TRUE)[[1]]
+    mean(vapply(economies, function(e) sum(cm_causes(shares, product, e, ratios)[causes]), numeric(1)))
+  }, numeric(1))
+}
+
 #' The published gap a model estimate is compared with: tariffs inside the figure taken out first.
 cm_published_gap <- function(value, china, tariff = 0) 100 * ((value - tariff) / china - 1)
 
-#' Every published gap the evidence table counts, matched to a product and economies of the model. A figure that holds more
-#' than the model's step is restated first (matching: restated).
+#' Every published gap the evidence table counts, matched to a product and economies of the model. Gaps that leave plant
+#' cost out are not counted there but are used here, against the model without plant cost (matching: without_plant_cost). A figure that holds more
+#' than the model's step is restated first (matching: restated). Products the test does not use are dropped (matching:
+#' not_in_test).
 #' @param rows cost_evidence.csv; @param cfg config/cost_model.yml
 #' @return data.frame: row_id, product, product_group, group, economy, publisher, published, independent
 cm_comparisons <- function(rows, cfg) {
-  d <- rows[rows$role == "estimate", , drop = FALSE]
+  unused <- unlist(cfg$matching$not_in_test)
+  no_plant <- unlist(cfg$matching$without_plant_cost)
+  full_scope <- rows$row_id[rows$role %in% c("estimate", "context") & rows$case == "baseline" & rows$compare_basis == "cost_vs_cost"]
+  if (length(bad <- setdiff(no_plant, full_scope))) stop("without_plant_cost must name rows that compare cost with cost: ", paste(bad, collapse = ", "))
+  d <- rows[(rows$role == "estimate" | rows$row_id %in% no_plant) & !rows$product %in% unused, , drop = FALSE]
   tariff <- unlist(cfg$matching$tariffs_inside)
   china <- rows$value[match(d$compare_to, rows$row_id)]
   inside <- ifelse(d$row_id %in% names(tariff), tariff[d$row_id], 0)
   restated <- unlist(cfg$matching$restated)
-  unknown <- setdiff(c(names(tariff), names(restated)), d$row_id)
-  if (length(unknown)) stop("matching names a row the evidence table does not count: ", paste(unknown, collapse = ", "))
+  unknown <- setdiff(c(names(tariff), names(restated), no_plant), d$row_id)
+  if (length(unknown)) stop("matching names a row that is not in the test: ", paste(unknown, collapse = ", "))
   value <- ifelse(d$row_id %in% names(restated), restated[d$row_id], d$value)
   data.frame(row_id = d$row_id, product = d$product,
              product_group = vapply(d$product, function(k) cfg$products[[k]]$group %||% NA_character_, character(1), USE.NAMES = FALSE),
@@ -201,7 +247,7 @@ cm_publisher_disagreement <- function(d) {
 
 #' The test set in config/cost_model.yml, on the independent comparisons of one product group.
 #' @param d data.frame: row_id, product, product_group, group, publisher, published, estimate, independent
-#' @param all_d the same table for every counted published gap, from which the simple rule and the published ranges come
+#' @param all_d the same table for every published gap used in the test, from which the simple rule and the published ranges come
 #' @return list of the four results, each with its mark, and `passed`
 cm_test <- function(d, all_d, marks, bands, min_n) {
   d$simple <- cm_simple_rule(all_d)[match(d$row_id, all_d$row_id)]
@@ -209,7 +255,7 @@ cm_test <- function(d, all_d, marks, bands, min_n) {
   n <- nrow(d)
   if (n < min_n) return(list(n = n, passed = FALSE, reason = "too few independent comparisons"))
   err <- d$estimate - d$published
-  # inside the range of every counted publisher on this product and group, or in the same band as the published figure
+  # inside the range of every publisher used in the test on this product and group, or in the same band as the published figure
   rng <- t(vapply(seq_len(n), function(i) range(all_d$published[all_d$product == d$product[i] & all_d$group == d$group[i]]), numeric(2)))
   hit <- cm_same_band(d$estimate, d$published, bands) | (d$estimate >= rng[, 1] & d$estimate <= rng[, 2])
   # publishers are compared with each other on this group's products only

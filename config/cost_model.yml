@@ -2,16 +2,18 @@
 # Read by scripts/cost_model/*.R. Functions are in R/cost_model/. Method note: docs/cost-model.md.
 # No score, strategic choice or partner ranking reads this.
 
-as_of: "2026-12-27"
+as_of: "2026-12-28"
 
 # ---------------------------------------------------------------------------------------------------------------------
 # The test. WRITTEN 2026-12-27 BEFORE ANY ESTIMATE WAS COMPUTED. Do not edit the marks after seeing results. If the model
-# is changed after a first run, `runs` below records the change and both results.
+# is changed after a first run, `runs` below records the change and every result.
 # ---------------------------------------------------------------------------------------------------------------------
 test:
   set_on: "2026-12-27"
   # What is compared: the model's gap to China against each published gap that the cost evidence table counts
   # (role estimate, cost against cost, before tax credits), one publisher per product and economy.
+  # (Added 2026-12-28: wind joined that table after the second run and is left out. See matching, not_in_test. Two gaps of
+  # Roland Berger's are used although the table does not count them. See matching, without_plant_cost.)
   # A comparison is independent when its publisher supplied no input to the model for that product. Only independent
   # comparisons decide the result. The rest are reported beside them.
   marks:
@@ -29,7 +31,7 @@ test:
   # A product group is judged on its own where it has at least this many independent comparisons. A group that fails, or
   # has too few, shows no estimate: only its cost breakdown.
   min_comparisons_per_group: 5
-  # Two versions are run once each and both are reported.
+  # Both versions are run in each run and both are reported.
   versions:
     location_only: Labour, energy and financing prices. The legacy index's idea in physical units.
     full: Location prices plus plant cost, material prices and battery yield, each from a source that is not a published gap.
@@ -42,6 +44,8 @@ test:
 
   # Set on 2026-12-27 after the first run and its review, before the second run.
   second_run_rule: "The first result stands and stays on file. The second run corrects every confirmed error together, whatever its effect: an input that contradicts its own source or a rule written here. Judgements are left alone. A pass on the second run does not unlock estimates, because the published gaps are known by now. That takes published figures that are not in the evidence table today."
+  # Written 2026-12-28, before the third run was computed.
+  third_run_rule: "The third run changes one thing. Two published gaps join the evidence table: Roland Berger's for solar modules and for nickel-based battery cells in the EU. No input to the model, no mark and no other comparison changes. Roland Berger leaves plant cost out, so both are compared with the model's gap with plant cost left out as well (matching: without_plant_cost). The comparison with plant cost left in is a side check. Its LFP cell is scaled from the nickel cell and does not count. It is not a fresh test: both gaps were found on 27 December, before the first run, and there is one for each group where five are needed. So no estimate is shown whatever the result, and the first run stays the result of the test."
   shows_estimates: false
   runs:
     - run: 1
@@ -52,7 +56,7 @@ test:
     - run: 2
       on: "2026-12-27"
       label: "Corrected run: not a fresh test"
-      results: "."
+      results: run_2
       outcome: "Batteries on wages, energy and financing met all four marks. That came only from restating Stanford's cathode figures (the first change below): with every other correction and without it, the version scores 60% and fails. It turns on the German cathode. A lower wage or power price in China, or a higher power price in Germany, each within its range, undoes it. The US cell counts as right only because it falls below the IEA's figure, and without the IEA's figures the version fails. The other three still failed. The fuller battery version would pass if staff per unit outside China were 0.6 of China's, the low end of the range, so neither battery verdict is firm. By the rule above, no estimates are shown."
       changes:
         - "Stanford's cathode and cell figures include precursor made in the same country (its workbook, rows 156 to 189). The model prices precursor the same everywhere. The published figures are restated with precursor at its cost in China (matching: restated)."
@@ -77,6 +81,20 @@ test:
       wording:
         - "The comments on marks 1 and 4 said economy and now say economy group, which is what the code always did. No mark or result changed. With exact economy names, all four verdicts are the same."
         - "The rule for the second run gives as its reason that the published gaps are known. They were known before the first run too. What makes the second run different is that the first results were known when the errors were corrected."
+    - run: 3
+      on: "2026-12-28"
+      label: "Third run, with two more published gaps: not a fresh test"
+      results: "."
+      outcome: "No verdict changed. Batteries on wages, energy and financing met all four marks again, still by one comparison, now out of eleven. As in the second run, it fails without the restated Stanford figures or without the IEA's, and the same three moves in a power price or a wage undo it. The fuller battery version now meets three marks, because its lean went from 10.4 to 9.9 against a mark of 10, and still fails on the band. Against the two new gaps, the wages version is 8 points too low on battery cells and 10 too high on solar modules, and the fuller one 6 and 35 too high. The close result on battery cells is an accident. Counting cathode and anode as bought materials, as the slide does, Roland Berger has 5 points of labour and 37 of materials, and the model has 29 of labour and 6 to 10 of materials."
+      changes:
+        - "Two published gaps joined: Roland Berger's for solar modules (34%) and nickel-based battery cells (45%) in the EU, for 2022. They are compared with the model without plant cost (matching: without_plant_cost). They also count in how far publishers disagree, in the published range and in the simple rule."
+      not_changed:
+        - "The marks, the model, its inputs, and every other published figure and estimate. Without the two gaps the code gives the second run's figures exactly."
+        - "With plant cost left in the model, the wages version gives 32 for battery cells and 39 for solar modules, and the fuller one 55 and 75. No verdict changes (test_secondary.csv)."
+        - "Roland Berger counts as independent, because it supplies no input here. It lists reports by the IEA, IRENA, NREL and Fraunhofer ISE among its sources. On solar, its EU total and EU energy cost are close to the IEA's 2022 chart without depreciation, while materials and overhead differ. A link is not ruled out. No verdict changes if both gaps are set as not independent."
+      wording:
+        - "The rule for the third run says no other comparison changes. No other published figure or estimate does, but the two gaps also enter the published ranges, the disagreement between publishers and the simple rule, which now mix figures with and without plant cost. The wider range turns one older comparison from wrong to right: Fraunhofer ISE on modules in Europe, wages version. No verdict turns on it."
+        - "When this run was made, the evidence table counted the two gaps. Later on 28 December, with the results known, it was decided to show them there without counting them, because its rule is to count only full costs. The run still uses them, and no figure in it changed."
 
   # Two questions the sensitivity script answers beside the inputs' ranges. Neither changes the result.
   sensitivity:
@@ -99,10 +117,11 @@ test:
     - "No input comes from NLR, IRENA, Fraunhofer ISE or either Stanford team, so all their comparisons stay independent."
     - "Natural graphite is left out: its only cost breakdown comes from the study it would be tested against."
     - "Publisher disagreement is measured on each product group's own products. The simple rule averages all other products in the table, as written above."
+    # Added 2026-12-28: "all other products" means those in the table at the time of the runs, so not wind (not_in_test).
 
 # ---------------------------------------------------------------------------------------------------------------------
 # How each publisher's figure is matched to the model, so that like is compared with like. Set before any estimate, except
-# `restated`, which was added for the second run.
+# `restated`, added for the second run, and `without_plant_cost` and `not_in_test`, added on 2026-12-28 before the third.
 # ---------------------------------------------------------------------------------------------------------------------
 matching:
   # Publishers the model's errors are not measured against, because it uses their figures. Their gaps still count in how far
@@ -123,6 +142,14 @@ matching:
     CELL-STF-USA: 90.37
     CELL-STF-DEU: 101.34
     CELL-STF-KOR: 84.21
+  # Published figures that leave plant cost out: the model's gap is taken without it too. Upkeep and overhead stay in, as the
+  # slides count overhead. Set on 2026-12-28, before the third run. Since later that day the evidence table shows these
+  # rows without counting them. The test still uses them, because here the model can be put on the same scope.
+  without_plant_cost: [MODC-RB-EU, CELL-RB-EU]
+  # Products in the evidence table that the test does not use: not compared with the model, and not averaged into the simple
+  # rule. The wind gaps joined the table on 2026-12-28, after the second run. One of them is independent of the model's inputs
+  # and the test needs five (docs/cost-model.md).
+  not_in_test: [nacelle, blade, tower, wind-turbine]
   # The economy or economies the model uses for each name a publisher uses.
   economies:
     United States: [USA]
@@ -139,9 +166,9 @@ matching:
 # ---------------------------------------------------------------------------------------------------------------------
 # Products. Ids match config/cost_evidence.yml where the product is there. shares: whose cost shares are used, from
 # data/reference/cost_model/iea_cost_shares.csv or company_cost_shares.csv. chain: every upstream step is made in the same
-# economy; otherwise the step alone. breakdown_only: the evidence table holds no published gap to test against, so only the
-# cost make-up in China is shown. Published gaps do exist for wind and electrolysers (IEA 2026 and 2024, Roland Berger, and
-# GLWN's supplier quotes for towers and blades); they were found and are not in the table yet.
+# economy; otherwise the step alone. breakdown_only: not tested, so only the cost make-up in China
+# is shown. Wind has published gaps in the evidence table, and only one is independent of the model's inputs (matching:
+# not_in_test). Gaps for electrolysers exist and are not in the table yet. The others have none.
 # ---------------------------------------------------------------------------------------------------------------------
 products:
   polysilicon: {label: Polysilicon, group: solar, shares: polysilicon}

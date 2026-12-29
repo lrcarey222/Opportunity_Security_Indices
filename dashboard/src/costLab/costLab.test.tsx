@@ -117,6 +117,39 @@ describe('the page', () => {
     expect(screen.getByTestId('cost-home').textContent).toContain('Cost here against the Chinese selling price, 2025: 133% more');
     expect(screen.getByTestId('cost-detail').textContent).not.toContain('sits elsewhere'); // no source gives whole-chain capacity
   });
+  it("shows Roland Berger's European turbine beside the IEA's and does not count it", () => {
+    at('?product=wind-turbine&economy=EUR');
+    expect(screen.getByRole('heading', { name: 'Whole wind turbine, Europe' })).toBeTruthy();
+    expect(screen.getByTestId('cost-reading').textContent).toBe('65% more');
+    expect(screen.getByTestId('cost-detail').textContent).toContain('Large, from one source.');
+    expect(screen.getByTestId('cost-detail').textContent).toContain('Read the 65% with care');
+    expect(screen.getByTestId('cost-strips').textContent).toContain('65% more, one source, 3 more not counted');
+    expect(screen.getByTestId('cost-matrix').textContent).toContain('Large, one source, 3 more not counted');
+    expect(screen.getByTestId('cost-table').textContent).toContain('14% moreNot counted, see note');
+    expect(screen.getByTestId('cost-others').textContent).toBe('Brazil: 31% more');
+    // with parts from India, or from the older edition: listed, never in the range
+    expect(screen.getByTestId('cost-table').textContent).toContain('15% moreNot counted, see note');
+  });
+  it("shows Roland Berger's module and both cells for Europe without counting them", () => {
+    at('?product=module-chain&economy=EUR');
+    expect(screen.getByTestId('cost-reading').textContent).toBe('57% to 110% more');
+    expect(screen.getByTestId('cost-detail').textContent).toContain('Large, from 3 sources.');
+    expect(screen.getByTestId('cost-table').textContent).toContain('34% moreNot counted, see note');
+    cleanup();
+    at('?product=battery-cells&economy=EUR');
+    expect(screen.getByTestId('cost-reading').textContent).toBe('33% to 52% more');
+    for (const cost of ['112 EUR/kWh', '90 EUR/kWh']) {   // nickel and LFP
+      const row = within(screen.getByTestId('cost-table')).getAllByRole('row').find((r) => r.textContent?.includes(cost));
+      expect(row?.textContent).toContain('Not counted, see note');
+    }
+  });
+  it('says when figures were found and none of them counts', () => {
+    at('?product=wind-turbine');
+    expect(screen.queryByTestId('cost-reading')).toBeNull();
+    expect(screen.getByTestId('cost-detail').textContent).toContain('Not measured. None of the figures found for the United States counts. They are in the table below, with the reason.');
+    expect(within(screen.getByTestId('cost-strips')).getAllByText('Figures found, none counted').length).toBe(2); // whole turbines and towers
+    expect(within(screen.getByTestId('cost-strips')).getAllByText('No published figure').length).toBe(2); // nacelles and blades
+  });
   it('shows a tooltip for each dot by pointer and by keyboard', () => {
     at();
     const dot = within(screen.getByTestId('cost-strips')).getByRole('button', { name: /^Stanford, United States: 16% more than China, 92 USD\/kWh$/ });

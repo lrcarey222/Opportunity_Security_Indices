@@ -1,349 +1,329 @@
 "input","end","group","version","comparisons","median_abs_error","share_in_band_or_range","median_signed_error","beats_simple_rule","passed"
-"none","as set","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"none","as set","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"none","as set","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"none","as set","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"plant_cost solar USA","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar USA","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar USA","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar USA","low","solar","full",44,12.897,0.864,4.586,FALSE,FALSE
-"plant_cost solar USA","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar USA","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar USA","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar USA","high","solar","full",44,15.744,0.864,6.808,FALSE,FALSE
-"plant_cost solar EU","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar EU","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar EU","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar EU","low","solar","full",44,17.05,0.864,3.776,FALSE,FALSE
-"plant_cost solar EU","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar EU","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar EU","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar EU","high","solar","full",44,18.173,0.864,8.478,FALSE,FALSE
-"plant_cost solar IND","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar IND","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar IND","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar IND","low","solar","full",44,18.055,0.795,5.306,FALSE,FALSE
-"plant_cost solar IND","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar IND","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar IND","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar IND","high","solar","full",44,14.43,0.886,8.478,FALSE,FALSE
-"plant_cost solar emerging","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar emerging","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar emerging","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar emerging","low","solar","full",44,14.673,0.909,2.4,FALSE,FALSE
-"plant_cost solar emerging","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost solar emerging","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost solar emerging","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"plant_cost solar emerging","high","solar","full",44,19.234,0.795,8.628,FALSE,FALSE
-"plant_cost batteries USA","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost batteries USA","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost batteries USA","low","batteries","full",10,10.811,0.5,9.731,TRUE,FALSE
-"plant_cost batteries USA","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"plant_cost batteries USA","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost batteries USA","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost batteries USA","high","batteries","full",10,11.996,0.3,10.811,TRUE,FALSE
-"plant_cost batteries USA","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"plant_cost batteries EU","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost batteries EU","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost batteries EU","low","batteries","full",10,11.359,0.3,10.28,TRUE,FALSE
-"plant_cost batteries EU","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"plant_cost batteries EU","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost batteries EU","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost batteries EU","high","batteries","full",10,11.509,0.3,11.186,TRUE,FALSE
-"plant_cost batteries EU","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"plant_cost batteries advanced","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost batteries advanced","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost batteries advanced","low","batteries","full",10,10.417,0.3,9.15,TRUE,FALSE
-"plant_cost batteries advanced","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"plant_cost batteries advanced","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"plant_cost batteries advanced","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"plant_cost batteries advanced","high","batteries","full",10,13.127,0.2,11.038,TRUE,FALSE
-"plant_cost batteries advanced","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"materials polysilicon advanced","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials polysilicon advanced","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials polysilicon advanced","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials polysilicon advanced","low","solar","full",44,14.152,0.864,5.306,FALSE,FALSE
-"materials polysilicon emerging","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials polysilicon emerging","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials polysilicon emerging","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials polysilicon emerging","low","solar","full",44,16.17,0.864,4.884,FALSE,FALSE
-"materials polysilicon emerging","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials polysilicon emerging","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials polysilicon emerging","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials polysilicon emerging","high","solar","full",44,14.673,0.864,6.575,FALSE,FALSE
-"materials wafer advanced","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials wafer advanced","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials wafer advanced","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials wafer advanced","low","solar","full",44,15.598,0.864,5.306,FALSE,FALSE
-"materials wafer advanced","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials wafer advanced","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials wafer advanced","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials wafer advanced","high","solar","full",44,15.744,0.864,5.306,FALSE,FALSE
-"materials wafer emerging","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials wafer emerging","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials wafer emerging","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials wafer emerging","low","solar","full",44,15.12,0.886,5.306,FALSE,FALSE
-"materials wafer emerging","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials wafer emerging","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials wafer emerging","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials wafer emerging","high","solar","full",44,15.12,0.864,7.062,FALSE,FALSE
-"materials pv-cell emerging","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials pv-cell emerging","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials pv-cell emerging","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials pv-cell emerging","low","solar","full",44,15.12,0.841,5.306,FALSE,FALSE
-"materials pv-cell emerging","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials pv-cell emerging","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials pv-cell emerging","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials pv-cell emerging","high","solar","full",44,17.495,0.818,6.862,FALSE,FALSE
-"materials module-assembly advanced","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials module-assembly advanced","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials module-assembly advanced","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials module-assembly advanced","low","solar","full",44,12.272,0.886,4.586,FALSE,FALSE
-"materials module-assembly emerging","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials module-assembly emerging","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials module-assembly emerging","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials module-assembly emerging","low","solar","full",44,16.464,0.818,4.586,FALSE,FALSE
-"materials module-assembly emerging","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"materials module-assembly emerging","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"materials module-assembly emerging","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"materials module-assembly emerging","high","solar","full",44,16.936,0.773,10.007,FALSE,FALSE
-"staffing * *","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"staffing * *","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"staffing * *","low","batteries","full",10,8.335,0.7,5.888,TRUE,TRUE
-"staffing * *","low","solar","full",44,11.964,0.886,4.251,FALSE,FALSE
-"staffing * *","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"staffing * *","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"staffing * *","high","batteries","full",10,18.515,0.1,16.463,TRUE,FALSE
-"staffing * *","high","solar","full",44,17.527,0.864,7.743,FALSE,FALSE
-"life * *","low","batteries","location_only",10,7.689,0.7,7.029,TRUE,TRUE
-"life * *","low","solar","location_only",44,18.791,0.523,-18.791,FALSE,FALSE
-"life * *","low","batteries","full",10,11.516,0.3,10.656,TRUE,FALSE
-"life * *","low","solar","full",44,14.848,0.864,4.028,FALSE,FALSE
-"labour_usd_hour CHN","low","batteries","location_only",10,12.792,0.4,11.233,TRUE,FALSE
-"labour_usd_hour CHN","low","solar","location_only",44,16.361,0.682,-9.547,FALSE,FALSE
-"labour_usd_hour CHN","low","batteries","full",10,15.659,0.1,14.211,TRUE,FALSE
-"labour_usd_hour CHN","low","solar","full",44,15.448,0.864,7.404,FALSE,FALSE
-"labour_usd_hour CHN","high","batteries","location_only",10,5.333,0.8,4.819,TRUE,TRUE
-"labour_usd_hour CHN","high","solar","location_only",44,19.239,0.523,-19.239,FALSE,FALSE
-"labour_usd_hour CHN","high","batteries","full",10,9.985,0.4,8.381,TRUE,FALSE
-"labour_usd_hour CHN","high","solar","full",44,14.209,0.886,5.156,FALSE,FALSE
-"labour_usd_hour USA","low","batteries","location_only",10,7.234,0.7,6.915,TRUE,TRUE
-"labour_usd_hour USA","low","solar","location_only",44,19.015,0.545,-19.015,FALSE,FALSE
-"labour_usd_hour USA","low","batteries","full",10,11.043,0.4,10.101,TRUE,FALSE
-"labour_usd_hour USA","low","solar","full",44,14.554,0.864,5.306,FALSE,FALSE
-"labour_usd_hour USA","high","batteries","location_only",10,8.561,0.7,6.92,TRUE,TRUE
-"labour_usd_hour USA","high","solar","location_only",44,16.072,0.614,-16.072,FALSE,FALSE
-"labour_usd_hour USA","high","batteries","full",10,12.37,0.3,10.811,TRUE,FALSE
-"labour_usd_hour USA","high","solar","full",44,15.744,0.864,5.306,FALSE,FALSE
-"labour_usd_hour EU","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour EU","low","solar","location_only",44,18.341,0.523,-18.341,FALSE,FALSE
-"labour_usd_hour EU","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour EU","low","solar","full",44,15.508,0.864,5.306,FALSE,FALSE
-"labour_usd_hour DEU","low","batteries","location_only",10,7.231,0.7,6.378,TRUE,TRUE
-"labour_usd_hour DEU","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour DEU","low","batteries","full",10,11.359,0.3,10.28,TRUE,FALSE
-"labour_usd_hour DEU","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"labour_usd_hour DEU","high","batteries","location_only",10,8.193,0.7,7.231,TRUE,TRUE
-"labour_usd_hour DEU","high","solar","location_only",44,18.219,0.545,-18.219,FALSE,FALSE
-"labour_usd_hour DEU","high","batteries","full",10,11.454,0.3,11.06,TRUE,FALSE
-"labour_usd_hour DEU","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"labour_usd_hour KOR","low","batteries","location_only",10,7.55,0.7,6.511,TRUE,TRUE
-"labour_usd_hour KOR","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour KOR","low","batteries","full",10,11.229,0.3,10.417,TRUE,FALSE
-"labour_usd_hour KOR","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"labour_usd_hour KOR","high","batteries","location_only",10,7.55,0.7,7.08,TRUE,TRUE
-"labour_usd_hour KOR","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour KOR","high","batteries","full",10,11.41,0.3,10.439,TRUE,FALSE
-"labour_usd_hour KOR","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"labour_usd_hour AUS","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour AUS","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour AUS","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour AUS","low","solar","full",44,15.12,0.886,5.306,FALSE,FALSE
-"labour_usd_hour AUS","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour AUS","high","solar","location_only",44,18.341,0.568,-18.341,FALSE,FALSE
-"labour_usd_hour AUS","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour AUS","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"labour_usd_hour IND","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour IND","low","solar","location_only",44,18.521,0.545,-18.521,FALSE,FALSE
-"labour_usd_hour IND","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour IND","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"labour_usd_hour IND","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour IND","high","solar","location_only",44,18.273,0.545,-18.273,FALSE,FALSE
-"labour_usd_hour IND","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour IND","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"labour_usd_hour VNM","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour VNM","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour VNM","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour VNM","low","solar","full",44,15.126,0.864,5.216,FALSE,FALSE
-"labour_usd_hour VNM","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour VNM","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour VNM","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour VNM","high","solar","full",44,15.114,0.864,5.391,FALSE,FALSE
-"labour_usd_hour MYS","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour MYS","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour MYS","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour MYS","low","solar","full",44,15.134,0.864,5.306,FALSE,FALSE
-"labour_usd_hour MYS","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour MYS","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour MYS","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour MYS","high","solar","full",44,15.115,0.864,5.306,FALSE,FALSE
-"labour_usd_hour IDN","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"labour_usd_hour IDN","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"labour_usd_hour IDN","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"labour_usd_hour IDN","low","solar","full",44,15.149,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh CHN","low","batteries","location_only",10,12.668,0.4,11.381,TRUE,FALSE
-"electricity_usd_mwh CHN","low","solar","location_only",44,13.056,0.818,2.96,FALSE,FALSE
-"electricity_usd_mwh CHN","low","batteries","full",10,19.024,0.1,15.706,TRUE,FALSE
-"electricity_usd_mwh CHN","low","solar","full",44,31.842,0.727,26.196,FALSE,FALSE
-"electricity_usd_mwh CHN","high","batteries","location_only",10,6.791,0.7,6.032,TRUE,TRUE
-"electricity_usd_mwh CHN","high","solar","location_only",44,22.757,0.455,-22.757,FALSE,FALSE
-"electricity_usd_mwh CHN","high","batteries","full",10,9.811,0.4,9.018,TRUE,FALSE
-"electricity_usd_mwh CHN","high","solar","full",44,14.511,0.841,-0.572,FALSE,FALSE
-"electricity_usd_mwh USA","low","batteries","location_only",10,7.488,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh USA","low","solar","location_only",44,18.899,0.545,-18.899,FALSE,FALSE
-"electricity_usd_mwh USA","low","batteries","full",10,11.297,0.3,10.355,TRUE,FALSE
-"electricity_usd_mwh USA","low","solar","full",44,14.104,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh USA","high","batteries","location_only",10,7.568,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh USA","high","solar","location_only",44,18.187,0.545,-18.187,FALSE,FALSE
-"electricity_usd_mwh USA","high","batteries","full",10,11.377,0.3,10.435,TRUE,FALSE
-"electricity_usd_mwh USA","high","solar","full",44,15.414,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh EU","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh EU","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"electricity_usd_mwh EU","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh EU","low","solar","full",44,15.267,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh EU","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh EU","high","solar","location_only",44,18.187,0.614,-18.187,FALSE,FALSE
-"electricity_usd_mwh EU","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh EU","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh DEU","low","batteries","location_only",10,7.293,0.7,6.663,TRUE,TRUE
-"electricity_usd_mwh DEU","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"electricity_usd_mwh DEU","low","batteries","full",10,11.359,0.3,10.28,TRUE,FALSE
-"electricity_usd_mwh DEU","low","solar","full",44,15.12,0.864,4.586,FALSE,FALSE
-"electricity_usd_mwh DEU","high","batteries","location_only",10,8.101,0.6,7.231,TRUE,FALSE
-"electricity_usd_mwh DEU","high","solar","location_only",44,17.049,0.545,-14.894,FALSE,FALSE
-"electricity_usd_mwh DEU","high","batteries","full",10,11.931,0.3,11.362,TRUE,FALSE
-"electricity_usd_mwh DEU","high","solar","full",44,17.05,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh KOR","low","batteries","location_only",10,7.55,0.7,6.845,TRUE,TRUE
-"electricity_usd_mwh KOR","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"electricity_usd_mwh KOR","low","batteries","full",10,11.107,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh KOR","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh AUS","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh AUS","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"electricity_usd_mwh AUS","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh AUS","low","solar","full",44,15.12,0.886,5.306,FALSE,FALSE
-"electricity_usd_mwh AUS","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh AUS","high","solar","location_only",44,18.187,0.568,-18.187,FALSE,FALSE
-"electricity_usd_mwh AUS","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh AUS","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh AUS polysilicon","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh AUS polysilicon","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"electricity_usd_mwh AUS polysilicon","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh AUS polysilicon","low","solar","full",44,13.367,0.886,5.306,FALSE,FALSE
-"electricity_usd_mwh AUS polysilicon","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh AUS polysilicon","high","solar","location_only",44,18.341,0.568,-18.341,FALSE,FALSE
-"electricity_usd_mwh AUS polysilicon","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh AUS polysilicon","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh IND","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh IND","high","solar","location_only",44,12.281,0.659,-10.605,FALSE,FALSE
-"electricity_usd_mwh IND","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh IND","high","solar","full",44,17.474,0.841,10.007,FALSE,FALSE
-"electricity_usd_mwh VNM","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh VNM","low","solar","location_only",44,18.341,0.523,-18.341,FALSE,FALSE
-"electricity_usd_mwh VNM","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh VNM","low","solar","full",44,15.521,0.886,4.664,FALSE,FALSE
-"electricity_usd_mwh VNM","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh VNM","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"electricity_usd_mwh VNM","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh VNM","high","solar","full",44,14.909,0.864,6.049,FALSE,FALSE
-"electricity_usd_mwh MYS","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh MYS","low","solar","location_only",44,18.341,0.523,-18.341,FALSE,FALSE
-"electricity_usd_mwh MYS","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh MYS","low","solar","full",44,16.434,0.864,5.306,FALSE,FALSE
-"electricity_usd_mwh IDN","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"electricity_usd_mwh IDN","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"electricity_usd_mwh IDN","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"electricity_usd_mwh IDN","high","solar","full",44,15.363,0.864,5.306,FALSE,FALSE
-"wacc CHN","low","batteries","location_only",10,8.061,0.7,7.439,TRUE,TRUE
-"wacc CHN","low","solar","location_only",44,17.234,0.568,-17.234,FALSE,FALSE
-"wacc CHN","low","batteries","full",10,12.436,0.2,11.301,TRUE,FALSE
-"wacc CHN","low","solar","full",44,16.247,0.841,8.355,FALSE,FALSE
-"wacc CHN","high","batteries","location_only",10,7.1,0.7,6.463,TRUE,TRUE
-"wacc CHN","high","solar","location_only",44,19.669,0.5,-19.669,FALSE,FALSE
-"wacc CHN","high","batteries","full",10,10.41,0.4,9.638,TRUE,FALSE
-"wacc CHN","high","solar","full",44,14.315,0.886,3.808,FALSE,FALSE
-"wacc USA","low","batteries","location_only",10,7.331,0.7,6.92,TRUE,TRUE
-"wacc USA","low","solar","location_only",44,18.965,0.545,-18.965,FALSE,FALSE
-"wacc USA","low","batteries","full",10,10.969,0.4,10.027,TRUE,FALSE
-"wacc USA","low","solar","full",44,13.367,0.864,5.306,FALSE,FALSE
-"wacc USA","high","batteries","location_only",10,7.81,0.7,6.92,TRUE,TRUE
-"wacc USA","high","solar","location_only",44,18.119,0.545,-18.119,FALSE,FALSE
-"wacc USA","high","batteries","full",10,11.822,0.3,10.811,TRUE,FALSE
-"wacc USA","high","solar","full",44,15.744,0.864,6.062,FALSE,FALSE
-"wacc EU","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc EU","low","solar","location_only",44,18.341,0.523,-18.341,FALSE,FALSE
-"wacc EU","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc EU","low","solar","full",44,17.05,0.864,5.306,FALSE,FALSE
-"wacc EU","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc EU","high","solar","location_only",44,18.341,0.568,-18.341,FALSE,FALSE
-"wacc EU","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc EU","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"wacc DEU","low","batteries","location_only",10,7.325,0.7,6.695,TRUE,TRUE
-"wacc DEU","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc DEU","low","batteries","full",10,11.359,0.3,10.28,TRUE,FALSE
-"wacc DEU","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"wacc DEU","high","batteries","location_only",10,7.811,0.7,7.181,TRUE,TRUE
-"wacc DEU","high","solar","location_only",44,18.187,0.545,-18.187,FALSE,FALSE
-"wacc DEU","high","batteries","full",10,11.359,0.3,10.855,TRUE,FALSE
-"wacc DEU","high","solar","full",44,15.401,0.864,5.306,FALSE,FALSE
-"wacc KOR","low","batteries","location_only",10,7.55,0.7,6.683,TRUE,TRUE
-"wacc KOR","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc KOR","low","batteries","full",10,10.812,0.3,10.263,TRUE,FALSE
-"wacc KOR","low","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"wacc KOR","high","batteries","location_only",10,7.55,0.7,7.19,TRUE,TRUE
-"wacc KOR","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc KOR","high","batteries","full",10,11.981,0.2,10.746,TRUE,FALSE
-"wacc KOR","high","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"wacc AUS","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc AUS","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc AUS","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc AUS","low","solar","full",44,14.104,0.886,5.306,FALSE,FALSE
-"wacc IND","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc IND","low","solar","location_only",44,19.367,0.545,-19.367,FALSE,FALSE
-"wacc IND","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc IND","low","solar","full",44,15.12,0.795,5.306,FALSE,FALSE
-"wacc IND","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc IND","high","solar","location_only",44,17.66,0.545,-17.66,FALSE,FALSE
-"wacc IND","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc IND","high","solar","full",44,13.465,0.864,6.808,FALSE,FALSE
-"wacc VNM","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc VNM","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc VNM","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc VNM","low","solar","full",44,14.39,0.886,4.514,FALSE,FALSE
-"wacc VNM","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc VNM","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc VNM","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc VNM","high","solar","full",44,15.419,0.864,7.111,FALSE,FALSE
-"wacc MYS","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc MYS","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc MYS","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc MYS","low","solar","full",44,15.499,0.864,5.306,FALSE,FALSE
-"wacc MYS","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc MYS","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc MYS","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc MYS","high","solar","full",44,15.329,0.864,5.306,FALSE,FALSE
-"wacc IDN","low","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc IDN","low","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc IDN","low","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc IDN","low","solar","full",44,15.53,0.864,5.306,FALSE,FALSE
-"wacc IDN","high","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"wacc IDN","high","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"wacc IDN","high","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"wacc IDN","high","solar","full",44,15.364,0.864,5.306,FALSE,FALSE
-"battery cell cost breakdown","nickel cell","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"battery cell cost breakdown","nickel cell","solar","location_only",44,18.341,0.545,-18.341,FALSE,FALSE
-"battery cell cost breakdown","nickel cell","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"battery cell cost breakdown","nickel cell","solar","full",44,15.12,0.864,5.306,FALSE,FALSE
-"comparisons that share a source","set aside","batteries","location_only",10,7.55,0.7,6.92,TRUE,TRUE
-"comparisons that share a source","set aside","solar","location_only",39,18.384,0.564,-18.384,FALSE,FALSE
-"comparisons that share a source","set aside","batteries","full",10,11.359,0.3,10.417,TRUE,FALSE
-"comparisons that share a source","set aside","solar","full",39,12.875,0.923,3.387,FALSE,FALSE
+"none","as set","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"none","as set","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"none","as set","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"none","as set","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"plant_cost solar USA","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar USA","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar USA","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar USA","low","solar","full",45,12.92,0.867,5.007,FALSE,FALSE
+"plant_cost solar USA","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar USA","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar USA","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar USA","high","solar","full",45,17.674,0.867,8.011,FALSE,FALSE
+"plant_cost solar EU","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar EU","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar EU","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar EU","low","solar","full",45,17.674,0.867,4.164,FALSE,FALSE
+"plant_cost solar EU","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar EU","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar EU","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar EU","high","solar","full",45,18.521,0.867,8.945,FALSE,FALSE
+"plant_cost solar IND","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar IND","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar IND","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar IND","low","solar","full",45,18.335,0.8,5.604,FALSE,FALSE
+"plant_cost solar IND","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar IND","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar IND","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar IND","high","solar","full",45,15.046,0.889,8.945,FALSE,FALSE
+"plant_cost solar emerging","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar emerging","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar emerging","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar emerging","low","solar","full",45,16.426,0.911,2.591,FALSE,FALSE
+"plant_cost solar emerging","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost solar emerging","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost solar emerging","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"plant_cost solar emerging","high","solar","full",45,19.34,0.8,9.742,FALSE,FALSE
+"plant_cost batteries USA","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost batteries USA","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost batteries USA","low","batteries","full",11,9.869,0.545,9.594,TRUE,FALSE
+"plant_cost batteries USA","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"plant_cost batteries USA","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost batteries USA","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost batteries USA","high","batteries","full",11,11.753,0.364,9.869,TRUE,FALSE
+"plant_cost batteries USA","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"plant_cost batteries EU","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost batteries EU","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost batteries EU","low","batteries","full",11,10.966,0.364,9.594,TRUE,FALSE
+"plant_cost batteries EU","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"plant_cost batteries EU","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost batteries EU","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost batteries EU","high","batteries","full",11,11.265,0.273,11.106,TRUE,FALSE
+"plant_cost batteries EU","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"plant_cost batteries advanced","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost batteries advanced","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost batteries advanced","low","batteries","full",11,9.869,0.364,8.432,TRUE,FALSE
+"plant_cost batteries advanced","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"plant_cost batteries advanced","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"plant_cost batteries advanced","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"plant_cost batteries advanced","high","batteries","full",11,11.11,0.273,10.966,TRUE,FALSE
+"plant_cost batteries advanced","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"materials polysilicon advanced","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials polysilicon advanced","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials polysilicon advanced","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials polysilicon advanced","low","solar","full",45,14.489,0.867,5.604,FALSE,FALSE
+"materials polysilicon emerging","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials polysilicon emerging","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials polysilicon emerging","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials polysilicon emerging","high","solar","full",45,16.426,0.867,7.545,FALSE,FALSE
+"materials wafer advanced","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials wafer advanced","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials wafer advanced","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials wafer advanced","low","solar","full",45,17.383,0.867,5.604,FALSE,FALSE
+"materials wafer advanced","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials wafer advanced","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials wafer advanced","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials wafer advanced","high","solar","full",45,17.674,0.867,5.604,FALSE,FALSE
+"materials wafer emerging","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials wafer emerging","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials wafer emerging","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials wafer emerging","low","solar","full",45,16.426,0.889,5.604,FALSE,FALSE
+"materials wafer emerging","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials wafer emerging","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials wafer emerging","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials wafer emerging","high","solar","full",45,16.426,0.867,8.519,FALSE,FALSE
+"materials pv-cell emerging","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials pv-cell emerging","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials pv-cell emerging","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials pv-cell emerging","low","solar","full",45,16.426,0.844,5.604,FALSE,FALSE
+"materials pv-cell emerging","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials pv-cell emerging","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials pv-cell emerging","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials pv-cell emerging","high","solar","full",45,17.674,0.822,8.12,FALSE,FALSE
+"materials module-assembly advanced","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials module-assembly advanced","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials module-assembly advanced","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials module-assembly advanced","low","solar","full",45,12.875,0.889,5.007,FALSE,FALSE
+"materials module-assembly emerging","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials module-assembly emerging","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials module-assembly emerging","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials module-assembly emerging","low","solar","full",45,16.502,0.822,5.007,FALSE,FALSE
+"materials module-assembly emerging","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials module-assembly emerging","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials module-assembly emerging","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"materials module-assembly emerging","high","solar","full",45,17.447,0.778,10.272,FALSE,FALSE
+"materials battery-cells EU","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials battery-cells EU","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials battery-cells EU","high","batteries","full",11,10.966,0.273,10.469,TRUE,FALSE
+"materials battery-cells EU","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"materials anode EU","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"materials anode EU","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"materials anode EU","high","batteries","full",11,10.966,0.273,9.869,TRUE,FALSE
+"materials anode EU","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"yield battery-cells *","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"yield battery-cells *","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"yield battery-cells *","low","batteries","full",11,11.753,0.273,10.966,TRUE,FALSE
+"yield battery-cells *","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"staffing * *","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"staffing * *","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"staffing * *","low","batteries","full",11,9.499,0.727,5.589,TRUE,TRUE
+"staffing * *","low","solar","full",45,12.154,0.889,4.843,FALSE,FALSE
+"staffing * *","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"staffing * *","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"staffing * *","high","batteries","full",11,18.704,0.091,18.327,TRUE,FALSE
+"staffing * *","high","solar","full",45,18.01,0.867,9.085,FALSE,FALSE
+"life * *","low","batteries","location_only",11,7.971,0.727,6.652,TRUE,TRUE
+"life * *","low","solar","location_only",45,18.599,0.556,-18.599,FALSE,FALSE
+"life * *","low","batteries","full",11,11.162,0.364,10.149,TRUE,FALSE
+"life * *","low","solar","full",45,15.24,0.867,4.931,FALSE,FALSE
+"heat_share battery-cells *","low","batteries","location_only",11,7.53,0.727,6.601,TRUE,TRUE
+"heat_share battery-cells *","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"heat_share battery-cells *","low","batteries","full",11,10.966,0.273,9.869,TRUE,FALSE
+"heat_share battery-cells *","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour CHN","low","batteries","location_only",11,12.626,0.455,9.841,TRUE,FALSE
+"labour_usd_hour CHN","low","solar","location_only",45,17.591,0.711,-8.895,FALSE,FALSE
+"labour_usd_hour CHN","low","batteries","full",11,15.73,0.091,15.587,TRUE,FALSE
+"labour_usd_hour CHN","low","solar","full",45,17.266,0.867,8.706,FALSE,FALSE
+"labour_usd_hour CHN","high","batteries","location_only",11,5.601,0.818,4.574,TRUE,TRUE
+"labour_usd_hour CHN","high","solar","location_only",45,18.541,0.556,-18.541,FALSE,FALSE
+"labour_usd_hour CHN","high","batteries","full",11,8.706,0.455,8.057,TRUE,FALSE
+"labour_usd_hour CHN","high","solar","full",45,14.516,0.889,5.368,FALSE,FALSE
+"labour_usd_hour USA","low","batteries","location_only",11,7.239,0.727,6.601,TRUE,TRUE
+"labour_usd_hour USA","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"labour_usd_hour USA","low","batteries","full",11,10.334,0.455,9.869,TRUE,FALSE
+"labour_usd_hour USA","low","solar","full",45,15.294,0.867,5.604,FALSE,FALSE
+"labour_usd_hour USA","high","batteries","location_only",11,8.115,0.727,6.601,TRUE,TRUE
+"labour_usd_hour USA","high","solar","location_only",45,14.067,0.644,-14.067,FALSE,FALSE
+"labour_usd_hour USA","high","batteries","full",11,11.753,0.364,9.869,TRUE,FALSE
+"labour_usd_hour USA","high","solar","full",45,17.674,0.867,5.604,FALSE,FALSE
+"labour_usd_hour EU","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"labour_usd_hour EU","low","solar","location_only",45,18.297,0.556,-18.297,FALSE,FALSE
+"labour_usd_hour EU","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour EU","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour DEU","low","batteries","location_only",11,7.861,0.727,6.156,TRUE,TRUE
+"labour_usd_hour DEU","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"labour_usd_hour DEU","low","batteries","full",11,10.966,0.364,9.594,TRUE,FALSE
+"labour_usd_hour DEU","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour DEU","high","batteries","location_only",11,8.115,0.727,6.601,TRUE,TRUE
+"labour_usd_hour DEU","high","solar","location_only",45,18.14,0.578,-18.14,FALSE,FALSE
+"labour_usd_hour DEU","high","batteries","full",11,11.155,0.364,10.966,TRUE,FALSE
+"labour_usd_hour DEU","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour KOR","low","batteries","location_only",11,7.861,0.727,5.783,TRUE,TRUE
+"labour_usd_hour KOR","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"labour_usd_hour KOR","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour KOR","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour KOR","high","batteries","location_only",11,7.861,0.727,6.92,TRUE,TRUE
+"labour_usd_hour KOR","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"labour_usd_hour KOR","high","batteries","full",11,10.966,0.364,9.913,TRUE,FALSE
+"labour_usd_hour KOR","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour AUS","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"labour_usd_hour AUS","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"labour_usd_hour AUS","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour AUS","low","solar","full",45,16.426,0.889,5.604,FALSE,FALSE
+"labour_usd_hour AUS","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"labour_usd_hour AUS","high","solar","location_only",45,18.297,0.6,-18.297,FALSE,FALSE
+"labour_usd_hour AUS","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour AUS","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour IND","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"labour_usd_hour IND","low","solar","location_only",45,18.411,0.578,-18.411,FALSE,FALSE
+"labour_usd_hour IND","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour IND","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour IND","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"labour_usd_hour IND","high","solar","location_only",45,18.163,0.578,-18.163,FALSE,FALSE
+"labour_usd_hour IND","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour IND","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"labour_usd_hour VNM","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"labour_usd_hour VNM","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"labour_usd_hour VNM","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour VNM","low","solar","full",45,16.426,0.867,5.463,FALSE,FALSE
+"labour_usd_hour VNM","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"labour_usd_hour VNM","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"labour_usd_hour VNM","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"labour_usd_hour VNM","high","solar","full",45,16.426,0.867,5.739,FALSE,FALSE
+"electricity_usd_mwh CHN","low","batteries","location_only",11,12.499,0.455,10.263,TRUE,FALSE
+"electricity_usd_mwh CHN","low","solar","location_only",45,13.284,0.822,3.315,FALSE,FALSE
+"electricity_usd_mwh CHN","low","batteries","full",11,18.52,0.091,13.657,TRUE,FALSE
+"electricity_usd_mwh CHN","low","solar","full",45,32.124,0.733,26.368,FALSE,FALSE
+"electricity_usd_mwh CHN","high","batteries","location_only",11,7.346,0.727,5.827,TRUE,TRUE
+"electricity_usd_mwh CHN","high","solar","location_only",45,22.525,0.489,-22.525,FALSE,FALSE
+"electricity_usd_mwh CHN","high","batteries","full",11,9.171,0.455,8.865,TRUE,FALSE
+"electricity_usd_mwh CHN","high","solar","full",45,14.735,0.844,1.723,FALSE,FALSE
+"electricity_usd_mwh USA","low","batteries","location_only",11,7.736,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh USA","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"electricity_usd_mwh USA","low","batteries","full",11,10.841,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh USA","low","solar","full",45,14.395,0.867,5.604,FALSE,FALSE
+"electricity_usd_mwh USA","high","batteries","location_only",11,7.897,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh USA","high","solar","location_only",45,18.077,0.578,-18.077,FALSE,FALSE
+"electricity_usd_mwh USA","high","batteries","full",11,11.002,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh USA","high","solar","full",45,17.014,0.867,5.604,FALSE,FALSE
+"electricity_usd_mwh EU","high","batteries","location_only",11,7.239,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh EU","high","solar","location_only",45,18.297,0.644,-18.077,FALSE,FALSE
+"electricity_usd_mwh EU","high","batteries","full",11,10.966,0.273,9.869,TRUE,FALSE
+"electricity_usd_mwh EU","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"electricity_usd_mwh DEU","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh DEU","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"electricity_usd_mwh DEU","low","batteries","full",11,10.966,0.364,9.594,TRUE,FALSE
+"electricity_usd_mwh DEU","low","solar","full",45,16.426,0.867,5.007,FALSE,FALSE
+"electricity_usd_mwh DEU","high","batteries","location_only",11,8.115,0.636,6.601,TRUE,FALSE
+"electricity_usd_mwh DEU","high","solar","location_only",45,16.022,0.578,-11.712,FALSE,FALSE
+"electricity_usd_mwh DEU","high","batteries","full",11,11.753,0.364,10.971,TRUE,FALSE
+"electricity_usd_mwh DEU","high","solar","full",45,17.674,0.867,5.604,FALSE,FALSE
+"electricity_usd_mwh KOR","low","batteries","location_only",11,7.861,0.727,6.45,TRUE,TRUE
+"electricity_usd_mwh KOR","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"electricity_usd_mwh KOR","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh KOR","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"electricity_usd_mwh AUS","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh AUS","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"electricity_usd_mwh AUS","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh AUS","low","solar","full",45,16.426,0.889,5.604,FALSE,FALSE
+"electricity_usd_mwh AUS","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh AUS","high","solar","location_only",45,18.077,0.6,-18.077,FALSE,FALSE
+"electricity_usd_mwh AUS","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh AUS","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"electricity_usd_mwh AUS polysilicon","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh AUS polysilicon","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"electricity_usd_mwh AUS polysilicon","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh AUS polysilicon","low","solar","full",45,13.814,0.889,5.604,FALSE,FALSE
+"electricity_usd_mwh AUS polysilicon","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh AUS polysilicon","high","solar","location_only",45,18.297,0.6,-18.297,FALSE,FALSE
+"electricity_usd_mwh AUS polysilicon","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh AUS polysilicon","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"electricity_usd_mwh IND","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh IND","high","solar","location_only",45,12.229,0.689,-9.587,FALSE,FALSE
+"electricity_usd_mwh IND","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh IND","high","solar","full",45,18.521,0.844,10.272,FALSE,FALSE
+"electricity_usd_mwh VNM","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh VNM","low","solar","location_only",45,18.297,0.556,-18.297,FALSE,FALSE
+"electricity_usd_mwh VNM","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh VNM","low","solar","full",45,16.384,0.889,5.165,FALSE,FALSE
+"electricity_usd_mwh VNM","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh VNM","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"electricity_usd_mwh VNM","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh VNM","high","solar","full",45,16.426,0.867,6.275,FALSE,FALSE
+"electricity_usd_mwh MYS","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"electricity_usd_mwh MYS","low","solar","location_only",45,18.297,0.556,-18.297,FALSE,FALSE
+"electricity_usd_mwh MYS","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"electricity_usd_mwh MYS","low","solar","full",45,16.443,0.867,5.604,FALSE,FALSE
+"heat_usd_mwh CHN","low","batteries","location_only",11,7.798,0.727,6.601,TRUE,TRUE
+"heat_usd_mwh CHN","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"heat_usd_mwh CHN","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"heat_usd_mwh CHN","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"wacc CHN","low","batteries","location_only",11,8.115,0.727,7.135,TRUE,TRUE
+"wacc CHN","low","solar","location_only",45,16.906,0.6,-16.906,FALSE,FALSE
+"wacc CHN","low","batteries","full",11,11.888,0.273,10.715,TRUE,FALSE
+"wacc CHN","low","solar","full",45,17.375,0.844,8.656,FALSE,FALSE
+"wacc CHN","high","batteries","location_only",11,7.404,0.727,6.131,TRUE,TRUE
+"wacc CHN","high","solar","location_only",45,19.653,0.533,-19.653,FALSE,FALSE
+"wacc CHN","high","batteries","full",11,10.153,0.455,9.124,TRUE,FALSE
+"wacc CHN","high","solar","full",45,14.46,0.889,4.884,FALSE,FALSE
+"wacc USA","low","batteries","location_only",11,7.423,0.727,6.601,TRUE,TRUE
+"wacc USA","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"wacc USA","low","batteries","full",11,10.186,0.455,9.869,TRUE,FALSE
+"wacc USA","low","solar","full",45,13.814,0.867,5.604,FALSE,FALSE
+"wacc USA","high","batteries","location_only",11,8.115,0.727,6.601,TRUE,TRUE
+"wacc USA","high","solar","location_only",45,18.077,0.578,-18.077,FALSE,FALSE
+"wacc USA","high","batteries","full",11,11.753,0.364,9.869,TRUE,FALSE
+"wacc USA","high","solar","full",45,17.674,0.867,6.52,FALSE,FALSE
+"wacc EU","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc EU","low","solar","location_only",45,18.297,0.556,-18.297,FALSE,FALSE
+"wacc EU","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"wacc EU","low","solar","full",45,17.674,0.867,5.604,FALSE,FALSE
+"wacc EU","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc EU","high","solar","location_only",45,18.297,0.6,-18.297,FALSE,FALSE
+"wacc EU","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"wacc EU","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"wacc DEU","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc DEU","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"wacc DEU","low","batteries","full",11,10.966,0.364,9.594,TRUE,FALSE
+"wacc DEU","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"wacc DEU","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc DEU","high","solar","location_only",45,18.077,0.578,-18.077,FALSE,FALSE
+"wacc DEU","high","batteries","full",11,10.966,0.364,10.745,TRUE,FALSE
+"wacc DEU","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"wacc KOR","low","batteries","location_only",11,7.861,0.727,6.126,TRUE,TRUE
+"wacc KOR","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"wacc KOR","low","batteries","full",11,10.658,0.364,9.869,TRUE,FALSE
+"wacc KOR","low","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"wacc KOR","high","batteries","location_only",11,7.861,0.727,7.14,TRUE,TRUE
+"wacc KOR","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"wacc KOR","high","batteries","full",11,10.966,0.273,10.526,TRUE,FALSE
+"wacc KOR","high","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"wacc AUS","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc AUS","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"wacc AUS","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"wacc AUS","low","solar","full",45,14.393,0.889,5.604,FALSE,FALSE
+"wacc IND","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc IND","low","solar","location_only",45,18.886,0.578,-18.886,FALSE,FALSE
+"wacc IND","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"wacc IND","low","solar","full",45,16.426,0.8,5.604,FALSE,FALSE
+"wacc IND","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc IND","high","solar","location_only",45,17.626,0.578,-17.626,FALSE,FALSE
+"wacc IND","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"wacc IND","high","solar","full",45,13.814,0.867,8.011,FALSE,FALSE
+"wacc VNM","low","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc VNM","low","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"wacc VNM","low","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"wacc VNM","low","solar","full",45,14.735,0.889,4.863,FALSE,FALSE
+"wacc VNM","high","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"wacc VNM","high","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"wacc VNM","high","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"wacc VNM","high","solar","full",45,16.426,0.867,7.853,FALSE,FALSE
+"battery cell cost breakdown","nickel cell","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"battery cell cost breakdown","nickel cell","solar","location_only",45,18.297,0.578,-18.297,FALSE,FALSE
+"battery cell cost breakdown","nickel cell","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"battery cell cost breakdown","nickel cell","solar","full",45,16.426,0.867,5.604,FALSE,FALSE
+"comparisons that share a source","set aside","batteries","location_only",11,7.861,0.727,6.601,TRUE,TRUE
+"comparisons that share a source","set aside","solar","location_only",40,18.341,0.6,-18.341,FALSE,FALSE
+"comparisons that share a source","set aside","batteries","full",11,10.966,0.364,9.869,TRUE,FALSE
+"comparisons that share a source","set aside","solar","full",40,12.897,0.925,3.776,FALSE,FALSE

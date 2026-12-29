@@ -29,7 +29,7 @@ write_out <- function(d, name) {
 comparisons <- do.call(rbind, lapply(CM_VERSIONS, function(v) {
   d <- all_d[all_d$has_model, ]
   d$version <- v
-  d$estimate <- vapply(seq_len(nrow(d)), function(i) cm_gap(m$shares, cfg$products[[d$product[i]]], unlist(cfg$matching$economies[[d$economy[i]]]), m$ratios_for(v)), numeric(1))
+  d$estimate <- cm_estimates(d, m$shares, cfg, m$ratios_for(v))
   d
 }))
 comparisons$simple_rule <- cm_simple_rule(all_d)[match(comparisons$row_id, all_d$row_id)]
@@ -46,12 +46,7 @@ summary <- do.call(rbind, lapply(CM_VERSIONS, function(v) do.call(rbind, lapply(
 }))))
 
 sec <- m$secondary
-sec$estimate <- vapply(seq_len(nrow(sec)), function(i) {
-  ratios <- m$ratios_for(sec$version[i]); pr <- cfg$products[[sec$product[i]]]; eco <- strsplit(sec$economies[i], " ")[[1]]
-  if (sec$kind[i] == "gap") return(cm_gap(m$shares, pr, eco, ratios))
-  if (sec$kind[i] == "gap_parts_at_china_price") return(cm_gap_parts_at_china_price(m$shares, pr, eco, ratios))
-  mean(vapply(eco, function(e) sum(cm_causes(m$shares, pr, e, ratios)[strsplit(sec$cause[i], "+", fixed = TRUE)[[1]]]), numeric(1)))
-}, numeric(1))
+sec$estimate <- cm_side_checks(sec, m$shares, cfg, m$ratios_for)
 
 num <- function(d) { i <- vapply(d, is.double, logical(1)); d[i] <- lapply(d[i], round, 3); d }
 write_out(num(summary), "test_summary.csv")

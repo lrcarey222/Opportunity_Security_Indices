@@ -1,123 +1,127 @@
 "version","row_id","product_group","product","group","economy","publisher","independent","published","estimate","simple_rule"
 "location_only","CELL-STF-USA","batteries","battery-cells","USA","United States","stanford_batteries",TRUE,14.335,31.647,77.792
-"location_only","CELL-STF-DEU","batteries","battery-cells","EUR","Germany","stanford_batteries",TRUE,28.214,47.285,72.91
+"location_only","CELL-STF-DEU","batteries","battery-cells","EUR","Germany","stanford_batteries",TRUE,28.214,47.285,70.107
 "location_only","CELL-STF-KOR","batteries","battery-cells","KOR","Korea","stanford_batteries",TRUE,6.541,24.057,2.386
 "location_only","CELL-IEA26-USA","batteries","battery-cells","USA","United States","iea_etp_2026",FALSE,48.949,31.647,77.792
-"location_only","CELL-IEA26-EU","batteries","battery-cells","EUR","European Union","iea_etp_2026",FALSE,51.952,32.198,72.91
+"location_only","CELL-IEA26-EU","batteries","battery-cells","EUR","European Union","iea_etp_2026",FALSE,51.952,32.198,70.107
 "location_only","CELL-IEA26-KOR","batteries","battery-cells","KOR","Korea","iea_etp_2026",FALSE,21.471,24.057,2.386
+"location_only","CELL-RB-EU","batteries","battery-cells","EUR","European Union","roland_berger",TRUE,45.455,37.34,70.107
 "location_only","PCAM-STF-USA","batteries","precursor","USA","United States","stanford_batteries",TRUE,4.437,12.298,76.678
-"location_only","PCAM-STF-DEU","batteries","precursor","EUR","Germany","stanford_batteries",TRUE,10.548,17.788,72.675
+"location_only","PCAM-STF-DEU","batteries","precursor","EUR","Germany","stanford_batteries",TRUE,10.548,17.788,68.535
 "location_only","PCAM-STF-KOR","batteries","precursor","KOR","Korea","stanford_batteries",TRUE,2.512,9.112,10.091
 "location_only","CAM-STF-USA","batteries","cathode","USA","United States","stanford_batteries",TRUE,5.716,3.968,76.603
-"location_only","CAM-STF-DEU","batteries","cathode","EUR","Germany","stanford_batteries",TRUE,11.204,13.614,72.628
+"location_only","CAM-STF-DEU","batteries","cathode","EUR","Germany","stanford_batteries",TRUE,11.204,13.614,68.495
 "location_only","CAM-STF-KOR","batteries","cathode","KOR","Korea","stanford_batteries",TRUE,2.261,7.323,10.175
 "location_only","SGR-STG-USA","batteries","anode-synthetic","USA","United States","stanford_graphite",TRUE,127.778,15.476,69.422
 "location_only","POLY-IEA26-USA","solar","polysilicon","USA","United States","iea_etp_2026",FALSE,15,8.137,74.005
 "location_only","POLY-NLR-USA","solar","polysilicon","USA","United States","nlr_solar",TRUE,140,8.137,74.005
-"location_only","POLY-NLR-EUR","solar","polysilicon","EUR","Europe","nlr_solar",TRUE,100,42.248,64.925
+"location_only","POLY-NLR-EUR","solar","polysilicon","EUR","Europe","nlr_solar",TRUE,100,42.248,61.543
 "location_only","POLY-NLR-SEA","solar","polysilicon","SEA","ASEAN","nlr_solar",TRUE,30,7.352,1.594
 "location_only","POLY-IRE-USA","solar","polysilicon","USA","United States","irena_solar",TRUE,42.878,8.137,74.005
-"location_only","POLY-IRE-DEU","solar","polysilicon","EUR","Germany","irena_solar",TRUE,83.974,60.663,64.925
+"location_only","POLY-IRE-DEU","solar","polysilicon","EUR","Germany","irena_solar",TRUE,83.974,60.663,61.543
 "location_only","POLY-IRE-IND","solar","polysilicon","IND","India","irena_solar",TRUE,21.16,1.284,14.31
 "location_only","POLY-IRE-VNM","solar","polysilicon","SEA","Viet Nam","irena_solar",TRUE,6.532,2.288,1.594
 "location_only","POLY-IRE-AUS","solar","polysilicon","AUS","Australia","irena_solar",TRUE,41.294,9.189,47.328
 "location_only","WAF-NLR-USA","solar","wafer","USA","United States","nlr_solar",TRUE,161.111,22.546,67.675
-"location_only","WAF-NLR-EUR","solar","wafer","EUR","Europe","nlr_solar",TRUE,116.667,48.977,63.114
+"location_only","WAF-NLR-EUR","solar","wafer","EUR","Europe","nlr_solar",TRUE,116.667,48.977,59.974
 "location_only","WAF-NLR-IND","solar","wafer","IND","India","nlr_solar",TRUE,30.556,0.695,13.835
 "location_only","WAF-NLR-SEA","solar","wafer","SEA","ASEAN","nlr_solar",TRUE,5.556,6.232,5.811
 "location_only","WAF-IRE-USA","solar","wafer","USA","United States","irena_solar",TRUE,64.045,22.546,67.675
-"location_only","WAF-IRE-DEU","solar","wafer","EUR","Germany","irena_solar",TRUE,90.842,70.399,63.114
+"location_only","WAF-IRE-DEU","solar","wafer","EUR","Germany","irena_solar",TRUE,90.842,70.399,59.974
 "location_only","WAF-IRE-IND","solar","wafer","IND","India","irena_solar",TRUE,8.717,0.695,13.835
 "location_only","WAF-IRE-VNM","solar","wafer","SEA","Viet Nam","irena_solar",TRUE,-2.759,2.888,5.811
 "location_only","WAF-IRE-AUS","solar","wafer","AUS","Australia","irena_solar",TRUE,61.608,39.011,42.25
 "location_only","PVC-NLR-USA","solar","pv-cell","USA","United States","nlr_solar",TRUE,143.59,43.336,68.787
-"location_only","PVC-NLR-EUR","solar","pv-cell","EUR","Europe","nlr_solar",TRUE,102.564,51.934,65.559
+"location_only","PVC-NLR-EUR","solar","pv-cell","EUR","Europe","nlr_solar",TRUE,102.564,51.934,62.093
 "location_only","PVC-NLR-IND","solar","pv-cell","IND","India","nlr_solar",TRUE,17.949,-2.861,15.684
 "location_only","PVC-NLR-SEA","solar","pv-cell","SEA","ASEAN","nlr_solar",TRUE,0,0.853,6.195
 "location_only","PVC-IRE-USA","solar","pv-cell","USA","United States","irena_solar",TRUE,63.779,43.336,68.787
-"location_only","PVC-IRE-DEU","solar","pv-cell","EUR","Germany","irena_solar",TRUE,73.163,76.038,65.559
+"location_only","PVC-IRE-DEU","solar","pv-cell","EUR","Germany","irena_solar",TRUE,73.163,76.038,62.093
 "location_only","PVC-IRE-IND","solar","pv-cell","IND","India","irena_solar",TRUE,6.529,-2.861,15.684
 "location_only","PVC-IRE-VNM","solar","pv-cell","SEA","Viet Nam","irena_solar",TRUE,-0.273,-0.996,6.195
 "location_only","PVC-IRE-AUS","solar","pv-cell","AUS","Australia","irena_solar",TRUE,58.813,47.19,42.949
 "location_only","MODA-NLR-USA","solar","module-assembly","USA","United States","nlr_solar",TRUE,121.127,26.513,72.358
-"location_only","MODA-NLR-EUR","solar","module-assembly","EUR","Europe","nlr_solar",TRUE,97.183,27.988,69.352
+"location_only","MODA-NLR-EUR","solar","module-assembly","EUR","Europe","nlr_solar",TRUE,97.183,27.988,65.38
 "location_only","MODA-NLR-IND","solar","module-assembly","IND","India","nlr_solar",TRUE,15.493,-2.805,16.691
 "location_only","MODA-NLR-SEA","solar","module-assembly","SEA","ASEAN","nlr_solar",TRUE,8.451,-1.136,5.204
 "location_only","MODA-IRE-USA","solar","module-assembly","USA","United States","irena_solar",TRUE,29.097,26.513,72.358
-"location_only","MODA-IRE-DEU","solar","module-assembly","EUR","Germany","irena_solar",TRUE,29.228,41.561,69.352
+"location_only","MODA-IRE-DEU","solar","module-assembly","EUR","Germany","irena_solar",TRUE,29.228,41.561,65.38
 "location_only","MODA-IRE-IND","solar","module-assembly","IND","India","irena_solar",TRUE,0.929,-2.805,16.691
 "location_only","MODA-IRE-VNM","solar","module-assembly","SEA","Viet Nam","irena_solar",TRUE,-0.798,-2.428,5.204
 "location_only","MODA-IRE-AUS","solar","module-assembly","AUS","Australia","irena_solar",TRUE,26.656,26.684,50.988
 "location_only","MODC-IEA26-USAFULL","solar","module-chain","USA","United States","iea_etp_2026",FALSE,59.983,26.748,74.345
-"location_only","MODC-IEA26-EU","solar","module-chain","EUR","European Union","iea_etp_2026",FALSE,110.026,38.656,66.295
+"location_only","MODC-IEA26-EU","solar","module-chain","EUR","European Union","iea_etp_2026",FALSE,110.026,38.656,64.692
 "location_only","MODC-IEA26-IND","solar","module-chain","IND","India","iea_etp_2026",FALSE,26.068,-1.638,14.476
 "location_only","MODC-ISE-USA","solar","module-chain","USA","United States","ise_solar",TRUE,87.671,26.748,74.345
-"location_only","MODC-ISE-EUR","solar","module-chain","EUR","Europe","ise_solar",TRUE,65.068,38.656,66.295
+"location_only","MODC-ISE-EUR","solar","module-chain","EUR","Europe","ise_solar",TRUE,65.068,38.656,64.692
 "location_only","MODC-ISE-IND","solar","module-chain","IND","India","ise_solar",TRUE,16.438,-1.638,14.476
 "location_only","MODC-ISE-SEA","solar","module-chain","SEA","Southeast Asia","ise_solar",TRUE,2.74,1.751,5.838
 "location_only","MODC-IRE-USA","solar","module-chain","USA","United States","irena_solar",TRUE,45.132,26.748,74.345
-"location_only","MODC-IRE-DEU","solar","module-chain","EUR","Germany","irena_solar",TRUE,57.359,56.482,66.295
+"location_only","MODC-IRE-DEU","solar","module-chain","EUR","Germany","irena_solar",TRUE,57.359,56.482,64.692
 "location_only","MODC-IRE-IND","solar","module-chain","IND","India","irena_solar",TRUE,6.114,-1.638,14.476
 "location_only","MODC-IRE-VNM","solar","module-chain","SEA","Viet Nam","irena_solar",TRUE,-0.161,-0.552,5.838
 "location_only","MODC-IRE-AUS","solar","module-chain","AUS","Australia","irena_solar",TRUE,42.236,30.524,47.093
+"location_only","MODC-RB-EU","solar","module-chain","EUR","European Union","roland_berger",TRUE,33.668,43.942,64.692
 "full","CELL-STF-USA","batteries","battery-cells","USA","United States","stanford_batteries",TRUE,14.335,55.266,77.792
-"full","CELL-STF-DEU","batteries","battery-cells","EUR","Germany","stanford_batteries",TRUE,28.214,68.988,72.91
+"full","CELL-STF-DEU","batteries","battery-cells","EUR","Germany","stanford_batteries",TRUE,28.214,68.988,70.107
 "full","CELL-STF-KOR","batteries","battery-cells","KOR","Korea","stanford_batteries",TRUE,6.541,42.16,2.386
 "full","CELL-IEA26-USA","batteries","battery-cells","USA","United States","iea_etp_2026",FALSE,48.949,55.266,77.792
-"full","CELL-IEA26-EU","batteries","battery-cells","EUR","European Union","iea_etp_2026",FALSE,51.952,54.561,72.91
+"full","CELL-IEA26-EU","batteries","battery-cells","EUR","European Union","iea_etp_2026",FALSE,51.952,54.561,70.107
 "full","CELL-IEA26-KOR","batteries","battery-cells","KOR","Korea","iea_etp_2026",FALSE,21.471,42.16,2.386
+"full","CELL-RB-EU","batteries","battery-cells","EUR","European Union","roland_berger",TRUE,45.455,51.456,70.107
 "full","PCAM-STF-USA","batteries","precursor","USA","United States","stanford_batteries",TRUE,4.437,15.403,76.678
-"full","PCAM-STF-DEU","batteries","precursor","EUR","Germany","stanford_batteries",TRUE,10.548,20.417,72.675
+"full","PCAM-STF-DEU","batteries","precursor","EUR","Germany","stanford_batteries",TRUE,10.548,20.417,68.535
 "full","PCAM-STF-KOR","batteries","precursor","KOR","Korea","stanford_batteries",TRUE,2.512,12.105,10.091
 "full","CAM-STF-USA","batteries","cathode","USA","United States","stanford_batteries",TRUE,5.716,10.993,76.603
-"full","CAM-STF-DEU","batteries","cathode","EUR","Germany","stanford_batteries",TRUE,11.204,19.636,72.628
+"full","CAM-STF-DEU","batteries","cathode","EUR","Germany","stanford_batteries",TRUE,11.204,19.636,68.495
 "full","CAM-STF-KOR","batteries","cathode","KOR","Korea","stanford_batteries",TRUE,2.261,14.014,10.175
 "full","SGR-STG-USA","batteries","anode-synthetic","USA","United States","stanford_graphite",TRUE,127.778,32.922,69.422
 "full","POLY-IEA26-USA","solar","polysilicon","USA","United States","iea_etp_2026",FALSE,15,45.087,74.005
 "full","POLY-NLR-USA","solar","polysilicon","USA","United States","nlr_solar",TRUE,140,45.087,74.005
-"full","POLY-NLR-EUR","solar","polysilicon","EUR","Europe","nlr_solar",TRUE,100,77.245,64.925
+"full","POLY-NLR-EUR","solar","polysilicon","EUR","Europe","nlr_solar",TRUE,100,77.245,61.543
 "full","POLY-NLR-SEA","solar","polysilicon","SEA","ASEAN","nlr_solar",TRUE,30,16.186,1.594
 "full","POLY-IRE-USA","solar","polysilicon","USA","United States","irena_solar",TRUE,42.878,45.087,74.005
-"full","POLY-IRE-DEU","solar","polysilicon","EUR","Germany","irena_solar",TRUE,83.974,94.246,64.925
+"full","POLY-IRE-DEU","solar","polysilicon","EUR","Germany","irena_solar",TRUE,83.974,94.246,61.543
 "full","POLY-IRE-IND","solar","polysilicon","IND","India","irena_solar",TRUE,21.16,10.11,14.31
 "full","POLY-IRE-VNM","solar","polysilicon","SEA","Viet Nam","irena_solar",TRUE,6.532,11.539,1.594
 "full","POLY-IRE-AUS","solar","polysilicon","AUS","Australia","irena_solar",TRUE,41.294,60.422,47.328
 "full","WAF-NLR-USA","solar","wafer","USA","United States","nlr_solar",TRUE,161.111,80.471,67.675
-"full","WAF-NLR-EUR","solar","wafer","EUR","Europe","nlr_solar",TRUE,116.667,103.746,63.114
+"full","WAF-NLR-EUR","solar","wafer","EUR","Europe","nlr_solar",TRUE,116.667,103.746,59.974
 "full","WAF-NLR-IND","solar","wafer","IND","India","nlr_solar",TRUE,30.556,12.881,13.835
 "full","WAF-NLR-SEA","solar","wafer","SEA","ASEAN","nlr_solar",TRUE,5.556,18.43,5.811
 "full","WAF-IRE-USA","solar","wafer","USA","United States","irena_solar",TRUE,64.045,80.471,67.675
-"full","WAF-IRE-DEU","solar","wafer","EUR","Germany","irena_solar",TRUE,90.842,122.878,63.114
+"full","WAF-IRE-DEU","solar","wafer","EUR","Germany","irena_solar",TRUE,90.842,122.878,59.974
 "full","WAF-IRE-IND","solar","wafer","IND","India","irena_solar",TRUE,8.717,12.881,13.835
 "full","WAF-IRE-VNM","solar","wafer","SEA","Viet Nam","irena_solar",TRUE,-2.759,15.762,5.811
 "full","WAF-IRE-AUS","solar","wafer","AUS","Australia","irena_solar",TRUE,61.608,90.728,42.25
 "full","PVC-NLR-USA","solar","pv-cell","USA","United States","nlr_solar",TRUE,143.59,92.523,68.787
-"full","PVC-NLR-EUR","solar","pv-cell","EUR","Europe","nlr_solar",TRUE,102.564,98.707,65.559
+"full","PVC-NLR-EUR","solar","pv-cell","EUR","Europe","nlr_solar",TRUE,102.564,98.707,62.093
 "full","PVC-NLR-IND","solar","pv-cell","IND","India","nlr_solar",TRUE,17.949,7.946,15.684
 "full","PVC-NLR-SEA","solar","pv-cell","SEA","ASEAN","nlr_solar",TRUE,0,11.669,6.195
 "full","PVC-IRE-USA","solar","pv-cell","USA","United States","irena_solar",TRUE,63.779,92.523,68.787
-"full","PVC-IRE-DEU","solar","pv-cell","EUR","Germany","irena_solar",TRUE,73.163,121.054,65.559
+"full","PVC-IRE-DEU","solar","pv-cell","EUR","Germany","irena_solar",TRUE,73.163,121.054,62.093
 "full","PVC-IRE-IND","solar","pv-cell","IND","India","irena_solar",TRUE,6.529,7.946,15.684
 "full","PVC-IRE-VNM","solar","pv-cell","SEA","Viet Nam","irena_solar",TRUE,-0.273,10.339,6.195
 "full","PVC-IRE-AUS","solar","pv-cell","AUS","Australia","irena_solar",TRUE,58.813,90.167,42.949
 "full","MODA-NLR-USA","solar","module-assembly","USA","United States","nlr_solar",TRUE,121.127,52.302,72.358
-"full","MODA-NLR-EUR","solar","module-assembly","EUR","Europe","nlr_solar",TRUE,97.183,53.258,69.352
+"full","MODA-NLR-EUR","solar","module-assembly","EUR","Europe","nlr_solar",TRUE,97.183,53.258,65.38
 "full","MODA-NLR-IND","solar","module-assembly","IND","India","nlr_solar",TRUE,15.493,4.316,16.691
 "full","MODA-NLR-SEA","solar","module-assembly","SEA","ASEAN","nlr_solar",TRUE,8.451,5.987,5.204
 "full","MODA-IRE-USA","solar","module-assembly","USA","United States","irena_solar",TRUE,29.097,52.302,72.358
-"full","MODA-IRE-DEU","solar","module-assembly","EUR","Germany","irena_solar",TRUE,29.228,66.451,69.352
+"full","MODA-IRE-DEU","solar","module-assembly","EUR","Germany","irena_solar",TRUE,29.228,66.451,65.38
 "full","MODA-IRE-IND","solar","module-assembly","IND","India","irena_solar",TRUE,0.929,4.316,16.691
 "full","MODA-IRE-VNM","solar","module-assembly","SEA","Viet Nam","irena_solar",TRUE,-0.798,4.806,5.204
 "full","MODA-IRE-AUS","solar","module-assembly","AUS","Australia","irena_solar",TRUE,26.656,50.695,50.988
 "full","MODC-IEA26-USAFULL","solar","module-chain","USA","United States","iea_etp_2026",FALSE,59.983,64.472,74.345
-"full","MODC-IEA26-EU","solar","module-chain","EUR","European Union","iea_etp_2026",FALSE,110.026,74.811,66.295
+"full","MODC-IEA26-EU","solar","module-chain","EUR","European Union","iea_etp_2026",FALSE,110.026,74.811,64.692
 "full","MODC-IEA26-IND","solar","module-chain","IND","India","iea_etp_2026",FALSE,26.068,7.355,14.476
 "full","MODC-ISE-USA","solar","module-chain","USA","United States","ise_solar",TRUE,87.671,64.472,74.345
-"full","MODC-ISE-EUR","solar","module-chain","EUR","Europe","ise_solar",TRUE,65.068,74.811,66.295
+"full","MODC-ISE-EUR","solar","module-chain","EUR","Europe","ise_solar",TRUE,65.068,74.811,64.692
 "full","MODC-ISE-IND","solar","module-chain","IND","India","ise_solar",TRUE,16.438,7.355,14.476
 "full","MODC-ISE-SEA","solar","module-chain","SEA","Southeast Asia","ise_solar",TRUE,2.74,10.751,5.838
 "full","MODC-IRE-USA","solar","module-chain","USA","United States","irena_solar",TRUE,45.132,64.472,74.345
-"full","MODC-IRE-DEU","solar","module-chain","EUR","Germany","irena_solar",TRUE,57.359,91.496,66.295
+"full","MODC-IRE-DEU","solar","module-chain","EUR","Germany","irena_solar",TRUE,57.359,91.496,64.692
 "full","MODC-IRE-IND","solar","module-chain","IND","India","irena_solar",TRUE,6.114,7.355,14.476
 "full","MODC-IRE-VNM","solar","module-chain","SEA","Viet Nam","irena_solar",TRUE,-0.161,8.784,5.838
 "full","MODC-IRE-AUS","solar","module-chain","AUS","Australia","irena_solar",TRUE,42.236,67.152,47.093
+"full","MODC-RB-EU","solar","module-chain","EUR","European Union","roland_berger",TRUE,33.668,68.32,64.692

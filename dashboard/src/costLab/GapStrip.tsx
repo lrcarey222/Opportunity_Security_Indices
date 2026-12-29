@@ -41,6 +41,8 @@ export function StripAxis({ bands }: { bands: CostBundle['bands'] }) {
 
 export interface StripProps {
   rows: CostRow[];
+  /** the table holds figures for this economy; when none of them counts, the strip says so */
+  uncounted: boolean;
   bands: CostBundle['bands'];
   sourceLabel: (id: string) => string;
   /** the dot pointed at, followed by any others whose dots it covers */
@@ -51,7 +53,7 @@ export interface StripProps {
 /** Width of a dot's button (w-6). Dots closer than this overlap, so the tooltip names them all. */
 export const DOT_PX = 24;
 
-export function GapStrip({ rows, bands, sourceLabel, onShow, onHide }: StripProps) {
+export function GapStrip({ rows, uncounted, bands, sourceLabel, onShow, onHide }: StripProps) {
   const gaps = rows.map((r) => r.gap as number);
   const [lo, hi] = [Math.min(...gaps), Math.max(...gaps)];
   const show = (el: Element, r: CostRow) => {
@@ -63,7 +65,7 @@ export function GapStrip({ rows, bands, sourceLabel, onShow, onHide }: StripProp
     <div className="relative h-9 w-full">
       <Ground bands={bands} />
       {rows.length === 0 ? (
-        <span className="absolute inset-y-0 flex items-center text-xs text-paper-mute" style={{ left: pos(4) }}>No published figure</span>
+        <span className="absolute inset-y-0 flex items-center text-xs text-paper-mute" style={{ left: pos(4) }}>{uncounted ? 'Figures found, none counted' : 'No published figure'}</span>
       ) : (
         <>
           <span className="absolute top-1/2 h-0.5 -translate-y-1/2 bg-ink-500" style={{ left: pos(lo), width: width(lo, hi) }} />

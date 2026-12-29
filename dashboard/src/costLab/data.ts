@@ -4,7 +4,7 @@
 
 import type { SupplyStage } from '../lib/stages.ts';
 
-export type GroupId = 'USA' | 'EUR' | 'KOR' | 'IND' | 'SEA' | 'AUS';
+export type GroupId = 'USA' | 'EUR' | 'KOR' | 'IND' | 'SEA' | 'AUS' | 'BRA';
 export type Status = 'small' | 'small_to_material' | 'small_to_large' | 'material' | 'material_to_large' | 'large' | 'disputed' | 'not_measured';
 export type Role = 'china' | 'china_reference' | 'estimate' | 'home' | 'context';
 
@@ -105,6 +105,12 @@ export function rangeText(r: Pick<Reading, 'low' | 'high'>): string {
 }
 
 export const sourcesText = (r: Reading): string => (r.n_publishers === 1 ? 'one source' : `${r.n_publishers} sources`);
+
+/** ", 3 more not counted" when other figures for the same product and economy are shown and not counted. */
+export function uncountedText(p: CostProduct, group: GroupId): string {
+  const n = p.rows.filter((r) => r.group === group && r.role === 'context').length;
+  return n ? `, ${n} more not counted` : '';
+}
 
 /** A cost with its unit: "92 USD/kWh", "0.21 USD/W"; an index reads "141 (China = 100)". */
 export function valueText(r: Pick<CostRow, 'value' | 'unit'>): string {

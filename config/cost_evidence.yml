@@ -2,7 +2,7 @@
 # Read by scripts/cost_evidence/02_export_cost_evidence.R (pure functions in R/cost_evidence/cost_evidence.R) and shown
 # at /lab/cost-evidence. Nothing here feeds a score, a choice or a published bundle.
 
-as_of: "2026-12-24"
+as_of: "2026-12-28"
 
 # How the gap to China is described. The gap is (cost there / cost in China - 1), in percent, within one source.
 bands:
@@ -18,6 +18,7 @@ groups:
   - {id: IND, label: India}
   - {id: SEA, label: Southeast Asia, note: "Sources use Viet Nam or a regional average. Many plants there are Chinese-owned, so a low cost is not proof of trusted supply."}
   - {id: AUS, label: Australia}
+  - {id: BRA, label: Brazil, note: "Only wind has a figure for Brazil."}
 
 # tech and stage follow data/reference/energy_hs6_master.csv; node is the id in the Allied Industrial Base compacts.
 # capacity: rows of data/reference/handbook/iea_etp_2026_extract.csv (share = China's share, world = world total); covers
@@ -29,7 +30,7 @@ products:
     stage: Assembly
     node: li-ion-cells-and-packs
     hs6: ["850760"]
-    note: "Nickel-based (NMC) cells, except the IEA 2024 rows, which use the world average mix and are not counted. No like-for-like source that can be reused was found for LFP cells."
+    note: "Nickel-based (NMC) cells, except the IEA 2024 rows, which use the world average mix, and one LFP row. Neither is counted. Nor are Roland Berger's figures, which leave plant cost out."
     capacity: {share: ETP26-016, world: ETP26-005, covers: battery cells of every type}
   - id: cathode
     label: Cathode material
@@ -98,7 +99,35 @@ products:
     stage: Assembly
     node: pv-modules-and-generators
     hs6: ["854143"]
-    note: "Every step from polysilicon to module made in the same economy. Rows that assume bought-in parts are shown and not counted."
+    note: "Every step from polysilicon to module made in the same economy. Rows that assume bought-in parts are shown and not counted. Nor is Roland Berger's 34% for the EU counted, because it leaves plant cost out. It is also for 2022, and the counted figures are for 2024 and 2025. For 2022 the IEA's own chart put Europe about 36% above China, with materials at the same cost everywhere."
+  - id: nacelle
+    label: Wind nacelles
+    tech: Wind
+    stage: Components
+    node: motor-and-generator-parts
+    hs6: ["850300"]
+    note: "The gearbox, generator, converter, hub and housing at the top of the tower, with every part made in the same economy. One study only, averaged over onshore and offshore turbines. The Explorer has no separate step for nacelles, so they sit with parts of generators."
+  - id: blade
+    label: Wind blades
+    tech: Wind
+    stage: Components
+    node: wind-blades-and-hubs
+    hs6: ["841290"]
+    note: "One study only. It assumes that carbon fibre, glass fibre and resin cost the same everywhere, which narrows the gap."
+  - id: tower
+    label: Wind towers
+    tech: Wind
+    stage: Components
+    node: wind-towers
+    hs6: ["730820"]
+    note: "Steel towers. One recent study, and an older one that is shown and not counted."
+  - id: wind-turbine
+    label: Whole wind turbine
+    tech: Wind
+    stage: Assembly
+    node: wind-turbine-generating-sets
+    hs6: ["850231"]
+    note: "Nacelle, blades and tower made in the same economy. For Europe only the IEA's 65% counts. Roland Berger's 14% leaves plant cost out, so it is shown and not counted. If it counted, the page would say that sources disagree. Plant cost explains little of the distance, which is mostly labour and energy. The IEA's own 2024 edition also said 14%, and the text of its 2026 edition implies about 60%. Read the 65% with care."
 
 # publisher counts independent sources: two editions from one publisher count once.
 # reuse: open (licence allows reuse with credit), cite_only (no reuse licence stated: a few figures cited with credit),
@@ -111,7 +140,7 @@ sources:
     url: https://www.iea.org/reports/energy-technology-perspectives-2026
     licence: CC BY 4.0
     reuse: open
-    counts: "Full production cost including a return on capital, before tax credits unless stated. Costs for 2024 battery cells and whole modules are measured from the bars of Figures 7.28 and 7.22."
+    counts: "Full production cost including a return on capital, before tax credits unless stated. Costs for 2024 battery cells, whole modules and wind parts are measured from the bars of Figures 7.28, 7.22, 7.25 and 7.26. The wind charts are labelled USD million per MW, which looks like a mistake for USD per kW and is read that way."
   - id: iea_etp_2024
     label: IEA 2024
     publisher: IEA
@@ -119,7 +148,16 @@ sources:
     url: https://www.iea.org/reports/energy-technology-perspectives-2024
     licence: CC BY 4.0
     reuse: open
-    counts: "Full production cost for 2023 with China = 100, before tax credits. For batteries and solar it covers only the last step, with parts bought from China."
+    counts: "Full production cost for 2023 with China = 100, before tax credits. For batteries and solar it covers only the last step, with parts bought from China. For wind every part is made locally."
+  # Named in the note on whole solar modules. No row uses it.
+  - id: iea_solar_2022
+    label: IEA 2022
+    publisher: IEA
+    citation: "IEA (2022), Special Report on Solar PV Global Supply Chains, p. 87"
+    url: https://www.iea.org/reports/solar-pv-global-supply-chains
+    licence: All rights reserved
+    reuse: cite_only
+    counts: "No figure in the table comes from this report. It is named beside Europe's whole solar module, to show what the IEA said for 2022. Plant cost is in, materials cost the same everywhere, and the 36% is measured from the bars."
   - id: stanford_batteries
     label: Stanford
     publisher: Stanford Graduate School of Business
@@ -168,17 +206,34 @@ sources:
     licence: Free to reuse with credit (report); workbook carries no terms of its own
     reuse: cite_only
     counts: "Full cost with a 15% margin, same plant size in every country. Several inputs come from NLR. The recalculation matches all four country totals IRENA publishes."
+  - id: roland_berger
+    label: Roland Berger
+    publisher: Roland Berger
+    citation: "Roland Berger for Agora Energiewende (2023), EU Clean Tech Industry, slides 67, 77, 119 and 132"
+    url: https://www.agora-energiewende.org/publications/ensuring-resilience-in-europes-energy-transition
+    licence: "None stated on the slides (Agora's report is CC BY-NC-SA 4.0)"
+    reuse: cite_only
+    counts: "Materials, energy, labour and overhead, for 2022. Plant cost is left out, so none of its gaps is counted here. The slides call the Chinese figures best in class, so they may be lower than at a typical Chinese plant. IEA, IRENA, NREL and Fraunhofer ISE reports are among the study's sources."
+  - id: glwn_wind
+    label: GLWN
+    publisher: GLWN
+    citation: "GLWN for the US Department of Energy (2014), U.S. Wind Energy Manufacturing and Supply Chain: A Competitiveness Analysis"
+    url: https://www.osti.gov/servlets/purl/1156678
+    licence: None stated
+    reuse: cite_only
+    counts: "Quotes from two tower makers in the United States and two in China, for a 5 MW turbine. Too old to count."
 
 # Looked for in the December 2026 search and not found as a public production cost by country.
 not_found:
   - {label: Lithium chemicals, tech: Batteries, stage: Refining, note: "Trade prices are usable for lithium carbonate and hydroxide, but they are prices, not costs."}
-  - {label: LFP cells and cathode, tech: Batteries, stage: "Refining, Assembly", note: "Cells: costs for China, and a Germany to China gap in a briefing left out below for its licence. Cathode: nothing found."}
+  - {label: LFP cells and cathode, tech: Batteries, stage: "Refining, Assembly", note: "Cells: costs for China, and two gaps that do not count. One is in a briefing that uses licensed data, left out below. The other is Roland Berger's for the EU, scaled from its nickel-based cell and shown under battery cells. Cathode: nothing found."}
   - {label: Battery cells in India and Southeast Asia, tech: Batteries, stage: Assembly, note: "Only a figure that assumes Chinese parts, and a range for emerging economies as a group (about 18% to 58%)."}
   - {label: "Nickel, cobalt and manganese refining", tech: Batteries, stage: Refining, note: "Only a range for all minerals together."}
   - {label: Large transformers, tech: Electric Grid, stage: Assembly, note: "Price indexes and buyers' costs only."}
   - {label: Rare-earth magnets, tech: Wind, stage: Components, note: "One consultant's note from 2022."}
   - {label: Uranium conversion and enrichment, tech: Nuclear, stage: Refining, note: "Contract prices only."}
-  - {label: Japan, tech: Batteries and Solar, stage: All, note: "None of the sources read gives a figure for Japan."}
+  - {label: Wind turbines and parts in the United States and Asia, tech: Wind, stage: "Components, Assembly", note: "Only older figures, shown and not counted: the IEA's 2024 edition (2% to 14% for whole turbines) and suppliers' quotes for towers from 2013."}
+  - {label: Japan, tech: "Batteries, Solar and Wind", stage: All, note: "None of the sources read gives a figure for Japan."}
 
 # Read or found, and left out on purpose.
 left_out:
@@ -186,3 +241,7 @@ left_out:
   - {label: NLR cost model (DCAM), reason: "Its terms do not allow results to be redistributed."}
   - {label: Trade unit values, reason: "They mix products and grades, and most United States weights are estimated."}
   - {label: "The Explorer's own US battery plant estimates", reason: "They compare plant cost with market prices, some Korean and some Chinese, so they are not the same measure."}
+  - {label: "Turbines made in India (GWEC and MEC+, 2023)", reason: "A report that quotes it calls it a cost in one place and a price in another. The original could not be opened."}
+  - {label: "Onshore wind parts in the EU and the United States (European Commission, 2025)", reason: "One range for both, with no method or source."}
+  - {label: "GLWN's other figures (2014)", reason: "Its authors call the German tower quotes inflated, and its one Chinese blade maker used US and European materials."}
+  - {label: Wind turbine selling prices, reason: "They are prices, not costs, and Chinese contracts often leave out delivery, installation and the tower."}

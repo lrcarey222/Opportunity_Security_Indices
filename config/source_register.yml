@@ -58,13 +58,13 @@ sources:
     status: integrated
 
   - source_id: cost_evidence_table
-    name: Cost evidence table, published production costs against China for batteries, graphite and solar
-    publisher: This project (NEIS, RMI), compiled from the eight studies listed in config/cost_evidence.yml (IEA, Stanford, TU Munich, Stanford and SLAC, NLR, Fraunhofer ISE, IRENA)
+    name: Cost evidence table, published production costs against China for batteries, graphite, solar and wind
+    publisher: This project (NEIS, RMI), compiled from ten of the eleven studies listed in config/cost_evidence.yml (IEA, Stanford, TU Munich, Stanford and SLAC, NLR, Fraunhofer ISE, IRENA, Roland Berger, GLWN)
     licence: Per source, in config/cost_evidence.yml (reuse open or cite_only)
     redistribution: cite_only
-    retrieved: "2026-12-24"
-    published: 2024 to 2026, by source
-    coverage: 10 products; United States, Europe, Korea, India, Southeast Asia and Australia against China; cost years 2023 to 2025
+    retrieved: "2026-12-28"
+    published: 2014 to 2026, by source
+    coverage: 14 products; United States, Europe, Korea, India, Southeast Asia, Australia and Brazil against China; counted figures are for 2024 and 2025, and older ones (2022, 2023 and a 2013 survey of tower makers) are shown and not counted
     units: Each source's own units; gaps in percent above China within one source
     frequency: By hand, when a source publishes a new edition
     limitations: Test page only (/lab/cost-evidence); feeds no score or choice. Sources differ in what they count, and several disagree by more than 50 points. Not yet reviewed by an expert.

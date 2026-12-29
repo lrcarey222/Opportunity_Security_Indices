@@ -1,8 +1,8 @@
 # Export what the test page /lab/cost-evidence shows of the cost model.
 #
 # Inputs (repo-relative): data/reference/cost_model/iea_cost_shares.csv, company_cost_shares.csv, locations.csv,
-#   parameters.csv, test_summary.csv and test_comparisons.csv (written by 02_test_model.R) and the same two in run_1/ (the
-#   first run, kept as it was); config/cost_model.yml.
+#   parameters.csv, test_summary.csv and test_comparisons.csv (written by 02_test_model.R) and the same two in run_1/ and
+#   run_2/ (the earlier runs, kept as they were); config/cost_model.yml.
 # Output: dashboard/public/data/cost-evidence/cost-model.json. A standalone file: it is in no bundle manifest, so it does
 #   not change the review release id, and no score or choice reads it.
 # Usage: Rscript scripts/cost_model/04_export_cost_model.R
