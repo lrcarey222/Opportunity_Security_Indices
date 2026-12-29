@@ -1,0 +1,42 @@
+# Outcomes as goals (R/goals/pm_goals.R, scripts/100_portfolio_goals.R; docs/portfolio/GOALS.md). [S] sourced, [D] derived, [J] judgement.
+base_scenario: B0_2035            # scenario whose demand year, cutoff, legal powers and allied options are used
+year: 2035                        # year in which security, output, GDP, jobs and trade are all measured
+export_share_of_use: 0            # [J] new US output that may be sold abroad, as a share of US use of that product; the rest of any surplus counts for nothing
+disruption: ADV_CUTOFF
+cells: [US_CELLS_NMC, US_CELLS_LFP]
+credits:                          # new money paid to buyers per kWh of battery, on every unit bought, on top of today's 48E storage credit
+  levels: {ev: [2, 4, 8, 16, 32], storage: [2, 4, 8, 16, 32]}   # [J] $/kWh; $8 is about $710 on an 89 kWh car
+  first_year: 2028                # [J]
+  last_year: 2037                 # [J] ten years
+states:
+  min_usd_m: 100                  # [J] expected investment for a state to count as reached; each state also needs a funded plant of its own
+  rule: cluster                   # new plants follow today's plants (as in the political profile's central case)
+budgets_usd_m: [500, 1000, 2000]  # new federal money a year
+central_budget_usd_m: 1000
+today: {regime: current, budget_usd_m: 0}   # the starting point: duties of December 2026, no new money
+max_squeeze_share: 0.01           # [J] duties may not raise a US maker's input costs by more than they raise its price, beyond 1% of the Chinese price: the model does not show running plants cutting output
+goals: [security, competitive, gdp, jobs, trade_balance, affordability, climate, states]
+balance_goals: [security, competitive, gdp, affordability, climate, states]   # jobs move with GDP; trade is reported
+targets:                          # example packages: minimum value of each goal, solved for the lowest national cost
+  all_round: {security: 0.5, affordability: -8000, climate: -12, states: 5}   # [J] half of cells safe; buyers and emissions about as under ordinary (MFN) duties; five states
+ideal:                            # scripts/101: the model sets the duty on each product itself, and tariffs share one budget with spending
+  products:                       # stages that move together; the last group matters little for prices (Chinese supply sets few of them)
+    nickel_cells: [cells_nmc]
+    lfp_cells: [cells_lfp]
+    lfp_cathode: [cam_lfp]
+    graphite: [aam]
+    other_materials: [cam_nmc, pcam, lithium]
+  duty_levels: [0, 0.035, 0.16, 0.285, 0.41, 0.5]   # [J] ad valorem on Chinese supply; 3.5% is about MFN, 50% about the highest package on the menu
+  credit_levels:                  # $/kWh
+    ev: [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 20, 24, 28, 32]
+    storage: [1, 2, 4, 6, 8, 12, 16, 24, 32]
+  budget_usd_m: 1000
+  # net: spending less all battery duty revenue; gross: new programmes only; change: effect on the federal balance against today's duties.
+  # net and change also count the 45X that a package adds (plants the market builds, and demand for today's nickel cells against today)
+  basis: {net: all, gross: [climate, security, affordability, gdp], change: [climate, security, affordability, gdp, climate_half_safe]}
+  with_minimums:                  # the most of one goal, with floors on others
+    climate_half_safe: {maximize: climate, minimums: {security: 0.5}}
+    climate_half_safe_growth: {maximize: climate, minimums: {security: 0.5, gdp: 10000, states: 5}}   # and more GDP than today, spread over five states
+  min_gain: 0.01                  # answers within this share of the best count as equal, and the one with the lowest duties wins
+  random_starts: 10               # combinations drawn across the whole grid, besides the eight packages on the menu
+  seed: 20261228

@@ -40,19 +40,7 @@ plants <- list(US_CELLS_NMC = bc$plants$cells_nmc_us, US_CELLS_LFP = bc$plants$c
 net <- unlist(bc$outcomes$jobs_accounting$national_net_job_share)[c(2, 1, 3)]     # low, central, high
 stopifnot(setequal(names(plants), unique(rec$stage)))
 
-stage_table <- function(case) do.call(rbind, lapply(names(plants), function(s) {
-  p <- plants[[s]]; op <- rec[rec$stage == s & rec$kind == "opex", ]; cx <- rec[rec$stage == s & rec$kind == "capex", ]
-  unit_cost <- p$var_cost + p$fixed_opex / (p$capacity * p$utilization); cap_cost <- p$capex / p$capacity
-  if (abs(sum(op$usd_per_unit) / unit_cost - 1) > 1e-3) stop(s, ": operating recipe does not sum to the plant config; update stage_recipes.csv")
-  if (abs(sum(cx$usd_per_unit[cx$bea_code != "SHARE"]) / cap_cost - 1) > 1e-3) stop(s, ": capex recipe does not sum to the plant config")
-  sh <- cx[cx$bea_code == "SHARE", ]; share <- suppressWarnings(as.numeric(switch(case, central = sh$usd_per_unit, low = sh$high, high = sh$low)))   # low US content = high import share
-  if (!length(share) || is.na(share)) share <- min(0.95, max(0.05, sh$usd_per_unit + c(low = 0.15, central = 0, high = -0.15)[[case]]))
-  op$us_share <- suppressWarnings(as.numeric(op[[paste0("us_", case)]]))
-  o <- pme_recipe_impact(op, mult[mult$purpose == "intermediate", ], p$price)
-  k <- pme_recipe_impact(cx, mult[mult$purpose == "investment", ], import_share = share)
-  data.frame(recipe = s, us_content = case, equipment_import_share = share, price = p$price, unit_scale = if (grepl("CELLS", s)) 1 else 1000, o,
-             capex_unallocated = k$unallocated / cap_cost, capex_va = k$supplier_va / cap_cost, capex_jobs = k$supplier_jobs / cap_cost)
-}))
+stage_table <- function(case) pme_stage_table(plants, rec, mult, case)
 cases <- lapply(c(central = "central", us_content_low = "low", us_content_high = "high"), stage_table)
 cases$first_plant <- cases$central
 # US prices under current duties: output price + rise at the stage; battery inputs + the rise passed on from upstream stages

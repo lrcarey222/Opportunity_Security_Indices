@@ -11,6 +11,7 @@ A constrained resource-allocation model. It chooses which policy interventions t
 | [BATTERY_CHAIN.md](BATTERY_CHAIN.md) | Linked battery supply chain (lithium, pCAM, NMC/LFP cathode, graphite, NMC/LFP cells): embedded China content, plant-pipeline baselines, current-law options, cell floors and budget curve (provisional) |
 | [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md) | Settled battery assumptions: what a stockpile really costs, what a lost car is worth, and the cutoff odds that stay a judgement |
 | [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md) | Correction of 2026-12-23: allied battery precursor was counted twice |
+| [GOALS.md](GOALS.md) | Optimising for each outcome in normal years and in a cutoff: security, competitiveness, GDP, jobs, trade, affordability, climate, states (provisional) |
 | [OUTCOMES.md](OUTCOMES.md) | Investment, jobs (Bartik job accounting) and emissions (production location; transition potential and efficiency) for every scenario (provisional) |
 | [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md) | Rare-earth magnets pilot: committed DoD-MP capacity, stockpiles, direct vs consumption demand (provisional) |
 | [GRAPHITE_FRONTIER.md](GRAPHITE_FRONTIER.md) | First optimiser run on graphite: minimum federal cost of 25/50/80% trusted-supply floors (provisional) |
@@ -52,6 +53,8 @@ Rscript scripts/67_portfolio_political_profile.R    # political profile step 2: 
 Rscript scripts/68_build_io_multipliers.R           # economic impact step 1: US supply-chain multipliers from BEA tables (OPSI_BEA_IO_DIR; docs/portfolio/ECONOMIC_IMPACT.md)
 Rscript scripts/69_portfolio_gdp_jobs.R             # economic impact step 2: GDP, direct and supplier jobs, and the battery trade balance of each solved portfolio
 Rscript scripts/82_portfolio_macro_scenarios.R      # net jobs by labour-market slack and plant location; federal cost and leverage by interest rate and lender
+Rscript scripts/100_portfolio_goals.R [--workers=6] [--budgets=1000] [--time-limit=300] [--merge]   # the most of each goal, a balance, or targets (docs/portfolio/GOALS.md)
+Rscript scripts/101_portfolio_ideal_package.R [--workers=10] [--basis=net,gross,change] [--questions=climate]   # the ideal package per goal, tariffs included (4-5 hours; docs/portfolio/GOALS.md)
 Rscript scripts/62_naatbatt_crosscheck.R   # NAATBatt cross-check of the battery plant pipeline (workbook path: OPSI_NAATBATT_XLSX)
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```
