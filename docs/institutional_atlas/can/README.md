@@ -10,7 +10,7 @@ Status: v0.1 (2026-12-28), AI-provisional; nothing is researcher-verified yet.
 | [METHODOLOGY_CAN.md](METHODOLOGY_CAN.md) | How the shared schema maps onto Canadian institutions, law, Parliament and public money |
 | [COVERAGE_AND_LIMITATIONS.md](COVERAGE_AND_LIMITATIONS.md) | Coverage achieved, known gaps, how to read the data |
 | [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What was built, verification results, review priorities |
-| [IPS_CORRECTIONS_RECOMMENDED.md](IPS_CORRECTIONS_RECOMMENDED.md) | Differences from the Industrial Policy Strength records (not applied) |
+| [IPS_CORRECTIONS_RECOMMENDED.md](IPS_CORRECTIONS_RECOMMENDED.md) | Differences from the Industrial Policy Strength records (partly applied) |
 | `../METHODOLOGY.md`, `../DATA_DICTIONARY.md`, `../EXPORT_SPECIFICATIONS.md` | Shared rules, fields and exports (apply unless METHODOLOGY_CAN.md says otherwise) |
 
 Data: `data/institutional_atlas/can/` (registries `*.yml`, `crosswalks/`, `sources/`, `review_queue/`).

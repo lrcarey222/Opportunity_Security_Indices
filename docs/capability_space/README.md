@@ -60,7 +60,17 @@ Rscript scripts/capability_space/diag_anchor_rd.R
 Rscript scripts/capability_space/diag_anchor_capex.R
 # 6. Battery supply chain (K)
 Rscript scripts/capability_space/diag_battery_chain.R
-# 7. Expert review workbook (needs openxlsx)
+# 7. Auto spillover tests (L); plan frozen in AUTO_SPILLOVER_TEST_PLAN.md. Heavy: run one at a time
+Rscript scripts/capability_space/fetch_cps_asec.R              # Census CPS ASEC microdata (about 270 MB)
+Rscript scripts/capability_space/fetch_bls_tfp_detail.R
+Rscript scripts/capability_space/build_patent_panels.R         # needs the raw files from fetch_patents.R --stage=download
+Rscript scripts/capability_space/diag_spillover_carryover.R    # A1, A2
+Rscript scripts/capability_space/diag_spillover_knowledge.R    # B1, B2
+Rscript scripts/capability_space/diag_spillover_workers.R      # A3
+Rscript scripts/capability_space/diag_spillover_tfp.R          # B3
+Rscript scripts/capability_space/diag_spillover_postreview.R   # L7, checks chosen after seeing results
+Rscript scripts/capability_space/diag_spillover_report.R       # verdicts, charts, README_L.md
+# 8. Expert review workbook (needs openxlsx)
 Rscript scripts/capability_space/build_review_packet.R
 ```
 
@@ -79,7 +89,9 @@ API keys come from the environment (`BEA_KEY`, `CENSUS_API_KEY`, `BLS_KEY`, `USP
 | Validated tables | `outputs/capability_space/tables/`, `qa/validation_report.csv` |
 | Literature database | Evidence Base studies + `literature/links_*.csv`; Output H; `literature/CHINA_IMPORT_COMPETITION_INNOVATION.md`, `PERFORMANCE_AND_OWNERSHIP_EVIDENCE.md` |
 | Event registry | `data/capability_space/events/`, `tables/events.csv`, `HISTORICAL_EPISODES.md` |
-| Diagnostic charts and tables | `DIAGNOSTICS.md`, `outputs/capability_space/diagnostics/A_*`–`K_*` |
+| Diagnostic charts and tables | `DIAGNOSTICS.md`, `outputs/capability_space/diagnostics/A_*`–`L_*` |
+| Research brief on US autos | `briefs/us_auto_capabilities.html` |
+| Auto spillover tests | `AUTO_SPILLOVER_TEST_PLAN.md` (frozen), Output L |
 | Capability preservation matrix | Output I (`I_preservation_matrix/`), rules in `DIAGNOSTICS.md` |
 | Coverage and quality assessment | `COVERAGE_AND_QUALITY.md`, `VALIDATION_LOG.md`, `qa/` |
 | Prioritized backlog | `BACKLOG.md` |
