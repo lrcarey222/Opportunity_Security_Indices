@@ -1,0 +1,1851 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-28",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "Batteries|Assembly",
+      "tech": "Batteries",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-ECONOMIC-DEVELOPMENT-FUND",
+          "name": "Quebec economic development fund outside battery minerals",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee", "grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance", "ca_provincial_audit", "ca_qc_government", "ca_qc_investissement_quebec"],
+      "authorities": ["ca_ita_ctm_itc", "ca_ita_zet_rate_reduction", "ca_qc_investissement_quebec_act"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["concessional_loan", "investment_tax_credit", "loan_guarantee", "production_incentive", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-NRCAN-RDD",
+          "name": "Energy Innovation Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-BATTERY-PRODUCTION-SUBSIDIES",
+          "name": "Production support for electric vehicle battery plants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-SIF-EV-SUPPLY-CHAIN",
+          "name": "Strategic Response Fund support for electric vehicle and battery supply chain projects",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-BATTERY-MINERALS",
+          "name": "Quebec investments in battery minerals and battery plants",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ONTARIO-AUTO-INVESTMENT",
+          "name": "Ontario support for vehicle and battery plants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance", "ca_ised", "ca_nrcan", "ca_on_government", "ca_pbo", "ca_provincial_audit", "ca_qc_government", "ca_qc_investissement_quebec"],
+      "authorities": ["ca_appropriation_acts", "ca_ised_act", "ca_ita_ctm_itc", "ca_nrcan_act", "ca_on_development_corporations_act", "ca_qc_investissement_quebec_act"],
+      "committees": ["ca_hc_fina", "ca_hc_indu", "ca_hc_rnnr", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "investment_tax_credit", "loan_guarantee", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-TECH-ITC",
+          "name": "Clean Technology Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+          "name": "Clean Electricity Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CCA-CLEAN-ENERGY",
+          "name": "Accelerated capital cost allowance for clean energy equipment",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CANADA-GROWTH-FUND",
+          "name": "Canada Growth Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-SREPS",
+          "name": "Smart Renewables and Electrification Pathways Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ONTARIO-ELECTRICITY-PROCUREMENT",
+          "name": "Ontario long-term electricity purchases",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cdev", "ca_cgf", "ca_cra", "ca_finance", "ca_nrcan", "ca_on_government", "ca_on_ieso", "ca_on_oeb"],
+      "authorities": ["ca_cgf_authority", "ca_ita_cca", "ca_ita_clean_electricity_itc", "ca_ita_clean_technology_itc", "ca_nrcan_act", "ca_on_electricity_act_1998"],
+      "committees": ["ca_hc_fina", "ca_hc_rnnr", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "investment_tax_credit", "long_term_offtake", "market_design_reform", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-CIB",
+          "name": "Canada Infrastructure Bank",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CANADA-GROWTH-FUND",
+          "name": "Canada Growth Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-BUILDING-CANADA-ACT",
+          "name": "Building Canada Act and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CMETC",
+          "name": "Critical Mineral Exploration Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-SIF-EV-SUPPLY-CHAIN",
+          "name": "Strategic Response Fund support for electric vehicle and battery supply chain projects",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CRITICAL-MINERALS-PROGRAMS",
+          "name": "Critical minerals grants and contributions (First and Last Mile Fund and related programs)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ICA-CRITICAL-MINERALS",
+          "name": "Investment Canada Act policy on critical minerals",
+          "status": "active",
+          "financial_forms": ["investment_screening"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-BATTERY-MINERALS",
+          "name": "Quebec investments in battery minerals and battery plants",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee", "grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cabinet", "ca_cdev", "ca_cgf", "ca_cib", "ca_cra", "ca_finance", "ca_gsc_canmet", "ca_hicc", "ca_isc_cirnac", "ca_ised", "ca_mpo", "ca_nrc", "ca_nrcan", "ca_pco", "ca_provincial_audit", "ca_qc_government", "ca_qc_investissement_quebec"],
+      "authorities": ["ca_appropriation_acts", "ca_building_canada_act", "ca_cgf_authority", "ca_cib_act", "ca_impact_assessment_act", "ca_investment_canada_act", "ca_ised_act", "ca_ita_ctm_itc", "ca_ita_flow_through_shares", "ca_nrcan_act", "ca_qc_investissement_quebec_act"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_hc_indu", "ca_hc_rnnr", "ca_hc_supply", "ca_hc_tran", "ca_joint_special_building_canada", "ca_sen_banc", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "export_investment_controls", "investment_tax_credit", "loan_guarantee", "permitting_reform", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-BATTERY-MINERALS",
+          "name": "Quebec investments in battery minerals and battery plants",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee", "grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance", "ca_provincial_audit", "ca_qc_government", "ca_qc_investissement_quebec"],
+      "authorities": ["ca_ita_ctm_itc", "ca_qc_investissement_quebec_act"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["capital_grant", "concessional_loan", "investment_tax_credit", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "CAN-CANADA-GROWTH-FUND",
+          "name": "Canada Growth Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-SIF-EV-SUPPLY-CHAIN",
+          "name": "Strategic Response Fund support for electric vehicle and battery supply chain projects",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CRITICAL-MINERALS-PROGRAMS",
+          "name": "Critical minerals grants and contributions (First and Last Mile Fund and related programs)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-BATTERY-MINERALS",
+          "name": "Quebec investments in battery minerals and battery plants",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ONTARIO-AUTO-INVESTMENT",
+          "name": "Ontario support for vehicle and battery plants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cdev", "ca_cgf", "ca_cra", "ca_finance", "ca_gsc_canmet", "ca_isc_cirnac", "ca_ised", "ca_nrc", "ca_nrcan", "ca_on_government", "ca_provincial_audit", "ca_qc_government", "ca_qc_investissement_quebec"],
+      "authorities": ["ca_appropriation_acts", "ca_cgf_authority", "ca_ised_act", "ca_ita_ctm_itc", "ca_nrcan_act", "ca_on_development_corporations_act", "ca_qc_investissement_quebec_act"],
+      "committees": ["ca_hc_fina", "ca_hc_indu", "ca_hc_rnnr", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "investment_tax_credit", "loan_guarantee", "production_incentive", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CCUS-ITC",
+          "name": "Carbon Capture, Utilization and Storage Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "CAN-CARBON-PRICING",
+          "name": "Industrial carbon pricing",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-COAL-PHASEOUT",
+          "name": "Coal power phase-out and Clean Electricity Regulations",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-ALBERTA-COAL-PAYMENTS",
+          "name": "Alberta coal phase-out payments",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_ab_government", "ca_cra", "ca_eccc", "ca_finance", "ca_nrcan", "ca_qc_government"],
+      "authorities": ["ca_cepa_1999", "ca_clean_electricity_regs", "ca_coal_electricity_regs", "ca_ggppa", "ca_ita_ccus_itc"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_joint_regs", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "carbon_pricing", "investment_tax_credit", "performance_standard"]
+    },
+    {
+      "cell": "Electric Grid|Assembly",
+      "tech": "Electric Grid",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "CAN-GRID-EQUIPMENT-SUPPORT",
+          "name": "Support for transformer and grid equipment makers",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ADCVD-TRANSFORMERS",
+          "name": "Anti-dumping duties on power transformers",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_cbsa", "ca_citt", "ca_ised", "ca_nrcan"],
+      "authorities": ["ca_appropriation_acts", "ca_citt_act", "ca_ised_act", "ca_sima"],
+      "committees": ["ca_hc_ciit", "ca_hc_fina", "ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "trade_remedy"]
+    },
+    {
+      "cell": "Electric Grid|Components",
+      "tech": "Electric Grid",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-GRID-EQUIPMENT-SUPPORT",
+          "name": "Support for transformer and grid equipment makers",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ADCVD-CABLES",
+          "name": "Anti-dumping and countervailing duties on building cables from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_cbsa", "ca_citt", "ca_ised", "ca_nrcan"],
+      "authorities": ["ca_appropriation_acts", "ca_citt_act", "ca_ised_act", "ca_sima"],
+      "committees": ["ca_hc_ciit", "ca_hc_fina", "ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "trade_remedy"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+          "name": "Clean Electricity Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CIB",
+          "name": "Canada Infrastructure Bank",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-BUILDING-CANADA-ACT",
+          "name": "Building Canada Act and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "CAN-INDIGENOUS-LOAN-GUARANTEES",
+          "name": "Indigenous Loan Guarantee Program",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-SREPS",
+          "name": "Smart Renewables and Electrification Pathways Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ELECTRICITY-PREDEVELOPMENT",
+          "name": "Electricity Predevelopment Program",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ATLANTIC-HYDRO-GUARANTEES",
+          "name": "Federal guarantees for Lower Churchill hydro power",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-BC-MAJOR-PROJECTS",
+          "name": "British Columbia Clean Energy and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["coordination", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-EV-REBATES",
+          "name": "Quebec electric vehicle and charger rebates (Roulez vert)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-HYDRO-QUEBEC-PLAN",
+          "name": "Hydro-Québec investment plan and power purchases",
+          "status": "active",
+          "financial_forms": ["capacity_contract", "procurement"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "CAN-BC-EV-SUPPORT",
+          "name": "British Columbia electric vehicle rules, rebates and chargers",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-NEWFOUNDLAND-ENERGY-SUPPORT",
+          "name": "Newfoundland and Labrador energy support",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_atlantic_governments", "ca_bc_energy_regulator", "ca_bc_government", "ca_cabinet", "ca_cdev", "ca_cib", "ca_cra", "ca_finance", "ca_hicc", "ca_iilgc", "ca_mpo", "ca_nrcan", "ca_on_building_ontario_fund", "ca_pco", "ca_qc_government", "ca_qc_hydro_quebec"],
+      "authorities": ["ca_atlantic_electricity_acts", "ca_bc_infrastructure_projects_acts_2025", "ca_bc_zev_act", "ca_building_canada_act", "ca_cib_act", "ca_impact_assessment_act", "ca_indigenous_loan_guarantee_authority", "ca_ita_clean_electricity_itc", "ca_nrcan_act", "ca_qc_cap_and_trade_regulation", "ca_qc_energy_board_and_hydro_acts"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_hc_inan", "ca_hc_rnnr", "ca_hc_tran", "ca_joint_special_building_canada", "ca_sen_appa", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "enabling_infrastructure", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "permitting_reform", "public_equity"]
+    },
+    {
+      "cell": "Electric Grid|Extraction",
+      "tech": "Electric Grid",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-CMETC",
+          "name": "Critical Mineral Exploration Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-STRATEGIC-RESPONSE-FUND",
+          "name": "Strategic Response Fund (earlier the Strategic Innovation Fund)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CRITICAL-MINERALS-PROGRAMS",
+          "name": "Critical minerals grants and contributions (First and Last Mile Fund and related programs)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance", "ca_gsc_canmet", "ca_isc_cirnac", "ca_ised", "ca_nrc", "ca_nrcan"],
+      "authorities": ["ca_appropriation_acts", "ca_ised_act", "ca_ita_flow_through_shares", "ca_nrcan_act"],
+      "committees": ["ca_hc_fina", "ca_hc_indu", "ca_hc_rnnr", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "enabling_infrastructure", "investment_tax_credit", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Grid|Refining",
+      "tech": "Electric Grid",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "CAN-ALUMINIUM-SUPPORT",
+          "name": "Support for aluminium smelters and low-carbon smelting",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ONTARIO-CRITICAL-MINERALS-PROCESSING-FUND",
+          "name": "Ontario Critical Minerals Processing Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_ised", "ca_on_government", "ca_qc_government"],
+      "authorities": ["ca_appropriation_acts", "ca_ised_act", "ca_on_development_corporations_act"],
+      "committees": ["ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "demonstration_funding"]
+    },
+    {
+      "cell": "Electric Vehicles|Assembly",
+      "tech": "Electric Vehicles",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-SIF-EV-SUPPLY-CHAIN",
+          "name": "Strategic Response Fund support for electric vehicle and battery supply chain projects",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CHINA-EV-SURTAX",
+          "name": "Import quota for electric vehicles from China and surtax on Chinese steel and aluminium",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-AUTO-REMISSION",
+          "name": "Remission of the surtax on vehicles from the United States",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-BATTERY-MINERALS",
+          "name": "Quebec investments in battery minerals and battery plants",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "loan_guarantee", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ONTARIO-AUTO-INVESTMENT",
+          "name": "Ontario support for vehicle and battery plants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-ECONOMIC-DEVELOPMENT-FUND",
+          "name": "Quebec economic development fund outside battery minerals",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee", "grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cabinet", "ca_cbsa", "ca_cra", "ca_finance", "ca_gac", "ca_ised", "ca_on_government", "ca_provincial_audit", "ca_qc_government", "ca_qc_investissement_quebec"],
+      "authorities": ["ca_appropriation_acts", "ca_customs_tariff", "ca_export_import_permits_act", "ca_ised_act", "ca_ita_ctm_itc", "ca_ita_zet_rate_reduction", "ca_on_development_corporations_act", "ca_qc_investissement_quebec_act"],
+      "committees": ["ca_hc_ciit", "ca_hc_faae", "ca_hc_fina", "ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "enabling_infrastructure", "import_tariff_or_restriction", "investment_tax_credit", "loan_guarantee", "production_incentive", "public_equity"]
+    },
+    {
+      "cell": "Electric Vehicles|Components",
+      "tech": "Electric Vehicles",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-BATTERY-PRODUCTION-SUBSIDIES",
+          "name": "Production support for electric vehicle battery plants",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-SIF-EV-SUPPLY-CHAIN",
+          "name": "Strategic Response Fund support for electric vehicle and battery supply chain projects",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance", "ca_ised", "ca_on_government", "ca_pbo", "ca_qc_government"],
+      "authorities": ["ca_appropriation_acts", "ca_ised_act", "ca_ita_ctm_itc", "ca_ita_zet_rate_reduction"],
+      "committees": ["ca_hc_fina", "ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "investment_tax_credit", "production_incentive"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-TECH-ITC",
+          "name": "Clean Technology Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CCA-CLEAN-ENERGY",
+          "name": "Accelerated capital cost allowance for clean energy equipment",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CIB",
+          "name": "Canada Infrastructure Bank",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-SUSTAINABLE-JOBS",
+          "name": "Sustainable Jobs Training Fund",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-CLEAN-FUEL-REGULATIONS",
+          "name": "Clean Fuel Regulations",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZEV-MANDATES",
+          "name": "Electric Vehicle Availability Standard",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-IZEV",
+          "name": "Electric Vehicle Affordability Program (earlier the Incentives for Zero-Emission Vehicles Program)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ZEVIP",
+          "name": "Zero Emission Vehicle Infrastructure Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ZETF",
+          "name": "Zero Emission Transit Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-EV-REBATES",
+          "name": "Quebec electric vehicle and charger rebates (Roulez vert)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-CLIMATE-FUND",
+          "name": "Quebec climate fund and green economy plan",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-BC-EV-SUPPORT",
+          "name": "British Columbia electric vehicle rules, rebates and chargers",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_bc_government", "ca_cabinet", "ca_cib", "ca_cra", "ca_eccc", "ca_esdc", "ca_finance", "ca_hicc", "ca_nrcan", "ca_provincial_audit", "ca_qc_government", "ca_tc"],
+      "authorities": ["ca_appropriation_acts", "ca_bc_zev_act", "ca_cepa_1999", "ca_cib_act", "ca_clean_fuel_regs", "ca_ita_cca", "ca_ita_clean_technology_itc", "ca_nrcan_act", "ca_qc_cap_and_trade_regulation", "ca_vehicle_ghg_zev_regs"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_hc_rnnr", "ca_hc_supply", "ca_hc_tran", "ca_joint_regs", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "carbon_pricing", "concessional_loan", "demand_mandate", "enabling_infrastructure", "investment_tax_credit", "performance_standard", "public_equity", "rd_grant_mission", "workforce_skills"]
+    },
+    {
+      "cell": "Electric Vehicles|Extraction",
+      "tech": "Electric Vehicles",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-CMETC",
+          "name": "Critical Mineral Exploration Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CRITICAL-MINERALS-PROGRAMS",
+          "name": "Critical minerals grants and contributions (First and Last Mile Fund and related programs)",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance", "ca_gsc_canmet", "ca_isc_cirnac", "ca_nrc", "ca_nrcan"],
+      "authorities": ["ca_appropriation_acts", "ca_ita_flow_through_shares", "ca_nrcan_act"],
+      "committees": ["ca_hc_fina", "ca_hc_rnnr", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["demonstration_funding", "enabling_infrastructure", "investment_tax_credit", "rd_grant_mission"]
+    },
+    {
+      "cell": "Gas|Components",
+      "tech": "Gas",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-STEEL-PIPE-SUPPORT",
+          "name": "Support for steel pipe makers",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ADCVD-OCTG-PIPE",
+          "name": "Anti-dumping and countervailing duties on oil and gas pipe",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_cbsa", "ca_citt", "ca_ised", "ca_on_government"],
+      "authorities": ["ca_appropriation_acts", "ca_citt_act", "ca_ised_act", "ca_sima"],
+      "committees": ["ca_hc_ciit", "ca_hc_fina", "ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "trade_remedy"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+          "name": "Clean Electricity Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CCUS-ITC",
+          "name": "Carbon Capture, Utilization and Storage Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "CAN-CCA-CLEAN-ENERGY",
+          "name": "Accelerated capital cost allowance for clean energy equipment",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-INDIGENOUS-LOAN-GUARANTEES",
+          "name": "Indigenous Loan Guarantee Program",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CARBON-PRICING",
+          "name": "Industrial carbon pricing",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-COAL-PHASEOUT",
+          "name": "Coal power phase-out and Clean Electricity Regulations",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_ab_government", "ca_cdev", "ca_cra", "ca_eccc", "ca_finance", "ca_iilgc", "ca_nrcan", "ca_on_building_ontario_fund", "ca_qc_government"],
+      "authorities": ["ca_cepa_1999", "ca_clean_electricity_regs", "ca_coal_electricity_regs", "ca_ggppa", "ca_indigenous_loan_guarantee_authority", "ca_ita_cca", "ca_ita_ccus_itc", "ca_ita_clean_electricity_itc"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_hc_inan", "ca_joint_regs", "ca_sen_appa", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["carbon_pricing", "investment_tax_credit", "loan_guarantee", "performance_standard"]
+    },
+    {
+      "cell": "Gas|Extraction",
+      "tech": "Gas",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-METHANE",
+          "name": "Federal oil and gas methane regulations",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ALBERTA-ROYALTY-PROGRAMS",
+          "name": "Alberta royalty programs for oil and gas",
+          "status": "active_legacy_only",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-BC-ROYALTY-CREDITS",
+          "name": "British Columbia gas royalty programs and new framework",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_ab_government", "ca_bc_government", "ca_eccc"],
+      "authorities": ["ca_ab_mines_minerals_act", "ca_bc_petroleum_natural_gas_act", "ca_cepa_1999", "ca_methane_regs"],
+      "committees": ["ca_hc_envi", "ca_joint_regs", "ca_sen_enev"],
+      "instruments": ["enabling_infrastructure", "performance_standard", "production_incentive"]
+    },
+    {
+      "cell": "Gas|NA",
+      "tech": "Gas",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "CAN-EDC-OIL-GAS",
+          "name": "Export Development Canada support for oil and gas firms",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_edc", "ca_gac"],
+      "authorities": ["ca_export_development_act"],
+      "committees": ["ca_hc_ciit", "ca_sen_aefa"],
+      "instruments": ["export_finance_promotion", "loan_guarantee"]
+    },
+    {
+      "cell": "Gas|Recovery",
+      "tech": "Gas",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "CAN-CLEANBC-INDUSTRY-FUND",
+          "name": "Clean Industry Fund of British Columbia",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_bc_government"],
+      "authorities": ["ca_bc_carbon_pricing"],
+      "committees": [],
+      "instruments": ["capital_grant", "demonstration_funding"]
+    },
+    {
+      "cell": "Gas|Refining",
+      "tech": "Gas",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "CAN-BUILDING-CANADA-ACT",
+          "name": "Building Canada Act and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "CAN-LNG-SUPPORT",
+          "name": "British Columbia support for liquefied natural gas plants",
+          "status": "active",
+          "financial_forms": ["grant", "tax_other"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-PROVINCIAL-H2",
+          "name": "Provincial hydrogen support in Ontario and Alberta",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "CAN-ALBERTA-PETROCHEMICALS",
+          "name": "Alberta Petrochemicals Incentive Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_ab_government", "ca_bc_government", "ca_cabinet", "ca_mpo", "ca_on_government", "ca_on_ieso", "ca_pco"],
+      "authorities": ["ca_building_canada_act", "ca_impact_assessment_act"],
+      "committees": ["ca_hc_envi", "ca_hc_tran", "ca_joint_special_building_canada", "ca_sen_enev"],
+      "instruments": ["capital_grant", "demonstration_funding", "enabling_infrastructure", "investment_tax_credit", "permitting_reform"]
+    },
+    {
+      "cell": "Geothermal|Assembly",
+      "tech": "Geothermal",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance"],
+      "authorities": ["ca_ita_ctm_itc", "ca_ita_zet_rate_reduction"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["investment_tax_credit", "production_incentive"]
+    },
+    {
+      "cell": "Geothermal|Deployment",
+      "tech": "Geothermal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-TECH-ITC",
+          "name": "Clean Technology Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+          "name": "Clean Electricity Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CCA-CLEAN-ENERGY",
+          "name": "Accelerated capital cost allowance for clean energy equipment",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-SUSTAINABLE-JOBS",
+          "name": "Sustainable Jobs Training Fund",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_esdc", "ca_finance"],
+      "authorities": ["ca_appropriation_acts", "ca_ita_cca", "ca_ita_clean_electricity_itc", "ca_ita_clean_technology_itc"],
+      "committees": ["ca_hc_fina", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["investment_tax_credit", "workforce_skills"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-NRCAN-RDD",
+          "name": "Energy Innovation Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance", "ca_nrcan"],
+      "authorities": ["ca_ita_ctm_itc", "ca_ita_zet_rate_reduction", "ca_nrcan_act"],
+      "committees": ["ca_hc_fina", "ca_hc_rnnr"],
+      "instruments": ["demonstration_funding", "investment_tax_credit", "production_incentive", "rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-H2-ITC",
+          "name": "Clean Hydrogen Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-SUSTAINABLE-JOBS",
+          "name": "Sustainable Jobs Training Fund",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-CLEAN-FUELS-FUND",
+          "name": "Clean Fuels Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CLEAN-FUEL-REGULATIONS",
+          "name": "Clean Fuel Regulations",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZEVIP",
+          "name": "Zero Emission Vehicle Infrastructure Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "CAN-PROVINCIAL-H2",
+          "name": "Provincial hydrogen support in Ontario and Alberta",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-QUEBEC-CLIMATE-FUND",
+          "name": "Quebec climate fund and green economy plan",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_ab_government", "ca_cra", "ca_eccc", "ca_esdc", "ca_finance", "ca_nrcan", "ca_on_government", "ca_on_ieso", "ca_provincial_audit", "ca_qc_government"],
+      "authorities": ["ca_appropriation_acts", "ca_cepa_1999", "ca_clean_fuel_regs", "ca_ita_clean_hydrogen_itc", "ca_nrcan_act", "ca_qc_cap_and_trade_regulation"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_hc_rnnr", "ca_hc_supply", "ca_joint_regs", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "carbon_pricing", "demonstration_funding", "enabling_infrastructure", "investment_tax_credit", "performance_standard", "production_incentive", "rd_grant_mission", "workforce_skills"]
+    },
+    {
+      "cell": "Green Hydrogen|Refining",
+      "tech": "Green Hydrogen",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "CAN-STRATEGIC-RESPONSE-FUND",
+          "name": "Strategic Response Fund (earlier the Strategic Innovation Fund)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_ised"],
+      "authorities": ["ca_appropriation_acts", "ca_ised_act"],
+      "committees": ["ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding"]
+    },
+    {
+      "cell": "Nuclear|Assembly",
+      "tech": "Nuclear",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "CAN-STRATEGIC-RESPONSE-FUND",
+          "name": "Strategic Response Fund (earlier the Strategic Innovation Fund)",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_ised"],
+      "authorities": ["ca_appropriation_acts", "ca_ised_act"],
+      "committees": ["ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding"]
+    },
+    {
+      "cell": "Nuclear|Components",
+      "tech": "Nuclear",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-SMR-SUPPORT",
+          "name": "Enabling Small Modular Reactors Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-DARLINGTON-SMR",
+          "name": "Darlington New Nuclear Project financing",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee", "tax_credit"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cgf", "ca_cib", "ca_cnsc", "ca_cra", "ca_finance", "ca_iilgc", "ca_mpo", "ca_nrcan", "ca_on_opg"],
+      "authorities": ["ca_cib_act", "ca_ita_ctm_itc", "ca_ita_zet_rate_reduction", "ca_nrcan_act", "ca_nuclear_safety_control_act"],
+      "committees": ["ca_hc_fina", "ca_hc_rnnr", "ca_hc_tran", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["foak_commercial_support", "investment_tax_credit", "loan_guarantee", "production_incentive", "public_equity", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-TECH-ITC",
+          "name": "Clean Technology Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+          "name": "Clean Electricity Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CIB",
+          "name": "Canada Infrastructure Bank",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-CANADA-GROWTH-FUND",
+          "name": "Canada Growth Fund",
+          "status": "active",
+          "financial_forms": ["equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-BUILDING-CANADA-ACT",
+          "name": "Building Canada Act and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "CAN-INDIGENOUS-LOAN-GUARANTEES",
+          "name": "Indigenous Loan Guarantee Program",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-DARLINGTON-SMR",
+          "name": "Darlington New Nuclear Project financing",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee", "tax_credit"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ELECTRICITY-PREDEVELOPMENT",
+          "name": "Electricity Predevelopment Program",
+          "status": "unknown",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_cabinet", "ca_cdev", "ca_cgf", "ca_cib", "ca_cnsc", "ca_cra", "ca_finance", "ca_hicc", "ca_iilgc", "ca_mpo", "ca_nrcan", "ca_on_building_ontario_fund", "ca_on_opg", "ca_pco"],
+      "authorities": ["ca_building_canada_act", "ca_cgf_authority", "ca_cib_act", "ca_impact_assessment_act", "ca_indigenous_loan_guarantee_authority", "ca_ita_clean_electricity_itc", "ca_ita_clean_technology_itc", "ca_nrcan_act", "ca_nuclear_safety_control_act"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_hc_inan", "ca_hc_rnnr", "ca_hc_tran", "ca_joint_special_building_canada", "ca_sen_appa", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "foak_commercial_support", "investment_tax_credit", "loan_guarantee", "permitting_reform", "public_equity"]
+    },
+    {
+      "cell": "Nuclear|Extraction",
+      "tech": "Nuclear",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-CMETC",
+          "name": "Critical Mineral Exploration Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance"],
+      "authorities": ["ca_ita_flow_through_shares"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["investment_tax_credit"]
+    },
+    {
+      "cell": "Nuclear|NA",
+      "tech": "Nuclear",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "CAN-NUCLEAR-EXPORT-FINANCE",
+          "name": "Export finance for CANDU reactors in Romania",
+          "status": "funded_not_launched",
+          "financial_forms": ["direct_loan"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_edc", "ca_nrcan"],
+      "authorities": ["ca_export_development_act"],
+      "committees": ["ca_hc_ciit", "ca_sen_aefa"],
+      "instruments": ["export_finance_promotion"]
+    },
+    {
+      "cell": "Nuclear|Recovery",
+      "tech": "Nuclear",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "CAN-SMR-SUPPORT",
+          "name": "Enabling Small Modular Reactors Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-NUCLEAR-WASTE",
+          "name": "Used nuclear fuel management",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-NUCLEAR-LABORATORIES",
+          "name": "Federal nuclear laboratories and legacy waste",
+          "status": "active",
+          "financial_forms": ["procurement"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_aecl", "ca_cnl", "ca_cnsc", "ca_nrcan", "ca_nwmo", "ca_on_opg"],
+      "authorities": ["ca_nrcan_act", "ca_nuclear_energy_act", "ca_nuclear_fuel_waste_act", "ca_nuclear_safety_control_act"],
+      "committees": ["ca_hc_rnnr", "ca_sen_enev"],
+      "instruments": ["government_procurement", "performance_standard", "rd_grant_mission", "supplier_development_cluster"]
+    },
+    {
+      "cell": "Nuclear|Refining",
+      "tech": "Nuclear",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance"],
+      "authorities": ["ca_ita_ctm_itc"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["investment_tax_credit"]
+    },
+    {
+      "cell": "Oil|Components",
+      "tech": "Oil",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-STEEL-PIPE-SUPPORT",
+          "name": "Support for steel pipe makers",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ADCVD-OCTG-PIPE",
+          "name": "Anti-dumping and countervailing duties on oil and gas pipe",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_cbsa", "ca_citt", "ca_ised", "ca_on_government"],
+      "authorities": ["ca_appropriation_acts", "ca_citt_act", "ca_ised_act", "ca_sima"],
+      "committees": ["ca_hc_ciit", "ca_hc_fina", "ca_hc_indu", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "trade_remedy"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-PIPELINE-SUPPORT",
+          "name": "Federal ownership and financing of Trans Mountain",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-BUILDING-CANADA-ACT",
+          "name": "Building Canada Act and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ALBERTA-MARKET-ACCESS",
+          "name": "Alberta refinery, rail and pipeline deals",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee", "procurement"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_ab_apmc", "ca_ab_government", "ca_cabinet", "ca_cdev", "ca_cer", "ca_edc", "ca_mpo", "ca_pco", "ca_tmc"],
+      "authorities": ["ca_ab_petroleum_marketing_act", "ca_building_canada_act", "ca_canada_account", "ca_impact_assessment_act"],
+      "committees": ["ca_hc_ciit", "ca_hc_envi", "ca_hc_fina", "ca_hc_tran", "ca_joint_special_building_canada", "ca_sen_enev"],
+      "instruments": ["concessional_loan", "enabling_infrastructure", "loan_guarantee", "long_term_offtake", "permitting_reform", "public_equity"]
+    },
+    {
+      "cell": "Oil|Extraction",
+      "tech": "Oil",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-METHANE",
+          "name": "Federal oil and gas methane regulations",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ALBERTA-TIER",
+          "name": "Alberta industrial carbon price and TIER Fund grants",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-ALBERTA-ROYALTY-PROGRAMS",
+          "name": "Alberta royalty programs for oil and gas",
+          "status": "active_legacy_only",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-BC-ROYALTY-CREDITS",
+          "name": "British Columbia gas royalty programs and new framework",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-NEWFOUNDLAND-ENERGY-SUPPORT",
+          "name": "Newfoundland and Labrador energy support",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_ab_era", "ca_ab_government", "ca_atlantic_governments", "ca_bc_government", "ca_eccc", "ca_qc_hydro_quebec"],
+      "authorities": ["ca_ab_emissions_management_act_tier", "ca_ab_mines_minerals_act", "ca_atlantic_electricity_acts", "ca_bc_petroleum_natural_gas_act", "ca_cepa_1999", "ca_methane_regs"],
+      "committees": ["ca_hc_envi", "ca_joint_regs", "ca_sen_enev"],
+      "instruments": ["capital_grant", "carbon_pricing", "demonstration_funding", "enabling_infrastructure", "long_term_offtake", "performance_standard", "production_incentive", "public_equity"]
+    },
+    {
+      "cell": "Oil|NA",
+      "tech": "Oil",
+      "stage": "NA",
+      "programs": [
+        {
+          "program_id": "CAN-EDC-OIL-GAS",
+          "name": "Export Development Canada support for oil and gas firms",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_edc", "ca_gac"],
+      "authorities": ["ca_export_development_act"],
+      "committees": ["ca_hc_ciit", "ca_sen_aefa"],
+      "instruments": ["export_finance_promotion", "loan_guarantee"]
+    },
+    {
+      "cell": "Oil|Refining",
+      "tech": "Oil",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-FUEL-REGULATIONS",
+          "name": "Clean Fuel Regulations",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ALBERTA-MARKET-ACCESS",
+          "name": "Alberta refinery, rail and pipeline deals",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee", "procurement"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_ab_apmc", "ca_ab_government", "ca_eccc"],
+      "authorities": ["ca_ab_petroleum_marketing_act", "ca_cepa_1999", "ca_clean_fuel_regs"],
+      "committees": ["ca_hc_envi", "ca_joint_regs", "ca_sen_enev"],
+      "instruments": ["enabling_infrastructure", "loan_guarantee", "long_term_offtake", "performance_standard", "public_equity"]
+    },
+    {
+      "cell": "Solar|Assembly",
+      "tech": "Solar",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance"],
+      "authorities": ["ca_ita_ctm_itc", "ca_ita_zet_rate_reduction"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["investment_tax_credit", "production_incentive"]
+    },
+    {
+      "cell": "Solar|Components",
+      "tech": "Solar",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance"],
+      "authorities": ["ca_ita_ctm_itc"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["investment_tax_credit"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-TECH-ITC",
+          "name": "Clean Technology Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+          "name": "Clean Electricity Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CCA-CLEAN-ENERGY",
+          "name": "Accelerated capital cost allowance for clean energy equipment",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CIB",
+          "name": "Canada Infrastructure Bank",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-SUSTAINABLE-JOBS",
+          "name": "Sustainable Jobs Training Fund",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-SREPS",
+          "name": "Smart Renewables and Electrification Pathways Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-RURAL-REMOTE-ENERGY",
+          "name": "Clean energy in Indigenous, rural and remote communities (Wah-ila-toos)",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-PROVINCIAL-RPS",
+          "name": "Renewable electricity standards in Nova Scotia and New Brunswick",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ONTARIO-ELECTRICITY-PROCUREMENT",
+          "name": "Ontario long-term electricity purchases",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-BC-HYDRO-POWER-CALLS",
+          "name": "BC Hydro calls for power",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["ca_atlantic_governments", "ca_bc_government", "ca_bc_hydro", "ca_cib", "ca_cra", "ca_esdc", "ca_finance", "ca_hicc", "ca_isc_cirnac", "ca_nrcan", "ca_on_government", "ca_on_ieso", "ca_on_oeb"],
+      "authorities": ["ca_appropriation_acts", "ca_atlantic_electricity_acts", "ca_bc_clean_energy_act", "ca_cib_act", "ca_ita_cca", "ca_ita_clean_electricity_itc", "ca_ita_clean_technology_itc", "ca_nrcan_act", "ca_on_electricity_act_1998"],
+      "committees": ["ca_hc_fina", "ca_hc_rnnr", "ca_hc_supply", "ca_hc_tran", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "investment_tax_credit", "long_term_offtake", "market_design_reform", "public_equity", "workforce_skills"]
+    },
+    {
+      "cell": "Solar|Extraction",
+      "tech": "Solar",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-CMETC",
+          "name": "Critical Mineral Exploration Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ADCVD-SILICON-METAL",
+          "name": "Anti-dumping and countervailing duties on silicon metal from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["ca_cbsa", "ca_citt", "ca_cra", "ca_finance"],
+      "authorities": ["ca_citt_act", "ca_ita_flow_through_shares", "ca_sima"],
+      "committees": ["ca_hc_ciit", "ca_hc_fina"],
+      "instruments": ["investment_tax_credit", "trade_remedy"]
+    },
+    {
+      "cell": "Solar|Refining",
+      "tech": "Solar",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "CAN-CRITICAL-MINERALS-SOVEREIGN-FUND",
+          "name": "Canada Critical Minerals Accelerator (announced as the Critical Minerals Sovereign Fund)",
+          "status": "active",
+          "financial_forms": ["equity", "loan_guarantee", "stockpile_purchase"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["ca_cabinet", "ca_cgf", "ca_edc", "ca_nrcan"],
+      "authorities": ["ca_export_development_act", "ca_nrcan_act"],
+      "committees": ["ca_hc_ciit", "ca_hc_rnnr", "ca_sen_aefa"],
+      "instruments": ["loan_guarantee", "long_term_offtake", "public_equity", "strategic_stockpile"]
+    },
+    {
+      "cell": "Wind|Assembly",
+      "tech": "Wind",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ZET-RATE-REDUCTION",
+          "name": "Reduced tax rates for zero-emission technology manufacturers",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance"],
+      "authorities": ["ca_ita_ctm_itc", "ca_ita_zet_rate_reduction"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["investment_tax_credit", "production_incentive"]
+    },
+    {
+      "cell": "Wind|Components",
+      "tech": "Wind",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "CAN-CTM-ITC",
+          "name": "Clean Technology Manufacturing investment tax credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ADCVD-WIND-TOWERS",
+          "name": "Anti-dumping and countervailing duties on wind towers from China",
+          "status": "active",
+          "financial_forms": ["trade_measure"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-STEEL-MEASURES",
+          "name": "Steel and aluminium tariff quotas, surtaxes and support",
+          "status": "active",
+          "financial_forms": ["trade_measure", "grant"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["ca_cabinet", "ca_cbsa", "ca_citt", "ca_cra", "ca_finance", "ca_gac", "ca_ised", "ca_on_government", "ca_tc"],
+      "authorities": ["ca_appropriation_acts", "ca_citt_act", "ca_customs_tariff", "ca_ita_ctm_itc", "ca_sima"],
+      "committees": ["ca_hc_ciit", "ca_hc_fina", "ca_hc_supply", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "import_tariff_or_restriction", "investment_tax_credit", "trade_remedy"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "CAN-CLEAN-TECH-ITC",
+          "name": "Clean Technology Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+          "name": "Clean Electricity Investment Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CCA-CLEAN-ENERGY",
+          "name": "Accelerated capital cost allowance for clean energy equipment",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-CIB",
+          "name": "Canada Infrastructure Bank",
+          "status": "active",
+          "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-BUILDING-CANADA-ACT",
+          "name": "Building Canada Act and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "CAN-INDIGENOUS-LOAN-GUARANTEES",
+          "name": "Indigenous Loan Guarantee Program",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "CAN-SUSTAINABLE-JOBS",
+          "name": "Sustainable Jobs Training Fund",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-SREPS",
+          "name": "Smart Renewables and Electrification Pathways Program",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-RURAL-REMOTE-ENERGY",
+          "name": "Clean energy in Indigenous, rural and remote communities (Wah-ila-toos)",
+          "status": "active",
+          "financial_forms": ["grant", "technical_assistance"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-OFFSHORE-WIND",
+          "name": "Offshore wind in Atlantic Canada",
+          "status": "funded_not_launched",
+          "financial_forms": ["grant", "regulatory", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-ATLANTIC-HYDRO-GUARANTEES",
+          "name": "Federal guarantees for Lower Churchill hydro power",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "equity"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-BC-MAJOR-PROJECTS",
+          "name": "British Columbia Clean Energy and Major Projects Office",
+          "status": "active",
+          "financial_forms": ["coordination", "technical_assistance"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "CAN-PROVINCIAL-RPS",
+          "name": "Renewable electricity standards in Nova Scotia and New Brunswick",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-ONTARIO-ELECTRICITY-PROCUREMENT",
+          "name": "Ontario long-term electricity purchases",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "CAN-HYDRO-QUEBEC-PLAN",
+          "name": "Hydro-Québec investment plan and power purchases",
+          "status": "active",
+          "financial_forms": ["capacity_contract", "procurement"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "CAN-BC-HYDRO-POWER-CALLS",
+          "name": "BC Hydro calls for power",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "CAN-NEWFOUNDLAND-ENERGY-SUPPORT",
+          "name": "Newfoundland and Labrador energy support",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "coordination"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["ca_atlantic_governments", "ca_bc_energy_regulator", "ca_bc_government", "ca_bc_hydro", "ca_cabinet", "ca_cdev", "ca_cib", "ca_cra", "ca_esdc", "ca_finance", "ca_hicc", "ca_iilgc", "ca_isc_cirnac", "ca_mpo", "ca_nrcan", "ca_offshore_regulators", "ca_on_building_ontario_fund", "ca_on_government", "ca_on_ieso", "ca_on_oeb", "ca_pco", "ca_qc_government", "ca_qc_hydro_quebec"],
+      "authorities": ["ca_appropriation_acts", "ca_atlantic_electricity_acts", "ca_bc_clean_energy_act", "ca_bc_infrastructure_projects_acts_2025", "ca_building_canada_act", "ca_cib_act", "ca_impact_assessment_act", "ca_indigenous_loan_guarantee_authority", "ca_ita_cca", "ca_ita_clean_electricity_itc", "ca_ita_clean_technology_itc", "ca_nrcan_act", "ca_offshore_accord_acts", "ca_on_electricity_act_1998", "ca_qc_energy_board_and_hydro_acts"],
+      "committees": ["ca_hc_envi", "ca_hc_fina", "ca_hc_inan", "ca_hc_rnnr", "ca_hc_supply", "ca_hc_tran", "ca_joint_special_building_canada", "ca_sen_appa", "ca_sen_enev", "ca_sen_nffn"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "enabling_infrastructure", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "long_term_offtake", "market_design_reform", "permitting_reform", "public_equity", "workforce_skills"]
+    },
+    {
+      "cell": "Wind|Extraction",
+      "tech": "Wind",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "CAN-CMETC",
+          "name": "Critical Mineral Exploration Tax Credit",
+          "status": "active",
+          "financial_forms": ["tax_credit"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["ca_cra", "ca_finance"],
+      "authorities": ["ca_ita_flow_through_shares"],
+      "committees": ["ca_hc_fina"],
+      "instruments": ["investment_tax_credit"]
+    }
+  ]
+}

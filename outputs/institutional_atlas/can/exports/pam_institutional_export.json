@@ -1,0 +1,2787 @@
+{
+  "schema": "neis-institutional-atlas-pam/0.1.0",
+  "as_of": "2026-12-28",
+  "usage_rules": ["Descriptive records only: no feasibility score, no binding constraint.", "existing_statutory_authority is derived from linked authority legal_status; 'unknown' is not 'no'.", "Mapping to the PAM authority_status enum (existing/incremental/comprehensive) requires NEIS legal review.", "eligible_cells mix formal eligibility, stated targeting and IPS analyst mappings: read eligible_cells_basis."],
+  "pam_institution_crosswalk": [],
+  "programs": [
+    {
+      "program_id": "CAN-ADCVD-CABLES",
+      "name": "Anti-dumping and countervailing duties on building cables from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Grid|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cbsa", "ca_citt"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_sima",
+          "relation": "establishes",
+          "citation": "Special Import Measures Act, R.S.C. 1985, c. S-15, ss 3, 8, 31, 38, 41-43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_citt_act",
+          "relation": "governs",
+          "citation": "Canadian International Trade Tribunal Act, R.S.C. 1985, c. 47 (4th Supp.), ss 3, 16, 18-20, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Duty rates for named exporters are not listed here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ADCVD-OCTG-PIPE",
+      "name": "Anti-dumping and countervailing duties on oil and gas pipe",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Gas|Components", "Oil|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cbsa", "ca_citt"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_sima",
+          "relation": "establishes",
+          "citation": "Special Import Measures Act, R.S.C. 1985, c. S-15, ss 3, 8, 31, 38, 41-43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_citt_act",
+          "relation": "governs",
+          "citation": "Canadian International Trade Tribunal Act, R.S.C. 1985, c. 47 (4th Supp.), ss 3, 16, 18-20, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Duty rates differ by exporter and are not listed here. Expired findings and reviews before 2008 were not studied.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ADCVD-SILICON-METAL",
+      "name": "Anti-dumping and countervailing duties on silicon metal from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Solar|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["ca_cbsa", "ca_citt"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_sima",
+          "relation": "establishes",
+          "citation": "Special Import Measures Act, R.S.C. 1985, c. S-15, ss 3, 8, 31, 38, 41-43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_citt_act",
+          "relation": "governs",
+          "citation": "Canadian International Trade Tribunal Act, R.S.C. 1985, c. 47 (4th Supp.), ss 3, 16, 18-20, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Duty rates for named exporters are not listed here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ADCVD-TRANSFORMERS",
+      "name": "Anti-dumping duties on power transformers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Grid|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cbsa", "ca_citt"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_sima",
+          "relation": "establishes",
+          "citation": "Special Import Measures Act, R.S.C. 1985, c. S-15, ss 3, 8, 31, 38, 41-43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_citt_act",
+          "relation": "governs",
+          "citation": "Canadian International Trade Tribunal Act, R.S.C. 1985, c. 47 (4th Supp.), ss 3, 16, 18-20, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Duty rates differ by exporter and are not listed here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ADCVD-WIND-TOWERS",
+      "name": "Anti-dumping and countervailing duties on wind towers from China",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["trade_remedy"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cbsa", "ca_citt"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_sima",
+          "relation": "establishes",
+          "citation": "Special Import Measures Act, R.S.C. 1985, c. S-15, ss 3, 8, 31, 38, 41-43",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_citt_act",
+          "relation": "governs",
+          "citation": "Canadian International Trade Tribunal Act, R.S.C. 1985, c. 47 (4th Supp.), ss 3, 16, 18-20, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Duty rates for named exporters are not listed here.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ALBERTA-COAL-PAYMENTS",
+      "name": "Alberta coal phase-out payments",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Coal|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_ab_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "Based on the ledger only. The agreements were not opened. The start date, the third company and the payer were not checked in an official text.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ALBERTA-MARKET-ACCESS",
+      "name": "Alberta refinery, rail and pipeline deals",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "loan_guarantee", "long_term_offtake", "public_equity"],
+      "financial_forms": ["equity", "loan_guarantee", "procurement"],
+      "eligible_cells": ["Oil|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_ab_apmc", "ca_ab_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_ab_petroleum_marketing_act",
+          "relation": "governs",
+          "citation": "Petroleum Marketing Act, RSA 2000, c P-10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers. Yearly refinery results are accounting results and not cash grants. The start date is the first year with data.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ALBERTA-PETROCHEMICALS",
+      "name": "Alberta Petrochemicals Incentive Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Gas|Refining"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_ab_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "source_checked",
+      "limitations": "Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ALBERTA-ROYALTY-PROGRAMS",
+      "name": "Alberta royalty programs for oil and gas",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_ab_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_ab_mines_minerals_act",
+          "relation": "governs",
+          "citation": "Mines and Minerals Act, RSA 2000, c M-17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers. The start date is that of the newer framework.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ALBERTA-TIER",
+      "name": "Alberta industrial carbon price and TIER Fund grants",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "carbon_pricing", "demonstration_funding"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Oil|Extraction"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_ab_era", "ca_ab_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_ab_emissions_management_act_tier",
+          "relation": "establishes",
+          "citation": "Emissions Management and Climate Resilience Act, SA 2003, c E-7.8; Technology Innovation and Emissions Reduction Regulation, Alta Reg 133/2019",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers. The start date was not confirmed in an official source. The fund also pays for deficit reduction, so not all money goes to projects.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ALUMINIUM-SUPPORT",
+      "name": "Support for aluminium smelters and low-carbon smelting",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Electric Grid|Refining"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_ised", "ca_qc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ised_act",
+          "relation": "governs",
+          "citation": "Department of Industry Act, S.C. 1995, c. 1, ss 4, 5, 8, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The project list gives C$60 million for Elysis in 2018 and the NEIS subsidy ledger gives C$80 million. Both are kept.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ATLANTIC-HYDRO-GUARANTEES",
+      "name": "Federal guarantees for Lower Churchill hydro power",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["loan_guarantee", "public_equity"],
+      "financial_forms": ["loan_guarantee", "equity"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["ca_atlantic_governments", "ca_finance", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [],
+      "verification_status": "source_checked",
+      "limitations": "The federal power behind the guarantees was not checked. A second guarantee was reported and not confirmed.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-AUTO-REMISSION",
+      "name": "Remission of the surtax on vehicles from the United States",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cabinet", "ca_cbsa", "ca_finance", "ca_ised"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_customs_tariff",
+          "relation": "establishes",
+          "citation": "Customs Tariff, S.C. 1997, c. 36, ss 53, 55, 115",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The names of importers and their numbers are not published.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BATTERY-PRODUCTION-SUBSIDIES",
+      "name": "Production support for electric vehicle battery plants",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_ised", "ca_on_government", "ca_qc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_ised_act",
+          "relation": "governs",
+          "citation": "Department of Industry Act, S.C. 1995, c. 1, ss 4, 5, 8, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The federal and Ontario shares of each contract were not found in a document of the two governments. The support for E-One Moli in British Columbia is in the Industrial Policy Strength record only and was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BC-EV-SUPPORT",
+      "name": "British Columbia electric vehicle rules, rebates and chargers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demand_mandate"],
+      "financial_forms": ["regulatory", "grant"],
+      "eligible_cells": ["Electric Grid|Deployment", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_bc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_bc_zev_act",
+          "relation": "establishes",
+          "citation": "Zero-Emission Vehicles Act [SBC 2019] c. 29, s 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The day the car rebates ended was not checked. The regulation change planned for autumn 2026 was not checked. Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BC-HYDRO-POWER-CALLS",
+      "name": "BC Hydro calls for power",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["long_term_offtake"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_bc_government", "ca_bc_hydro"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_bc_clean_energy_act",
+          "relation": "governs",
+          "citation": "Clean Energy Act [SBC 2010] c. 22",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Contract prices were not recorded. The opening day of the 2024 call was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BC-MAJOR-PROJECTS",
+      "name": "British Columbia Clean Energy and Major Projects Office",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["interconnection_access_rules", "permitting_reform"],
+      "financial_forms": ["coordination", "technical_assistance"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_bc_energy_regulator"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_bc_infrastructure_projects_acts_2025",
+          "relation": "governs",
+          "citation": "[SBC 2025] c. 12 and [SBC 2025] c. 13",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The exact opening date of the office was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BC-MINING-CREDITS",
+      "name": "British Columbia mining exploration tax credits",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_bc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_bc_income_tax_act_mining",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.B.C. 1996, c. 215, ss 4.721 and 25.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers. The 2026 Budget table for the exploration credit could not be read with certainty, so its figures are left out.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BC-ROYALTY-CREDITS",
+      "name": "British Columbia gas royalty programs and new framework",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["enabling_infrastructure", "production_incentive"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_bc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_bc_petroleum_natural_gas_act",
+          "relation": "governs",
+          "citation": "Petroleum and Natural Gas Act [RSBC 1996] c. 361, Part 10",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers. The start year of the deep well program was not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BUILDING-CANADA-ACT",
+      "name": "Building Canada Act and Major Projects Office",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["permitting_reform"],
+      "financial_forms": ["regulatory", "coordination"],
+      "eligible_cells": ["Batteries|Extraction", "Electric Grid|Deployment", "Gas|Refining", "Nuclear|Deployment", "Oil|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "indirect_enabling"],
+      "implementing_institutions": ["ca_cabinet", "ca_pco"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_building_canada_act",
+          "relation": "establishes",
+          "citation": "Building Canada Act, S.C. 2025, c. 2, s. 4, ss 4.1-24 and Schedules",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2030-06-26; rule: No project may be added under s 5 after this date, unless the 2026 change is brought into force.",
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_impact_assessment_act",
+          "relation": "conditions",
+          "citation": "Impact Assessment Act, S.C. 2019, c. 28, s. 1, ss 6, 9, 60, 63, 64, 109",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "No order that starts the December 2026 changes was found. The power to list projects ends five years after the Act came into force.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-BUY-CANADIAN",
+      "name": "Buy Canadian procurement policy",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["domestic_content_rule", "government_procurement"],
+      "financial_forms": ["domestic_preference", "procurement"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["ca_pspc", "ca_tbs"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_procurement_buy_canadian",
+          "relation": "establishes",
+          "citation": "Financial Administration Act, R.S.C. 1985, c. F-11, s. 41; Buy Canadian Policy (Treasury Board policies in effect 16 December 2025)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The policy texts of the Treasury Board could not be opened. Trade agreement limits on the policy were not studied.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CANADA-GROWTH-FUND",
+      "name": "Canada Growth Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["public_equity"],
+      "financial_forms": ["equity"],
+      "eligible_cells": ["Batteries|Deployment", "Batteries|Extraction", "Batteries|Refining", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_cgf", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_cgf_authority",
+          "relation": "establishes",
+          "citation": "Fall Economic Statement Implementation Act, 2022, S.C. 2022, c. 19, ss 118-119",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The amounts of single investments are not readable on the pages of the fund.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CARBON-PRICING",
+      "name": "Industrial carbon pricing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["carbon_pricing"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_ab_government", "ca_eccc", "ca_qc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ggppa",
+          "relation": "establishes",
+          "citation": "Greenhouse Gas Pollution Pricing Act, S.C. 2018, c. 12, s. 186, Parts 1 and 2 and Schedules 2 and 4",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Changes to the federal industrial system in Bill C-43 are not law. An updated national standard for provincial systems was planned for later in 2026 and was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CCA-CLEAN-ENERGY",
+      "name": "Accelerated capital cost allowance for clean energy equipment",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Vehicles|Deployment", "Gas|Deployment", "Geothermal|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_cca",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 20(1)(a) and Income Tax Regulations ss 1100, 1104 and Schedule II",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2033-12-31; rule: The faster first-year rates end for property available for use after 2033. The ordinary deduction has no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is the date in the text of class 43.2. Class 43.1 is older. The rules for Canadian Renewable and Conservation Expenses were not checked in detail.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CCUS-ITC",
+      "name": "Carbon Capture, Utilization and Storage Investment Tax Credit",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["ca_cra", "ca_finance", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_ccus_itc",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 127.44",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2040-12-31; rule: No credit for spending after 2040.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The month shown for Bill C-43 is that of the budget it follows. The day of its first reading was not recorded.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CHINA-EV-SURTAX",
+      "name": "Import quota for electric vehicles from China and surtax on Chinese steel and aluminium",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure"],
+      "eligible_cells": ["Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cabinet", "ca_cbsa", "ca_finance", "ca_gac"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_customs_tariff",
+          "relation": "establishes",
+          "citation": "Customs Tariff, S.C. 1997, c. 36, ss 53, 55, 115",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_export_import_permits_act",
+          "relation": "establishes",
+          "citation": "Export and Import Permits Act, R.S.C. 1985, c. E-19, ss 3, 5, 7, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The page on quota use could not be opened. The word restricted in the 2026 entry means that the surtax now covers fewer goods.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CIB",
+      "name": "Canada Infrastructure Bank",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["direct_loan", "equity", "loan_guarantee"],
+      "eligible_cells": ["Batteries|Extraction", "Electric Grid|Deployment", "Electric Vehicles|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["ca_cib", "ca_finance", "ca_hicc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_cib_act",
+          "relation": "establishes",
+          "citation": "Canada Infrastructure Bank Act, S.C. 2017, c. 20, s. 403, ss 6, 7, 18, 22, 23, 27",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year is the year of the Act. The day was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CLEAN-ELECTRICITY-ITC",
+      "name": "Clean Electricity Investment Tax Credit",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Gas|Deployment", "Geothermal|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_clean_electricity_itc",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 127.491",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2034-12-31; rule: No credit for property acquired after 2034.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CLEAN-FUEL-REGULATIONS",
+      "name": "Clean Fuel Regulations",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Green Hydrogen|Deployment", "Oil|Refining"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_eccc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_clean_fuel_regs",
+          "relation": "establishes",
+          "citation": "SOR/2022-140, s 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_cepa_1999",
+          "relation": "governs",
+          "citation": "Canadian Environmental Protection Act, 1999, S.C. 1999, c. 33, ss 9, 10, 56, 93, 139, 140, 160, 330",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CLEAN-FUELS-FUND",
+      "name": "Clean Fuels Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year comes from a secondary report. The full size of the fund was not checked in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CLEAN-H2-ITC",
+      "name": "Clean Hydrogen Investment Tax Credit",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_clean_hydrogen_itc",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 127.48",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2034-12-31; rule: No credit for property acquired after 2034.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The report on tax expenditures shows only that the cost for 2023 to 2025 was small.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CLEAN-TECH-ITC",
+      "name": "Clean Technology Investment Tax Credit",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Vehicles|Deployment", "Geothermal|Deployment", "Nuclear|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_clean_technology_itc",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 127.45",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2034-12-31; rule: No credit for property acquired after 2034.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CLEANBC-INDUSTRY-FUND",
+      "name": "Clean Industry Fund of British Columbia",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Gas|Recovery"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_bc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_bc_carbon_pricing",
+          "relation": "conditions",
+          "citation": "Greenhouse Gas Industrial Reporting and Control Act [SBC 2014] c. 29, ss 6-12",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Yearly spending was not found. The source of money since the change of carbon pricing was not stated on the page.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CMETC",
+      "name": "Critical Mineral Exploration Tax Credit",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Batteries|Extraction", "Electric Grid|Extraction", "Electric Vehicles|Extraction", "Nuclear|Extraction", "Solar|Extraction", "Wind|Extraction"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_flow_through_shares",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), ss 66, 66.1, 127(5), 127(9)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Critical mineral credit covers share agreements made on or before 31 March 2027. Flow-through share deductions have no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Costs are estimates and projections of the Department of Finance. The extension is a bill and not law.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-COAL-PHASEOUT",
+      "name": "Coal power phase-out and Clean Electricity Regulations",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Coal|Deployment", "Gas|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["ca_eccc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_coal_electricity_regs",
+          "relation": "establishes",
+          "citation": "SOR/2012-167; SOR/2018-261",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_clean_electricity_regs",
+          "relation": "establishes",
+          "citation": "SOR/2024-263, ss 5, 9, 10, 28",
+          "legal_status": "enjoined_or_litigated",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_cepa_1999",
+          "relation": "governs",
+          "citation": "Canadian Environmental Protection Act, 1999, S.C. 1999, c. 33, ss 9, 10, 56, 93, 139, 140, 160, 330",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of the coal rules was not checked. The text of the regulations had not been changed by the abeyance promise. No new Saskatchewan agreement was found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CRITICAL-MINERALS-ALLIANCE",
+      "name": "Critical Minerals Resilience and Production Alliance",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["long_term_offtake", "strategy_or_announcement"],
+      "financial_forms": ["coordination"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cgf", "ca_edc"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The project total is a government figure and mixes private and public money.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CRITICAL-MINERALS-PROGRAMS",
+      "name": "Critical minerals grants and contributions (First and Last Mile Fund and related programs)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "enabling_infrastructure", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Extraction", "Batteries|Refining", "Electric Grid|Extraction", "Electric Vehicles|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_gsc_canmet", "ca_isc_cirnac", "ca_nrc", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The strategy total of C$3.8 billion in the Industrial Policy Strength record was not checked in the strategy itself. The start date of the strategy was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CRITICAL-MINERALS-SOVEREIGN-FUND",
+      "name": "Canada Critical Minerals Accelerator (announced as the Critical Minerals Sovereign Fund)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["loan_guarantee", "long_term_offtake", "public_equity", "strategic_stockpile"],
+      "financial_forms": ["equity", "loan_guarantee", "stockpile_purchase"],
+      "eligible_cells": ["Solar|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["ca_cabinet", "ca_cgf", "ca_edc", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_export_development_act",
+          "relation": "governs",
+          "citation": "Export Development Act, R.S.C. 1985, c. E-20, ss 10, 14, 25",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The vote or statutory line that pays for the fund was not identified.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-CTM-ITC",
+      "name": "Clean Technology Manufacturing investment tax credit",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": ["Batteries|Assembly", "Batteries|Components", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Assembly", "Electric Vehicles|Components", "Geothermal|Assembly", "Green Hydrogen|Components", "Nuclear|Components", "Nuclear|Refining", "Solar|Assembly", "Solar|Components", "Wind|Assembly", "Wind|Components"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_ctm_itc",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 127.49",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2034-12-31; rule: No credit for property acquired after 2034.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Costs are estimates and projections of the Department of Finance. Names of claimants are not public.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-DARLINGTON-SMR",
+      "name": "Darlington New Nuclear Project financing",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["foak_commercial_support", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "equity", "loan_guarantee", "tax_credit"],
+      "eligible_cells": ["Nuclear|Components", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["indirect_enabling", "observed_use"],
+      "implementing_institutions": ["ca_cgf", "ca_cib", "ca_cnsc", "ca_iilgc", "ca_on_opg"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_cib_act",
+          "relation": "governs",
+          "citation": "Canada Infrastructure Bank Act, S.C. 2017, c. 20, s. 403, ss 6, 7, 18, 22, 23, 27",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_nuclear_safety_control_act",
+          "relation": "conditions",
+          "citation": "Nuclear Safety and Control Act, S.C. 1997, c. 9, ss 3, 8, 9, 19, 24, 26",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The bank and the growth fund also have their own records, so amounts must not be added across records. The Darlington refurbishment is a separate project.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-DEFENCE-INDUSTRIAL-STRATEGY",
+      "name": "Defence Industrial Strategy and defence supply powers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["government_procurement", "public_equity", "strategic_stockpile", "strategy_or_announcement"],
+      "financial_forms": ["grant", "procurement", "equity", "coordination"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_bdc", "ca_dia", "ca_dnd", "ca_pspc", "ca_rdas"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_defence_production_act",
+          "relation": "governs",
+          "citation": "Defence Production Act, R.S.C. 1985, c. D-1, ss 10, 12, 15, 16, 17",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_defence_investment_agency_authority",
+          "relation": "governs",
+          "citation": "Canadian Corporation for Defence Investment Act, S.C. 2026, c. 37, s. 2, ss 10, 15, 25",
+          "legal_status": "enacted_not_in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Start dates of the new Act were not found. Defence programs outside energy, minerals and materials are not described.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-EDC-OIL-GAS",
+      "name": "Export Development Canada support for oil and gas firms",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_finance_promotion", "loan_guarantee"],
+      "financial_forms": ["direct_loan", "loan_guarantee", "insurance"],
+      "eligible_cells": ["Gas|NA", "Oil|NA"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_edc", "ca_gac"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_export_development_act",
+          "relation": "governs",
+          "citation": "Export Development Act, R.S.C. 1985, c. E-20, ss 10, 14, 25",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is not known. The total covers all products and includes insurance.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ELECTRICITY-PREDEVELOPMENT",
+      "name": "Electricity Predevelopment Program",
+      "implementation_status": "unknown",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Deployment", "Nuclear|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year is the year of the first award read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ENERGY-EFFICIENCY-INDUSTRY",
+      "name": "Green Industrial Facilities and Manufacturing Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": null,
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-EXPORT-CONTROLS",
+      "name": "Export controls",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["export_control"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cabinet", "ca_cbsa", "ca_gac"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_export_import_permits_act",
+          "relation": "establishes",
+          "citation": "Export and Import Permits Act, R.S.C. 1985, c. E-19, ss 3, 5, 7, 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Changes to the list from 2021 to 2026 were not traced one by one.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-GREENER-HOMES",
+      "name": "Canada Greener Homes and oil to heat pump support",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_eccc", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year was not checked in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-GRID-EQUIPMENT-SUPPORT",
+      "name": "Support for transformer and grid equipment makers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Electric Grid|Assembly", "Electric Grid|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_ised", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ised_act",
+          "relation": "governs",
+          "citation": "Department of Industry Act, S.C. 1995, c. 1, ss 4, 5, 8, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The part played by Quebec in the Varennes project was not found in a source that could be opened. It is in the Industrial Policy Strength record only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-HYDRO-QUEBEC-PLAN",
+      "name": "Hydro-Québec investment plan and power purchases",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "long_term_offtake"],
+      "financial_forms": ["capacity_contract", "procurement"],
+      "eligible_cells": ["Electric Grid|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["potential_applicability"],
+      "implementing_institutions": ["ca_qc_government", "ca_qc_hydro_quebec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_qc_energy_board_and_hydro_acts",
+          "relation": "governs",
+          "citation": "CQLR c. R-6.01 and CQLR c. H-5, as changed by 2025, c. 24",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The website of the company blocks access from outside Canada. The plan, its cost and the wind calls were not checked, so no amounts are given. The release cited covers only the Churchill Falls agreement.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ICA-CRITICAL-MINERALS",
+      "name": "Investment Canada Act policy on critical minerals",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["export_investment_controls"],
+      "financial_forms": ["investment_screening"],
+      "eligible_cells": ["Batteries|Extraction"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["ca_cabinet", "ca_ised"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_investment_canada_act",
+          "relation": "establishes",
+          "citation": "Investment Canada Act, R.S.C. 1985, c. 28 (1st Supp.), ss 11, 14, 14.1, 14.11, 20, 21, 25.1-25.4, 38",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "A statement of July 2024 on large mining firms could not be opened.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-INDIGENOUS-LOAN-GUARANTEES",
+      "name": "Indigenous Loan Guarantee Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["loan_guarantee"],
+      "financial_forms": ["loan_guarantee"],
+      "eligible_cells": ["Electric Grid|Deployment", "Gas|Deployment", "Nuclear|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use", "potential_applicability"],
+      "implementing_institutions": ["ca_finance", "ca_iilgc", "ca_on_building_ontario_fund"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_indigenous_loan_guarantee_authority",
+          "relation": "establishes",
+          "citation": "Budget Implementation Act, 2024, No. 1, S.C. 2024, c. 17, ss 261-263",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is the date of the Act that created the power. The limit in that Act was C$5 billion unless the Cabinet allowed more. The order that raised it was not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-IZEV",
+      "name": "Electric Vehicle Affordability Program (earlier the Incentives for Zero-Emission Vehicles Program)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_tc"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date of 16 February 2026 in the Industrial Policy Strength record was not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-LNG-SUPPORT",
+      "name": "British Columbia support for liquefied natural gas plants",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["capital_grant", "enabling_infrastructure", "investment_tax_credit"],
+      "financial_forms": ["grant", "tax_other"],
+      "eligible_cells": ["Gas|Refining"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_bc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "ai_extracted",
+      "limitations": "The Cedar LNG agreement was read in the official release. The 2018 framework was not read in an official text.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-LOW-CARBON-ECONOMY-FUND",
+      "name": "Low Carbon Economy Fund",
+      "implementation_status": "active_legacy_only",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_eccc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year was not checked. The status after October 2024 is an analyst reading of the page and the Estimates.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-METHANE",
+      "name": "Federal oil and gas methane regulations",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Gas|Extraction", "Oil|Extraction"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_eccc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_methane_regs",
+          "relation": "establishes",
+          "citation": "SOR/2018-66",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_cepa_1999",
+          "relation": "governs",
+          "citation": "Canadian Environmental Protection Act, 1999, S.C. 1999, c. 33, ss 9, 10, 56, 93, 139, 140, 160, 330",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Equal rules in other provinces were not checked in full. No final agreement with Alberta was found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-MINERAL-EXPLORATION-CREDITS",
+      "name": "Mineral Exploration Tax Credit and flow-through shares",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit", "tax_other"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_flow_through_shares",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), ss 66, 66.1, 127(5), 127(9)",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2027-03-31; rule: Critical mineral credit covers share agreements made on or before 31 March 2027. Flow-through share deductions have no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The first year of the credit and of flow-through shares was not checked. Costs are estimates and projections of the Department of Finance.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-NEWFOUNDLAND-ENERGY-SUPPORT",
+      "name": "Newfoundland and Labrador energy support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "long_term_offtake", "public_equity"],
+      "financial_forms": ["equity", "direct_loan", "coordination"],
+      "eligible_cells": ["Electric Grid|Deployment", "Oil|Extraction", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_atlantic_governments", "ca_qc_hydro_quebec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_atlantic_electricity_acts",
+          "relation": "governs",
+          "citation": "Nova Scotia Electricity Act and N.S. Reg. 155/2010; New Brunswick Electricity Act, SNB 2013, c 7 and NB Reg 2015-60; Prince Edward Island Renewable Energy Act, Cap. R-12.1; Newfoundland and Labrador Electrical Power Control Act, 1994, SNL 1994, c. E-5.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is that of the rate plan. The final legal contracts for Churchill Falls were not seen. The partner of Equinor is named as BP in March 2026 and as Shell in November 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-NRCAN-RDD",
+      "name": "Energy Innovation Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Green Hydrogen|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is not known. Earlier states are read from the later record of spending.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-NUCLEAR-EXPORT-FINANCE",
+      "name": "Export finance for CANDU reactors in Romania",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["export_finance_promotion"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": ["Nuclear|NA"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_edc", "ca_nrcan"],
+      "geographic_scope": "foreign_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_export_development_act",
+          "relation": "governs",
+          "citation": "Export Development Act, R.S.C. 1985, c. E-20, ss 10, 14, 25",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The sources do not say whether the money would come from the Canada Account.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-NUCLEAR-LABORATORIES",
+      "name": "Federal nuclear laboratories and legacy waste",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["government_procurement"],
+      "financial_forms": ["procurement"],
+      "eligible_cells": ["Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_aecl", "ca_cnl"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nuclear_energy_act",
+          "relation": "governs",
+          "citation": "Nuclear Energy Act, R.S.C. 1985, c. A-16, ss 10, 11, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The contract with the current contractor was not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-NUCLEAR-WASTE",
+      "name": "Used nuclear fuel management",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["performance_standard"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Nuclear|Recovery"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_aecl", "ca_cnsc", "ca_nwmo", "ca_on_opg"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nuclear_fuel_waste_act",
+          "relation": "establishes",
+          "citation": "Nuclear Fuel Waste Act, S.C. 2002, c. 23, ss 6, 9, 10, 12, 15",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_nuclear_safety_control_act",
+          "relation": "conditions",
+          "citation": "Nuclear Safety and Control Act, S.C. 1997, c. 9, ss 3, 8, 9, 19, 24, 26",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The day on which the Act came into force was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-OFFSHORE-WIND",
+      "name": "Offshore wind in Atlantic Canada",
+      "implementation_status": "funded_not_launched",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure", "permitting_reform"],
+      "financial_forms": ["grant", "regulatory", "technical_assistance"],
+      "eligible_cells": ["Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_atlantic_governments", "ca_nrcan", "ca_offshore_regulators"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_offshore_accord_acts",
+          "relation": "governs",
+          "citation": "S.C. 1987, c. 3 (Newfoundland and Labrador); S.C. 1988, c. 28 (Nova Scotia)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is the month when the Atlantic Energy Strategy went to the Major Projects Office.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ONTARIO-AUTO-INVESTMENT",
+      "name": "Ontario support for vehicle and battery plants",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "enabling_infrastructure", "production_incentive"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Refining", "Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_on_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_on_development_corporations_act",
+          "relation": "governs",
+          "citation": "Development Corporations Act, R.S.O. 1990, c. D.10, ss 5 and 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers. The two figures for Ford differ. Federal shares are in the federal records.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ONTARIO-BILL5",
+      "name": "Ontario special economic zones and faster mine permits",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["enabling_infrastructure", "permitting_reform"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility", "potential_applicability"],
+      "implementing_institutions": ["ca_on_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_on_special_economic_zones_act_2025",
+          "relation": "establishes",
+          "citation": "Special Economic Zones Act, 2025, S.O. 2025, c. 4, Sched. 9",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_on_mining_act",
+          "relation": "governs",
+          "citation": "Mining Act, R.S.O. 1990, c. M.14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The search for named zones covered official releases and the law site up to 28 December 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ONTARIO-CRITICAL-MINERALS-PROCESSING-FUND",
+      "name": "Ontario Critical Minerals Processing Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Refining"],
+      "eligible_cells_basis": ["explicit_targeting", "observed_use"],
+      "implementing_institutions": ["ca_on_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_on_development_corporations_act",
+          "relation": "governs",
+          "citation": "Development Corporations Act, R.S.O. 1990, c. D.10, ss 5 and 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The form of support is described as strategic financial support. It is recorded as a grant and may include other forms.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ONTARIO-ELECTRICITY-PROCUREMENT",
+      "name": "Ontario long-term electricity purchases",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["long_term_offtake", "market_design_reform"],
+      "financial_forms": ["capacity_contract"],
+      "eligible_cells": ["Batteries|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_on_government", "ca_on_ieso", "ca_on_oeb"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_on_electricity_act_1998",
+          "relation": "governs",
+          "citation": "Electricity Act, 1998, S.O. 1998, c. 15, Sched. A, s. 25.32",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year is for the recent rounds only. The number of energy projects differs between the April release (14) and the page of the system operator (13 signed).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ONTARIO-MINING-TAX-MEASURES",
+      "name": "Ontario tax measures and innovation grants for mining",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit", "production_incentive", "rd_grant_mission"],
+      "financial_forms": ["tax_other", "tax_credit", "grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["explicit_targeting", "formal_eligibility"],
+      "implementing_institutions": ["ca_on_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_on_mining_tax_act",
+          "relation": "establishes",
+          "citation": "Mining Tax Act, R.S.O. 1990, c. M.15, ss 3, 3.1 and 3.2",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start of the allowance was not checked, so the start date shown is the first year with data. Tax costs are estimates and older reports show slightly lower figures. The Mining Tax Act itself was not read.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-PIPELINE-SUPPORT",
+      "name": "Federal ownership and financing of Trans Mountain",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan", "public_equity"],
+      "financial_forms": ["equity", "direct_loan"],
+      "eligible_cells": ["Oil|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_cer", "ca_edc", "ca_tmc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_canada_account",
+          "relation": "funds",
+          "citation": "Export Development Act, R.S.C. 1985, c. E-20, ss 23, 24",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The source gives 2018 as the year in which the companies were set up. The day of the purchase was not checked. Budget 2026 dates the stake offer only to September 2026.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-PRODUCTIVITY-WRITE-OFFS",
+      "name": "Faster write-offs for business investment (Productivity Super-Deduction and related rules)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_cca",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 20(1)(a) and Income Tax Regulations ss 1100, 1104 and Schedule II",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2033-12-31; rule: The faster first-year rates end for property available for use after 2033. The ordinary deduction has no end date.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The earlier incentive that the 2026 Act restored was not studied.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-PROVINCIAL-H2",
+      "name": "Provincial hydrogen support in Ontario and Alberta",
+      "implementation_status": "active",
+      "existing_statutory_authority": "unknown",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Gas|Refining", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use", "potential_applicability"],
+      "implementing_institutions": ["ca_ab_government", "ca_on_government", "ca_on_ieso"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [],
+      "verification_status": "source_checked",
+      "limitations": "The record joins two provinces. The Alberta grants are described under the petrochemicals program.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-PROVINCIAL-RPS",
+      "name": "Renewable electricity standards in Nova Scotia and New Brunswick",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_atlantic_governments"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_atlantic_electricity_acts",
+          "relation": "establishes",
+          "citation": "Nova Scotia Electricity Act and N.S. Reg. 155/2010; New Brunswick Electricity Act, SNB 2013, c 7 and NB Reg 2015-60; Prince Edward Island Renewable Energy Act, Cap. R-12.1; Newfoundland and Labrador Electrical Power Control Act, 1994, SNL 1994, c. E-5.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Compliance results were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-QUEBEC-BATTERY-MINERALS",
+      "name": "Quebec investments in battery minerals and battery plants",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["equity", "direct_loan", "loan_guarantee", "grant"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Extraction", "Batteries|Recovery", "Batteries|Refining", "Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_qc_government", "ca_qc_investissement_quebec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_qc_investissement_quebec_act",
+          "relation": "establishes",
+          "citation": "CQLR c. I-16.0.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The audit covers 29 files in 11 battery sector companies chosen by the auditor. Later payments are not in it. Plant and mine descriptions come from the ledger. Two official figures for the Northvolt share purchase differ slightly (267.74 and 270 million).",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-QUEBEC-CLIMATE-FUND",
+      "name": "Quebec climate fund and green economy plan",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "carbon_pricing", "rd_grant_mission"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_qc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_qc_cap_and_trade_regulation",
+          "relation": "funds",
+          "citation": "CQLR c. Q-2, r. 46.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start month was not confirmed in an official source.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-QUEBEC-ECONOMIC-DEVELOPMENT-FUND",
+      "name": "Quebec economic development fund outside battery minerals",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["concessional_loan", "loan_guarantee", "public_equity"],
+      "financial_forms": ["direct_loan", "equity", "loan_guarantee", "grant"],
+      "eligible_cells": ["Batteries|Assembly", "Electric Vehicles|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_qc_government", "ca_qc_investissement_quebec"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_qc_investissement_quebec_act",
+          "relation": "governs",
+          "citation": "CQLR c. I-16.0.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start date is the first day of the audit period. The fund is older. The audit covers selected battery sector files and gives no total for the fund.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-QUEBEC-EV-REBATES",
+      "name": "Quebec electric vehicle and charger rebates (Roulez vert)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["demand_mandate"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Grid|Deployment", "Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_qc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_qc_cap_and_trade_regulation",
+          "relation": "funds",
+          "citation": "CQLR c. Q-2, r. 46.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "ai_extracted"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The first year of the program was not confirmed in an official source. Ledger amounts come from public accounts and annual reports collected earlier. They were not checked against those papers.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-QUEBEC-TAX-CREDITS",
+      "name": "Quebec tax credits for investment, large projects and resources",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["investment_tax_credit"],
+      "financial_forms": ["tax_credit", "tax_other"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_qc_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "state",
+      "authorities": [
+        {
+          "authority_id": "ca_qc_taxation_act_credits",
+          "relation": "establishes",
+          "citation": "Taxation Act (CQLR c. I-3), including ss 1029.8.36.168-171 and 726.4.9",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Figures are estimates up to 2023 and projections after that. Older editions show different figures for the resource credit.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-REGIONAL-TARIFF-RESPONSE",
+      "name": "Regional Tariff Response Initiative",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_finance", "ca_rdas"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_regional_development_acts",
+          "relation": "governs",
+          "citation": "Atlantic Canada Opportunities Agency Act, R.S.C. 1985, c. 41 (4th Supp.); Western Economic Diversification Act, R.S.C. 1985, c. 11 (4th Supp.); Economic Development Agency of Canada for the Regions of Quebec Act, S.C. 2005, c. 26; Department of Industry Act, S.C. 1995, c. 1, ss 4(2), 8",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start day was not checked. Rules were read for Atlantic Canada only.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-RURAL-REMOTE-ENERGY",
+      "name": "Clean energy in Indigenous, rural and remote communities (Wah-ila-toos)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant", "technical_assistance"],
+      "eligible_cells": ["Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_isc_cirnac", "ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start dates differ by program and were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-SDTC",
+      "name": "Sustainable Development Technology Canada and its successor",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["demonstration_funding"],
+      "financial_forms": ["grant"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_ised", "ca_nrc", "ca_sdtc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_nrc_act",
+          "relation": "governs",
+          "citation": "National Research Council Act, R.S.C. 1985, c. N-15, ss 4, 5",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Auditor General report of 2024 and the notice of the change could not be opened, so the reasons and exact dates are left out. The 2021 entry rests on the first votes read, for 2022-23.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-SEMICONDUCTORS",
+      "name": "Federal support for semiconductors",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "rd_grant_mission"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_ised"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ised_act",
+          "relation": "governs",
+          "citation": "Department of Industry Act, S.C. 1995, c. 1, ss 4, 5, 8, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The list gives announced amounts, not payments. The awards are also part of the total of the Strategic Response Fund.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-SIF-EV-SUPPLY-CHAIN",
+      "name": "Strategic Response Fund support for electric vehicle and battery supply chain projects",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant", "concessional_loan"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Batteries|Components", "Batteries|Extraction", "Batteries|Refining", "Electric Vehicles|Assembly", "Electric Vehicles|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_ised"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ised_act",
+          "relation": "governs",
+          "citation": "Department of Industry Act, S.C. 1995, c. 1, ss 4, 5, 8, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The list gives announced amounts, not payments. EcoPro CAM is shown as announced only. Some listed plants may have been paused, which the list does not show.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-SMR-SUPPORT",
+      "name": "Enabling Small Modular Reactors Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["rd_grant_mission", "supplier_development_cluster"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Nuclear|Components", "Nuclear|Recovery"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "Earlier federal support for reactor designs and the siting process of Canadian Nuclear Laboratories were not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-SRED",
+      "name": "Scientific Research and Experimental Development tax incentives",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["rd_grant_mission"],
+      "financial_forms": ["tax_credit"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_sred",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), ss 37, 127, 127.1",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The first year of the incentive was not checked.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-SREPS",
+      "name": "Smart Renewables and Electrification Pathways Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Batteries|Deployment", "Electric Grid|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year and the closure to new applications come from secondary reports, as the page of the program could not be opened.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-STEEL-MEASURES",
+      "name": "Steel and aluminium tariff quotas, surtaxes and support",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "import_tariff_or_restriction"],
+      "financial_forms": ["trade_measure", "grant"],
+      "eligible_cells": ["Wind|Components"],
+      "eligible_cells_basis": ["explicit_targeting", "potential_applicability"],
+      "implementing_institutions": ["ca_cabinet", "ca_cbsa", "ca_finance", "ca_gac", "ca_ised", "ca_on_government", "ca_tc"],
+      "geographic_scope": "domestic_and_foreign",
+      "jurisdiction_level": "federal_state",
+      "authorities": [
+        {
+          "authority_id": "ca_customs_tariff",
+          "relation": "establishes",
+          "citation": "Customs Tariff, S.C. 1997, c. 36, ss 53, 55, 115",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The Joint Steel Action Fund is an announcement. The record does not list every remission order.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-STEEL-PIPE-SUPPORT",
+      "name": "Support for steel pipe makers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Gas|Components", "Oil|Components"],
+      "eligible_cells_basis": ["observed_use"],
+      "implementing_institutions": ["ca_ised", "ca_on_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ised_act",
+          "relation": "governs",
+          "citation": "Department of Industry Act, S.C. 1995, c. 1, ss 4, 5, 8, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The amount paid by Ontario was not found in a source that could be opened.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-STRATEGIC-RESPONSE-FUND",
+      "name": "Strategic Response Fund (earlier the Strategic Innovation Fund)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["capital_grant", "concessional_loan", "demonstration_funding"],
+      "financial_forms": ["grant", "direct_loan"],
+      "eligible_cells": ["Electric Grid|Extraction", "Green Hydrogen|Refining", "Nuclear|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_ised"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ised_act",
+          "relation": "governs",
+          "citation": "Department of Industry Act, S.C. 1995, c. 1, ss 4, 5, 8, 14",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The start year of the Strategic Innovation Fund was not checked. The project list gives announced amounts, not payments. The amount for ArcelorMittal differs from the NEIS subsidy ledger, which has C$450 million.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-SUSTAINABLE-JOBS",
+      "name": "Sustainable Jobs Training Fund",
+      "implementation_status": "closed_to_new_awards",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["workforce_skills"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Geothermal|Deployment", "Green Hydrogen|Deployment", "Solar|Deployment", "Wind|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_esdc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "ai_extracted",
+      "limitations": "The dates of the call and its closing come from a search summary. The end month is a reading of the period 2024 to 2028.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-TARIFF-LOANS",
+      "name": "Tariff loans (Large Enterprise Tariff Loan and Pivot to Grow)",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["concessional_loan"],
+      "financial_forms": ["direct_loan"],
+      "eligible_cells": [],
+      "eligible_cells_basis": ["formal_eligibility", "observed_use"],
+      "implementing_institutions": ["ca_bdc", "ca_cdev", "ca_ceefc", "ca_finance", "ca_on_government"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_emergency_tariff_finance",
+          "relation": "establishes",
+          "citation": "Financial Administration Act, R.S.C. 1985, c. F-11, para. 60.2(2)(a)",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_bdc_act",
+          "relation": "governs",
+          "citation": "Business Development Bank of Canada Act, S.C. 1995, c. 28, ss 4, 14, 23, 30",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The total of loans signed so far was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ZET-RATE-REDUCTION",
+      "name": "Reduced tax rates for zero-emission technology manufacturers",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "tax_expenditure_no_appropriation_required",
+      "eligible_instruments": ["production_incentive"],
+      "financial_forms": ["tax_other"],
+      "eligible_cells": ["Batteries|Assembly", "Electric Vehicles|Assembly", "Electric Vehicles|Components", "Geothermal|Assembly", "Green Hydrogen|Components", "Nuclear|Components", "Solar|Assembly", "Wind|Assembly"],
+      "eligible_cells_basis": ["formal_eligibility"],
+      "implementing_institutions": ["ca_cra", "ca_finance"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_ita_zet_rate_reduction",
+          "relation": "establishes",
+          "citation": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), s 125.2",
+          "legal_status": "in_force_amended",
+          "expiration": "date: 2034-12-31; rule: No reduction for tax years that begin after 2034.",
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The date on which nuclear activities joined the list was not traced.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ZETF",
+      "name": "Zero Emission Transit Fund",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "authorization_only",
+      "eligible_instruments": ["capital_grant"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_hicc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The size of the first fund and the support of Export Development Canada for bus makers in the Industrial Policy Strength record were not confirmed. The fund now runs through the wider Canada Public Transit Fund (C$1.23 billion in the Main Estimates 2026-27 for all public transit). That amount is not shown as money for this program.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ZEV-MANDATES",
+      "name": "Electric Vehicle Availability Standard",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "not_recorded",
+      "eligible_instruments": ["demand_mandate"],
+      "financial_forms": ["regulatory"],
+      "eligible_cells": ["Electric Vehicles|Deployment"],
+      "eligible_cells_basis": ["explicit_targeting"],
+      "implementing_institutions": ["ca_cabinet", "ca_eccc"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_cepa_1999",
+          "relation": "governs",
+          "citation": "Canadian Environmental Protection Act, 1999, S.C. 1999, c. 33, ss 9, 10, 56, 93, 139, 140, 160, 330",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_vehicle_ghg_zev_regs",
+          "relation": "establishes",
+          "citation": "SOR/2010-201, s 30.12; SOR/2013-24",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The regulations still show the 2026 target, although the government announced an exemption. The legal form of that exemption was not found.",
+      "export_status": "descriptive_unreviewed"
+    },
+    {
+      "program_id": "CAN-ZEVIP",
+      "name": "Zero Emission Vehicle Infrastructure Program",
+      "implementation_status": "active",
+      "existing_statutory_authority": "yes",
+      "required_legislative_changes": null,
+      "appropriation_status": "recorded",
+      "eligible_instruments": ["enabling_infrastructure"],
+      "financial_forms": ["grant"],
+      "eligible_cells": ["Electric Vehicles|Deployment", "Green Hydrogen|Deployment"],
+      "eligible_cells_basis": ["observed_use", "potential_applicability"],
+      "implementing_institutions": ["ca_nrcan"],
+      "geographic_scope": "domestic_only",
+      "jurisdiction_level": "federal",
+      "authorities": [
+        {
+          "authority_id": "ca_nrcan_act",
+          "relation": "governs",
+          "citation": "Department of Natural Resources Act, S.C. 1994, c. 41, ss 5, 6, 7",
+          "legal_status": "in_force_amended",
+          "expiration": null,
+          "verification_status": "source_checked"
+        },
+        {
+          "authority_id": "ca_appropriation_acts",
+          "relation": "funds",
+          "citation": "Appropriation Act No. 4, 2026-27, S.C. 2026, c. 35, and earlier Acts for the same two years",
+          "legal_status": "in_force",
+          "expiration": null,
+          "verification_status": "source_checked"
+        }
+      ],
+      "verification_status": "source_checked",
+      "limitations": "The first year of the program was not checked. Who can apply follows the program descriptions in the news releases.",
+      "export_status": "descriptive_unreviewed"
+    }
+  ]
+}

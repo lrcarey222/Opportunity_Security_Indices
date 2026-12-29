@@ -1,0 +1,162 @@
+institution_id,authority_id,relation,delegation_citation,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+ca_tbs,ca_constitution_supply_faa,decision_maker,"ss 32, 41, 122",ca_faa_act_text,"ss 32, 41, 122",,2026-12-28,Canada,source_checked,
+ca_cabinet,ca_constitution_supply_faa,decision_maker,"ss 41, 122",ca_faa_act_text,"ss 41, 122",,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_finance,ca_constitution_supply_faa,administrator,s 26,ca_faa_act_text,s 26,,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_tbs,ca_appropriation_acts,administrator,schedules,ca_bill_45_1_c44_text,schedules,2026-12-16,2026-12-28,Canada,source_checked,
+ca_ised,ca_ised_act,decision_maker,"ss 5, 14",ca_industry_act_text,"ss 5, 14",,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_rdas,ca_ised_act,delegated_implementer,s 8,ca_industry_act_text,s 8,,2026-12-28,Canada,ai_extracted,The Act gives the power to the minister or parent body; the link to this body is inferred.
+ca_nrcan,ca_nrcan_act,decision_maker,"ss 5, 6",ca_nrcan_dept_act_text,"ss 5, 6",,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_gsc_canmet,ca_nrcan_act,delegated_implementer,s 6,ca_nrcan_dept_act_text,s 6,,2026-12-28,Canada,ai_extracted,The Act gives the power to the minister or parent body; the link to this body is inferred.
+ca_nrcan,ca_energy_efficiency_act,decision_maker,s 21,ca_energy_eff_act_text,s 21,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_energy_efficiency_act,decision_maker,s 20,ca_energy_eff_act_text,s 20,,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_cra,ca_ita_clean_technology_itc,administrator,"ss 127.45, 127.46",ca_income_tax_act_text,"ss 127.45, 127.46",2023-03-28,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_ctm_itc,administrator,"ss 127.46, 127.49",ca_income_tax_act_text,"ss 127.46, 127.49",2024-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_clean_electricity_itc,administrator,"ss 127.46, 127.491",ca_income_tax_act_text,"ss 127.46, 127.491",2024-04-16,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_clean_hydrogen_itc,administrator,"ss 127.46, 127.48",ca_income_tax_act_text,"ss 127.46, 127.48",2023-03-28,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_ccus_itc,administrator,"ss 127.44, 127.46",ca_income_tax_act_text,"ss 127.44, 127.46",2022-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_flow_through_shares,administrator,"ss 66, 66.1, 127(9)",ca_income_tax_act_text,"ss 66, 66.1, 127(9)",,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_cca,administrator,"ss 1100, 1104, Schedule II",ca_income_tax_regs_text,"ss 1100, 1104, Schedule II",,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_zet_rate_reduction,administrator,s 125.2,ca_income_tax_act_text,s 125.2,2022-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cra,ca_ita_sred,administrator,"ss 37, 127, 127.1",ca_income_tax_act_text,"ss 37, 127, 127.1",,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_cib,ca_cib_act,administrator,"ss 7, 18",ca_cib_act_text,"ss 7, 18",2017-06-22,2026-12-28,Canada,source_checked,
+ca_finance,ca_cib_act,decision_maker,"ss 22, 23",ca_cib_act_text,"ss 22, 23",2017-06-22,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_finance,ca_cgf_authority,decision_maker,s 118,ca_bill_44_1_c32_text,s 118,2022-12-15,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_cgf,ca_cgf_authority,administrator,s 119,ca_bill_44_1_c32_text,s 119,2022-12-15,2026-12-28,Canada,source_checked,
+ca_cdev,ca_cgf_authority,oversight_body,s 118,ca_bill_44_1_c32_text,s 118,2022-12-15,2026-12-28,Canada,source_checked,
+ca_edc,ca_export_development_act,administrator,s 10,ca_eda_statute_text,s 10,,2026-12-28,Canada,source_checked,
+ca_finance,ca_export_development_act,decision_maker,s 10,ca_eda_statute_text,s 10,,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_gac,ca_export_development_act,oversight_body,s 25,ca_eda_statute_text,s 25,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_findev,ca_export_development_act,delegated_implementer,s 10,ca_eda_statute_text,s 10,,2026-12-28,Canada,ai_extracted,The Act gives the power to the minister or parent body; the link to this body is inferred.
+ca_bdc,ca_bdc_act,administrator,s 14,ca_bdc_statute_text,s 14,,2026-12-28,Canada,source_checked,
+ca_finance,ca_bdc_act,decision_maker,s 23,ca_bdc_statute_text,s 23,,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_ised,ca_bdc_act,oversight_body,whole order,ca_bdc_minister_si_text,whole order,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_ccc,ca_ccc_act,administrator,s 10,ca_ccc_statute_text,s 10,,2026-12-28,Canada,source_checked,
+ca_finance,ca_ccc_act,decision_maker,s 11,ca_ccc_statute_text,s 11,,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_gac,ca_canada_account,decision_maker,s 23,ca_eda_statute_text,s 23,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_finance,ca_canada_account,decision_maker,s 23,ca_eda_statute_text,s 23,,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_edc,ca_canada_account,administrator,s 23,ca_eda_statute_text,s 23,,2026-12-28,Canada,source_checked,
+ca_iilgc,ca_indigenous_loan_guarantee_authority,administrator,"PDF pp. 7, 28",ca_cdev_ar_2025_text,"PDF pp. 7, 28",,2026-12-28,Canada,source_checked,
+ca_cdev,ca_indigenous_loan_guarantee_authority,oversight_body,s 261,ca_bill_44_1_c69_text,s 261,2024-06-20,2026-12-28,Canada,source_checked,
+ca_finance,ca_indigenous_loan_guarantee_authority,decision_maker,s 261,ca_bill_44_1_c69_text,s 261,2024-06-20,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_cabinet,ca_indigenous_loan_guarantee_authority,decision_maker,s 261,ca_bill_44_1_c69_text,s 261,2024-06-20,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_cabinet,ca_building_canada_act,decision_maker,s 5,ca_bca_statute_text,s 5,2025-06-26,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_pco,ca_building_canada_act,decision_maker,s 7,ca_bca_statute_text,s 7,2025-06-26,2026-12-28,Canada,source_checked,An order names the President of the King's Privy Council for Canada as minister.
+ca_mpo,ca_building_canada_act,administrator,s 20,ca_bca_statute_text,s 20,2025-06-26,2026-12-28,Canada,source_checked,The Act speaks of an office and does not use this name.
+ca_cnsc,ca_building_canada_act,consulted_party,ss 11-18,ca_bca_statute_text,ss 11-18,2025-06-26,2026-12-28,Canada,source_checked,
+ca_cer,ca_building_canada_act,consulted_party,ss 11-18,ca_bca_statute_text,ss 11-18,2025-06-26,2026-12-28,Canada,source_checked,
+ca_cabinet,ca_free_trade_labour_mobility_act,decision_maker,s 13,ca_ftlm_statute_text,s 13,2026-01-01,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_eccc,ca_impact_assessment_act,decision_maker,"ss 9, 60, 64",ca_iaa_statute_text,"ss 9, 60, 64",2019-08-28,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_impact_assessment_act,decision_maker,s 63,ca_iaa_statute_text,s 63,2019-08-28,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_iaac,ca_impact_assessment_act,administrator,s 6,ca_iaa_statute_text,s 6,2019-08-28,2026-12-28,Canada,source_checked,
+ca_cer,ca_canadian_energy_regulator_act,regulator,"ss 10, 11, 183",ca_cera_statute_text,"ss 10, 11, 183",2019-08-28,2026-12-28,Canada,source_checked,
+ca_cabinet,ca_canadian_energy_regulator_act,decision_maker,s 186,ca_cera_statute_text,s 186,2019-08-28,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_cnsc,ca_nuclear_safety_control_act,regulator,"ss 8, 9, 24",ca_nsca_statute_text,"ss 8, 9, 24",,2026-12-28,Canada,source_checked,
+ca_cabinet,ca_nuclear_safety_control_act,decision_maker,s 19,ca_nsca_statute_text,s 19,,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_nrcan,ca_nuclear_energy_act,decision_maker,s 10,ca_nea_statute_text,s 10,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_aecl,ca_nuclear_energy_act,delegated_implementer,s 11,ca_nea_statute_text,s 11,,2026-12-28,Canada,ai_extracted,The Act speaks of companies held for the Crown; the link to this body is inferred.
+ca_nwmo,ca_nuclear_fuel_waste_act,administrator,"ss 6, 12",ca_nfwa_text,"ss 6, 12",,2026-12-28,Canada,source_checked,
+ca_cabinet,ca_nuclear_fuel_waste_act,decision_maker,s 15,ca_nfwa_text,s 15,,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_nrcan,ca_nuclear_fuel_waste_act,oversight_body,s 16,ca_nfwa_text,s 16,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_aecl,ca_nuclear_fuel_waste_act,delegated_implementer,s 10,ca_nfwa_text,s 10,,2026-12-28,Canada,source_checked,
+ca_nrcan,ca_nuclear_liability_act,administrator,"ss 26, 27",ca_nlca_statute_text,"ss 26, 27",2017-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_nuclear_liability_act,decision_maker,s 24,ca_nlca_statute_text,s 24,2017-01-01,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_eccc,ca_cepa_1999,administrator,"ss 9, 56",ca_cepa_statute_text,"ss 9, 56",,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_cepa_1999,decision_maker,"ss 10, 93",ca_cepa_statute_text,"ss 10, 93",,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_cabinet,ca_methane_regs,decision_maker,making clause,ca_methane_regs_text,making clause,2020-01-01,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_eccc,ca_methane_regs,administrator,whole regulation,ca_methane_regs_text,whole regulation,2020-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_coal_electricity_regs,decision_maker,making clause,ca_coal_regs_text,making clause,,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_eccc,ca_coal_electricity_regs,administrator,whole regulation,ca_coal_regs_text,whole regulation,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_clean_electricity_regs,decision_maker,making clause,ca_cer_sor_text,making clause,2025-01-01,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_eccc,ca_clean_electricity_regs,administrator,whole regulation,ca_cer_sor_text,whole regulation,2025-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_clean_fuel_regs,decision_maker,making clause,ca_clean_fuel_regs_text,making clause,2022-06-21,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_eccc,ca_clean_fuel_regs,administrator,whole regulation,ca_clean_fuel_regs_text,whole regulation,2022-06-21,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_vehicle_ghg_zev_regs,decision_maker,making clause,ca_ldv_ghg_regs_text,making clause,2010-10-12,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_eccc,ca_vehicle_ghg_zev_regs,administrator,whole regulation,ca_ldv_ghg_regs_text,whole regulation,2010-10-12,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_eccc,ca_ggppa,administrator,s 174,ca_ggppa_statute_text,s 174,2018-06-21,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_ggppa,decision_maker,s 189,ca_ggppa_statute_text,s 189,2018-06-21,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_cra,ca_ggppa,delegated_implementer,s 188,ca_ggppa_statute_text,s 188,2018-06-21,2026-12-28,Canada,source_checked,"The Act names the Minister of National Revenue, who acts through the Agency."
+ca_eccc,ca_net_zero_accountability_act,decision_maker,"ss 7, 9, 14",ca_cnzeaa_statute_text,"ss 7, 9, 14",2021-06-29,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_net_zero_advisory_body,ca_net_zero_accountability_act,consulted_party,s 20,ca_cnzeaa_statute_text,s 20,2021-06-29,2026-12-28,Canada,source_checked,
+ca_oag,ca_net_zero_accountability_act,reviewer,s 24,ca_cnzeaa_statute_text,s 24,2021-06-29,2026-12-28,Canada,source_checked,"The Act names the Commissioner of the Environment and Sustainable Development, who is in this office."
+ca_esdc,ca_sustainable_jobs_act,decision_maker,whole order,ca_sj_minister_si_text,whole order,2026-05-01,2026-12-28,Canada,source_checked,
+ca_ised,ca_investment_canada_act,decision_maker,"ss 21, 25.3",ca_ica_statute_text,"ss 21, 25.3",,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_investment_canada_act,decision_maker,s 25.4,ca_ica_statute_text,s 25.4,,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_cabinet,ca_customs_tariff,decision_maker,"ss 53, 55, 115",ca_tariff_statute_text,"ss 53, 55, 115",1998-01-01,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_finance,ca_customs_tariff,administrator,"ss 53, 115",ca_tariff_statute_text,"ss 53, 115",1998-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister of Finance, who heads the department."
+ca_gac,ca_customs_tariff,consulted_party,s 53,ca_tariff_statute_text,s 53,1998-01-01,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cbsa,ca_sima,administrator,"ss 31, 38, 41",ca_sima_statute_text,"ss 31, 38, 41",,2026-12-28,Canada,source_checked,
+ca_citt,ca_sima,decision_maker,"ss 42, 43",ca_sima_statute_text,"ss 42, 43",,2026-12-28,Canada,source_checked,
+ca_citt,ca_citt_act,administrator,s 16,ca_citt_statute_text,s 16,,2026-12-28,Canada,source_checked,
+ca_cabinet,ca_citt_act,decision_maker,ss 18-20,ca_citt_statute_text,ss 18-20,,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_gac,ca_export_import_permits_act,decision_maker,"ss 7, 8",ca_eipa_act_text,"ss 7, 8",,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_export_import_permits_act,decision_maker,"ss 3, 5",ca_eipa_act_text,"ss 3, 5",,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_offshore_regulators,ca_offshore_accord_acts,regulator,"ss 9, 138.01",ca_nl_accord_statute_text,"ss 9, 138.01",,2026-12-28,Canada,source_checked,
+ca_nrcan,ca_offshore_accord_acts,decision_maker,s 31,ca_nl_accord_statute_text,s 31,,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cer,ca_canada_oil_gas_operations_act,regulator,s 5,ca_cogoa_statute_text,s 5,,2026-12-28,Canada,source_checked,
+ca_pspc,ca_defence_production_act,decision_maker,"ss 12, 15, 16",ca_dpa_statute_text,"ss 12, 15, 16",,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_cabinet,ca_defence_production_act,decision_maker,s 15,ca_dpa_statute_text,s 15,,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_dia,ca_defence_investment_agency_authority,administrator,s 2 (s 10),ca_c40_2026_text,s 2 (s 10),,2026-12-28,Canada,source_checked,The body named in the Act may use this name. The Act is not shown in force.
+ca_cabinet,ca_defence_investment_agency_authority,decision_maker,s 2 (s 25),ca_c40_2026_text,s 2 (s 25),,2026-12-28,Canada,source_checked,The Act names the Governor in Council.
+ca_tbs,ca_procurement_buy_canadian,decision_maker,whole notice,ca_cpn_2025_7_page,whole notice,2025-12-16,2026-12-28,Canada,source_checked,
+ca_pspc,ca_procurement_buy_canadian,administrator,whole page,ca_buy_canadian_page,whole page,2025-12-16,2026-12-28,Canada,source_checked,"The Act names the Minister, who heads the department."
+ca_ceefc,ca_emergency_tariff_finance,administrator,whole page,ca_letl_factsheet_page,whole page,,2026-12-28,Canada,source_checked,The factsheet shows this body runs the loans. The Estimates name the legal power for the shares that fund it.
+ca_finance,ca_emergency_tariff_finance,decision_maker,para 60.2(2)(a),ca_faa_act_text,s 60.2(2)(a),,2026-12-28,Canada,source_checked,The minister may buy the shares with approval from the Governor in Council.
+ca_rdas,ca_regional_development_acts,administrator,"Atlantic ss 5, 12, 13",ca_acoa_statute_text,"Atlantic ss 5, 12, 13",,2026-12-28,Canada,source_checked,Checked for the Atlantic agency only.
+ca_nrc,ca_nrc_act,administrator,s 5,ca_nrc_statute_text,s 5,,2026-12-28,Canada,source_checked,
+ca_oag,ca_auditor_general_act,administrator,ss 5-7,ca_aga_statute_text,ss 5-7,,2026-12-28,Canada,source_checked,
+ca_pbo,ca_parliament_of_canada_act_pbo,administrator,ss 79.01-79.5,ca_poca_statute_text,ss 79.01-79.5,2017-09-21,2026-12-28,Canada,source_checked,
+ca_on_government,ca_on_mining_tax_act,administrator,,ca_on_mining_tax_act_text,s 1,,2026-12-28,Ontario,ai_extracted,The ministry follows from the minister named in the Act.
+ca_bc_government,ca_bc_income_tax_act_mining,administrator,,ca_bc_income_tax_act_text,s 25.1,,2026-12-28,British Columbia,ai_extracted,The Act names the provincial minister. Which ministry runs the credits was not checked.
+ca_finance,ca_ita_clean_technology_itc,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_ctm_itc,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_clean_electricity_itc,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_clean_hydrogen_itc,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_ccus_itc,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_flow_through_shares,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_cca,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_zet_rate_reduction,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_finance,ca_ita_sred,decision_maker,responsibilities,ca_finance_mandate_page,responsibilities,,2026-12-28,Canada,source_checked,The department develops tax policy and law. Parliament enacts it.
+ca_nrcan,ca_ita_clean_technology_itc,consulted_party,s 127.45,ca_income_tax_act_text,s 127.45,,2026-12-28,Canada,source_checked,The minister settles technical matters. The tax agency decides on the credit.
+ca_nrcan,ca_ita_clean_electricity_itc,consulted_party,s 127.491,ca_income_tax_act_text,s 127.491,,2026-12-28,Canada,source_checked,The minister settles technical matters. The tax agency decides on the credit.
+ca_nrcan,ca_ita_clean_hydrogen_itc,consulted_party,s 127.48,ca_income_tax_act_text,s 127.48,,2026-12-28,Canada,source_checked,The minister settles technical matters. The tax agency decides on the credit.
+ca_nrcan,ca_ita_ccus_itc,consulted_party,s 127.44,ca_income_tax_act_text,s 127.44,,2026-12-28,Canada,source_checked,The minister settles technical matters. The tax agency decides on the credit.
+ca_eccc,ca_energy_efficiency_act,administrator,whole order,ca_reg_si_2026_43_text,whole order,,2026-12-28,Canada,source_checked,The order moved the Office of Energy Efficiency here. It did not change the minister named in the Act.
+ca_hicc,ca_cib_act,oversight_body,responsible minister,ca_org_cibbic_page,responsible minister,,2026-12-28,Canada,source_checked,"The Act names the minister, who heads the department."
+ca_gac,ca_ccc_act,oversight_body,responsible minister,ca_org_ccc_page,responsible minister,,2026-12-28,Canada,source_checked,The profile names the Minister of International Trade.
+ca_tmc,ca_canada_account,delegated_implementer,PDF p. 31,ca_cdev_ar_2025_text,PDF p. 31,,2026-12-28,Canada,source_checked,"The loans go to its parent, TMP Finance Ltd. The company does not administer the account."
+ca_tc,ca_free_trade_labour_mobility_act,decision_maker,whole order,ca_reg_si_2025_90_text,whole order,,2026-12-28,Canada,source_checked,"The order names the Minister of Transport. Another minister now holds the internal trade title, and no later order was found."
+ca_nrcan,ca_sustainable_jobs_act,consulted_party,whole order,ca_reg_si_2026_16_text,whole order,,2026-12-28,Canada,source_checked,The order makes the Minister of Natural Resources a specified minister from 1 May 2026.
+ca_cbsa,ca_customs_tariff,administrator,"ss 5, 6",ca_act_c_1_4_text,"ss 5, 6",,2026-12-28,Canada,ai_extracted,The agency enforces customs law. The link to this Act is inferred.
+ca_ised,ca_nrc_act,oversight_body,responsible minister,ca_org_nrc_page,responsible minister,,2026-12-28,Canada,source_checked,The profile names the Minister of Industry.
+ca_gac,ca_cusma_implementation,administrator,"ss 2, 3, 10",ca_act_f_27_5_text,"ss 2, 3, 10",,2026-12-28,Canada,ai_extracted,The link follows from the trade role of the department. The Act itself spreads duties across ministers.
+ca_supreme_court,ca_constitution_division_powers,reviewer,"ss 3, 4",ca_act_s_26_text,"ss 3, 4",,2026-12-28,Canada,ai_extracted,The court decides constitutional appeals. This reading is ours; the Act does not name the division of powers.
+ca_on_government,ca_on_electricity_act_1998,decision_maker,s 25.32(5),ca_on_electricity_act_text,s 25.32,,2026-12-28,Ontario,source_checked,
+ca_on_ieso,ca_on_electricity_act_1998,delegated_implementer,s 25.32(2),ca_on_electricity_act_text,s 25.32,,2026-12-28,Ontario,source_checked,
+ca_on_oeb,ca_on_electricity_act_1998,regulator,"Ontario Energy Board Act, 1998, ss 1-4",ca_on_oeb_act_text,ss 1-4,,2026-12-28,Ontario,source_checked,The main law of the Board is its own Act.
+ca_on_government,ca_on_special_economic_zones_act_2025,decision_maker,ss 2-5,ca_on_bill5_2025_text,"Sched. 9, ss 2-5",,2026-12-28,Ontario,source_checked,
+ca_on_government,ca_on_mining_act,decision_maker,whole Act,ca_on_mining_act_text,contents,,2026-12-28,Ontario,source_checked,
+ca_on_government,ca_on_development_corporations_act,decision_maker,s 5,ca_on_devcorp_act_text,s 5,,2026-12-28,Ontario,source_checked,
+ca_qc_hydro_quebec,ca_qc_energy_board_and_hydro_acts,administrator,Hydro-Québec Act,ca_qc_bill_69_page,bill page,,2026-12-28,Quebec,ai_extracted,The role was not confirmed in the text of the Act.
+ca_qc_government,ca_qc_energy_board_and_hydro_acts,decision_maker,,ca_qc_bill_69_page,bill page,,2026-12-28,Quebec,ai_extracted,The role was not confirmed in the text of the Act.
+ca_qc_investissement_quebec,ca_qc_investissement_quebec_act,administrator,,ca_qc_vgq_investments_audit_text,pp. 1-38,,2026-12-28,Quebec,ai_extracted,The role was not confirmed in the text of the Act.
+ca_qc_government,ca_qc_investissement_quebec_act,decision_maker,government mandates,ca_qc_vgq_investments_audit_text,pp. 1-38,,2026-12-28,Quebec,ai_extracted,The role was not confirmed in the text of the Act.
+ca_provincial_audit,ca_qc_investissement_quebec_act,oversight_body,"report of June 2026, chapter 2",ca_qc_vgq_investments_audit_text,pp. 1-38,,2026-12-28,Quebec,source_checked,
+ca_qc_government,ca_qc_zev_act,regulator,,ca_qc_zev_standard_page,main text,,2026-12-28,Quebec,source_checked,
+ca_qc_government,ca_qc_cap_and_trade_regulation,regulator,,ca_qc_climate_fund_page,funding sources,,2026-12-28,Quebec,source_checked,
+ca_qc_government,ca_qc_taxation_act_credits,decision_maker,,ca_qc_tax_expenditures_2025_text,table B.7,,2026-12-28,Quebec,source_checked,
+ca_bc_government,ca_bc_clean_energy_act,decision_maker,s 2 and regulations,ca_bc_clean_energy_act_text,s 2,,2026-12-28,British Columbia,source_checked,
+ca_bc_hydro,ca_bc_clean_energy_act,administrator,ss 6-7,ca_bc_clean_energy_act_text,ss 6-7,,2026-12-28,British Columbia,source_checked,
+ca_bc_energy_regulator,ca_bc_infrastructure_projects_acts_2025,delegated_implementer,c. 12 s 2,ca_bc_streamlined_permitting_act_text,s 2,,2026-12-28,British Columbia,source_checked,
+ca_bc_government,ca_bc_infrastructure_projects_acts_2025,decision_maker,c. 13 s 2,ca_bc_infrastructure_projects_act_text,s 2,,2026-12-28,British Columbia,source_checked,
+ca_bc_government,ca_bc_zev_act,regulator,s 7,ca_bc_zev_act_text,s 7,,2026-12-28,British Columbia,source_checked,
+ca_bc_government,ca_bc_carbon_pricing,regulator,ss 6-12,ca_bc_ggirca_text,ss 6-12,,2026-12-28,British Columbia,source_checked,
+ca_bc_government,ca_bc_petroleum_natural_gas_act,decision_maker,Part 10,ca_bc_png_act_text,Part 10,,2026-12-28,British Columbia,source_checked,
+ca_bc_energy_regulator,ca_bc_petroleum_natural_gas_act,regulator,,ca_bc_bcer_about_page,main text,,2026-12-28,British Columbia,ai_extracted,The exact powers under this Act were not checked.
+ca_ab_government,ca_ab_emissions_management_act_tier,regulator,,ca_ab_tier_system_page,main text,,2026-12-28,Alberta,source_checked,
+ca_ab_era,ca_ab_emissions_management_act_tier,delegated_implementer,,ca_ab_era_about_page,main text,,2026-12-28,Alberta,source_checked,
+ca_ab_government,ca_ab_mines_minerals_act,decision_maker,,ca_ab_royalty_overview_page,main text,,2026-12-28,Alberta,source_checked,
+ca_ab_apmc,ca_ab_petroleum_marketing_act,administrator,,ca_ab_energy_report_2026_text,pp. 45-46,,2026-12-28,Alberta,source_checked,
+ca_ab_government,ca_ab_petroleum_marketing_act,decision_maker,,ca_ab_energy_report_2026_text,pp. 45-46,,2026-12-28,Alberta,source_checked,
+ca_ab_aer_aeso,ca_ab_electric_utilities_act,administrator,,ca_ab_electric_utilities_act_page,record page,,2026-12-28,Alberta,ai_extracted,The role was not confirmed in the text of the Act.
+ca_sk_government,ca_sk_powers,regulator,,ca_sk_obps_page,main text,,2026-12-28,Saskatchewan,source_checked,
+ca_atlantic_governments,ca_atlantic_electricity_acts,regulator,,ca_ns_renewable_electricity_regs_text,ss 6A-6B,,2026-12-28,"Canada (provinces, territories and local government)",source_checked,Holds for each province under its own law.
