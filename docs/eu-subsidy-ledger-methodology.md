@@ -31,7 +31,7 @@ of Auditors); research notes in `research_summary.md` and `ratios_evidence.md`.
 | Cohesion policy | ERDF / Cohesion Fund 2014-20 energy intervention fields, EU share of expenditure declared: 23.5bn (including 4.5bn residential efficiency, flagged demand side, and 1.4bn gas networks) |
 | Innovation Fund | 277 awards, 10.5bn at award (battery, hydrogen, steel and other manufacturing named individually). Only EUR 332m had been paid by June 2025 (ECA), so this is an award basis, as for other countries' awards. Filed as grants by technology, not RD&D |
 | Other grants | Horizon energy, climate and mobility research 14.2bn (RD&D); CEF-Energy 6.7bn (commitments); LIFE Clean Energy Transition; Just Transition Fund energy share; European Hydrogen Bank (production payments: nothing paid by end-2025) |
-| EIB Group | Energy lending 103bn face at 5% (AAA funding passed through at a small margin); wind counter-guarantees at the 40% InvestEU provisioning rate (CEEPR's method); Verkor 40%, Northvolt 25%, critical raw materials 10%, Innovation Fund blending 40%, EIC equity 10% |
+| EIB Group | Energy lending 103bn face at 5% (AAA funding passed through at a small margin); wind counter-guarantees at the 40% InvestEU provisioning rate (CEEPR's method); Verkor 40%, Northvolt loans 25%, critical raw materials 10%, Innovation Fund blending 40%, EIC equity 10% |
 | Fossil | EIB gas lending before the 2021 cut-off, TANAP (foreign), cohesion gas networks, CEF gas projects including Baltic Pipe, RRF gas share: about 5.5bn face, shown in the fossil segment |
 
 ## Results (2018-2025, 2024 USD)
@@ -50,4 +50,5 @@ Almost all of it is deployment. CEEPR scope (EU-level only): batteries USD 1.8bn
   the InvestEU-backed share of EIB lending is not published (it would justify a higher ratio).
 - CEF-Energy and LIFE are commitments; 2021-27 cohesion energy outturn, EIB direct equity, pre-2025 critical raw
   material loans and Global Gateway grants were not compiled; Innovation Fund amounts come from a compilation of CINEA
-  factsheets (spot-check the large awards).
+  factsheets (spot-check the large awards). They count at the maximum grant: Northvolt Poland (EUR 75m, 2022) counts in
+  full (25% before 2026-12-23), although payment after the 2025 bankruptcy is not confirmed.

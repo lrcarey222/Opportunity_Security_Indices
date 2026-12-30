@@ -589,10 +589,10 @@ is thin before 2025; GSP partnership documents (92-171 a year, 2015-2020) show p
 | [`05B_policy_strength_spending_matrix_pctgdp`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_pctgdp.png) | analytical | Relative to GDP, smaller economies' budgets come into view | Largest shares of GDP: China EVs, South Africa Grid, Germany Solar, Germany Wind, US Solar. |
 | [`05B_policy_strength_spending_matrix_per_trade`](figures/05_industrial_policy/white/05B_policy_strength_spending_matrix_per_trade.png) | analytical | Per dollar of trade, manufacturing support is thin almost everywhere | Highest ratios: Argentina Batteries, France Critical minerals, Argentina Critical minerals, Argentina Nuclear, France Batteries. |
 | [`05C_spending_vs_strength`](figures/05_industrial_policy/white/05C_spending_vs_strength.png) | publication | Where governments spend more, policy design also tends to score higher | Spending and strength are positively related (Spearman r = 0.61, n = 126), and the sign survives every variant (r 0.42-0.67). 0 pairs combine strength >= 35 with bottom-third spending; 19 pairs have top-third spending but strength < 20 (China solar, wind, EVs; hydrogen in the US, Germany, France and Italy; Italian grid). |
-| [`05C_spending_vs_strength_by_country`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_country.png) | analytical | Within countries, money and design often point at different technologies | USA 0.86; CHN 0.29; DEU 0.50; FRA 0.21; ITA 0.16; JPN 0.68; KOR -0.29; IND 0.14; AUS 0.57; CAN 0.82; GBR 0.86; BRA 0.00; MEX 0.52; IDN 0.71; TUR 0.63; ZAF -0.04; ARG 0.00; SAU 0.20 |
-| [`05C_spending_vs_strength_by_tech`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_tech.png) | analytical | The spending-strength link differs by technology | Batteries r = 0.67; Solar r = 0.61; Grid r = 0.49; Nuclear r = 0.74; Wind r = 0.28; EVs r = 0.71; Hydrogen r = 0.84 |
+| [`05C_spending_vs_strength_by_country`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_country.png) | analytical | Within countries, money and design often point at different technologies | USA 0.86; CHN 0.29; DEU 0.50; FRA 0.21; ITA 0.16; JPN 0.68; KOR -0.29; IND 0.14; AUS 0.57; CAN 0.82; GBR 0.82; BRA 0.00; MEX 0.52; IDN 0.71; TUR 0.63; ZAF -0.04; ARG 0.00; SAU 0.20 |
+| [`05C_spending_vs_strength_by_tech`](figures/05_industrial_policy/white/05C_spending_vs_strength_by_tech.png) | analytical | The spending-strength link differs by technology | Batteries r = 0.67; Solar r = 0.61; Grid r = 0.49; Nuclear r = 0.74; Wind r = 0.28; EVs r = 0.72; Hydrogen r = 0.84 |
 | [`05C_spending_vs_strength_money_free`](figures/05_industrial_policy/white/05C_spending_vs_strength_money_free.png) | analytical | Removing every money-based input leaves the picture unchanged | Mean absolute change in pair strength 0.07 points; Spearman r with spending 0.61 vs 0.61. |
-| [`05C_spending_vs_strength_pctgdp`](figures/05_industrial_policy/white/05C_spending_vs_strength_pctgdp.png) | analytical | Scaled to GDP, the relationship is no tighter | Spearman r = 0.49. |
+| [`05C_spending_vs_strength_pctgdp`](figures/05_industrial_policy/white/05C_spending_vs_strength_pctgdp.png) | analytical | Scaled to GDP, the relationship is no tighter | Spearman r = 0.50. |
 | [`05C_spending_vs_strength_per_trade`](figures/05_industrial_policy/white/05C_spending_vs_strength_per_trade.png) | analytical | Relative to the sector's trade, manufacturing support is scattered | Spearman r = 0.47. |
 | [`05D_policy_bets_heatmap`](figures/05_industrial_policy/white/05D_policy_bets_heatmap.png) | publication | The US scores highest in seven of eight technologies, on the deepest record set | Highest pairs: US EVs 50, US Batteries 48, US Solar 43, France Batteries 43, US Grid 42. Technology means: Batteries 22, EVs 21, Critical minerals 17, Wind 16, Solar 16, Grid 13, Nuclear 10, Hydrogen 7. Hydrogen and geothermal are weakest. |
 | [`05D_priority_tech_stages`](figures/05_industrial_policy/white/05D_priority_tech_stages.png) | publication | Policy is strongest at deployment and thinnest upstream and in recycling | Mean strength by stage (8 clean technologies, 19 countries): Extraction 9, Refining 12, Components 15, Assembly 17, Deployment 24, Recovery 4 |
@@ -611,7 +611,7 @@ is thin before 2025; GSP partnership documents (92-171 a year, 2015-2020) show p
 | [`05F_need_vs_strength`](figures/05_industrial_policy/white/05F_need_vs_strength.png) | analytical | Almost every high-need cell falls short of strong policy | Of 263 scored high-need cells, 256 are major policy gaps and 7 supported priorities; 9 cells are possible over-support. |
 | [`05F_opportunity_vs_strength`](figures/05_industrial_policy/white/05F_opportunity_vs_strength.png) | analytical | Policy strength tracks industrial opportunity only weakly | Spearman r = 0.24 (n = 532). |
 | [`05G_concentration_vs_strength`](figures/05_industrial_policy/white/05G_concentration_vs_strength.png) | analytical | Countries spread policy design widely but concentrate their money | Strength HHI ranges 0.15-0.28 (effective number of technologies 3.6-6.5); spending HHI ranges 0.19-0.62. Spearman r between strength HHI and mean strength = -0.72. |
-| [`05G_portfolio_shares`](figures/05_industrial_policy/white/05G_portfolio_shares.png) | analytical | Policy design is spread evenly; money goes to deployment-heavy technologies | EVs take the largest spending share in 3 of 11 economies; solar in 4. |
+| [`05G_portfolio_shares`](figures/05_industrial_policy/white/05G_portfolio_shares.png) | analytical | Policy design is spread evenly; money goes to deployment-heavy technologies | EVs take the largest spending share in 4 of 11 economies; solar in 4. |
 | [`05G_portfolio_similarity`](figures/05_industrial_policy/white/05G_portfolio_similarity.png) | publication | Most major economies rank their technologies alike; Japan and Italy are the outliers | Most similar pairs: Canada-Korea 0.92, Canada-UK 0.92, Australia-Germany 0.89. Least similar: Canada-Italy -0.02, Italy-Japan -0.13, UK-Italy -0.22. Lowest average similarity to the other ten: Japan 0.30, Italy 0.37. Mean off-diagonal 0.47 (all 19 countries). |
 | [`05G_portfolio_similarity_analytical`](figures/05_industrial_policy/white/05G_portfolio_similarity_analytical.png) | analytical | Portfolio similarity, all 19 countries | Mean similarity 0.47. |
 | [`05H_policy_moments_timeline`](figures/05_industrial_policy/white/05H_policy_moments_timeline.png) | publication | Electro-industrial policy in 2026: 1,107 new industrial policy measures by mid-December, ahead of 2025's pace | 1,107 distortive electro-industrial measures announced 1 Jan-14 Dec 2026 against 941 in the same window of 2025 (1,037 for all of 2025). Excluding India, whose local-content tenders GTA now tracks (9 to 94), 2026 is +6% above 2025. March was the busiest month (163). Twelve curated moments are numbered on the line. |
@@ -678,9 +678,9 @@ Common fields for all 5B-5G charts:
   spending on a log x-axis and strength on y. A grey strip marks zero spending. Colour picks out the US, China,
   EU members, Japan, Korea, India and Australia.
 - **Finding:** Spearman r = 0.61 (n = 126).
-  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.71, batteries 0.67, solar 0.61, grid 0.49 and wind 0.28.
-  - Within countries (n = 7 each, noisy): US 0.86, UK 0.86, Canada 0.82 and Japan 0.68; Korea -0.29.
-  - Money-free strength gives r = 0.61, and per cent of GDP gives r = 0.49.
+  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.72, batteries 0.67, solar 0.61, grid 0.49 and wind 0.28.
+  - Within countries (n = 7 each, noisy): US 0.86, UK and Canada 0.82, and Japan 0.68; Korea -0.29.
+  - Money-free strength gives r = 0.61, and per cent of GDP gives r = 0.50.
   - Divergent pairs are listed in `data/processed/05_industrial_policy/divergence_pairs.csv`.
 - **2027 question:** does China's spending shift upstream (refining, recovery) where the index sees need?
 - **Originality:** medium-high. **Suitability:** high for analysts and medium for general readers.
@@ -775,7 +775,7 @@ Common fields for all 5B-5G charts:
     Italy-Japan (-0.13).
   - Japan (0.30) and Italy (0.37) have the lowest average similarity.
   - Strength HHI against mean strength: r = -0.72; strong countries are broad.
-  - EVs take the largest spending share in 3 of 11 economies and solar in 4.
+  - EVs take the largest spending share in 4 of 11 economies and solar in 4.
 - **Why it matters:** it tests the "everyone is chasing the same technologies" claim.
 - **2027 question:** do the 2026 strategies narrow portfolios, for example Japan's 17 strategic fields?
 - **Originality:** medium-high. **Suitability:** medium; similarity is a technical concept.

@@ -1,4 +1,4 @@
 match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,amount,note
 IEA Energy Technology RD&D,,,,,FALSE,,,,"IEA RD&D totals are added by the comparison (scripts/54), not stored as ledger rows"
-local authorit,,,,,,0.05,"NWF local-authority lending: about 5% below market (placeholder, verify)",,
+Orkney Islands Council,,,,,,0.05,"NWF local-authority lending: about 5% below market (placeholder, verify)",,
 ^Renewable Heat Incentive,Buildings efficiency|Deployment,,,,,,,,"Renewable heat, mostly biomass boilers, biomethane and heat pumps; filed with the other renewable-heat schemes (Boiler Upgrade Scheme, Fonds Chaleur)"

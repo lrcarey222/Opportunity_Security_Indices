@@ -28,10 +28,11 @@ summary, CARB funding plans); research notes in `research_summary.md` and `ratio
 
 ## Results (2021-2025, share of GDP)
 
-United States incl. subnational: **0.324% of GDP, 0.305% net** (federal only: 0.305% / 0.290%); state fossil
+United States incl. subnational: **0.325% of GDP, 0.305% net** (federal only: 0.305% / 0.290%); state fossil
 severance incentives lift the fossil segment from 0.013% to 0.018%, and midstream manufacturing rises from 0.013% to
-0.023% net (the megadeals). CEEPR overlap (2018-2025, 2024 USD): state and local adds USD 7.7bn for batteries and 7.0bn
-for EVs to the federal USD 15.8bn.
+0.024% net (the megadeals). CEEPR overlap (2018-2025, 2024 USD): state and local adds USD 7.7bn for batteries and 7.7bn
+for EVs to the federal USD 15.8bn. Corrected 2026-12-23: the grant part of the Scout package (1.09bn) had been counted at the
+40% ratio of its 200m loan; it now counts in full, like the other megadeal packages.
 
 ## Gaps
 

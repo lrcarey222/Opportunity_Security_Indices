@@ -113,7 +113,7 @@
 "BRA",2022,"Batteries",2757.48785979043
 "CAN",2022,"Batteries",569828880.566253
 "DEU",2022,"Batteries",389612332.62427
-"EU",2022,"Batteries",38103590.8326533
+"EU",2022,"Batteries",100666727.807545
 "FRA",2022,"Batteries",171288051.465206
 "GBR",2022,"Batteries",250680019.470895
 "IDN",2022,"Batteries",200021450.887784
@@ -287,7 +287,7 @@
 "DEU",2020,"Buildings efficiency",182906746.591631
 "EU",2020,"Buildings efficiency",3481146010.44735
 "FRA",2020,"Buildings efficiency",449244640.751373
-"GBR",2020,"Buildings efficiency",1887865000.02662
+"GBR",2020,"Buildings efficiency",2165470303.45742
 "ITA",2020,"Buildings efficiency",2971432409.54123
 "USA",2020,"Buildings efficiency",741268711.013138
 "ZAF",2020,"Buildings efficiency",12345334.6111313
@@ -297,7 +297,7 @@
 "DEU",2021,"Buildings efficiency",5305500147.14126
 "EU",2021,"Buildings efficiency",4776897186.23497
 "FRA",2021,"Buildings efficiency",2168733069.37414
-"GBR",2021,"Buildings efficiency",3602745643.68016
+"GBR",2021,"Buildings efficiency",3670692090.87934
 "ITA",2021,"Buildings efficiency",27010464956.8593
 "TUR",2021,"Buildings efficiency",73697037.8532224
 "USA",2021,"Buildings efficiency",781750424.188075
@@ -309,7 +309,7 @@
 "DEU",2022,"Buildings efficiency",7556076920.7306
 "EU",2022,"Buildings efficiency",6081119237.63721
 "FRA",2022,"Buildings efficiency",2732990291.61549
-"GBR",2022,"Buildings efficiency",1852238000.27129
+"GBR",2022,"Buildings efficiency",2376438602.64931
 "ITA",2022,"Buildings efficiency",61801843568.4894
 "TUR",2022,"Buildings efficiency",1889160.31372441
 "USA",2022,"Buildings efficiency",1323315707.81146
@@ -321,7 +321,7 @@
 "DEU",2023,"Buildings efficiency",12734322514.3706
 "EU",2023,"Buildings efficiency",9947322146.21803
 "FRA",2023,"Buildings efficiency",2309335946.02672
-"GBR",2023,"Buildings efficiency",4955613888.52536
+"GBR",2023,"Buildings efficiency",6106821799.79184
 "ITA",2023,"Buildings efficiency",89031990303.743
 "TUR",2023,"Buildings efficiency",2338050.59333602
 "USA",2023,"Buildings efficiency",3180635117.58144
@@ -333,7 +333,7 @@
 "DEU",2024,"Buildings efficiency",15874887600
 "EU",2024,"Buildings efficiency",6521923228.278
 "FRA",2024,"Buildings efficiency",2077440000
-"GBR",2024,"Buildings efficiency",250176572.1
+"GBR",2024,"Buildings efficiency",419823897.5
 "ITA",2024,"Buildings efficiency",11278908660
 "TUR",2024,"Buildings efficiency",416700000
 "USA",2024,"Buildings efficiency",11944386685.1912
@@ -345,7 +345,7 @@
 "DEU",2025,"Buildings efficiency",15323016048.5374
 "EU",2025,"Buildings efficiency",9913706202.22575
 "FRA",2025,"Buildings efficiency",894776290.533601
-"GBR",2025,"Buildings efficiency",458638798.652452
+"GBR",2025,"Buildings efficiency",3028595291.98766
 "ITA",2025,"Buildings efficiency",10038899584.2919
 "TUR",2025,"Buildings efficiency",3556931.25270504
 "USA",2025,"Buildings efficiency",10313652866.7297
@@ -916,7 +916,7 @@
 "CHN",2021,"Electric Vehicles",19854453513.9845
 "DEU",2021,"Electric Vehicles",4610365956.99852
 "FRA",2021,"Electric Vehicles",1763101882.43031
-"GBR",2021,"Electric Vehicles",783452057.22283
+"GBR",2021,"Electric Vehicles",905635316.264548
 "IND",2021,"Electric Vehicles",47899610.417534
 "ITA",2021,"Electric Vehicles",1500215836.82434
 "JPN",2021,"Electric Vehicles",525063767.86993
@@ -963,7 +963,7 @@
 "DEU",2024,"Electric Vehicles",1490735684.23565
 "EU",2024,"Electric Vehicles",9875708.5204
 "FRA",2024,"Electric Vehicles",2300672692.80256
-"GBR",2024,"Electric Vehicles",144269372.610093
+"GBR",2024,"Electric Vehicles",438104562.610093
 "IDN",2024,"Electric Vehicles",673073192.332731
 "IND",2024,"Electric Vehicles",469028146.015975
 "ITA",2024,"Electric Vehicles",1174511000
@@ -2443,7 +2443,7 @@
 "DEU",2025,"Wind",7475195546.52392
 "EU",2025,"Wind",3105311290.06695
 "FRA",2025,"Wind",2258185711.24912
-"GBR",2025,"Wind",232260352.125753
+"GBR",2025,"Wind",236307464.074394
 "IND",2025,"Wind",79375743.6153493
 "JPN",2025,"Wind",304536723.724443
 "KOR",2025,"Wind",35743601.3887162

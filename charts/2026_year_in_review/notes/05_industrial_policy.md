@@ -133,9 +133,9 @@ Common fields for all 5B-5G charts:
   spending on a log x-axis and strength on y. A grey strip marks zero spending. Colour picks out the US, China,
   EU members, Japan, Korea, India and Australia.
 - **Finding:** Spearman r = 0.61 (n = 126).
-  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.71, batteries 0.67, solar 0.61, grid 0.49 and wind 0.28.
-  - Within countries (n = 7 each, noisy): US 0.86, UK 0.86, Canada 0.82 and Japan 0.68; Korea -0.29.
-  - Money-free strength gives r = 0.61, and per cent of GDP gives r = 0.49.
+  - By technology: hydrogen 0.84, nuclear 0.74, EVs 0.72, batteries 0.67, solar 0.61, grid 0.49 and wind 0.28.
+  - Within countries (n = 7 each, noisy): US 0.86, UK and Canada 0.82, and Japan 0.68; Korea -0.29.
+  - Money-free strength gives r = 0.61, and per cent of GDP gives r = 0.50.
   - Divergent pairs are listed in `data/processed/05_industrial_policy/divergence_pairs.csv`.
 - **2027 question:** does China's spending shift upstream (refining, recovery) where the index sees need?
 - **Originality:** medium-high. **Suitability:** high for analysts and medium for general readers.
@@ -230,7 +230,7 @@ Common fields for all 5B-5G charts:
     Italy-Japan (-0.13).
   - Japan (0.30) and Italy (0.37) have the lowest average similarity.
   - Strength HHI against mean strength: r = -0.72; strong countries are broad.
-  - EVs take the largest spending share in 3 of 11 economies and solar in 4.
+  - EVs take the largest spending share in 4 of 11 economies and solar in 4.
 - **Why it matters:** it tests the "everyone is chasing the same technologies" claim.
 - **2027 question:** do the 2026 strategies narrow portfolios, for example Japan's 17 strategic fields?
 - **Originality:** medium-high. **Suitability:** medium; similarity is a technical concept.
@@ -300,6 +300,12 @@ Common fields for all 5B-5G charts:
   and grid, gas networks and CO2 pipelines out of grid, and some EU hydrogen-steel awards out of hydrogen. Country
   totals are unchanged except Germany batteries (-$0.05bn a year: the KfW Northvolt loss now counts only the federal
   half). China and the other ledgers keep the 2 December 2026 vintage.
+- **UK council grants corrected (2026-12-23):** a 5% ratio meant for National Wealth Fund lending to local
+  authorities also hit 21 grants paid to or through councils (home upgrades, heat networks, public chargers).
+  They now count in full, which adds $1.0bn a year to the UK in 2021-25: $0.9bn in buildings efficiency (outside the
+  chart) and $0.08bn in EVs ($0.27bn to $0.35bn). Multi-year grants count in full in the year of award.
+  A Northvolt Poland Innovation Fund grant, counted at the 25% ratio of the EIB's Northvolt loans, also counts in full
+  now (EU batteries $0.37bn to $0.38bn a year).
 - **Not measured:** sub-national support (including Chinese provinces), state-bank credit, below-market land and
   energy, equity stakes at fair value, and loan guarantees at face value. Russia has no ledger ("?").
 
@@ -336,7 +342,7 @@ The records dated between Dec 2025 and Dec 2026 are listed in
 | Need-weighted or max stage aggregation | country-mean rank r 0.99 / 0.91; top 3 US, France, India in all | no |
 | Money-free strength (gap_coverage and fiscal_intensity evidence removed) | rank r 0.998; mean cell change 0.05 | no |
 | Enacted-only records | rank r 0.99; mean country change -0.4 | no |
-| Spending as % of GDP | r 0.49 (vs 0.61) | weaker, same sign |
+| Spending as % of GDP | r 0.50 (vs 0.61) | weaker, same sign |
 | Manufacturing support per $100 trade | r 0.47 | weaker, same sign |
 | Deployment-only / producing-only / excl. RD&D spending | r 0.42 / 0.57 / 0.57 | same sign |
 | Need-weighted strength | r 0.56 | no |

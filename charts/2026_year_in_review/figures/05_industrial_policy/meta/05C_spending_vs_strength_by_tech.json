@@ -24,7 +24,7 @@
     "white": 7.7509,
     "blue": 7.7509
   },
-  "rendered": "2026-12-23 00:39",
+  "rendered": "2026-12-23 07:09",
   "coverage": "18 countries x 7 technologies (Batteries, Solar, Grid, Nuclear, Wind, EVs, Hydrogen); spending 2021-25",
   "vintage": "IPS 0.9.0 (2026-11-30); ledgers ausub 7f9aeca6; fedspend tracker",
   "caveats": [
@@ -38,7 +38,7 @@
   "data_quality": "medium",
   "originality": "high: design-quality vs money on a common CEEPR basis",
   "measures": "05C split by technology.",
-  "finding": "Batteries r = 0.67; Solar r = 0.61; Grid r = 0.49; Nuclear r = 0.74; Wind r = 0.28; EVs r = 0.71; Hydrogen r = 0.84",
+  "finding": "Batteries r = 0.67; Solar r = 0.61; Grid r = 0.49; Nuclear r = 0.74; Wind r = 0.28; EVs r = 0.72; Hydrogen r = 0.84",
   "publication": false,
   "variant_of": "05C_spending_vs_strength",
   "headline": "The spending-strength link differs by technology"
