@@ -31,7 +31,11 @@ families <- rd(cfg$paths$ontology, "families.yml")
 caps_yml <- rd(cfg$paths$ontology, "capabilities.yml")
 # Every mapping file with an `activities:` list (the auto pilot plus extension_*.yml technology mappings).
 map_files <- sort(list.files(file.path(root, cfg$paths$mappings), pattern = "\\.ya?ml$", full.names = TRUE))
-pilot <- list(activities = unlist(lapply(map_files, function(f) yaml::read_yaml(f)$activities), recursive = FALSE))
+# Each file declares its technology pilot (`technology:`, default auto); it is stamped on every activity.
+pilot <- list(activities = unlist(lapply(map_files, function(f) {
+  y <- yaml::read_yaml(f); tech <- if (is.null(y$technology)) "auto" else y$technology
+  lapply(y$activities, function(a) { a$technology <- tech; a })
+}), recursive = FALSE))
 domains <- rd(cfg$paths$ontology, "application_domains.yml")
 
 capabilities <- cs_compile_capabilities(families, caps_yml)
@@ -90,6 +94,13 @@ if (!is.null(links)) tabs$relationship_links <- links
 issues <- list()
 for (nm in names(tabs)) issues[[nm]] <- cs_validate_table(tabs[[nm]], nm, cfg$schema, cfg$vocab, tabs)
 if (!is.null(events)) issues$events <- cs_validate_table(events, "events", cfg$schema, cfg$vocab, tabs)
+# each requirement's transition relation must come from its own technology's set (shared + transition_values);
+# technologies without a spec in module.yml (the light extension_*.yml mappings) are checked against vocab only
+ap <- tabs$capability_applications
+ap <- ap[ap$technology %in% names(cfg$technologies), ]
+ok_rel <- mapply(function(tech, rel) rel %in% c("shared", unlist(cfg$technologies[[tech]]$transition_values)), ap$technology, ap$transition_relation)
+if (any(!ok_rel)) issues$transition <- data.frame(table = "capability_applications", check = "transition_relation_technology", severity = "error",
+  detail = paste(ap$mapping_id[!ok_rel], ap$transition_relation[!ok_rel], sep = ": "))
 
 # Ontology-specific checks
 dom_bad <- setdiff(unlist(lapply(capabilities$applications[capabilities$level == "capability"], cs_split)), names(domains$domains))
@@ -157,8 +168,20 @@ cs_write_table(cfg, report, "qa", "validation_report.csv")
 # --- write tables -----------------------------------------------------------------------------------------
 for (nm in names(tabs)) cs_write_table(cfg, tabs[[nm]], "tables", paste0(nm, ".csv"))
 if (!is.null(events)) cs_write_table(cfg, events, "tables", "events.csv")
-cs_write_table(cfg, cs_capability_matrix(act$applications, capabilities), "tables", "capability_matrix.csv")
-cs_write_table(cfg, cs_ice_ev_summary(act$applications, capabilities), "tables", "capability_ice_ev_summary.csv")
+# Per-technology views. The auto files keep their names and content (auto activities only, so other pilots
+# never leak into Outputs B and I); every other technology with a module.yml spec gets capability_matrix_<tech>.csv and
+# capability_transition_summary_<tech>.csv with its own transition classes (config technologies:).
+for (tech in intersect(names(cfg$technologies), unique(act$applications$technology))) {
+  ap <- act$applications[act$applications$technology == tech, , drop = FALSE]
+  if (tech == "auto") {
+    cs_write_table(cfg, cs_capability_matrix(ap, capabilities), "tables", "capability_matrix.csv")
+    cs_write_table(cfg, cs_ice_ev_summary(ap, capabilities), "tables", "capability_ice_ev_summary.csv")
+  } else {
+    spec <- cfg$technologies[[tech]]
+    cs_write_table(cfg, cs_capability_matrix(ap, capabilities, relation = "transition_relation"), "tables", paste0("capability_matrix_", tech, ".csv"))
+    cs_write_table(cfg, cs_transition_summary(ap, capabilities, spec), "tables", paste0("capability_transition_summary_", tech, ".csv"))
+  }
+}
 
 n_err <- sum(report$severity == "error"); n_warn <- sum(report$severity == "warning")
 cat(sprintf("Capabilities: %d (%d families, %d capabilities, %d manifestations); activities %d; mappings %d\n",

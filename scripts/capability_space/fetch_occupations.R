@@ -5,7 +5,9 @@
 #   (2) BLS OEWS national industry-specific estimates (latest survey year) via the BLS Public Data API v2.
 # Run from the repo root:  Rscript scripts/capability_space/fetch_occupations.R
 # Options (env): OPSI_ONET_RELEASE (default 31_1), OPSI_OEWS_MAX_CALLS (default 116 new API calls),
-#                OPSI_OEWS_DRY_RUN=1 (print the request plan, no OEWS calls), OPSI_SKIP_ONET=1.
+#                OPSI_OEWS_DRY_RUN=1 (print the request plan, no OEWS calls), OPSI_SKIP_ONET=1,
+#                OPSI_CS_BASE_VINTAGE (read cached OEWS batches from this raw vintage first; requests not
+#                cached there are made and written to the run vintage OPSI_CS_VINTAGE).
 
 source(file.path(local({
   fa <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -135,6 +137,10 @@ soc_titles <- stats::setNames(soc_base$onetsoc_title, soc_base$soc2018_code)
 major_groups <- c("00-0000", sprintf("%02d-0000", c(11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41,
                                                      43, 45, 47, 49, 51, 53)))
 soc_titles[["00-0000"]] <- "All occupations"
+# SOC 2018 codes O*NET does not carry as '.00' bases (O*NET keeps 51-2022/51-2023 where SOC 2018 and OEWS
+# publish only 51-2028), so they were never requested before 2026-12-21. Requested in phase C below.
+soc_supp <- cs_occupations_soc2018_supplement()
+soc_titles[soc_supp$soc] <- soc_supp$title
 mg <- substr(soc_base$soc2018_code, 1, 2)
 extra_53 <- c("53-1042", "53-1043", "53-3032", "53-3033", "53-7011", "53-7021", "53-7051", "53-7062", "53-7063",
               "53-7064", "53-7065", "53-7199")
@@ -161,18 +167,24 @@ max_calls <- as.integer(Sys.getenv("OPSI_OEWS_MAX_CALLS", "116"))
 dry_run <- Sys.getenv("OPSI_OEWS_DRY_RUN", "") == "1"
 calls_made <- 0L
 bls_key <- if (dry_run) "" else cs_key(cfg, "bls")
+base_vintage <- Sys.getenv("OPSI_CS_BASE_VINTAGE", vintage)
+# Raw vintage holding a cached file: the base vintage if the file is there, else the run vintage (new requests).
+oews_vintage <- function(fname) {
+  if (file.exists(file.path(cs_path(cfg, "raw", "bls_oews", base_vintage), fname))) base_vintage else vintage
+}
 
 # Fetch a set of series ids in batches of 50; cached per batch (file name = hash of the batch).
 fetch_series <- function(ids, tag) {
   out <- list()
   for (b in cs_occupations_batches(sort(unique(ids)), 50)) {
     fname <- sprintf("oews_%s_%s.json", tag, substr(digest::digest(paste(b, collapse = ","), algo = "sha1"), 1, 12))
-    dest <- file.path(cs_raw_dir(cfg, "bls_oews", vintage), fname)
+    vin <- oews_vintage(fname)
+    dest <- file.path(cs_raw_dir(cfg, "bls_oews", vin), fname)
     if (!file.exists(dest)) {
       if (calls_made >= max_calls) { cs_log(cfg, "bls_oews", paste("call budget reached; skipped batch", fname)); next }
       calls_made <<- calls_made + 1L
     }
-    p <- cs_download(cfg, "bls_oews", oews_url, fname, headers = c("Content-Type" = "application/json"),
+    p <- cs_download(cfg, "bls_oews", oews_url, fname, vintage = vin, headers = c("Content-Type" = "application/json"),
                      body = cs_occupations_bls_body(b, bls_key))
     if (is.na(p)) next
     r <- jsonlite::fromJSON(p, simplifyVector = FALSE)
@@ -214,7 +226,32 @@ ids_b3 <- cs_occupations_oews_series_id(hf$oews_industry, hf$soc6, "13")
 message(sprintf("OEWS phase B: %d + %d + %d series; calls used so far %d", length(ids_b1), length(ids_b2),
                 length(ids_b3), calls_made))
 pb <- rbind(fetch_series(ids_b1, "b"), fetch_series(ids_b2, "b"), fetch_series(ids_b3, "b"))
-parsed <- unique(rbind(pa, pb))
+
+# Phase C (grid pilot, 2026-12-21): kept separate from A/B so the cached A/B batches keep their composition.
+#   C1 employment: SOC 2018 codes missing from the O*NET-based lists (51-2028) in focal, priority and 335900;
+#      the assembler broad groups 51-2020 / 51-2090 in priority industries and 335900; detailed and broad
+#      SOC 17 / 51 occupations in 335900 (other electrical equipment and components: wire, wiring devices,
+#      misc. electrical equipment).
+#   C2 wages: mean + median for every cell C1 found published; median for the published 335300 cells.
+grid_ind <- "335900"
+d1751 <- detail_priority[substr(detail_priority, 1, 2) %in% c("17", "51")]
+b1751 <- broad_focal[substr(broad_focal, 1, 2) %in% c("17", "51")]
+ids_c1 <- c(sid(c(focal, prio, grid_ind), soc_supp$soc[soc_supp$level == "detailed"], "01"),
+            sid(c(prio, grid_ind), soc_supp$soc[soc_supp$level == "broad"], "01"),
+            sid(grid_ind, c(d1751, b1751), "01"))
+ids_c1 <- setdiff(unique(ids_c1), ids_a)
+pc1 <- fetch_series(ids_c1, "c")
+hc <- cs_occupations_parse_series_id(pc1$series_id[!is.na(pc1$value_raw)])
+hc <- unique(hc[hc$datatype == "01", c("oews_industry", "soc6")])
+h33 <- have[have$oews_industry == "335300", ]
+ids_c2 <- c(cs_occupations_oews_series_id(hc$oews_industry, hc$soc6, "04"),
+            cs_occupations_oews_series_id(hc$oews_industry, hc$soc6, "13"),
+            cs_occupations_oews_series_id(h33$oews_industry, h33$soc6, "13"))
+ids_c2 <- setdiff(unique(ids_c2), c(ids_b1, ids_b2, ids_b3))
+message(sprintf("OEWS phase C: %d employment series, %d published; %d wage series; calls used so far %d",
+                length(ids_c1), nrow(hc), length(ids_c2), calls_made))
+pc2 <- fetch_series(ids_c2, "c")
+parsed <- unique(rbind(pa, pb, pc1, pc2))
 cs_write_normalized(cfg, parsed, "bls_oews", "oews_api_values")
 
 oews_obs <- cs_occupations_oews_observations(parsed, oews_ind, soc_titles, vintage, extraction_date)

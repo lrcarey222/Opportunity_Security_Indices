@@ -12,7 +12,7 @@ records:
     country: CAN
     policy_name: "Clean Technology Manufacturing ITC (30%, 2024-): equipment for clean-tech manufacturing and critical-mineral extraction and processing"
     source_database: iea_pams
-    source_ids: ["Income Tax Act s127.49"]
+    source_ids: ["Income Tax Act s127.49", "Income Tax Regulations s5202"]
     status: in_force
     instrument_type_raw: "investment tax credit"
     instrument_archetype: investment_tax_credit
@@ -29,20 +29,33 @@ records:
       - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
       - {tech: Wind, stage: Components, reach: direct, confidence: medium}
       - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
-      - {tech: Nuclear, stage: Components, reach: direct, confidence: low}
-      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium, note: "Equipment parts and fuel rods are named."}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Copper is a listed material."}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high, note: "Zero-emission vehicles, vehicle conversions and chargers are listed goods."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium, note: "Rare earths are a listed material; same node as Electric Vehicles Refining."}
+      - {tech: Wind, stage: Extraction, reach: direct, confidence: medium, note: "Rare-earth ores."}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Copper processing."}
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: medium, note: "Nuclear fuels and heavy water; conversion and enrichment are not named separately."}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium, note: "Nuclear energy equipment."}
+      - {tech: Geothermal, stage: Components, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Assembly, reach: direct, confidence: medium, note: "Geothermal energy equipment."}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium, note: "Purpose-built electrolyser parts."}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium, note: "Equipment for hydrogen production by electrolysis of water."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "Recycling of listed materials."}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: medium, note: "Recycling of battery metals and rare earths."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Income Tax Act s127.49"}
       targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "Income Tax Act s127.49"}
       legal_form: {value: statute, confidence: high, source: "Income Tax Act s127.49"}
-      duration_years: {value: 7, confidence: medium, source: "Income Tax Act s127.49", evidence: "Phase-out from 2032: 30% to end-2031, then 20% (2032), 10% (2033), 5% (2034), nil from 2035."}
+      duration_years: {value: 9, confidence: medium, source: "Income Tax Act s127.49", evidence: "Years left, 2026-2034: 30% to end-2031, then 20% (2032), 10% (2033), 5% (2034), nil from 2035."}
       reversal_risk: {value: low, confidence: low, source: "Income Tax Act s127.49"}
       materiality_gap_coverage: {value: 0.3, confidence: low, source: "Income Tax Act s127.49"}
       coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act s127.49"}
       owner: {value: "Finance Canada / CRA", confidence: high, source: "Income Tax Act s127.49"}
-      conditionality: {value: eligibility_only, confidence: medium, source: "Income Tax Act s127.49"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "Income Tax Act s127.49", evidence: "Equipment for battery cells or modules is excluded if production benefits from the two federal contribution agreements named in Income Tax Regulations s7300(e) (1000511515 Ontario Inc.; NextStar Energy)."}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "Income Tax Act s127.49"}
     spillovers: []
+    analyst_notes: "Mappings read again 2026-12-28 in the Act and regulations. Listed materials: lithium, cobalt, nickel, copper, rare earths and graphite; antimony, gallium, germanium, indium and scandium for property acquired from 4 Nov 2025. Uranium, silicon, transformers and cables are not listed."
     record_status: source_checked
 
   - policy_id: CAN-CLEAN-TECH-ITC
@@ -65,20 +78,21 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Income Tax Act s127.45"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Income Tax Act s127.45"}
       legal_form: {value: statute, confidence: high, source: "Income Tax Act s127.45"}
-      duration_years: {value: 9, confidence: medium, source: "Income Tax Act s127.45"}
+      duration_years: {value: 9, confidence: medium, source: "Income Tax Act s127.45", evidence: "Years left, 2026-2034: 30% to end-2033, 15% in 2034, nil from 2035 (property acquired from 28 Mar 2023). Budget 2026 proposes an extension to 2040; not law."}
       materiality_gap_coverage: {value: 0.3, confidence: low, source: "Income Tax Act s127.45"}
       coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act s127.45"}
       owner: {value: "Finance Canada / CRA", confidence: high, source: "Income Tax Act s127.45"}
       conditionality: {value: eligibility_only, confidence: medium, source: "Income Tax Act s127.45", evidence: "Labour requirements."}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "Income Tax Act s127.45"}
     spillovers: []
+    analyst_notes: "Off-road zero-emission machines (Class 56) and their chargers also qualify; not mapped, because the cell means road vehicles and public charging."
     record_status: source_checked
 
   - policy_id: CAN-CLEAN-ELECTRICITY-ITC
     country: CAN
-    policy_name: "Clean Electricity ITC (15%) for non-emitting generation, storage and interprovincial transmission, open to provincial utilities"
+    policy_name: "Clean Electricity ITC (15%) for non-emitting generation, gas power with carbon capture, storage and interprovincial transmission, open to provincial utilities"
     source_database: statute
-    source_ids: ["Clean Electricity ITC"]
+    source_ids: ["Income Tax Act s127.491"]
     status: in_force
     instrument_type_raw: "investment tax credit"
     instrument_archetype: investment_tax_credit
@@ -88,19 +102,24 @@ records:
       - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
       - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium, note: "Photovoltaic and concentrated solar equipment."}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: low, note: "Only gas power with carbon capture at or below 65 t CO2 per GWh; no award checked."}
     evidence:
-      objective_statement: {value: explicit, confidence: high, source: "Clean Electricity ITC"}
-      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Clean Electricity ITC"}
-      legal_form: {value: statute, confidence: medium, source: "Clean Electricity ITC", evidence: "Enacted 26 Mar 2026 via Bill C-15 (Budget 2025 Implementation Act, No. 1; S.C. 2026, c. 3), 15% retroactive to 16 Apr 2024."}
-      materiality_gap_coverage: {value: 0.15, confidence: low, source: "Clean Electricity ITC"}
-      coverage_band: {value: market_wide, confidence: medium, source: "Clean Electricity ITC"}
-      owner: {value: "Finance Canada / CRA", confidence: high, source: "Clean Electricity ITC"}
+      objective_statement: {value: explicit, confidence: high, source: "Income Tax Act s127.491"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Income Tax Act s127.491"}
+      legal_form: {value: statute, confidence: medium, source: "Income Tax Act s127.491", evidence: "Enacted 26 Mar 2026 via Bill C-15 (Budget 2025 Implementation Act, No. 1; S.C. 2026, c. 3), 15% retroactive to 16 Apr 2024."}
+      materiality_gap_coverage: {value: 0.15, confidence: low, source: "Income Tax Act s127.491"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act s127.491"}
+      owner: {value: "Finance Canada / CRA", confidence: high, source: "Income Tax Act s127.491"}
+      duration_years: {value: 9, confidence: medium, source: "Income Tax Act s127.491", evidence: "Years left, 2026-2034; nil from 2035. Budget 2026 proposes an extension to 2040; not law."}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Income Tax Act s127.491", evidence: "Flat rate with a fixed end date."}
     spillovers: []
     record_status: source_checked
 
   - policy_id: CAN-CLEAN-H2-ITC
     country: CAN
-    policy_name: "Clean Hydrogen ITC (15-40% by carbon intensity)"
+    policy_name: "Clean Hydrogen ITC (15-40% by carbon intensity): electrolysis, gas with carbon capture and methane pyrolysis"
     source_database: statute
     source_ids: ["Income Tax Act s127.48"]
     status: in_force
@@ -116,7 +135,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "Income Tax Act s127.48"}
       coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act s127.48"}
       owner: {value: "Finance Canada / CRA", confidence: high, source: "Income Tax Act s127.48"}
-      conditionality: {value: performance_linked, confidence: medium, source: "Income Tax Act s127.48", evidence: "Rate tiers by lifecycle intensity."}
+      conditionality: {value: performance_linked, confidence: medium, source: "Income Tax Act s127.48", evidence: "Rate tiers by lifecycle intensity. Pyrolysis added by Bill C-31 (assented 16 Dec 2026, deemed in force 16 Dec 2024)."}
+      duration_years: {value: 9, confidence: medium, source: "Income Tax Act s127.48", evidence: "Years left, 2026-2034: full rates before 2034, half rates in 2034, nil after (property available for use from 28 Mar 2023)."}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "Income Tax Act s127.48"}
     spillovers: []
     record_status: source_checked
 
@@ -124,7 +145,7 @@ records:
     country: CAN
     policy_name: "Critical Mineral Exploration Tax Credit (30%) for flow-through shares"
     source_database: statute
-    source_ids: ["Income Tax Act"]
+    source_ids: ["Income Tax Act s127(9)"]
     status: in_force
     instrument_type_raw: "investment tax credit"
     instrument_archetype: investment_tax_credit
@@ -134,22 +155,25 @@ records:
       - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: high}
       - {tech: Wind, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium}
-      - {tech: Nuclear, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Nuclear, stage: Extraction, reach: direct, confidence: medium, note: "Uranium is a listed mineral."}
+      - {tech: Green Hydrogen, stage: Extraction, reach: direct, confidence: medium, note: "Platinum-group metals and nickel are listed minerals."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Income Tax Act"}
       targeted_constraints: {value: [high_capital_cost, public_data_gaps], confidence: high, source: "Income Tax Act"}
       legal_form: {value: statute, confidence: high, source: "Income Tax Act"}
       coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act"}
       owner: {value: "Finance Canada / CRA", confidence: high, source: "Income Tax Act"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Income Tax Act s127(9)"}
     spillovers: []
+    analyst_notes: "Covers flow-through agreements made after 7 Apr 2022 and on or before 31 Mar 2027. Bill C-43 would extend this to 31 Mar 2032 and add antimony; in House of Commons committee on 28 Dec 2026, not law. No duration is scored; check again before 31 Mar 2027."
     record_status: source_checked
 
   - policy_id: CAN-CCA-CLEAN-ENERGY
     pams_ids: [622, 2045]
     country: CAN
-    policy_name: "Accelerated capital cost allowance for clean energy equipment (classes 43.1 / 43.2) and Canadian Renewable and Conservation Expenses"
+    policy_name: "Accelerated capital cost allowance for clean energy equipment (class 43.1; class 43.2 for property acquired before 2025) and Canadian Renewable and Conservation Expenses"
     source_database: iea_pams
-    source_ids: ["Income Tax Act"]
+    source_ids: ["Income Tax Act", "Income Tax Regulations, Schedule II classes 43.1 and 43.2"]
     status: in_force
     instrument_type_raw: "investment tax credit"
     instrument_archetype: investment_tax_credit
@@ -158,20 +182,22 @@ records:
       - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
-      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium, note: "Battery storage is named in class 43.1."}
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium, note: "Charging stations above 10 kW."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "Electrolysis and hydrogen dispensing equipment."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Income Tax Act"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Income Tax Act"}
       legal_form: {value: statute, confidence: high, source: "Income Tax Act"}
       coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act"}
       owner: {value: "CRA", confidence: high, source: "Income Tax Act"}
-      durability: {value: stable, confidence: low, source: "Income Tax Act"}
+      durability: {value: stable, confidence: low, source: "Income Tax Act", evidence: "First-year write-off for property acquired after 2024: 100% if in use before 2030, 75% in 2030-31, 55% in 2032-33."}
     spillovers: []
     record_status: source_checked
 
   - policy_id: CAN-BATTERY-PRODUCTION-SUBSIDIES
     country: CAN
-    policy_name: "Federal and Ontario production subsidies matching the US 45X for battery gigafactories (VW PowerCo St Thomas, Stellantis-LGES NextStar Windsor) and support for E-One Moli (BC)"
+    policy_name: "Federal and Ontario production subsidies matching the US 45X for battery gigafactories (VW PowerCo St Thomas; NextStar Windsor, LG Energy Solution, which agreed in Feb 2026 to buy out Stellantis)"
     source_database: gta_nipo
     source_ids: ["Contribution agreements"]
     nipo_ids: [119955, 119957, 121322, 121323, 130323, 130325]
@@ -188,20 +214,21 @@ records:
       targeted_constraints: {value: [import_price_competition, learning_curve_cost, high_capital_cost], confidence: high, source: "Contribution agreements"}
       legal_form: {value: binding_contract, confidence: high, source: "Contribution agreements"}
       duration_years: {value: 10, confidence: medium, source: "Contribution agreements"}
-      reversal_risk: {value: medium, confidence: low, source: "Contribution agreements", evidence: "Subsidies tied to US 45X levels; projects slowed: VW slowed St Thomas ramp-up 2025 and delayed start to 2029 (Sep 2026); Stellantis exited NextStar Feb 2026; E-One Moli BC expansion halted."}
+      reversal_risk: {value: medium, confidence: low, source: "Contribution agreements", evidence: "Subsidies tied to US 45X levels; projects slowed: VW slowed the St Thomas ramp-up in 2025 and delayed the start to 2029 (Sep 2026); Stellantis agreed in Feb 2026 to sell its NextStar stake to LG."}
       coverage_band: {value: firm_specific, confidence: medium, source: "Contribution agreements"}
       owner: {value: "ISED / Ontario", confidence: high, source: "Contribution agreements"}
       conditionality: {value: performance_linked, confidence: medium, source: "Contribution agreements", evidence: "Paid per unit produced, conditional on output: performance-based production incentives per kWh, mirroring US 45X."}
     spillovers: []
+    analyst_notes: "Entries 130323 and 130325 are E-One Moli (BC): the federal agreement was terminated and its value set to zero in Dec 2025, so it is no longer named; the BC part was not checked. Cells = Assembly and packs = Components in the stage definitions, checked 2026-12-28."
     record_status: source_checked
 
   - policy_id: CAN-SIF-EV-SUPPLY-CHAIN
     pams_ids: [5862, 6461]
     country: CAN
-    policy_name: "Strategic Innovation Fund and Ontario/Quebec support for the EV and battery supply chain (Ultium CAM, Electra, Volta, E3 Lithium, Mangrove, Magna, Linamar, Stellantis, Ford, Honda, RTFT)"
+    policy_name: "Strategic Innovation Fund (now the Strategic Response Fund) and provincial support for the EV and battery supply chain (Ultium CAM, Electra, Volta, E3 Lithium, Magna, Linamar, Stellantis, Ford, Honda, RTFT)"
     source_database: gta_nipo
     source_ids: ["Strategic Innovation Fund"]
-    nipo_ids: [103090, 103091, 103096, 103097, 107060, 107061, 109937, 112539, 114388, 120315, 134132, 142725, 142858, 142859, 149263, 154639, 155018, 158098, 161352, 162687, 162688]
+    nipo_ids: [103090, 103091, 103096, 103097, 107060, 107061, 109937, 112539, 114388, 120315, 134132, 142725, 142858, 142859, 149263, 155018, 158098, 161352, 162687, 162688]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -211,23 +238,21 @@ records:
       - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
       - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
-      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: low}
-      - {tech: Wind, stage: Refining, reach: direct, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Strategic Innovation Fund"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Strategic Innovation Fund"}
       legal_form: {value: administrative_award, confidence: high, source: "Strategic Innovation Fund"}
       coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Innovation Fund"}
-      owner: {value: "ISED; Ontario; Quebec", confidence: high, source: "Strategic Innovation Fund"}
+      owner: {value: "ISED; Ontario; Quebec; Manitoba", confidence: high, source: "Strategic Innovation Fund"}
       conditionality: {value: performance_linked, confidence: medium, source: "Strategic Innovation Fund", evidence: "Job and investment milestones."}
     spillovers: []
-    analyst_notes: "Several projects were paused in 2025 (Honda EV value chain, Ford Oakville EVs); amounts are commitments."
+    analyst_notes: "Several projects were paused in 2025 (Honda EV value chain, Ford Oakville EVs); amounts are commitments. Corrected 2026-12-28: rare-earth refining rows removed. Their only basis was scandium at Rio Tinto Fer et Titane, which is not part of the magnet rare-earth chain; the awards for separation are in CAN-CRITICAL-MINERALS-PROGRAMS. Mangrove (entry 154639) moved there too: it is Natural Resources Canada money. The LM Wind Power award was cancelled (value set to zero, Nov 2025)."
     record_status: source_checked
 
   - policy_id: CAN-CANADA-GROWTH-FUND
     pams_ids: [7965]
     country: CAN
-    policy_name: "Canada Growth Fund (CAD 15bn): equity and structured finance (Nouveau Monde Graphite, Foran, Exiro, Sayona, Mangrove, dcbel) and carbon contracts"
+    policy_name: "Canada Growth Fund (CAD 15bn): equity and structured finance (Nouveau Monde Graphite, Exiro, Sayona/Elevra, Mangrove, Generation Mining, Cyclic Materials, Hydrostor, dcbel; Foran stake sold in 2026) and carbon contracts"
     source_database: gta_nipo
     source_ids: ["Canada Growth Fund"]
     nipo_ids: [145096, 145097, 145152, 145270, 145286, 152023, 153239, 154405, 154406, 155451, 157856]
@@ -239,7 +264,12 @@ records:
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
-      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Generation Mining copper-palladium mine, CAD 138.9m; Foran stake sold in 2026."}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: medium, note: "Cyclic Materials, magnet recycling."}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low, note: "Cyclic Materials makes mixed rare-earth oxide, not separated oxides."}
+      - {tech: Wind, stage: Refining, reach: indirect, confidence: low, note: "Cyclic Materials makes mixed rare-earth oxide, not separated oxides."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: low, note: "dcbel bidirectional EV charger, USD 40m (entry 145270)."}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low, note: "Hydrostor compressed-air storage, project development (entries 145096, 145097); as for UK-LDES."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Canada Growth Fund"}
       targeted_constraints: {value: [high_capital_cost, price_volatility_forward_markets], confidence: high, source: "Canada Growth Fund"}
@@ -247,12 +277,13 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Canada Growth Fund"}
       owner: {value: "Canada Growth Fund / PSP", confidence: high, source: "Canada Growth Fund"}
     spillovers: []
+    analyst_notes: "The stake in the Darlington plant (up to CAD 2bn) is recorded in CAN-DARLINGTON-SMR, not here. Eavor (geothermal) is not mapped: its first commercial plant is in Germany."
     record_status: source_checked
 
   - policy_id: CAN-CIB
     pams_ids: [5863, 5867, 5977, 11578, 11783]
     country: CAN
-    policy_name: "Canada Infrastructure Bank: loans for clean power, transmission, zero-emission buses, charging and minerals (Nouveau Monde, Torngat)"
+    policy_name: "Canada Infrastructure Bank: loans for clean power, storage, transmission, zero-emission buses, charging, hydrogen and minerals (Nouveau Monde Graphite, Torngat, Generation Mining)"
     source_database: gta_nipo
     source_ids: ["Canada Infrastructure Bank Act"]
     nipo_ids: [131502, 143540, 146363, 153787, 163399]
@@ -263,9 +294,17 @@ records:
     mappings:
       - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
-      - {tech: Batteries, stage: Extraction, reach: direct, confidence: low}
-      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: low}
-      - {tech: Wind, stage: Refining, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium, note: "Matawinie graphite mine, facility executed March 2026."}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low, note: "Torngat loan prepares sites, including for a later separation plant at Sept-Iles."}
+      - {tech: Wind, stage: Refining, reach: indirect, confidence: low, note: "Torngat loan prepares sites, including for a later separation plant at Sept-Iles."}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium, note: "Matawinie graphite; Strange Lake rare earths, early works."}
+      - {tech: Wind, stage: Extraction, reach: direct, confidence: low, note: "Strange Lake rare earths, early works only."}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Marathon copper-palladium mine, CAD 250m closed."}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high, note: "Oneida, Enfinite and Nova Scotia storage."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "HTEC production and refuelling, CAD 337m."}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: low, note: "Inuvialuit M-18 well and plant for local use, CAD 100m (entry 143540)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Canada Infrastructure Bank Act"}
       targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "Canada Infrastructure Bank Act"}
@@ -273,15 +312,16 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Canada Infrastructure Bank Act"}
       owner: {value: "CIB", confidence: high, source: "Canada Infrastructure Bank Act"}
     spillovers: []
+    analyst_notes: "The CAD 970m Darlington loan is recorded in CAN-DARLINGTON-SMR, not here. Projects read 2026-12-28 in the bank's list to 31 March 2026."
     record_status: source_checked
 
   - policy_id: CAN-CRITICAL-MINERALS-PROGRAMS
     pams_ids: [7257]
     country: CAN
-    policy_name: "Critical Minerals Strategy (2022, CAD 3.8bn): Critical Minerals Infrastructure Fund, research and grants to projects (Foran, Focus Graphite, Critical Elements)"
+    policy_name: "Critical Minerals Strategy (2022, CAD 3.8bn): First and Last Mile Fund (2026, up to CAD 1.5bn; absorbed the Critical Minerals Infrastructure Fund), research and grants to projects (Foran, Focus Graphite, Critical Elements, Ucore, Mangrove)"
     source_database: gta_nipo
     source_ids: ["Canadian Critical Minerals Strategy"]
-    nipo_ids: [141565, 142811, 143574, 143673, 150340, 150342, 153389]
+    nipo_ids: [141565, 142811, 143574, 143673, 150340, 150342, 153389, 154639]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -290,20 +330,27 @@ records:
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium}
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Mangrove, Focus Graphite, First Phosphate, Nano One, Green Graphite."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium, note: "Ucore (conditional); Saskatchewan Research Council, dysprosium and terbium separation."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium, note: "Ucore (conditional); Saskatchewan Research Council, dysprosium and terbium separation."}
+      - {tech: Wind, stage: Extraction, reach: direct, confidence: low, note: "Infrastructure for the Strange Lake and Wicheeda rare-earth mines, conditional."}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "Transmission to mines: BC Hydro (conditional), SaskPower (planning)."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: low, note: "NORAM, recycled battery material, conditional."}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: low, note: "Cyclic Materials, Kingston, up to CAD 9.1m, conditional."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Canadian Critical Minerals Strategy"}
       targeted_constraints: {value: [high_capital_cost, network_coordination, public_data_gaps], confidence: high, source: "Canadian Critical Minerals Strategy"}
       legal_form: {value: budget_appropriation, confidence: high, source: "Canadian Critical Minerals Strategy"}
       coverage_band: {value: segment, confidence: medium, source: "Canadian Critical Minerals Strategy"}
-      owner: {value: "NRCan", confidence: high, source: "Canadian Critical Minerals Strategy"}
+      owner: {value: "NRCan; ISED; regional development agencies", confidence: high, source: "Canadian Critical Minerals Strategy"}
     spillovers: []
+    analyst_notes: "Several awards are approved on conditions and not yet signed."
     record_status: source_checked
 
   - policy_id: CAN-QUEBEC-BATTERY-MINERALS
     pams_ids: [5962]
     country: CAN
-    policy_name: "Quebec support for battery minerals (Nemaska Lithium, mining clean-tech)"
+    policy_name: "Quebec support for battery minerals and materials (Nemaska Lithium, Nouveau Monde Graphite, Volta copper foil, mining clean-tech)"
     source_database: gta_nipo
     source_ids: ["Investissement Quebec"]
     nipo_ids: [120516, 140864]
@@ -322,6 +369,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Investissement Quebec"}
       owner: {value: "Investissement Quebec", confidence: high, source: "Investissement Quebec"}
     spillovers: []
+    analyst_notes: "Lithion recycling had Quebec support, but it is in creditor protection since Oct 2025; not mapped, as for Northvolt and Lion Electric."
     record_status: source_checked
 
   - policy_id: CAN-ICA-CRITICAL-MINERALS
@@ -348,9 +396,9 @@ records:
 
   - policy_id: CAN-CHINA-EV-SURTAX
     country: CAN
-    policy_name: "Chinese EV import quota (49,000 vehicles a year at the 6.1% MFN tariff from 1 Mar 2026, replacing the 100% surtax of Oct 2024) and the 25% surtax on Chinese steel and aluminium"
+    policy_name: "Chinese EV import quota (49,000 vehicles in the first year, growing 6.5% a year, hybrids included, at the 6.1% MFN tariff from 1 Mar 2026, replacing the 100% surtax of Oct 2024) and the 25% surtax on Chinese steel and aluminium"
     source_database: statute
-    source_ids: ["Chinese EV surtax order"]
+    source_ids: ["Chinese EV surtax order", "SOR/2026-32"]
     nipo_ids: [145954, 146870, 148008, 150980]
     announcement_date: 2024-10-01
     status: revised
@@ -359,13 +407,12 @@ records:
     stated_objectives: [competitiveness, security]
     mappings:
       - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
-      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Chinese EV surtax order"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "Chinese EV surtax order"}
       legal_form: {value: executive_action, confidence: high, source: "Chinese EV surtax order"}
-      reversal_risk: {value: medium, confidence: low, source: "Chinese EV surtax order", evidence: "Reversed: Jan 2026 Canada-China deal; 100% EV surtax repealed 1 Mar 2026 for a 49,000-vehicle annual quota at 6.1% MFN; 25% steel and aluminium surtax kept."}
-      materiality_price_wedge: {value: 1.0, confidence: low, source: "Chinese EV surtax order"}
+      reversal_risk: {value: medium, confidence: low, source: "Chinese EV surtax order", evidence: "Reversed: Jan 2026 Canada-China deal; 100% EV surtax repealed 1 Mar 2026 for a quota of 49,000 vehicles in the first year at 6.1% MFN; 25% steel and aluminium surtax kept."}
+      materiality_stringency_band: {value: medium, confidence: low, source: "SOR/2026-32", evidence: "Analyst judgement: quota below 3% of the new-vehicle market; imports without a permit are prohibited. The 100% surtax ended 1 Mar 2026."}
       coverage_band: {value: segment, confidence: medium, source: "Chinese EV surtax order"}
       owner: {value: "Finance Canada", confidence: high, source: "Chinese EV surtax order"}
     spillovers: []
@@ -373,16 +420,17 @@ records:
 
   - policy_id: CAN-AUTO-REMISSION
     country: CAN
-    policy_name: "Auto tariff remission framework: quotas cut for GM and Stellantis after they reduced Canadian production (2025)"
+    policy_name: "Auto tariff remission framework: surtax relief on US-made vehicles for carmakers that keep producing in Canada (first order from 9 April 2025, second order 9 April 2026 to 8 April 2027); GM's quota cut by 24.2% and Stellantis's by 50% in October 2025"
     source_database: gta_nipo
     source_ids: ["Remission framework"]
     nipo_ids: [150111, 150112, 152705, 152706]
+    announcement_date: 2025-04-15
     status: in_force
     instrument_type_raw: "import tariff or restriction"
     instrument_archetype: import_tariff_or_restriction
     stated_objectives: [competitiveness]
     mappings:
-      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: low, note: "Covers all motor vehicles, electric or not; relief depends on production in Canada."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Remission framework"}
       targeted_constraints: {value: [import_price_competition, demand_creation], confidence: high, source: "Remission framework"}
@@ -396,7 +444,7 @@ records:
   - policy_id: CAN-ZEV-MANDATES
     pams_ids: [1976]
     country: CAN
-    policy_name: "EV Availability Standard (federal; 2026 target waived in 2025, repeal proposed August 2026) and Quebec and BC ZEV standards"
+    policy_name: "EV Availability Standard (federal; 2026 target waived in 2025, repeal proposed August 2026) and Quebec and BC ZEV standards (BC 2035 target cut by law from 100% to 75% in 2026; Quebec cut to 80% proposed June 2026)"
     source_database: iea_pams
     source_ids: ["EV Availability Standard"]
     status: in_force
@@ -410,7 +458,7 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "EV Availability Standard"}
       targeted_constraints: {value: [demand_creation], confidence: high, source: "EV Availability Standard"}
       legal_form: {value: regulation, confidence: high, source: "EV Availability Standard"}
-      reversal_risk: {value: high, confidence: low, source: "EV Availability Standard", evidence: "Federal 2026 target waived Sep 2025; repeal of EV Availability Standard announced Feb 2026 and proposed in Canada Gazette I Aug 2026, to be replaced by tighter GHG standards."}
+      reversal_risk: {value: high, confidence: low, source: "EV Availability Standard", evidence: "Federal 2026 target waived Sep 2025; repeal of EV Availability Standard announced Feb 2026 and proposed in Canada Gazette I Aug 2026, to be replaced by tighter GHG standards; no final rule found by 28 Dec 2026. BC cut its 2035 target from 100% to 75% (S.B.C. 2026, c. 15); Quebec published a draft cut to 80% in June 2026."}
       coverage_band: {value: market_wide, confidence: medium, source: "EV Availability Standard"}
       owner: {value: "ECCC; Quebec; BC", confidence: high, source: "EV Availability Standard"}
       durability: {value: fragile, confidence: low, source: "EV Availability Standard"}
@@ -420,7 +468,7 @@ records:
   - policy_id: CAN-IZEV
     pams_ids: [3891, 5013]
     country: CAN
-    policy_name: "Electric Vehicle Affordability Program (from 16 Feb 2026, CAD 2.3bn, up to CAD 5,000 per vehicle; replaced iZEV, paused January 2025) and BC and Quebec rebates"
+    policy_name: "Electric Vehicle Affordability Program (from 16 Feb 2026, almost CAD 2.5bn after CAD 223.6m was added in December 2026, up to CAD 5,000 per vehicle; replaced iZEV, paused January 2025) and the Quebec rebate (BC passenger rebate closed May 2025)"
     source_database: iea_pams
     source_ids: ["iZEV"]
     status: in_force
@@ -433,7 +481,7 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "iZEV"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "iZEV"}
       legal_form: {value: budget_appropriation, confidence: high, source: "iZEV"}
-      reversal_risk: {value: medium, confidence: low, source: "iZEV", evidence: "Federal iZEV rebate paused Jan 2025 when funds ran out; replaced 16 Feb 2026 by the Electric Vehicle Affordability Program (CAD 2.3bn, up to CAD 5,000, FTA-country vehicles)."}
+      reversal_risk: {value: medium, confidence: low, source: "iZEV", evidence: "Federal iZEV rebate paused Jan 2025 when funds ran out; replaced 16 Feb 2026 by the Electric Vehicle Affordability Program (almost CAD 2.5bn, up to CAD 5,000, kept through 2027, FTA-country vehicles)."}
       coverage_band: {value: market_wide, confidence: medium, source: "iZEV"}
       owner: {value: "Transport Canada", confidence: high, source: "iZEV"}
       durability: {value: fragile, confidence: low, source: "iZEV"}
@@ -452,7 +500,7 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low, note: "Hydrogen refuelling stations eligible; few awards (HTEC, British Columbia)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "ZEVIP"}
       targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "ZEVIP"}
@@ -475,19 +523,19 @@ records:
     stated_objectives: [deployment, competitiveness]
     mappings:
       - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
-      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium, note: "Canadian bus makers (NFI, Nova Bus)."}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: low, note: "Rests on Export Development Canada support for NFI and Vicinity (2023), not on the transit fund; Vicinity in receivership since late 2024."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Zero Emission Transit Fund"}
       targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "Zero Emission Transit Fund"}
       legal_form: {value: budget_appropriation, confidence: high, source: "Zero Emission Transit Fund"}
       coverage_band: {value: segment, confidence: medium, source: "Zero Emission Transit Fund"}
-      owner: {value: "Infrastructure Canada", confidence: high, source: "Zero Emission Transit Fund"}
+      owner: {value: "Housing, Infrastructure and Communities Canada; EDC", confidence: high, source: "Zero Emission Transit Fund"}
     spillovers: []
     record_status: source_checked
 
   - policy_id: CAN-ADCVD-OCTG-PIPE
     country: CAN
-    policy_name: "AD/CVD orders on OCTG, line pipe, seamless casing and pup joints"
+    policy_name: "AD/CVD orders on OCTG, line pipe, seamless casing and pup joints (China, Japan, Korea and others; new findings on OCTG and casing in April and September 2026)"
     source_database: gta_nipo
     source_ids: ["CBSA / CITT"]
     nipo_ids: [13702, 16522, 16523, 17168, 18628, 18827, 19304, 20521, 57374, 57910, 85432, 88301]
@@ -508,11 +556,12 @@ records:
       owner: {value: "CBSA / CITT", confidence: high, source: "CBSA / CITT"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "CBSA / CITT"}
     spillovers: []
+    analyst_notes: "Entry 88301 (Mexico, 2021 case) ended without injury on 26 Jan 2022; Mexico is covered again by the finding of 21 Apr 2026. Line pipe is used in pipelines, which the stage definitions place in Assembly."
     record_status: source_checked
 
   - policy_id: CAN-ADCVD-TRANSFORMERS
     country: CAN
-    policy_name: "AD duties on power transformers (Korea; Chinese Taipei and others)"
+    policy_name: "AD duties on power transformers (large units from South Korea; small units from South Korea and Chinese Taipei)"
     source_database: gta_nipo
     source_ids: ["CBSA / CITT"]
     nipo_ids: [16340, 85429]
@@ -566,7 +615,7 @@ records:
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
     mappings:
-      - {tech: Solar, stage: Refining, reach: direct, confidence: high}
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high, note: "Silicon metal (89% to under 99.99%), used mainly for aluminium alloys and silicones; order continued 30 April 2025."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "CBSA / CITT"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "CBSA / CITT"}
@@ -579,17 +628,17 @@ records:
 
   - policy_id: CAN-ADCVD-CABLES
     country: CAN
-    policy_name: "Provisional AD/CVD on unarmoured building cables from China (2026)"
+    policy_name: "AD/CVD on unarmoured building cables from China (final; tribunal finding 26 November 2026)"
     source_database: gta_nipo
     source_ids: ["CBSA / CITT"]
     nipo_ids: [153554, 153555]
+    announcement_date: 2026-03-16
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
     mappings:
-      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
-      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium, note: "Building wire, not transmission or distribution cable; nearest cell, as in AUS-ADCVD-CABLES."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "CBSA / CITT"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "CBSA / CITT"}
@@ -601,7 +650,7 @@ records:
 
   - policy_id: CAN-GRID-EQUIPMENT-SUPPORT
     country: CAN
-    policy_name: "Federal and Quebec support for Hitachi Energy's Varennes transformer and HVDC expansion"
+    policy_name: "Federal and Quebec support for Hitachi Energy: Varennes transformer and HVDC expansion (Quebec) and transformer pressboard plant in London (Ontario)"
     source_database: gta_nipo
     source_ids: ["Strategic Innovation Fund"]
     nipo_ids: [139436, 139467]
@@ -611,6 +660,7 @@ records:
     stated_objectives: [competitiveness]
     mappings:
       - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium, note: "CAD 30m for transformer pressboard and insulation, 16 October 2026; the stage is an analyst judgement."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Strategic Innovation Fund"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Strategic Innovation Fund"}
@@ -618,12 +668,13 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Innovation Fund"}
       owner: {value: "ISED; Quebec", confidence: high, source: "Strategic Innovation Fund"}
     spillovers: []
+    analyst_notes: "The London award (CAD 20m Strategic Response Fund, CAD 10m forest industry programme) has no trade-alert entry yet."
     record_status: source_checked
 
   - policy_id: CAN-ALUMINIUM-SUPPORT
     pams_ids: [6543]
     country: CAN
-    policy_name: "Federal and Quebec support for Rio Tinto aluminium (ELYSIS inert-anode, green aluminium) and smelter efficiency"
+    policy_name: "Federal and Quebec support for aluminium smelters: Rio Tinto (ELYSIS inert anode, AP60 and other plants), Alouette and Alcoa"
     source_database: gta_nipo
     source_ids: ["Strategic Innovation Fund"]
     nipo_ids: [120529, 155996, 161726, 161727]
@@ -640,14 +691,16 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Innovation Fund"}
       owner: {value: "ISED; Quebec", confidence: high, source: "Strategic Innovation Fund"}
     spillovers: []
+    analyst_notes: "About half of the support by value is plant investment and the rest is ELYSIS demonstration, including CAD 100m in May 2026."
     record_status: source_checked
 
   - policy_id: CAN-STEEL-PIPE-SUPPORT
     country: CAN
-    policy_name: "Federal and Ontario support for Tenaris steel pipe modernisation (Sault Ste Marie)"
+    policy_name: "Federal (CAD 76.2m) and Ontario (conditional loan of up to CAD 72m) support for Tenaris steel pipe modernisation (Sault Ste Marie)"
     source_database: gta_nipo
-    source_ids: ["Strategic Innovation Fund"]
+    source_ids: ["Strategic Response Fund"]
     nipo_ids: [155798, 155887]
+    announcement_date: 2026-05-22
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -656,17 +709,17 @@ records:
       - {tech: Oil, stage: Components, reach: direct, confidence: medium}
       - {tech: Gas, stage: Components, reach: direct, confidence: medium}
     evidence:
-      objective_statement: {value: explicit, confidence: high, source: "Strategic Innovation Fund"}
-      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Strategic Innovation Fund"}
-      legal_form: {value: administrative_award, confidence: high, source: "Strategic Innovation Fund"}
-      coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Innovation Fund"}
-      owner: {value: "ISED; Invest Ontario", confidence: high, source: "Strategic Innovation Fund"}
+      objective_statement: {value: explicit, confidence: high, source: "Strategic Response Fund"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Strategic Response Fund"}
+      legal_form: {value: administrative_award, confidence: high, source: "Strategic Response Fund"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Response Fund"}
+      owner: {value: "ISED; Invest Ontario", confidence: high, source: "Strategic Response Fund"}
     spillovers: []
     record_status: source_checked
 
   - policy_id: CAN-EDC-OIL-GAS
     country: CAN
-    policy_name: "Export Development Canada lending to Canadian oil and gas producers (Paramount, Vermilion, Whitecap, Surge, Yangarra)"
+    policy_name: "Export Development Canada lending to Canadian oil and gas producers (Paramount, Vermilion, Surge and Yangarra, 2022-23 renewals; Whitecap, 2021)"
     source_database: gta_nipo
     source_ids: ["Export Development Canada"]
     nipo_ids: [112943, 112996, 113038, 113047, 122453]
@@ -685,12 +738,13 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Export Development Canada"}
       owner: {value: "EDC", confidence: high, source: "Export Development Canada"}
     spillovers: []
+    analyst_notes: "Export Development Canada publishes signings, not balances, so it is not known whether each loan is still open. Its oil and gas support was CAD 9.3bn in 2025, mostly insurance."
     record_status: source_checked
 
   - policy_id: CAN-PIPELINE-SUPPORT
     pams_ids: [5963]
     country: CAN
-    policy_name: "Federal ownership and guarantees of the Trans Mountain expansion, EDC support for Coastal GasLink, and regulator approvals (NOVA Gas)"
+    policy_name: "Federal ownership and Canada Account loans for the Trans Mountain pipeline and expansion (bank-loan guarantee ended December 2024), EDC loans for Coastal GasLink (2020, 2022) and its Cedar Link expansion (2024), and regulator approvals (NOVA Gas)"
     source_database: gta_nipo
     source_ids: ["Trans Mountain Corporation"]
     nipo_ids: [112952, 122411]
@@ -710,11 +764,12 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Trans Mountain Corporation"}
       owner: {value: "Finance Canada / CDEV / EDC", confidence: high, source: "Trans Mountain Corporation"}
     spillovers: []
+    analyst_notes: "Pipelines are Assembly in the stage definitions, checked 2026-12-28. NOVA Gas rests on IEA entry 5963, which could not be read."
     record_status: source_checked
 
   - policy_id: CAN-LNG-SUPPORT
     country: CAN
-    policy_name: "BC LNG fiscal framework (2018 tax relief) and BC funding for Cedar LNG electrification"
+    policy_name: "Support for LNG export plants: BC fiscal framework (2018 tax relief), up to CAD 200m federal and CAD 200m BC for Cedar LNG (2025), and CAD 200m federal for Woodfibre LNG (2026)"
     source_database: gta_nipo
     source_ids: ["BC LNG framework"]
     nipo_ids: [64858, 144069, 148064, 162686]
@@ -729,13 +784,14 @@ records:
       targeted_constraints: {value: [high_capital_cost, pricing_externalities], confidence: high, source: "BC LNG framework"}
       legal_form: {value: statute, confidence: high, source: "BC LNG framework"}
       coverage_band: {value: segment, confidence: medium, source: "BC LNG framework"}
-      owner: {value: "Government of British Columbia", confidence: high, source: "BC LNG framework"}
+      owner: {value: "Government of British Columbia; ISED; NRCan", confidence: high, source: "BC LNG framework"}
     spillovers: []
+    analyst_notes: "Gas Refining kept 2026-12-28 as the convention shared with the US, Russian and Japanese LNG records; the stage definitions would place LNG plants in Assembly and export in Deployment. Open for NEIS as one rule for all sets."
     record_status: source_checked
 
   - policy_id: CAN-BUILDING-CANADA-ACT
     country: CAN
-    policy_name: "Building Canada Act (2025): national-interest projects with one-window approvals through the Major Projects Office (first listings Oct 2026: Pacific Link oil pipeline, Roberts Bank Terminal 2; LNG Canada phase 2 and Darlington SMR referred)"
+    policy_name: "Building Canada Act (2025): national-interest projects with one-window approvals through the Major Projects Office (listed Oct-Nov 2026: West Coast Oil Pipeline / Pacific Link, Roberts Bank Terminal 2, Mackenzie Valley Highway; LNG Canada phase 2, Darlington SMR and others referred only)"
     source_database: statute
     source_ids: ["Building Canada Act"]
     announcement_date: 2025-06-26
@@ -748,22 +804,25 @@ records:
       - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
-      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: low}
-      - {tech: Oil, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "North Coast Transmission Line referred."}
+      - {tech: Oil, stage: Assembly, reach: direct, confidence: high, note: "West Coast Oil Pipeline listed 1 October 2026."}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Red Chris copper mine expansion referred."}
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: low, note: "Deep Geological Repository referred; Gazette notice 19 September 2026, not listed."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Building Canada Act"}
       targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Building Canada Act"}
       legal_form: {value: statute, confidence: medium, source: "Building Canada Act", evidence: "Enacted 26 June 2025 as Part 2 of Bill C-5, the One Canadian Economy Act (Building Canada Act, S.C. 2025, c. 2, s. 4)."}
       coverage_band: {value: segment, confidence: medium, source: "Building Canada Act"}
       owner: {value: "Privy Council Office / Major Projects Office", confidence: high, source: "Building Canada Act"}
-      implementation_capacity: {value: thin, confidence: low, source: "Building Canada Act", evidence: "Major Projects Office opened Aug 2025 with first referrals Sep 2025; first Schedule 1 listings came in 2026: West Coast Oil Pipeline (1 Oct) and Roberts Bank Terminal 2 (30 Oct)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Building Canada Act", evidence: "Major Projects Office opened Aug 2025 with first referrals Sep 2025; first Schedule 1 listings came in 2026: West Coast Oil Pipeline (1 Oct), Roberts Bank Terminal 2 (30 Oct) and Mackenzie Valley Highway (25 Nov)."}
     spillovers: []
+    analyst_notes: "The Building Canada Strong Act (Bill C-39, 16 Dec 2026) adds regions of national interest from a day set by order; no order found. For LNG projects see CAN-LNG-SUPPORT."
     record_status: source_checked
 
   - policy_id: CAN-ONTARIO-BILL5
     pams_ids: [11342]
     country: CAN
-    policy_name: "Ontario Protect Ontario by Unleashing our Economy Act (Bill 5, 2025): special economic zones and faster mine permits (Ring of Fire)"
+    policy_name: "Ontario Protect Ontario by Unleashing our Economy Act (Bill 5, 2025): faster mine permits (Mining Act s153.0.1, One Project, One Process: PAK lithium, Crawford nickel) and a power to create special economic zones (none in force for mining)"
     source_database: iea_pams
     source_ids: ["Ontario Bill 5"]
     nipo_ids: [144763, 144764]
@@ -787,21 +846,22 @@ records:
   - policy_id: CAN-BC-MAJOR-PROJECTS
     pams_ids: [12085]
     country: CAN
-    policy_name: "British Columbia Clean Energy and Major Projects Office"
+    policy_name: "British Columbia streamlined permitting: Renewable Energy Projects (Streamlined Permitting) Act (2025) and the Clean Energy and Major Projects Office"
     source_database: iea_pams
-    source_ids: ["BC Major Projects Office"]
+    source_ids: ["BC Major Projects Office", "SBC 2025 c. 12", "B.C. Reg. 93/2025"]
     status: in_force
     instrument_type_raw: "permitting reform"
     instrument_archetype: permitting_reform
     stated_objectives: [deployment]
     mappings:
-      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
-      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high, note: "Nine wind projects named in the Act."}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "North Coast Transmission Line named in the Act."}
       - {tech: Gas, stage: Refining, reach: indirect, confidence: low}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium, note: "Solar projects prescribed by B.C. Reg. 93/2025."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "BC Major Projects Office"}
       targeted_constraints: {value: [land_permits_consent], confidence: high, source: "BC Major Projects Office"}
-      legal_form: {value: executive_action, confidence: high, source: "BC Major Projects Office"}
+      legal_form: {value: statute, confidence: high, source: "SBC 2025 c. 12"}
       coverage_band: {value: segment, confidence: medium, source: "BC Major Projects Office"}
       owner: {value: "Government of British Columbia", confidence: high, source: "BC Major Projects Office"}
     spillovers: []
@@ -809,7 +869,7 @@ records:
 
   - policy_id: CAN-INDIGENOUS-LOAN-GUARANTEES
     country: CAN
-    policy_name: "Indigenous Loan Guarantee Program (CAD 10bn): equity stakes for First Nations in energy and resource projects"
+    policy_name: "Indigenous Loan Guarantee Program (CAD 10bn): equity stakes for Indigenous groups in energy, resource and other major projects"
     source_database: statute
     source_ids: ["Canada Indigenous Loan Guarantee Corporation"]
     status: in_force
@@ -817,16 +877,17 @@ records:
     instrument_archetype: loan_guarantee
     stated_objectives: [deployment]
     mappings:
-      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
-      - {tech: Gas, stage: Assembly, reach: direct, confidence: medium}
-      - {tech: Oil, stage: Assembly, reach: direct, confidence: low}
-      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high, note: "Chatham-to-Lakeshore line, March 2026 (CAD 16.8m)."}
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: high, note: "Westcoast pipeline 2025 (CAD 400m) and Coastal GasLink November 2026 (about CAD 168m)."}
+      - {tech: Oil, stage: Assembly, reach: direct, confidence: low, note: "Eligible under the programme rules; no guarantee closed yet."}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low, note: "Eligible under the programme rules; no guarantee closed yet."}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high, note: "Guarantee for the First Nations stake in Darlington, 23 June 2026."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Canada Indigenous Loan Guarantee Corporation"}
       targeted_constraints: {value: [land_permits_consent, counterparty_credit_risk], confidence: high, source: "Canada Indigenous Loan Guarantee Corporation"}
       legal_form: {value: statute, confidence: medium, source: "Canada Indigenous Loan Guarantee Corporation"}
       coverage_band: {value: segment, confidence: medium, source: "Canada Indigenous Loan Guarantee Corporation"}
-      owner: {value: "Finance Canada / CDEV", confidence: high, source: "Canada Indigenous Loan Guarantee Corporation"}
+      owner: {value: "Finance Canada / CDEV (Canada Indigenous Loan Guarantee Corporation)", confidence: high, source: "Canada Indigenous Loan Guarantee Corporation"}
     spillovers: []
     record_status: source_checked
 
@@ -842,20 +903,21 @@ records:
     instrument_archetype: supplier_development_cluster
     stated_objectives: [competitiveness]
     mappings:
-      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
-      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium, note: "Enabling SMR Program: component fabrication and supply-chain work."}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium, note: "Strategic Innovation Fund support for reactor design and licensing: Terrestrial Energy (2020), Moltex (2021), Westinghouse eVinci (2022)."}
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: medium, note: "Enabling SMR Program research on waste and used fuel; Moltex process to recycle used fuel."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "NRCan"}
       targeted_constraints: {value: [state_capacity_workforce, technology_performance_risk], confidence: high, source: "NRCan"}
       legal_form: {value: administrative_award, confidence: high, source: "NRCan"}
       coverage_band: {value: segment, confidence: medium, source: "NRCan"}
-      owner: {value: "NRCan; AECL / CNL", confidence: high, source: "NRCan"}
+      owner: {value: "NRCan; ISED; AECL / CNL", confidence: high, source: "NRCan"}
     spillovers: []
     record_status: source_checked
 
   - policy_id: CAN-DARLINGTON-SMR
     country: CAN
-    policy_name: "Darlington BWRX-300 SMR (first G7 SMR): CIB CAD 970m loan, Ontario and federal support; refurbishment programme for CANDU fleet"
+    policy_name: "Darlington BWRX-300 SMR (first G7 SMR): CIB loan of CAD 970m (2022), equity of up to CAD 2bn from the Canada Growth Fund and up to CAD 1bn from the Building Ontario Fund (2025), and federal and Ontario guarantees for about CAD 715m of First Nations financing (2026); refurbishment programme for CANDU fleet"
     source_database: statute
     source_ids: ["OPG Darlington New Nuclear"]
     status: in_force
@@ -871,7 +933,7 @@ records:
       targeted_constraints: {value: [high_capital_cost, technology_performance_risk, first_mover_coordination], confidence: high, source: "OPG Darlington New Nuclear"}
       legal_form: {value: board_approved_financing, confidence: high, source: "OPG Darlington New Nuclear"}
       coverage_band: {value: firm_specific, confidence: medium, source: "OPG Darlington New Nuclear"}
-      owner: {value: "CIB / Ontario / OPG", confidence: high, source: "OPG Darlington New Nuclear"}
+      owner: {value: "CIB / Canada Growth Fund / Ontario (Building Ontario Fund) / OPG", confidence: high, source: "OPG Darlington New Nuclear"}
       implementation_capacity: {value: adequate, confidence: low, source: "OPG Darlington New Nuclear"}
     spillovers: []
     record_status: source_checked
@@ -879,9 +941,9 @@ records:
   - policy_id: CAN-METHANE
     pams_ids: [5046, 5154, 5283, 5487, 7160, 8917]
     country: CAN
-    policy_name: "Federal methane regulations (75% cut by 2030) and Alberta, BC and Saskatchewan methane rules and programmes"
+    policy_name: "Federal methane regulations (2018, strengthened December 2025 with phase-in from 2028; estimated 72% cut from 2012 by 2030) and Alberta, BC and Saskatchewan methane rules and programmes"
     source_database: gta_nipo
-    source_ids: ["SOR/2018-66"]
+    source_ids: ["SOR/2018-66", "SOR/2025-280"]
     nipo_ids: [151094]
     status: in_force
     instrument_type_raw: "performance standard"
@@ -899,12 +961,13 @@ records:
       owner: {value: "ECCC; AER; Saskatchewan", confidence: high, source: "SOR/2018-66"}
     spillovers:
       - {tech: Gas, stage: Extraction, direction: negative, mechanism: "Compliance costs for producers.", source: analyst}
+    analyst_notes: "Federal rules do not apply in Alberta, British Columbia or Saskatchewan (except to federal works), where provincial rules agreed as equivalent apply; check the agreements again before 2028."
     record_status: source_checked
 
   - policy_id: CAN-CLEANBC-INDUSTRY-FUND
     pams_ids: [8590]
     country: CAN
-    policy_name: "CleanBC Industry Fund: carbon-tax revenue returned for emission cuts at gas producers and processors"
+    policy_name: "Clean Industry Fund (formerly CleanBC Industry Fund): industrial carbon-price revenue returned for emission cuts at large sites, gas producers and processors among them"
     source_database: gta_nipo
     source_ids: ["CleanBC Industry Fund"]
     nipo_ids: [108694, 134173, 134251, 148808, 148809, 148810, 148811]
@@ -927,7 +990,7 @@ records:
   - policy_id: CAN-ALBERTA-TIER
     pams_ids: [7165]
     country: CAN
-    policy_name: "Alberta TIER fund grants (Emissions Reduction Alberta) to oil sands and upstream emission projects"
+    policy_name: "Alberta TIER fund grants (Emissions Reduction Alberta) for emission cuts across industry: oil sands, methane, power and storage"
     source_database: gta_nipo
     source_ids: ["Emissions Reduction Alberta"]
     nipo_ids: [154019]
@@ -937,7 +1000,7 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
-      - {tech: Gas, stage: Recovery, reach: indirect, confidence: low}
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: medium, note: "Methane equipment grants for oil and gas sites (CAD 25m, then about CAD 22m open until 2029)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Emissions Reduction Alberta"}
       targeted_constraints: {value: [pricing_externalities, technology_performance_risk], confidence: high, source: "Emissions Reduction Alberta"}
@@ -945,6 +1008,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Emissions Reduction Alberta"}
       owner: {value: "Government of Alberta", confidence: high, source: "Emissions Reduction Alberta"}
     spillovers: []
+    analyst_notes: "Hydrogen awards are recorded in CAN-PROVINCIAL-H2."
     record_status: source_checked
 
   - policy_id: CAN-CARBON-PRICING
@@ -952,7 +1016,7 @@ records:
     country: CAN
     policy_name: "Industrial carbon pricing (federal output-based system, Alberta TIER, Quebec cap and trade); consumer charge removed April 2025"
     source_database: iea_pams
-    source_ids: ["Greenhouse Gas Pollution Pricing Act"]
+    source_ids: ["Greenhouse Gas Pollution Pricing Act", "S.C. 2026, c. 2", "SOR/2019-266"]
     status: revised
     instrument_type_raw: "carbon pricing"
     instrument_archetype: carbon_pricing
@@ -963,7 +1027,7 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Greenhouse Gas Pollution Pricing Act"}
       targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Greenhouse Gas Pollution Pricing Act"}
       legal_form: {value: statute, confidence: high, source: "Greenhouse Gas Pollution Pricing Act"}
-      reversal_risk: {value: high, confidence: low, source: "Greenhouse Gas Pollution Pricing Act"}
+      reversal_risk: {value: high, confidence: low, source: "Greenhouse Gas Pollution Pricing Act", evidence: "Consumer charge ended 1 Apr 2025; Part 1 of the Act repealed 12 Mar 2026. Federal headline price path of May 2026: CAD 95 (2026), 100 (2027-29), 115 (2030), 130 (2035), 140 (2040). Saskatchewan paused its industrial system from 1 Apr 2025."}
       coverage_band: {value: majority, confidence: medium, source: "Greenhouse Gas Pollution Pricing Act"}
       owner: {value: "ECCC and provinces", confidence: high, source: "Greenhouse Gas Pollution Pricing Act"}
     spillovers:
@@ -974,9 +1038,9 @@ records:
   - policy_id: CAN-COAL-PHASEOUT
     pams_ids: [5395]
     country: CAN
-    policy_name: "Coal-fired electricity phase-out by 2030 (performance standard) and the Clean Electricity Regulations (2024)"
+    policy_name: "Coal-fired electricity phase-out by 2030 (performance standard; not applied in Saskatchewan and Nova Scotia, which have equivalency agreements) and the Clean Electricity Regulations (2024, held in abeyance since May 2026)"
     source_database: iea_pams
-    source_ids: ["SOR/2018-263"]
+    source_ids: ["SOR/2012-167 (amended by SOR/2018-263)", "SOR/2024-263"]
     status: in_force
     instrument_type_raw: "performance standard"
     instrument_archetype: performance_standard
@@ -984,20 +1048,21 @@ records:
     mappings:
       - {tech: Coal, stage: Deployment, reach: direct, confidence: high}
     evidence:
-      objective_statement: {value: explicit, confidence: high, source: "SOR/2018-263"}
-      targeted_constraints: {value: [incumbent_resistance, pricing_externalities], confidence: high, source: "SOR/2018-263"}
-      legal_form: {value: regulation, confidence: high, source: "SOR/2018-263"}
-      materiality_stringency_band: {value: high, confidence: low, source: "SOR/2018-263"}
-      coverage_band: {value: market_wide, confidence: medium, source: "SOR/2018-263"}
-      owner: {value: "ECCC", confidence: high, source: "SOR/2018-263"}
+      objective_statement: {value: explicit, confidence: high, source: "SOR/2012-167"}
+      targeted_constraints: {value: [incumbent_resistance, pricing_externalities], confidence: high, source: "SOR/2012-167"}
+      legal_form: {value: regulation, confidence: high, source: "SOR/2012-167"}
+      materiality_stringency_band: {value: high, confidence: low, source: "SOR/2012-167"}
+      coverage_band: {value: majority, confidence: medium, source: "SOR/2024-269; SOR/2014-265", evidence: "Federal coal rules do not apply in Saskatchewan (agreement ends 31 Dec 2026) or Nova Scotia (agreement ends 31 Dec 2029)."}
+      owner: {value: "ECCC", confidence: high, source: "SOR/2012-167"}
+      reversal_risk: {value: medium, confidence: low, source: "SaskPower, May 2026", evidence: "SaskPower plans to run about 1,500 MW of coal beyond 2030; Clean Electricity Regulations held in abeyance during a court case."}
     spillovers:
-      - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Clean Electricity Regulations limit unabated gas generation from 2035.", source: analyst}
+      - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Clean Electricity Regulations would limit unabated gas generation from 2035; held in abeyance since May 2026.", source: analyst}
     record_status: source_checked
 
   - policy_id: CAN-PROVINCIAL-RPS
     pams_ids: [2903, 2904, 3564, 3565]
     country: CAN
-    policy_name: "Provincial renewable portfolio standards and electricity sector rules (Nova Scotia, New Brunswick, PEI)"
+    policy_name: "Provincial renewable electricity standards (Nova Scotia: 80% from 2030; New Brunswick: 40% since 2020) and the Prince Edward Island Renewable Energy Act (purchase price and net metering; its renewable share was repealed in 2015)"
     source_database: iea_pams
     source_ids: ["Provincial RPS"]
     status: in_force
@@ -1019,7 +1084,7 @@ records:
   - policy_id: CAN-PROVINCIAL-H2
     pams_ids: [11580, 11784]
     country: CAN
-    policy_name: "Provincial hydrogen support (Alberta grants and Air Products complex, Ontario Hydrogen Innovation Fund)"
+    policy_name: "Provincial hydrogen support (Alberta hydrogen competitions and its CAD 161.5m grant for the Air Products gas-with-capture complex; Ontario Hydrogen Innovation Fund, CAD 30m)"
     source_database: gta_nipo
     source_ids: ["Provincial hydrogen funds"]
     nipo_ids: [129745, 129746]
@@ -1028,7 +1093,7 @@ records:
     instrument_archetype: capital_grant
     stated_objectives: [deployment]
     mappings:
-      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "Alberta's largest award is for hydrogen from gas with carbon capture; the cell covers clean hydrogen, as for JPN-H2-CFD."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Provincial hydrogen funds"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Provincial hydrogen funds"}
@@ -1050,7 +1115,7 @@ records:
     stated_objectives: [competitiveness]
     mappings:
       - {tech: Batteries, stage: Components, reach: direct, confidence: low}
-      - {tech: Electric Grid, stage: Deployment, reach: indirect, confidence: low}
+      - {tech: Electric Grid, stage: Deployment, reach: indirect, confidence: medium, note: "Smart Grids Demonstration awards 2025-26 (four Ontario projects, CAD 13.1m; EQUS, CAD 2.45m)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "NRCan"}
       targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "NRCan"}
@@ -1065,31 +1130,31 @@ records:
     country: CAN
     policy_name: "Sustainable Jobs Training Fund"
     source_database: iea_pams
-    source_ids: ["Sustainable Jobs Act"]
+    source_ids: ["Sustainable Jobs Training Fund"]
     status: in_force
     instrument_type_raw: "workforce skills"
     instrument_archetype: workforce_skills
     stated_objectives: [deployment]
     mappings:
-      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
       - {tech: Wind, stage: Deployment, reach: indirect, confidence: low}
+      - {tech: Electric Vehicles, stage: Deployment, reach: indirect, confidence: medium, note: "Vehicle maintenance and charging stream; ACHEV project."}
     evidence:
-      objective_statement: {value: explicit, confidence: high, source: "Sustainable Jobs Act"}
-      targeted_constraints: {value: [state_capacity_workforce], confidence: high, source: "Sustainable Jobs Act"}
-      legal_form: {value: budget_appropriation, confidence: high, source: "Sustainable Jobs Act"}
-      coverage_band: {value: segment, confidence: medium, source: "Sustainable Jobs Act"}
-      owner: {value: "ESDC", confidence: high, source: "Sustainable Jobs Act"}
+      objective_statement: {value: explicit, confidence: high, source: "Sustainable Jobs Training Fund"}
+      targeted_constraints: {value: [state_capacity_workforce], confidence: high, source: "Sustainable Jobs Training Fund"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Sustainable Jobs Training Fund"}
+      coverage_band: {value: segment, confidence: medium, source: "Sustainable Jobs Training Fund"}
+      owner: {value: "ESDC", confidence: high, source: "Sustainable Jobs Training Fund"}
     spillovers: []
     record_status: source_checked
 
   - policy_id: CAN-NUCLEAR-EXPORT-FINANCE
     country: CAN
-    policy_name: "Export finance for Canadian CANDU reactor exports (CAD 3bn for Romania's Cernavoda units 3 and 4)"
+    policy_name: "Offer of export finance for Canadian CANDU reactor exports (up to CAD 3bn for Romania's Cernavoda units 3 and 4)"
     source_database: gta_nipo
     source_ids: ["EDC / Government of Canada"]
     nipo_ids: [123126]
-    announcement_date: 2023-12-01
-    status: in_force
+    announcement_date: 2023-09-19
+    status: announced
     instrument_type_raw: "export finance promotion"
     instrument_archetype: export_finance_promotion
     stated_objectives: [competitiveness]
@@ -1099,7 +1164,7 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EDC / Government of Canada"}
       targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "EDC / Government of Canada"}
-      legal_form: {value: board_approved_financing, confidence: high, source: "EDC / Government of Canada"}
+      legal_form: {value: executive_action, confidence: medium, source: "EDC / Government of Canada", evidence: "Government decision of 19 Sep 2023; no signed loan in the Canada Account list (latest entry 13 Dec 2024) or the EDC lists for 2022-24; 2025-26 not checked."}
       coverage_band: {value: firm_specific, confidence: medium, source: "EDC / Government of Canada"}
       owner: {value: "EDC / Global Affairs Canada", confidence: high, source: "EDC / Government of Canada"}
     spillovers: []
@@ -1129,7 +1194,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "NRCan grants and contributions registry"}
       owner: {value: "NRCan", confidence: high, source: "NRCan grants and contributions registry"}
     spillovers: []
-    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub can_subsidies; 35 award rows 2021-26); no NIPO or PAMS entry folded."
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub can_subsidies; 35 award rows 2021-26); no NIPO or PAMS entry folded. financial_value_usd is awards 2021-26 (about CAD 1.63bn, of which CAD 135m for biomass, other clean fuels and hydropower), not the programme budget of about CAD 4.5bn."
     record_status: source_checked
 
   - policy_id: CAN-CLEAN-FUELS-FUND
@@ -1168,13 +1233,15 @@ records:
     instrument_archetype: capital_grant
     stated_objectives: [security, competitiveness]
     mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Processing of battery minerals (verify eligible minerals)."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Release names nickel, graphite, cobalt and lithium; no battery-mineral award yet."}
       - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low, note: "Copper is named and the fund is for processing; no refining award yet."}
     evidence:
       objective_statement: {value: explicit, confidence: medium, source: "NIPO 151366"}
       targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "NIPO 151366"}
       legal_form: {value: budget_appropriation, confidence: medium, source: "NIPO 151366"}
       coverage_band: {value: segment, confidence: medium, source: "NIPO 151366"}
-      owner: {value: "Ontario Ministry of Mines", confidence: low, source: "NIPO 151366 (verify)"}
+      owner: {value: "Invest Ontario (Ministry of Economic Development, Job Creation and Trade)", confidence: high, source: "Ontario release, 12 Dec 2025"}
     spillovers: []
+    analyst_notes: "First award (18 Sep 2026): loan of up to CAD 11m, non-binding, for a copper-palladium plant that makes concentrate; not mapped."
     record_status: pilot_unreviewed

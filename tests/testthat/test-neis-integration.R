@@ -20,8 +20,11 @@ test_that("information flows forward, every variable has one owner, and a broken
 test_that("nothing upstream reads a result of this integration", {
   files <- function(dirs) unlist(lapply(dirs, function(d) list.files(P(d), "\\.(R|py|mjs|js|ts|tsx|ya?ml)$", recursive = TRUE, full.names = TRUE))); rel <- function(f) sub(paste0(P(), "/"), "", f, fixed = TRUE)
   f <- c(files(c("R", "scripts", "src", "subnational/scripts", "subnational/config", "config", "dashboard/scripts", "dashboard/src")), list.files(P(), "\\.R$", full.names = TRUE)); f <- f[!grepl("/(R|scripts|config)/neis_integration/|/node_modules/|/__tests__/", f)]; expect_gt(length(f), 400)
-  shown <- c("dashboard/src/posture/BuildHereSection.tsx", "dashboard/src/posture/portfolioFeedback.ts")   # the panel that shows the feedback, and the file that fetches it for the panel
-  expect_setequal(ni_check_no_feedback_read(stats::setNames(lapply(f, readLines, warn = FALSE), rel(f)), allowed = "scripts/61_build_portfolio_battery_chain.R"), shown)
+  shown <- c("dashboard/src/posture/BuildHereSection.tsx", "dashboard/src/posture/portfolioFeedback.ts",   # the panel that shows the feedback, and the file that fetches it for the panel
+             "scripts/method_note/build.py", "scripts/method_note/check_facts.py")   # the methodology note: one writes results into the document, the other checks its wording
+  texts <- stats::setNames(lapply(f, readLines, warn = FALSE), rel(f))
+  expect_setequal(ni_check_no_feedback_read(texts, allowed = "scripts/61_build_portfolio_battery_chain.R"), shown)
+  other <- texts[!startsWith(names(texts), "scripts/method_note/")]; expect_identical(names(other)[vapply(other, function(x) any(grepl("method_note|how_neis_thinks", x, useBytes = TRUE)), logical(1))], character(0))   # nothing may read the note back
   expect_identical(ni_check_no_feedback_read(list("scripts/x.R" = "list.files(file.path(root, 'outputs', 'neis_integration'), 'objectives', recursive = TRUE)"), allowed = character(0)), "scripts/x.R")
   own <- function(x, stages) ni_check_no_feedback_read(stats::setNames(list(readLines(P("scripts/neis_integration", x), warn = FALSE)), x), stages)
   expect_length(own("01_build_links.R", c("feedback", "assessment", "portfolios")), 0); expect_length(own("02_run_portfolios.R", c("feedback", "assessment")), 0); expect_length(own("03_assess.R", "feedback"), 0)

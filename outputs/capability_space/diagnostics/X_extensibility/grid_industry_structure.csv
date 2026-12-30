@@ -1,0 +1,172 @@
+naics_code,year,indicator_id,value,status,naics_version,unit
+335311,2002,census_asm.employment,21658,reported,NAICS2002,persons
+335311,2003,census_asm.employment,20546,reported,NAICS2002,persons
+335311,2004,census_asm.employment,18692,reported,NAICS2002,persons
+335311,2005,census_asm.employment,19509,reported,NAICS2002,persons
+335311,2006,census_asm.employment,20642,reported,NAICS2002,persons
+335311,2007,census_asm.employment,22307,reported,NAICS2007,persons
+335311,2008,census_asm.employment,22244,reported,NAICS2007,persons
+335311,2009,census_asm.employment,18901,reported,NAICS2007,persons
+335311,2010,census_asm.employment,16956,reported,NAICS2007,persons
+335311,2011,census_asm.employment,18335,reported,NAICS2007,persons
+335311,2012,census_asm.employment,19333,reported,NAICS2012,persons
+335311,2013,census_asm.employment,19211,reported,NAICS2012,persons
+335311,2014,census_asm.employment,17882,reported,NAICS2012,persons
+335311,2015,census_asm.employment,18748,reported,NAICS2012,persons
+335311,2016,census_asm.employment,17415,reported,NAICS2012,persons
+335311,2018,census_asm.employment,17985,reported,NAICS2017,persons
+335311,2019,census_asm.employment,18597,reported,NAICS2017,persons
+335311,2020,census_asm.employment,20478,reported,NAICS2017,persons
+335311,2021,census_asm.employment,20184,reported,NAICS2017,persons
+335313,2002,census_asm.employment,38202,reported,NAICS2002,persons
+335313,2003,census_asm.employment,34877,reported,NAICS2002,persons
+335313,2004,census_asm.employment,34018,reported,NAICS2002,persons
+335313,2005,census_asm.employment,34393,reported,NAICS2002,persons
+335313,2006,census_asm.employment,33521,reported,NAICS2002,persons
+335313,2007,census_asm.employment,36408,reported,NAICS2007,persons
+335313,2008,census_asm.employment,35743,reported,NAICS2007,persons
+335313,2009,census_asm.employment,33132,reported,NAICS2007,persons
+335313,2010,census_asm.employment,30078,reported,NAICS2007,persons
+335313,2011,census_asm.employment,29557,reported,NAICS2007,persons
+335313,2012,census_asm.employment,32050,reported,NAICS2012,persons
+335313,2013,census_asm.employment,32211,reported,NAICS2012,persons
+335313,2014,census_asm.employment,33665,reported,NAICS2012,persons
+335313,2015,census_asm.employment,33628,reported,NAICS2012,persons
+335313,2016,census_asm.employment,31088,reported,NAICS2012,persons
+335313,2018,census_asm.employment,30621,reported,NAICS2017,persons
+335313,2019,census_asm.employment,30462,reported,NAICS2017,persons
+335313,2020,census_asm.employment,30329,reported,NAICS2017,persons
+335313,2021,census_asm.employment,37493,reported,NAICS2017,persons
+335999,2002,census_asm.employment,40752,reported,NAICS2002,persons
+335999,2003,census_asm.employment,35117,reported,NAICS2002,persons
+335999,2004,census_asm.employment,35130,reported,NAICS2002,persons
+335999,2005,census_asm.employment,32376,reported,NAICS2002,persons
+335999,2006,census_asm.employment,31786,reported,NAICS2002,persons
+335999,2007,census_asm.employment,37085,reported,NAICS2007,persons
+335999,2008,census_asm.employment,35694,reported,NAICS2007,persons
+335999,2009,census_asm.employment,27392,reported,NAICS2007,persons
+335999,2010,census_asm.employment,28363,reported,NAICS2007,persons
+335999,2011,census_asm.employment,24565,reported,NAICS2007,persons
+335999,2012,census_asm.employment,28514,reported,NAICS2012,persons
+335999,2013,census_asm.employment,29948,reported,NAICS2012,persons
+335999,2014,census_asm.employment,28015,reported,NAICS2012,persons
+335999,2015,census_asm.employment,29802,reported,NAICS2012,persons
+335999,2016,census_asm.employment,29993,reported,NAICS2012,persons
+335999,2018,census_asm.employment,35902,reported,NAICS2017,persons
+335999,2019,census_asm.employment,39982,reported,NAICS2017,persons
+335999,2020,census_asm.employment,39148,reported,NAICS2017,persons
+335999,2021,census_asm.employment,40283,reported,NAICS2017,persons
+335311,2002,census_asm.shipments,4127668,reported,NAICS2002,USD thousands
+335311,2003,census_asm.shipments,4013078,reported,NAICS2002,USD thousands
+335311,2004,census_asm.shipments,3702697,reported,NAICS2002,USD thousands
+335311,2005,census_asm.shipments,4231617,reported,NAICS2002,USD thousands
+335311,2006,census_asm.shipments,5005402,reported,NAICS2002,USD thousands
+335311,2007,census_asm.shipments,7391150,reported,NAICS2007,USD thousands
+335311,2008,census_asm.shipments,7306804,reported,NAICS2007,USD thousands
+335311,2009,census_asm.shipments,5776693,reported,NAICS2007,USD thousands
+335311,2010,census_asm.shipments,5439101,reported,NAICS2007,USD thousands
+335311,2011,census_asm.shipments,5902426,reported,NAICS2007,USD thousands
+335311,2012,census_asm.shipments,5805131,reported,NAICS2012,USD thousands
+335311,2013,census_asm.shipments,5664354,reported,NAICS2012,USD thousands
+335311,2014,census_asm.shipments,5788874,reported,NAICS2012,USD thousands
+335311,2015,census_asm.shipments,5322487,reported,NAICS2012,USD thousands
+335311,2016,census_asm.shipments,5151567,reported,NAICS2012,USD thousands
+335311,2018,census_asm.shipments,5625040,reported,NAICS2017,USD thousands
+335311,2019,census_asm.shipments,6236452,reported,NAICS2017,USD thousands
+335311,2020,census_asm.shipments,5887756,reported,NAICS2017,USD thousands
+335311,2021,census_asm.shipments,6102949,reported,NAICS2017,USD thousands
+335313,2002,census_asm.shipments,8325928,reported,NAICS2002,USD thousands
+335313,2003,census_asm.shipments,7976780,reported,NAICS2002,USD thousands
+335313,2004,census_asm.shipments,8037147,reported,NAICS2002,USD thousands
+335313,2005,census_asm.shipments,8627166,reported,NAICS2002,USD thousands
+335313,2006,census_asm.shipments,9647798,reported,NAICS2002,USD thousands
+335313,2007,census_asm.shipments,10700913,reported,NAICS2007,USD thousands
+335313,2008,census_asm.shipments,11321093,reported,NAICS2007,USD thousands
+335313,2009,census_asm.shipments,10396883,reported,NAICS2007,USD thousands
+335313,2010,census_asm.shipments,9935829,reported,NAICS2007,USD thousands
+335313,2011,census_asm.shipments,10794974,reported,NAICS2007,USD thousands
+335313,2012,census_asm.shipments,11317596,reported,NAICS2012,USD thousands
+335313,2013,census_asm.shipments,12049158,reported,NAICS2012,USD thousands
+335313,2014,census_asm.shipments,12274960,reported,NAICS2012,USD thousands
+335313,2015,census_asm.shipments,11860973,reported,NAICS2012,USD thousands
+335313,2016,census_asm.shipments,11756298,reported,NAICS2012,USD thousands
+335313,2018,census_asm.shipments,13122376,reported,NAICS2017,USD thousands
+335313,2019,census_asm.shipments,13083922,reported,NAICS2017,USD thousands
+335313,2020,census_asm.shipments,13220067,reported,NAICS2017,USD thousands
+335313,2021,census_asm.shipments,16254311,reported,NAICS2017,USD thousands
+335999,2002,census_asm.shipments,6901667,reported,NAICS2002,USD thousands
+335999,2003,census_asm.shipments,6819929,reported,NAICS2002,USD thousands
+335999,2004,census_asm.shipments,6893834,reported,NAICS2002,USD thousands
+335999,2005,census_asm.shipments,7477839,reported,NAICS2002,USD thousands
+335999,2006,census_asm.shipments,7815685,reported,NAICS2002,USD thousands
+335999,2007,census_asm.shipments,9689584,reported,NAICS2007,USD thousands
+335999,2008,census_asm.shipments,9209108,reported,NAICS2007,USD thousands
+335999,2009,census_asm.shipments,7231180,reported,NAICS2007,USD thousands
+335999,2010,census_asm.shipments,8763438,reported,NAICS2007,USD thousands
+335999,2011,census_asm.shipments,9552734,reported,NAICS2007,USD thousands
+335999,2012,census_asm.shipments,10444251,reported,NAICS2012,USD thousands
+335999,2013,census_asm.shipments,11037951,reported,NAICS2012,USD thousands
+335999,2014,census_asm.shipments,10171854,reported,NAICS2012,USD thousands
+335999,2015,census_asm.shipments,10717696,reported,NAICS2012,USD thousands
+335999,2016,census_asm.shipments,10800263,reported,NAICS2012,USD thousands
+335999,2018,census_asm.shipments,11567081,reported,NAICS2017,USD thousands
+335999,2019,census_asm.shipments,12461348,reported,NAICS2017,USD thousands
+335999,2020,census_asm.shipments,13827722,reported,NAICS2017,USD thousands
+335999,2021,census_asm.shipments,14915855,reported,NAICS2017,USD thousands
+335311,2002,census_asm.value_added,2049432,reported,NAICS2002,USD thousands
+335311,2003,census_asm.value_added,2019737,reported,NAICS2002,USD thousands
+335311,2004,census_asm.value_added,1798597,reported,NAICS2002,USD thousands
+335311,2005,census_asm.value_added,2111720,reported,NAICS2002,USD thousands
+335311,2006,census_asm.value_added,2480102,reported,NAICS2002,USD thousands
+335311,2007,census_asm.value_added,3587837,reported,NAICS2007,USD thousands
+335311,2008,census_asm.value_added,3675252,reported,NAICS2007,USD thousands
+335311,2009,census_asm.value_added,2794202,reported,NAICS2007,USD thousands
+335311,2010,census_asm.value_added,2557922,reported,NAICS2007,USD thousands
+335311,2011,census_asm.value_added,2790138,reported,NAICS2007,USD thousands
+335311,2012,census_asm.value_added,2748196,reported,NAICS2012,USD thousands
+335311,2013,census_asm.value_added,2736910,reported,NAICS2012,USD thousands
+335311,2014,census_asm.value_added,2750114,reported,NAICS2012,USD thousands
+335311,2015,census_asm.value_added,2372463,reported,NAICS2012,USD thousands
+335311,2016,census_asm.value_added,2346970,reported,NAICS2012,USD thousands
+335311,2018,census_asm.value_added,2783028,reported,NAICS2017,USD thousands
+335311,2019,census_asm.value_added,3221253,reported,NAICS2017,USD thousands
+335311,2020,census_asm.value_added,3078156,reported,NAICS2017,USD thousands
+335311,2021,census_asm.value_added,3497880,reported,NAICS2017,USD thousands
+335313,2002,census_asm.value_added,4543576,reported,NAICS2002,USD thousands
+335313,2003,census_asm.value_added,4509209,reported,NAICS2002,USD thousands
+335313,2004,census_asm.value_added,4429938,reported,NAICS2002,USD thousands
+335313,2005,census_asm.value_added,4567807,reported,NAICS2002,USD thousands
+335313,2006,census_asm.value_added,4894735,reported,NAICS2002,USD thousands
+335313,2007,census_asm.value_added,5410400,reported,NAICS2007,USD thousands
+335313,2008,census_asm.value_added,5644455,reported,NAICS2007,USD thousands
+335313,2009,census_asm.value_added,5380977,reported,NAICS2007,USD thousands
+335313,2010,census_asm.value_added,5252657,reported,NAICS2007,USD thousands
+335313,2011,census_asm.value_added,5555255,reported,NAICS2007,USD thousands
+335313,2012,census_asm.value_added,5961398,reported,NAICS2012,USD thousands
+335313,2013,census_asm.value_added,6325194,reported,NAICS2012,USD thousands
+335313,2014,census_asm.value_added,6293381,reported,NAICS2012,USD thousands
+335313,2015,census_asm.value_added,6084272,reported,NAICS2012,USD thousands
+335313,2016,census_asm.value_added,5931034,reported,NAICS2012,USD thousands
+335313,2018,census_asm.value_added,6573222,reported,NAICS2017,USD thousands
+335313,2019,census_asm.value_added,6792343,reported,NAICS2017,USD thousands
+335313,2020,census_asm.value_added,6859814,reported,NAICS2017,USD thousands
+335313,2021,census_asm.value_added,8197434,reported,NAICS2017,USD thousands
+335999,2002,census_asm.value_added,4066758,reported,NAICS2002,USD thousands
+335999,2003,census_asm.value_added,4015073,reported,NAICS2002,USD thousands
+335999,2004,census_asm.value_added,3979033,reported,NAICS2002,USD thousands
+335999,2005,census_asm.value_added,4315035,reported,NAICS2002,USD thousands
+335999,2006,census_asm.value_added,4534462,reported,NAICS2002,USD thousands
+335999,2007,census_asm.value_added,5427285,reported,NAICS2007,USD thousands
+335999,2008,census_asm.value_added,5016472,reported,NAICS2007,USD thousands
+335999,2009,census_asm.value_added,3969213,reported,NAICS2007,USD thousands
+335999,2010,census_asm.value_added,4935687,reported,NAICS2007,USD thousands
+335999,2011,census_asm.value_added,5142920,reported,NAICS2007,USD thousands
+335999,2012,census_asm.value_added,5393549,reported,NAICS2012,USD thousands
+335999,2013,census_asm.value_added,5303323,reported,NAICS2012,USD thousands
+335999,2014,census_asm.value_added,4806178,reported,NAICS2012,USD thousands
+335999,2015,census_asm.value_added,5481162,reported,NAICS2012,USD thousands
+335999,2016,census_asm.value_added,5672063,reported,NAICS2012,USD thousands
+335999,2018,census_asm.value_added,6742049,reported,NAICS2017,USD thousands
+335999,2019,census_asm.value_added,7265927,reported,NAICS2017,USD thousands
+335999,2020,census_asm.value_added,7453997,reported,NAICS2017,USD thousands
+335999,2021,census_asm.value_added,8303076,reported,NAICS2017,USD thousands

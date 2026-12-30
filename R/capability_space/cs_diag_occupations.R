@@ -250,16 +250,88 @@ cs_diag_occupations_all_scores <- function(onet, cap_elements) {
 }
 
 # Descriptive transferability, kept at occupation level: for each of a capability's top scored occupations,
-# the automotive (NAICS 3361-3363) share of that occupation's cross-industry employment. The capability is a
-# grouping label from the scored concordance only: no employment is summed to a capability (industry data are
-# never assigned to capability nodes). `top`: capability_id, soc. `xind`: soc, employment (cross-industry;
-# NA = not published). `auto`: soc, employment (NA = not published). auto_share is NA when either is unpublished.
-cs_diag_occupations_transferability <- function(top, xind, auto) {
+# the focal industries' share of that occupation's cross-industry employment (auto pilot: NAICS 3361-3363; grid
+# pilot: NAICS 3353). The capability is a grouping label from the scored concordance only: no employment is summed
+# to a capability (industry data are never assigned to capability nodes). `top`: capability_id, soc. `xind`: soc,
+# employment (cross-industry; NA = not published). `focal`: soc, employment (NA = not published). The share is NA
+# when either is unpublished. `tag` names the focal columns: employment_<tag>, <tag>_share (the auto run passes
+# tag = "auto" so its committed column names employment_auto / auto_share stay unchanged).
+cs_diag_occupations_transferability <- function(top, xind, focal, tag = "focal") {
   top <- unique(top[, c("capability_id", "soc")])
-  j <- merge(merge(top, xind, by = "soc", all.x = TRUE), auto, by = "soc", all.x = TRUE, suffixes = c("_xind", "_auto"))
-  j$auto_share <- ifelse(!is.na(j$employment_xind) & j$employment_xind > 0 & !is.na(j$employment_auto),
-                         j$employment_auto / j$employment_xind, NA_real_)
-  out <- j[order(j$capability_id, j$soc), c("capability_id", "soc", "employment_xind", "employment_auto", "auto_share")]
+  j <- merge(merge(top, xind, by = "soc", all.x = TRUE), focal, by = "soc", all.x = TRUE, suffixes = c("_xind", "_focal"))
+  j$focal_share <- ifelse(!is.na(j$employment_xind) & j$employment_xind > 0 & !is.na(j$employment_focal),
+                          j$employment_focal / j$employment_xind, NA_real_)
+  out <- j[order(j$capability_id, j$soc), c("capability_id", "soc", "employment_xind", "employment_focal", "focal_share")]
+  names(out) <- cs_diag_occupations_tag_names(names(out), tag)
   rownames(out) <- NULL
   out
+}
+
+# Rename neutral 'focal' tokens in column names to a technology tag: emp_focal -> emp_<tag>,
+# focal_share -> <tag>_share. Only whole '_'-separated tokens are replaced; tag = "focal" is the identity.
+cs_diag_occupations_tag_names <- function(x, tag = "focal") {
+  stopifnot(is.character(tag), length(tag) == 1L, grepl("^[A-Za-z][A-Za-z0-9]*$", tag))
+  sub("(^|_)focal(_|$)", paste0("\\1", tag, "\\2"), x)
+}
+
+# --technology=<id> from command-line arguments (default `default`). Ids are lower-case letters, digits, '_'.
+cs_diag_occupations_parse_technology <- function(args, default = "auto") {
+  a <- grep("^--technology=", args, value = TRUE)
+  if (!length(a)) return(default)
+  tech <- sub("^--technology=", "", a[length(a)])
+  if (!grepl("^[a-z][a-z0-9_]*$", tech)) stop("Invalid --technology value: '", tech, "'")
+  tech
+}
+
+# Problems in a technologies/<tech>/occupations.yml spec (character(0) when complete).
+cs_diag_occupations_spec_check <- function(spec) {
+  need <- list(c("technology"), c("column_tag"), c("c1", "focal_industries"), c("c2", "industries"),
+               c("c2", "occupations"), c("c2", "short_labels"), c("c3", "industries"), c("c3", "highlight"),
+               c("c4", "focal_indp"), c("c4", "file"), c("c6", "groups"), c("c6", "focal_group"),
+               c("relatedness", "agreement_focals"), c("relatedness", "chart_focal"), c("c8", "focal_industries"),
+               c("c8", "file"))
+  miss <- vapply(need, function(k) is.null(Reduce(function(x, n) if (is.list(x)) x[[n]] else NULL, k, spec)), logical(1))
+  out <- if (any(miss)) paste("missing", vapply(need[miss], paste, "", collapse = ".")) else character()
+  if (!is.null(spec$c2$industries) && !is.null(spec$c2$short_labels)) {
+    nl <- setdiff(unlist(spec$c2$industries), names(spec$c2$short_labels))
+    if (length(nl)) out <- c(out, paste("c2.short_labels lacks", paste(nl, collapse = ", ")))
+  }
+  if (!is.null(spec$c6$groups) && !is.null(spec$c6$focal_group) &&
+      !spec$c6$focal_group %in% vapply(spec$c6$groups, `[[`, "", "group"))
+    out <- c(out, "c6.focal_group is not one of c6.groups")
+  if (!is.null(spec$c2$occupations)) {
+    bad <- unlist(spec$c2$occupations)[!grepl("^[0-9]{2}-[0-9]{4}$", unlist(spec$c2$occupations))]
+    if (length(bad)) out <- c(out, paste("c2.occupations not SOC:", paste(bad, collapse = ", ")))
+  }
+  out
+}
+
+# Capability ids named in a mappings file (parsed YAML with `activities`, each with `requires` rows carrying `cap`).
+cs_diag_occupations_activity_capabilities <- function(mapping) {
+  caps <- unlist(lapply(mapping$activities, function(a) vapply(a$requires, function(r) if (is.null(r$cap)) NA_character_ else as.character(r$cap), "")))
+  sort(unique(caps[!is.na(caps) & nzchar(caps)]))
+}
+
+# Industry groups for the ACS history (C6), one row per group x INDP code for survey year `year`. `groups`: list of
+# list(group, indp); the code "MFG" expands to every manufacturing INDP code of that year (1070-3990) in `indp_year`.
+cs_diag_occupations_hist_groups <- function(groups, indp_year, year) {
+  indp_year <- unique(as.character(indp_year))
+  mfg <- indp_year[indp_year >= "1070" & indp_year <= "3990"]
+  rows <- lapply(groups, function(g) {
+    codes <- unlist(g$indp)
+    codes <- unique(c(codes[codes != "MFG"], if ("MFG" %in% codes) mfg))
+    data.frame(group = g$group, indp = codes, stringsAsFactors = FALSE)
+  })
+  out <- do.call(rbind, rows)
+  out$year <- rep(year, nrow(out))
+  out
+}
+
+# Drop sectors that share one vector with another sector before rank agreement (shared vectors inflate rank
+# agreement). If the focal is in the shared set, the other members are dropped; otherwise one representative
+# (`keep`) stays and the rest are dropped. `S` is a square similarity matrix with dimnames.
+cs_diag_occupations_drop_shared <- function(S, focal, shared, keep = NULL) {
+  drop <- if (focal %in% shared) setdiff(shared, focal) else setdiff(shared, keep)
+  k <- setdiff(rownames(S), drop)
+  S[k, k, drop = FALSE]
 }

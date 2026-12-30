@@ -1,5 +1,5 @@
 # Industrial Capability Space, Output J3 (anchor role): "option value" of the auto pilot's capabilities.
-# For each non-auto technology mapped onto the registry (an activity-id prefix such as GPE-, BES-, ROB-), how
+# For each non-auto technology mapped onto the registry (an activity-id prefix such as GRD-, BES-, ROB-), how
 # many of its requirements use a capability that a US auto pilot activity (ACT-*) already requires.
 # Pure functions; no IO. Descriptive counts only: no weights, no composite score. Overlap means the same
 # registry capability is named on both sides; it says nothing about whether US auto firms or workers could

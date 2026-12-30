@@ -1,0 +1,22 @@
+"instrument_id","Batteries|Assembly","Batteries|Components","Batteries|Deployment","Batteries|Extraction","Batteries|Recovery","Batteries|Refining","Coal|Deployment","Electric Grid|Assembly","Electric Grid|Components","Electric Grid|Deployment","Electric Grid|Extraction","Electric Vehicles|Assembly","Electric Vehicles|Components","Electric Vehicles|Deployment","Electric Vehicles|Extraction","Gas|Components","Gas|Deployment","Gas|Extraction","Geothermal|Assembly","Geothermal|Deployment","Green Hydrogen|Components","Green Hydrogen|Deployment","Nuclear|Components","Nuclear|Deployment","Nuclear|Extraction","Nuclear|NA","Nuclear|Recovery","Nuclear|Refining","Oil|Components","Oil|Deployment","Oil|Extraction","Oil|Refining","Solar|Assembly","Solar|Components","Solar|Deployment","Solar|Extraction","Wind|Assembly","Wind|Components","Wind|Deployment","Wind|Extraction"
+"capital_grant",0,0,0,0,0,0,1,0,0,0,0,0,0,3,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+"carbon_pricing",0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"concessional_loan",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"demand_mandate",0,0,0,0,0,0,0,0,0,1,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+"demonstration_funding",0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"enabling_infrastructure",0,0,0,0,0,1,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,1,0,0,0,0,0,0,2,0
+"export_finance_promotion",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"government_procurement",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+"import_tariff_or_restriction",0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"interconnection_access_rules",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+"investment_tax_credit",1,1,3,2,1,1,0,0,0,1,1,1,1,2,1,0,2,0,1,3,1,1,1,2,1,0,0,1,0,0,0,0,1,1,3,1,1,1,3,1
+"loan_guarantee",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0
+"long_term_offtake",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,0,0,0,2,0
+"market_design_reform",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+"performance_standard",0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+"permitting_reform",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,2,0
+"production_incentive",1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,2,1,0,1,0,1,0,0,0,0,0,0,0,2,0,1,0,0,0,1,0,0,0
+"public_equity",0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,2,0
+"rd_grant_mission",0,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"trade_remedy",0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+"workforce_skills",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0

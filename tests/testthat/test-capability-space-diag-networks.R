@@ -60,3 +60,57 @@ test_that("relatedness long format round-trips and focal ranks", {
   rk <- cs_diag_networks_focal_ranks(list(m = s), "a")
   expect_equal(rk$rank[rk$sector == "b"], 1); expect_equal(rk$n_ranked[1], 2)
 })
+
+test_that("technology argument, caption coverage and rename helpers", {
+  expect_equal(cs_diag_networks_parse_technology(character()), "auto")
+  expect_equal(cs_diag_networks_parse_technology(c("--agreement-only", "--technology=grid")), "grid")
+  expect_equal(cs_diag_networks_parse_technology("--technology="), "auto")
+  expect_equal(cs_diag_networks_caption("Source: x", NULL), "Source: x")
+  cap <- cs_diag_networks_caption("Source: x", paste(rep("word", 60), collapse = " "), width = 80)
+  expect_match(cap, "^Source: x\nword")
+  expect_true(all(nchar(strsplit(cap, "\n")[[1]]) <= 80))
+  expect_equal(cs_diag_networks_rename(c("a", "b", "c"), list(a = "A", c = "C")), c("A", "b", "C"))
+  expect_equal(cs_diag_networks_rename(c("a", "b"), NULL), c("a", "b"))
+})
+
+test_that("final-demand labels and user groups follow spec order (codes, regexes, fallbacks)", {
+  fdl <- list(F01000 = "PCE", F02E00 = "PFI equipment", "^F02" = "PFI other", "^F(06|07|10)[ESN]00$" = "Gov investment")
+  expect_equal(cs_diag_networks_fd_label(c("F01000", "F02E00", "F02S00", "F10E00", "F10C00"), fdl),
+               c("PCE", "PFI equipment", "PFI other", "Gov investment", "F10C00"))
+  groups <- list("Utilities" = c("221100"), "Power structures" = c("233240"), "Construction" = list(pattern = "^23"),
+                 "Manufacturing" = list(pattern = "^3[1-3]"))
+  codes <- c("221100", "233240", "233210", "335311", "541100", "F02E00")
+  expect_equal(cs_diag_networks_user_group(codes, groups, fd_codes = "F02E00", fd_labels = fdl),
+               c("Utilities", "Power structures", "Construction", "Manufacturing", "Other industries", "PFI equipment"))
+  expect_true(cs_diag_networks_code_match("2332A0", list(pattern = "^23")))
+  expect_false(cs_diag_networks_code_match("2332A0", c("233240")))
+})
+
+test_that("channel sums add use-table columns and divide by the total", {
+  U <- matrix(c(1, 2, 3, 4, 10, 20), nrow = 2, dimnames = list(c("335", "331"), c("22", "23", "F02E")))
+  ch <- cs_diag_networks_channel_sums(U, "335", list(util = "22", inv = c("F02E", "F02S"), both = c("22", "23")), total = 20)
+  expect_equal(ch$value, c(1, 10, 4)); expect_equal(ch$share, c(0.05, 0.5, 0.2))
+  expect_true(all(is.na(cs_diag_networks_channel_sums(U, "335", list(a = "22"), total = 0)$share)))
+})
+
+test_that("CSV domains follow the scope layers and the optional explicit list", {
+  sc <- data.frame(domain = c("battery", "battery", "adjacent_grid", "smart_grid"))
+  ly <- c("auto", "auto", "auto", "grid")
+  expect_equal(cs_diag_networks_csv_domains(sc, NULL, list("auto"), ly), c("adjacent_grid", "battery"))
+  expect_equal(cs_diag_networks_csv_domains(sc, list("smart_grid", "battery"), NULL, ly), c("battery", "smart_grid"))
+  expect_equal(cs_diag_networks_csv_domains(sc, NULL, NULL, ly), c("adjacent_grid", "battery", "smart_grid"))
+})
+
+test_that("co-location universes are explicit lists holding every mapped code; auto has no grid-only code", {
+  skip_if_not_installed("yaml")
+  conc <- file.path(root, "data", "capability_space", "concordances")
+  rd <- function(f) utils::read.csv(file.path(conc, f), colClasses = "character")
+  univ <- lapply(c(auto = "auto", grid = "grid"), function(t) unlist(yaml::read_yaml(
+    file.path(root, "config", "capability_space", "technologies", t, "networks.yml"))$E$colocation_universe_naics))
+  shared <- rd("relatedness_sectors_colocation.csv")$native_code
+  extra <- rd("relatedness_sectors_grid_extension.csv")
+  expect_true(all(shared %in% univ$auto))
+  expect_true(all(c(shared, extra$native_code[extra$method == "colocation"]) %in% univ$grid))
+  expect_false(any(c("335311", "335313", "335314", "335999", "33592", "33593", "331110") %in% univ$auto))
+  expect_true(all(univ$auto %in% univ$grid))
+})

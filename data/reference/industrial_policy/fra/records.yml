@@ -184,7 +184,6 @@ records:
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
     mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Components, reach: direct, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
@@ -194,7 +193,7 @@ records:
       owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
-    analyst_notes: "EU-level instrument."
+    analyst_notes: "EU-level instrument. Batteries | Refining mapping removed 2026-12-27: the import-competition need at that step is about Chinese anode material, a duty on aluminium foil does not answer it, and credit is not split by product. Same correction as the US records; see docs/industrial_policy_strength_us_battery_correction.md."
     record_status: source_checked
 
   - policy_id: EU-ADCVD-EMD
@@ -207,8 +206,7 @@ records:
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
-    mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+    mappings: []
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
@@ -217,7 +215,7 @@ records:
       owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
-    analyst_notes: "EU-level instrument."
+    analyst_notes: "EU-level instrument. Kept with no mappings since 2026-12-28, so it is not scored. It covers manganese dioxide that is not heat-treated; over 90% of its use is in carbon-zinc and alkaline dry cells (Implementing Regulation (EU) 2024/844, art. 1 and recital 187), and the regulation names no lithium-ion use. It does not answer the import-competition need at Batteries | Refining, which is about Chinese anode material. See docs/industrial_policy_strength_us_battery_correction.md."
     record_status: source_checked
 
   - policy_id: EU-SOLAR-RULES-OF-ORIGIN

@@ -3,8 +3,9 @@
 # Every capability, activity requirement and draft capability-level literature tag in the module is AI-drafted
 # (status "draft"). This script writes one workbook for sector experts to accept, revise or reject them:
 #   README             what to review and how decisions are applied
-#   Capabilities       12 families, 55 capabilities, 13 manifestations (definitions, skills, assets, processes)
-#   Requirements       activity x capability requirements of the US auto/EV pilot and the grid extension
+#   Capabilities       families, capabilities and manifestations (definitions, skills, assets, processes)
+#   Requirements       activity x capability requirements of the US auto/EV and grid equipment pilots and the draft
+#                      extensions (column technology)
 #   Link tags          draft resolution of family-level literature links to capabilities, with the link summary
 #   Overrides          curated preservation-matrix overrides
 # Reviewer columns (decision dropdown, suggested change, comment, reviewer, date) are blank. Decisions are applied
@@ -50,8 +51,8 @@ cap_sheet <- add_reviewer(cap_sheet[order(cap_sheet$family_id, cap_sheet$capabil
 req <- merge(apps, acts[, c("activity_id", "name", "vehicle_scope")], by = "activity_id", all.x = TRUE)
 req$capability_name <- caps$name[match(req$capability_id, caps$capability_id)]
 req_sheet <- add_reviewer(req[order(req$activity_id, req$capability_id),
-  c("mapping_id", "activity_id", "name", "vehicle_scope", "capability_id", "capability_name", "industrial_process",
-    "requirement_nature", "essentiality", "ice_ev_relation", "evidence", "evidence_refs", "basis", "confidence", "notes")])
+  c("mapping_id", "technology", "activity_id", "name", "vehicle_scope", "capability_id", "capability_name", "industrial_process",
+    "requirement_nature", "essentiality", "ice_ev_relation", "transition_relation", "evidence", "evidence_refs", "basis", "confidence", "notes")])
 names(req_sheet)[names(req_sheet) == "name"] <- "activity_name"
 
 tag_sheet <- NULL
@@ -79,12 +80,12 @@ readme <- data.frame(item = c(
   "How decisions are applied",
   "Not in scope"),
   text = c(
-  "Review packet for the Industrial Capability Space module (US auto/EV pilot plus the grid power-electronics extension). Built by scripts/capability_space/build_review_packet.R.",
+  "Review packet for the Industrial Capability Space module (US auto/EV and grid equipment pilots plus the draft technology extensions). Built by scripts/capability_space/build_review_packet.R.",
   "Every capability, requirement and literature tag here was drafted with AI from engineering and economics literature and checked only by AI. Outputs B (capability map) and I (preservation matrix) depend on them. Nothing feeds the AIB Explorer before this review.",
   "Fill the decision column on each row you look at; use suggested_change for the exact new text or ids and comment for reasoning. Leave rows you did not review blank. Add your name or initials and the date.",
   "accept = correct as written; revise = right idea, change as suggested; reject = remove (say why); unsure = needs another reviewer.",
   "One row per family, capability and manifestation. Check the definition, the boundary with neighbouring capabilities, the knowledge/assets/processes lists and the transferability status. Source: data/capability_space/ontology/*.yml.",
-  "One row per activity x capability requirement. Check whether the activity really needs the capability, essentiality (essential/complementary/substitutable) and the ICE-to-EV relation. Source: data/capability_space/mappings/*.yml.",
+  "One row per activity x capability requirement. Check whether the activity really needs the capability, essentiality (essential/complementary/substitutable) and the transition relation (ice_ev_relation: ICE to EV, auto pilot; transition_relation: the technology's own axis, e.g. legacy to modernized grid). Source: data/capability_space/mappings/*.yml.",
   "Each literature link was tagged with capability families. The draft resolves each (link, family) pair: specific = the evidence speaks to the listed capabilities only; family_general = it applies to the whole family; family_tag_doubtful = the family tag itself looks wrong. tag_status says whether an AI verifier accepted, revised or was unsure. Source: data/capability_space/literature/link_capability_tags.csv.",
   "Curated cells of the preservation matrix that replace the derived status. Source: data/capability_space/curated/preservation_overrides.csv.",
   "The module team edits the source files above, sets status from draft to reviewed where accepted, records the reviewer, and reruns scripts/66 and scripts/67. The workbook is not read back automatically.",

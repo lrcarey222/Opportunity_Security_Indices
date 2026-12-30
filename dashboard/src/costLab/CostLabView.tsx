@@ -10,11 +10,13 @@ import { TipBox, useHtmlTip } from '../sector/charts/HtmlTip.tsx';
 import { useTitle } from '../shell/title.ts';
 import { gapText, loadCostEvidence, rangeText, sourcesText, STATUS_LABEL, valueText, type CostBundle, type CostRow } from './data.ts';
 import { GapStrip, StripAxis } from './GapStrip.tsx';
+import { CostMakeup, ModelTest } from './CostMakeup.tsx';
+import { loadCostModel, type ModelBundle } from './model.ts';
 import { ProductDetail } from './ProductDetail.tsx';
 
 const GRID = 'grid grid-cols-1 gap-x-4 gap-y-1 md:grid-cols-[13rem_minmax(0,1fr)_12rem] md:items-center';
 
-export function CostLab({ bundle: b }: { bundle: CostBundle }) {
+export function CostLab({ bundle: b, model }: { bundle: CostBundle; model?: ModelBundle }) {
   const [params, setParams] = useSearchParams();
   const { hostRef, tip, atElement, hide } = useHtmlTip<HTMLDivElement>();
   const group = (b.groups.find((g) => g.id === params.get('economy')) ?? b.groups[0]).id;
@@ -90,6 +92,9 @@ export function CostLab({ bundle: b }: { bundle: CostBundle }) {
 
       <ProductDetail b={b} product={product} group={group} />
 
+      {model && <CostMakeup m={model} />}
+      {model && <ModelTest m={model} />}
+
       <section>
         <Disclosure summary="All economies in one table">
           <div className="overflow-x-auto">
@@ -135,15 +140,16 @@ export function CostLab({ bundle: b }: { bundle: CostBundle }) {
   );
 }
 
-type Load = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; bundle: CostBundle };
+type Load = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; bundle: CostBundle; model?: ModelBundle };
 
 export default function CostLabView() {
   useTitle('Cost evidence (test page)');
   const [s, setS] = useState<Load>({ status: 'loading' });
   useEffect(() => {
     let live = true;
-    loadCostEvidence().then(
-      (bundle) => live && setS({ status: 'ready', bundle }),
+    // the published figures stand without the model's part, so a missing model file only drops its two sections
+    Promise.all([loadCostEvidence(), loadCostModel().catch(() => undefined)]).then(
+      ([bundle, model]) => live && setS({ status: 'ready', bundle, model }),
       (e: unknown) => live && setS({ status: 'error', message: e instanceof Error ? e.message : String(e) }),
     );
     return () => {
@@ -157,5 +163,5 @@ export default function CostLabView() {
         <Notice kind="error" title="The cost evidence is unavailable right now">Reload the page to try again ({s.message}).</Notice>
       </div>
     );
-  return <CostLab bundle={s.bundle} />;
+  return <CostLab bundle={s.bundle} model={s.model} />;
 }

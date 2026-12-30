@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much US auto manufacturing matters</title>
+<meta name="claude:search" content="A research brief on how much US auto manufacturing capabilities matter to the US economy and its future competitiveness. Covers size, suppliers, equipment buying, county dependence, plant closures, R&D, export share, whether auto know-how spreads to other industries, and what the evidence cannot settle. A white, one-column article with charts, a confidence table and a source list.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#eceef6);--mute:light-dark(#5a5d68,#a4a9bb);--line:light-dark(#d9dce5,#2b2e40);--us:light-dark(#1d2bd8,#8f9bff);--band:light-dark(#e6e8ee,#262a3c);--size:light-dark(#a3a8b8,#6b7188)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1120px;margin:auto;padding:0 20px 64px}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px);margin:0 0 20px}
+h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 14px}
+h3{font-size:16px;font-weight:600;margin:0 0 4px}
+p{margin:0 0 16px;max-width:66ch}
+.hero{border-top:6px solid var(--us);padding:32px 0 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px}
+.lead{font-size:19px;line-height:1.55}
+.note,figcaption{font-size:14px;line-height:1.5;color:var(--mute)}
+section{border-top:1px solid var(--line);padding:40px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px}
+section.wide,.full{display:block}
+figure{margin:0}figcaption{margin-top:12px;max-width:66ch}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.4em;gap:12px;align-items:center;padding:5px 0;font-size:15px;line-height:1.3}
+.bar i{display:block;height:18px;background:var(--us)}.bar.s i{background:var(--size)}
+.bar b{font-weight:600;font-variant-numeric:tabular-nums}
+.grp{font-size:14px;color:var(--mute);margin:14px 0 2px}
+svg{display:block;width:100%;height:280px;overflow:visible}
+svg text{font:13px Inter,system-ui,sans-serif;fill:var(--mute)}svg .k{font-weight:600}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:20px 0 0}.three svg{height:210px}
+.cols{columns:2;column-gap:56px}.cols p{break-inside:avoid}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.5}
+th{text-align:start;font-weight:600;font-size:14px;color:var(--mute);border-bottom:1px solid var(--ink);padding:8px 16px 8px 0}
+td{vertical-align:top;border-bottom:1px solid var(--line);padding:12px 16px 12px 0}td:nth-child(2){font-weight:600;white-space:nowrap}
+.src td{font-size:14px;padding:7px 16px 7px 0}.src td:nth-child(2){font-weight:400;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:820px){.hero,section{grid-template-columns:minmax(0,1fr)}.cols{columns:1}}
+@media(max-width:600px){.three{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.2em}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0;white-space:normal}.stack td:first-child{font-weight:600}.stack td:nth-child(2){color:var(--us)}}
+</style></head><body><main>
+
+<div class="hero">
+<div>
+<h1>US auto manufacturing is small, but a key customer for some other industries</h1>
+<p class="lead">Autos make up less than 1% of the US economy. But they are the largest US business customer for twelve supplier industries and the largest buyer of metalworking machinery. In at least 158 counties they provided a quarter or more of factory jobs in 2016.</p>
+<p class="lead">In trade, the US share of world car exports is a little below its 1995 level, and China has overtaken it. The US share of parts exports has halved since 2000. Patent records don’t show auto know-how spreading to other US industries more than know-how from comparable industries does. They can’t show what would happen if US auto manufacturing shrank.</p>
+<p class="note">28 December 2026. Research draft that describes the evidence and makes no policy recommendations. “Autos” means motor vehicles, bodies, trailers (including RVs) and parts.</p>
+</div>
+<figure><h3>Autos’ share of US totals</h3><div id="shares"></div>
+<figcaption>2024, except robotic equipment (2022, with a wide survey margin). On the OECD’s measure for 2023, autos are 6% of manufacturing output in the US, against 20% in Germany, 14% in Japan and 11% in Korea.</figcaption></figure>
+</div>
+
+<section>
+<div>
+<h2>Autos are the biggest US business customer of twelve supplier industries</h2>
+<p>About half of the engine equipment and nonferrous castings that US producers sell to other US businesses goes to autos. So does a third or more of roll-formed metal, storage batteries of all types, fluid-power equipment and hoses.</p>
+<p>Autos are also a large buyer of production equipment, some of it imported. They have been the largest investor in metalworking machinery in every year since 1990 except 2007 to 2009. In 1997, the last year with detailed figures, they bought 34% of metal-cutting machine tools and 24% of dies, jigs and fixtures. Across all types of equipment, though, their share is only 1.4%.</p>
+<p>More of what autos buy now comes from abroad. Imports rose from 16% of the industry’s direct inputs in 1997 to 24% in 2023.</p>
+</div>
+<figure><h3>Autos’ share of what US producers sell to other US businesses, 2017</h3><div id="sup"></div>
+<figcaption>Parts and materials that go into other products. Exports, equipment purchases and sales to households are not counted, and several of these industries export more than they sell to autos. The gears figure rests on only $147 million of sales. Computers also qualify (47%) but are left out because almost none are sold as inputs.</figcaption></figure>
+</section>
+
+<section>
+<div>
+<h2>After a plant closes, its county falls behind similar ones</h2>
+<p>At least 32% of US auto jobs, 288,000 or more in 2016, were in counties where autos were a quarter or more of factory employment. At least ten whole labor markets passed the same mark, including Detroit, Lansing, Columbia in Tennessee and Columbus in Indiana. Without RVs and trailers, the counts are 119 counties and seven labor markets.</p>
+<p>In the first five years after an assembly plant closed, total county employment ran 3 to 5% of its earlier level below similar counties. That is a bigger gap than similar counties usually show, and it includes the plant’s own jobs. By year seven the gap is back within the usual range.</p>
+<p>The evidence on other local manufacturers is mixed. The number of other factories fell unusually far in some years, but not when we drop closures with other plant openings or closures nearby.</p>
+<p>Research abroad disagrees too. After large layoffs in Germany, other local employers also cut jobs, and the total loss was about twice the original cut. After smaller plants closed in Spain during a boom, local firms in the same industry made up about a third of the lost jobs.</p>
+</div>
+<figure><h3>County employment after a closure, compared with similar counties</h3><svg id="close" role="img" aria-label="Median employment gap falls to about minus 3 to minus 5 percent one to six years after closure, below the range expected by chance, then moves back inside it."></svg>
+<figcaption>Median gap for 12 to 13 closures, as a percentage of the county’s employment in the year before closure. The grey band covers 90% of results for similar counties without a closure. Closure counties were already slightly below it two and four years before. This is a comparison, not proof of cause.</figcaption></figure>
+</section>
+
+<section class="wide">
+<h2>The US share of car exports held up while its share of parts halved</h2>
+<div class="cols">
+<p>The US had 7.4% of world car exports in 1995 and 6.6% in 2024. China went from almost nothing to 9%. In conventional parts, the US share fell from 21% in 2000 to 10% by 2010 and has stayed near there. In the electrical components that EVs also use, the US has 6% and China has 40%.</p>
+<p>In 2025, assembly plants produced about as much per hour as in 2007. Parts makers produced 29% more.</p>
+<p>Automakers and parts makers did $31.8 billion of US business R&amp;D in 2024, seventh or eighth among 58 industries. Their spending rose from $25.4 billion in 2018, but their share fell from 5.7% to 4.2% because other industries grew faster.</p>
+<p>US inventors’ share of new US battery patents fell from 49% in 2000 to 24% in 2025, even though their number tripled. In EV patents it went from 38% to 32%.</p>
+<p>China supplied 59% of US lithium-ion battery imports for all uses in 2025, up from 37% in 2013 but down from a peak of 71% in 2023. It also has about 74% of the world’s lithium refining and 94% of its battery-grade graphite.</p>
+</div>
+<div class="three" id="exp"></div>
+<p class="note" style="margin-top:14px">Share of world exports, 1995 to 2024. Cars are all passenger vehicles, including EVs and hybrids, because this classification can’t separate them. Electrical components are motors, power converters, magnets and batteries for all uses, not only vehicles.</p>
+</section>
+
+<section>
+<div>
+<h2>Auto know-how does not stand out for spreading to other industries</h2>
+<p>We set the tests and the rules for reading them before seeing any results. The first asks how often US auto inventors start patenting in a new field within five years.</p>
+<p>Auto inventors moved into batteries and defense 1.8 and 1.7 times as often as inventors from seven other industries. But that lead comes from computing, chemicals and medical inventors, who rarely make such moves. Against four other hardware industries, a comparison we added after seeing that result, autos are about level.</p>
+<p>About half of the auto inventors who moved into batteries did so only on patents held by carmakers or their large suppliers. Without carmakers’ battery patents, the lead disappears.</p>
+<p>Other US fields also cite auto patents about half as often as patents from the seven industries, and two-thirds as often as those from the four hardware industries. That counts against the idea that auto R&amp;D is an unusually strong source of ideas for other industries.</p>
+<p>Patents miss shop-floor know-how, such as running a high-volume production line. These tests say nothing about how well that carries over.</p>
+</div>
+<figure><h3>Autos compared with other industries (1 = same rate)</h3><svg id="spread" style="height:372px" role="img" aria-label="Autos’ rate relative to seven industries and to four hardware industries. Batteries 1.77 and 0.91. Defense 1.66 and 0.98. Grid storage 1.03 and 0.45. Robotics 0.99 and 0.66. Citations to auto patents 0.54 and 0.67."></svg>
+<figcaption>Lines show 95% intervals. The first four rows compare how often inventors start patenting in each field, 2001 to 2025; vehicle patents don’t count as a move. The last compares citations from other fields to patents granted 1995 to 2012. The hardware industries are metalworking machinery, aerospace, electrical equipment and semiconductors. Grid storage rests on 32 auto inventors, and its low hardware figure comes from electrical equipment. “Defense” means weapons, ammunition, armor and naval vessels, including civilian firearms.</figcaption></figure>
+</section>
+
+<section class="wide">
+<h2>How firmly each claim holds</h2>
+<table class="stack"><thead><tr><th>Claim</th><th>Evidence</th><th>Why</th></tr></thead><tbody>
+<tr><td>Autos are a key customer for some parts and castings suppliers</td><td>Strong</td><td>Official accounts for 2017 show it directly.</td></tr>
+<tr><td>Autos are a key buyer of tooling and machinery</td><td>Moderate</td><td>BEA partly models the yearly figures, the best machine-tool detail is from 1997, and we can’t tell how much was made in the US.</td></tr>
+<tr><td>Counties lose ground when an assembly plant closes</td><td>Moderate</td><td>The gap appears in every version of the comparison, though it is smaller and shorter against counties in the same state. There are few closures, and they were not random.</td></tr>
+<tr><td>Losing auto plants weakens other manufacturers nearby</td><td>Unsettled</td><td>The US result changes with which closures are counted. The German and Spanish studies point in different directions.</td></tr>
+<tr><td>Auto capabilities carry over to batteries, storage, robotics or defense</td><td>Unsettled</td><td>Auto inventors move into batteries and defense, but no more often than other hardware inventors. For storage and robotics the results are unclear. Too few auto companies entered these fields to test companies.</td></tr>
+<tr><td>Auto R&amp;D keeps other US industries competitive</td><td>Not supported</td><td>Other US fields use auto patents less than those of comparison industries. A second test, using the 2008–09 auto collapse, didn’t work because foreign auto patenting fell almost as much. So the claim isn’t disproved either.</td></tr>
+</tbody></table>
+<p style="margin-top:22px">The jobs, output and trade figures describe activity in the US, whoever owns it. Foreign-owned companies whose main US business is autos employed about 570,000 people here in 2024, up from 253,000 in 2007. Some of those jobs are outside auto plants.</p>
+<p>Three things would narrow the open questions: confidential Census records that follow plants and workers, a cut in auto R&amp;D that hit the US and not its rivals, and a current survey of who buys production equipment.</p>
+</section>
+
+<section class="wide">
+<h2>Sources</h2>
+<p class="note">Files are in <code>outputs/capability_space/</code> of the Opportunity &amp; Security Indices repository. The diagnostics folders include method notes.</p>
+<table class="src"><thead><tr><th>Figures</th><th>File</th><th>Original source</th></tr></thead><tbody id="src"></tbody></table>
+<p class="note" style="margin-top:16px">Mineral shares: IEA (2024), Critical Minerals Data Explorer, IEA, Paris, CC BY 4.0, from the 2026 dataset; shares computed by OSI. The IEA does not say whether its 2025 figures are actual or estimated.</p>
+</section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),E=s=>s.replace(/&/g,'&amp;');
+const bar=(n,v,m,c='')=>`<div class="bar ${c}"><span>${E(n)}</span><i style="width:${100*v/m}%"></i><b>${v}%</b></div>`;
+$('shares').innerHTML='<p class="grp">Size</p>'+[['GDP',.65],['Business R&D',4.2],['Manufacturing output (value added)',6.6],['Manufacturing jobs',7.9]].map(d=>bar(...d,24,'s')).join('')+'<p class="grp">Equipment buying</p>'+[['Robotic equipment',15.4],['Metalworking machinery',23.1]].map(d=>bar(...d,24)).join('');
+$('sup').innerHTML=[['Other engine equipment',51],['Carpets and rugs',51],['Nonferrous castings',49],['Custom roll forming',39],['Gears and speed changers',36],['Storage batteries',36],['Fluid-power equipment',36],['Hoses and belting',34],['Leather products',33],['Tires',25],['Other rubber products',21],['Glass',16]].map(d=>bar(...d,54)).join('');
+const gap=[[-5,.2,-.4,.4],[-4,-.3,-.3,.6],[-3,.4,-.6,.4],[-2,-.9,-.5,.5],[-1,0,0,0],[0,-.5,-1,1.4],[1,-3.1,-1.7,2],[2,-4.1,-2.8,3],[3,-4.1,-2.9,3.8],[4,-4.5,-3,4.3],[5,-4.8,-3.9,4.3],[6,-4.3,-4,5],[7,-3,-4.4,5.1],[8,-3.2,-3.8,6.1]];
+const L=a=>a.map((p,i)=>(i?'L':'M')+p.map(n=>n.toFixed(1)).join()).join('');
+function drawClose(){const s=$('close'),W=s.clientWidth,H=280,l=34,b=250,x=y=>l+(y+5)/13*(W-l-8),y=v=>14+(7-v)/13*(b-14);
+s.innerHTML=[5,0,-5].map(v=>`<line x1="${l}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="0" y="${y(v)+4}">${v>0?'+':v<0?'−':''}${Math.abs(v)}%</text>`).join('')
++`<path d="${L(gap.map(g=>[x(g[0]),y(g[3])]))}L${gap.slice().reverse().map(g=>x(g[0]).toFixed(1)+','+y(g[2]).toFixed(1)).join('L')}Z" fill="var(--band)"/>`
++`<line x1="${x(0)}" x2="${x(0)}" y1="14" y2="${b}" stroke="var(--mute)" stroke-dasharray="3 3"/><text x="${x(0)-6}" y="24" text-anchor="end">Plant closes</text>`
++`<path d="${L(gap.map(g=>[x(g[0]),y(g[1])]))}" fill="none" stroke="var(--us)" stroke-width="2.5"/>`
++gap.map(g=>`<circle cx="${x(g[0])}" cy="${y(g[1])}" r="3" fill="var(--us)"/>`).join('')
++`<text x="${x(5.4)}" y="${y(2)}" text-anchor="middle">Similar counties</text><text class="k" x="${x(4)}" y="${y(-6.2)}" text-anchor="middle" style="fill:var(--us)">Counties with closures</text>`
++[-5,0,5].map(v=>`<text x="${x(v)}" y="272" text-anchor="${v==-5?'start':'middle'}">${v<0?'5 years before':v?'5 years after':'0'}</text>`).join('')}
+const ex=[['Cars',40,[7.4,7,6.6,6.1,6,5.8,6.1,6.4,5.9,5.6,6.3,6.7,7.1,7.9,6.5,6.9,7.7,8.6,8.7,8.7,8.2,7.7,7,6.5,7.1,7,7.6,7.6,6.6,6.6],[0,0,0,0,0,0,0,0,0,0,.2,.2,.4,.4,.3,.4,.6,.7,.7,.6,.6,.7,.9,1.1,1.1,1.4,3,5.4,7.8,9.3]],
+['Conventional parts',40,[18.4,17.7,20,19.9,19.9,20.9,19.7,18.1,14.5,13,12.2,11.9,10.5,9.6,9.6,10,9.7,10.7,10.6,10.4,11,10.6,10.4,10.2,10.2,9.3,8.6,9.4,9.7,9.9],[.5,.5,.6,.6,.8,1.1,1.2,1.5,1.7,2.4,3.2,4.1,5.1,5.8,6.5,6.9,7.4,8,8.3,8.7,8.8,8.5,8.8,8.9,8.9,9.9,11.2,11.8,11.7,12.7]],
+['Electrical components',40,[10.5,10.9,12.5,12.5,12.1,12.1,12.7,10.4,8.7,8.1,7.8,8.4,7.3,6.8,7,6.6,6.7,7.1,7.8,7.8,8.4,7.8,7.3,6.8,6.5,5.9,4.9,4.4,4.7,6.2],[4.2,4.6,5.8,6.1,6.7,8.4,9.6,12.2,14.3,17.2,19.9,22,24.3,24.3,24.6,27,27.7,28.7,30.1,31.3,32.7,31.5,31,30.4,31,32,35.5,40.2,39.2,40]]];
+$('exp').innerHTML=ex.map((e,i)=>`<figure><h3>${e[0]}</h3><svg id="e${i}" role="img" aria-label="${e[0]}: US ${e[2][0]}% in 1995 and ${e[2][29]}% in 2024; China ${e[3][0]}% and ${e[3][29]}%"></svg></figure>`).join('');
+function drawExp(){ex.forEach((e,i)=>{const s=$('e'+i),W=s.clientWidth,l=32,r=W-74,x=k=>l+k/29*(r-l),y=v=>12+(1-v/e[1])*166,u=e[2][29],c=e[3][29];let yu=y(u),yc=y(c);if(Math.abs(yu-yc)<17){const m=(yu+yc)/2;yu=u>c?m-9:m+9;yc=u>c?m+9:m-9}
+s.innerHTML=[0,e[1]/2,e[1]].map(v=>`<line x1="${l}" x2="${r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="0" y="${y(v)+4}">${v}%</text>`).join('')
++`<path d="${L(e[3].map((v,k)=>[x(k),y(v)]))}" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="${L(e[2].map((v,k)=>[x(k),y(v)]))}" fill="none" stroke="var(--us)" stroke-width="2.5"/>`
++`<text class="k" x="${r+6}" y="${yu+4}" style="fill:var(--us)">US ${Math.round(u)}%</text><text class="k" x="${r+6}" y="${yc+4}" style="fill:var(--ink)">China ${Math.round(c)}%</text><text x="${l}" y="200">1995</text><text x="${r}" y="200" text-anchor="end">2024</text>`})}
+const sp=[['Into batteries',[1.77,1.41,2.22],[.91,.72,1.15]],['Into defense',[1.66,1.33,2.07],[.98,.77,1.25]],['Into grid storage',[1.03,.69,1.54],[.45,.30,.67]],['Into robotics',[.99,.72,1.36],[.66,.47,.93]],['Citations to auto patents',[.54,.45,.64],[.67,.55,.81]]];
+function drawSpread(){const s=$('spread'),W=s.clientWidth,l=8,x=v=>l+Math.log(v/.25)/Math.log(10)*(W-l-44),T=48,B=344;
+s.innerHTML=`<circle cx="6" cy="10" r="5" fill="var(--us)"/><text x="18" y="14">Against seven industries</text><circle cx="6" cy="30" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="18" y="34">Against four hardware industries</text>`
++[.25,.5,1,2].map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${B}" stroke="var(--${v==1?'mute':'line'})"/><text x="${x(v)}" y="${B+20}" text-anchor="${v==.25?'start':'middle'}">${v}×</text>`).join('')
++sp.map((d,i)=>{const y=T+18+i*58;return `<text class="k" x="${l}" y="${y}" style="fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:5px">${d[0]}</text>`+[[d[1],y+13,'us'],[d[2],y+28,'ink']].map(([v,q,c],j)=>`<line x1="${x(v[1])}" x2="${x(v[2])}" y1="${q}" y2="${q}" stroke="var(--${c})" stroke-width="2"/><circle cx="${x(v[0])}" cy="${q}" r="${j?4:5}" fill="var(--${j?'bg':c})" stroke="var(--${c})" stroke-width="2"/><text x="${x(v[2])+8}" y="${q+4}">${v[0].toFixed(2)}</text>`).join('')}).join('')}
+const ro=new ResizeObserver(()=>{drawClose();drawExp();drawSpread()});ro.observe(document.querySelector('main'));drawClose();drawExp();drawSpread();
+const D='diagnostics/',J=D+'J_anchor_role/',G=D+'G_competitive_exposure/',S=D+'L_auto_spillovers/';
+$('src').innerHTML=[['Share of GDP and manufacturing output','observations/bea_gdp_by_industry.csv.gz','BEA GDP by Industry'],
+['Share of manufacturing jobs','observations/bls_ces.csv.gz','BLS Current Employment Statistics'],
+['R&D spending, share and rank',J+'J5_berd_auto_share.csv; J5_berd_autos_rank_by_year.csv','NSF NCSES BERD survey'],
+['Machinery and robotic equipment purchases',J+'J6a_fa_asset_shares.csv; J6b_capflow_1997_commodity_shares.csv; J6c_aces_robotics.csv','BEA Fixed Assets (detail partly modelled by BEA); BEA 1997 Capital Flow Table; Census ACES'],
+['Autos in manufacturing, by country',D+'X_extensibility/stan_ratios_by_country.csv','OECD STAN 2025, CC BY 4.0 (Japan and Korea include OECD estimates)'],
+['Supplier industries',J+'J1_lead_customer_share_2017.csv','BEA Input-Output Accounts, 2017 benchmark'],
+['Imported inputs',D+'F_production_network/F2_3361MV_import_content_1997_2023.csv','BEA Input-Output Accounts'],
+['County and labor-market dependence',J+'J2_dependence_summary.csv; J2_national_bracket_check.csv; J2_cz_certain_25pct_latest.csv; J2_sensitivity_excluding_3362.csv','Census County Business Patterns; USDA ERS'],
+['Plant closures',J+'J4_design_comparison.csv; J4_placebo_summary.csv','Census County Business Patterns; curated plant list'],
+['Research on closures abroad','data/capability_space/literature/links_anchor.csv (repository root)','Gathmann et al. 2020 (Germany); Jofre-Monseny et al. 2018 (Spain)'],
+['World export shares',G+'G3_atlas_export_share_rca.csv','Growth Lab Atlas, HS 1992'],
+['Output per hour',D+'A_industrial_transformation/A1_indexed_series.csv','BLS Productivity and Costs'],
+['Battery and EV patents',G+'G6_patents_us_share.csv','USPTO PatentsView, CC BY 4.0'],
+['Battery imports and mineral refining',G+'G2_partner_import_shares.csv; '+D+'K_battery_supply_chain/K1b_mineral_concentration_summary.csv','Census USA Trade Online; IEA'],
+['Foreign-owned employment',G+'G5_foreign_owned_employment_share.csv','BEA Activities of Multinational Enterprises'],
+['Moves by auto inventors and firms',S+'L1_inventor_ratios.csv; L2_firm_entry_models.csv; L7_postreview_checks.csv','USPTO PatentsView, CC BY 4.0'],
+['Use of auto patents by other fields',S+'L4_citation_ratios.csv; L5_first_stage.csv; L7_postreview_checks.csv','USPTO PatentsView, CC BY 4.0']].map(r=>'<tr>'+r.map(c=>`<td>${E(c)}</td>`).join('')+'</tr>').join('');
+}</script></body></html>

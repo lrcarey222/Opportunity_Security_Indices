@@ -1,61 +1,74 @@
-activity_id,name,description,vehicle_scope,osi_technology,aib_nodes,naics,hs6
-BSC-01,"Lithium resource extraction and concentration (hard-rock spodumene, brine)",,not_vehicle,Batteries,lithium-minerals,212393;213115,253090
-BSC-02,"Nickel, cobalt and manganese ore mining and beneficiation",,not_vehicle,Batteries,cobalt-ores;other-battery-mineral-ores,212230;212299;213114,260400;260500;260200
-BSC-03,Natural graphite mining and flake concentration,,not_vehicle,Batteries,natural-graphite,212399,250410;250490
-BSC-04,"Lithium chemical conversion and refining (hydroxide, carbonate, metal)",,not_vehicle,Batteries,lithium-chemicals,325180,283691;282520;280519
-BSC-05,Nickel and cobalt refining to battery-grade intermediates and sulphates,,not_vehicle,Batteries,nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals,331410;325180,750110;750120;282540;283324;810520;282200;283329;750210;750400
-BSC-06,"Manganese refining to battery-grade chemicals (EMD, high-purity manganese sulphate, Mn3O4)",,not_vehicle,Batteries,manganese-dioxide-emd;cobalt-intermediates-and-chemicals;other-battery-metal-chemicals,325180;331410,282010;282090;283329;811100
-BSC-07,Natural graphite purification and spheronisation,,not_vehicle,Batteries,natural-graphite;synthetic-graphite-anode-grade,327992;335991,250410;380190
-BSC-08,"Cathode active material and precursor production (pCAM, NMC/NCA, LFP/LMFP, LMO)",,not_vehicle,Batteries,cathode-materials-and-precursors,325180;335911,285390;284190;284290;284169;283529;282540
-BSC-09,"Anode active material production (synthetic graphite, coated natural spherical graphite, silicon-based)",,not_vehicle,Batteries,synthetic-graphite-anode-grade,335991;327992,380110;380190
-BSC-10,"Electrolyte salts, solvents and formulated electrolyte",,not_vehicle,Batteries,battery-materials-foil-electrolyte,325180;325199;325998,282690;292090
-BSC-11,Separator manufacture (microporous film and coating),,not_vehicle,Batteries,accumulator-parts-and-separators,326113;335911,850790
-BSC-12,Current-collector foil production (copper and aluminium),,not_vehicle,Batteries,battery-materials-foil-electrolyte,331420;331315,741011;741012;741021;741022;760711;760719
-BSC-13,Binders and conductive additives,,not_vehicle,Batteries,battery-materials-foil-electrolyte,325211;325180,390469;391231;280300
-BSC-14,"Cell cans, casings, lids and other inactive cell components",,not_vehicle,Batteries,accumulator-parts-and-separators,332119;332439;335911,850790
-BSC-15,"Battery collection, discharge, dismantling and black-mass production",,not_vehicle,Batteries,battery-recycling-feed,562920;423930;331492,854913;854914;854919;262099
-BSC-16,Black-mass hydrometallurgical and pyrometallurgical refining,,not_vehicle,Batteries,battery-recycling-feed;lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals,331492;325180;562920,262099;810530;750300
-BSC-17,"Electrode production equipment (mixing, coating and drying, calendering, slitting)",,not_vehicle,Batteries,,333249;333994,847982;841939;842010
-BSC-18,"Cell assembly, formation and test equipment",,not_vehicle,Batteries,,333249;334515;335999,847989;851580;903033;903089;903180
-DGV-01,Combat and tactical vehicle design and systems integration,,both,,,336992;541330,
-DGV-02,Armored hull and structure fabrication,,both,,,336992;332313,871000
-DGV-03,"Powertrain and mobility systems, including hybrid-electric drive",,both,,,333618;336350;335312,840820;850153;850760
-DGV-04,Vetronics and electrical/electronic integration,,both,,,336320;334511,854430
-DGV-05,"Low-rate production, depot overhaul and sustainment",,both,,,336992;336120;811111,
-GPE-01,"Grid-scale inverter and converter design (PV, storage, HVDC/FACTS)",,not_vehicle,Electric Grid;Solar;Batteries,static-converters-and-inverters;power-electronics-components,335999;335311,850440;850490
-GPE-02,Power module and converter manufacturing,,not_vehicle,Electric Grid;Semiconductors,power-semiconductors;static-converters-and-inverters,334413;335999,854129;850440
-GPE-03,Transformer and magnetics manufacturing for converters,,not_vehicle,Electric Grid,transformers;grain-oriented-electrical-steel-goes,335311,850421;850422;850423;850431
-HPC-01,Heat pump and HVAC system design and refrigerant-circuit engineering,,not_vehicle,,heat-pumps-and-ac-units,333415;541330,
-HPC-02,"Compressor and motor manufacturing (hermetic rotary and scroll compressors, fan motors)",,not_vehicle,,refrigeration-and-heat-pump-compressors;electric-motors,333415;335312,841430;850140;850131
-HPC-03,Variable-speed drives and unit controls for heat pumps,,not_vehicle,,static-converters-and-inverters;automatic-controllers,335314;334512,850440;903289;903210
-HPC-04,Heat exchanger (coil) fabrication,,not_vehicle,,heat-pumps-and-ac-units,333415;332410,841950;841959;841590;841899
-HPC-05,"High-volume unit assembly, refrigerant charging and end-of-line testing",,not_vehicle,,heat-pumps-and-ac-units,333415,841861;841581;841582;841510
-ROB-01,"Robot arm, servo motor, reducer and drive design",,not_vehicle,,electric-motors;static-converters-and-inverters,333249;335312;333612;541330,847950;850151;850152;848340;850440
-ROB-02,"Robot controller, motion-control and programming software",,not_vehicle,,automatic-controllers,333249;335314;511210,853710;903289
-ROB-03,Machine vision and sensing for robot guidance and inspection,,not_vehicle,,,333314;334519;541512,852580;903149;903180
-ROB-04,Precision machining and assembly of robots and their components,,not_vehicle,,,333249;335312;333612;332991,847950;847990;848340
-ROB-05,Robot system integration and commissioning at customer plants,,not_vehicle,,,541330;238290;811310,
-BES-01,Stationary storage system design and cell-to-system integration,,not_vehicle,Batteries;Electric Grid,li-ion-cells-and-packs,335911;541330,850760;850790
-BES-02,Power conversion system and plant controls,,not_vehicle,Batteries;Electric Grid,static-converters-and-inverters;automatic-controllers,335999,850440;850490
-BES-03,"Rack, enclosure and container manufacturing and system assembly",,not_vehicle,Batteries,li-ion-cells-and-packs,335911;332439;333415,850760;850790;860900;841582;841869
-BES-04,"Grid interconnection, site construction and commissioning",,not_vehicle,Electric Grid;Batteries,transformers;switchgear-and-protection,237130;238210;541330,850422;850423;853720;853521
-ACT-01,Vehicle architecture and product development,,both,Electric Vehicles,electric-and-plug-in-cars,336111;336112;541330,
-ACT-02,Body and chassis engineering,,both,,,336111;336112;33633;33634;33637,870710;870790;870830;870880
-ACT-03,"Stamping, casting, forging and machining",,both,,,33637;3315;3321;3327;33631;33635,870829;840991;848340
-ACT-04,"Precision tooling, dies and molds",,both,,,333514;333511;333517,848071;848041;820730;846229
-ACT-05,Conventional engines and transmissions,,ice,,,33631;33635;336310;336350,840734;840820;840991;840999;870840
-ACT-06,Electric motors and drivetrains,,ev,Electric Vehicles,electric-motors;motor-and-generator-parts;rare-earth-permanent-magnets;non-oriented-electrical-steel-ngo,335312;33632;33635,850132;850133;850134;850300;850511
-ACT-07,Power electronics and semiconductors,,ev,Electric Vehicles;Semiconductors;Electric Grid,power-semiconductors;static-converters-and-inverters;power-electronics-components;integrated-circuits,334413;33632;335999,854129;854121;850440;854231;854239
-ACT-08,Battery materials and components,,ev,Batteries,lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals;manganese-dioxide-emd;cathode-materials-and-precursors;synthetic-graphite-anode-grade;battery-materials-foil-electrolyte;accumulator-parts-and-separators,325180;331410;335911;326113,282520;283691;284190;380110;741011;760711
-ACT-09,Battery cell manufacturing,,ev,Batteries,li-ion-cells-and-packs,335911,850760
-ACT-10,Battery pack manufacturing and integration,,ev,Batteries;Electric Vehicles,li-ion-cells-and-packs,335911;33632;336390,850760;850790
-ACT-11,Battery management systems,,ev,Batteries;Electric Vehicles,li-ion-cells-and-packs;integrated-circuits,33632;334413,850790;854239
-ACT-12,Thermal management,,both,Electric Vehicles,ev-components,336390;3334,841520;870891
-ACT-13,Embedded software and vehicle controls,,both,Electric Vehicles,automatic-controllers;integrated-circuits,336111;33632;5112,854231;903289
-ACT-14,Industrial automation and robotics,,both,,,333249;333922;3361,847950;853710
-ACT-15,Manufacturing equipment,,both,Batteries;Semiconductors,semiconductor-manufacturing-equipment,3335;333249;333517,845710;846229;847989;851521;847950
-ACT-16,Final vehicle assembly,,both,Electric Vehicles,electric-and-plug-in-cars;electric-buses-trucks-and-tractors,336111;336112;336120,870322;870323;870324;870340;870360;870380
-ACT-17,"Testing, quality assurance and certification",,both,Electric Vehicles,,3361;541380,903180;902480
-ACT-18,Supplier development and coordination,,both,,,3361;3363,
-ACT-19,"Factory design, construction and production ramp-up",,both,Electric Vehicles;Batteries,,236210;541330;3361;335911,
-ACT-20,"Vehicle maintenance, diagnostics and remanufacturing",,both,Electric Vehicles;Batteries,battery-recycling-feed,8111;336390;562920,854913;854914
+activity_id,name,description,vehicle_scope,technology,segment,osi_technology,aib_nodes,naics,hs6
+BSC-01,"Lithium resource extraction and concentration (hard-rock spodumene, brine)",,not_vehicle,battery_supply_chain,,Batteries,lithium-minerals,212393;213115,253090
+BSC-02,"Nickel, cobalt and manganese ore mining and beneficiation",,not_vehicle,battery_supply_chain,,Batteries,cobalt-ores;other-battery-mineral-ores,212230;212299;213114,260400;260500;260200
+BSC-03,Natural graphite mining and flake concentration,,not_vehicle,battery_supply_chain,,Batteries,natural-graphite,212399,250410;250490
+BSC-04,"Lithium chemical conversion and refining (hydroxide, carbonate, metal)",,not_vehicle,battery_supply_chain,,Batteries,lithium-chemicals,325180,283691;282520;280519
+BSC-05,Nickel and cobalt refining to battery-grade intermediates and sulphates,,not_vehicle,battery_supply_chain,,Batteries,nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals,331410;325180,750110;750120;282540;283324;810520;282200;283329;750210;750400
+BSC-06,"Manganese refining to battery-grade chemicals (EMD, high-purity manganese sulphate, Mn3O4)",,not_vehicle,battery_supply_chain,,Batteries,manganese-dioxide-emd;cobalt-intermediates-and-chemicals;other-battery-metal-chemicals,325180;331410,282010;282090;283329;811100
+BSC-07,Natural graphite purification and spheronisation,,not_vehicle,battery_supply_chain,,Batteries,natural-graphite;synthetic-graphite-anode-grade,327992;335991,250410;380190
+BSC-08,"Cathode active material and precursor production (pCAM, NMC/NCA, LFP/LMFP, LMO)",,not_vehicle,battery_supply_chain,,Batteries,cathode-materials-and-precursors,325180;335911,285390;284190;284290;284169;283529;282540
+BSC-09,"Anode active material production (synthetic graphite, coated natural spherical graphite, silicon-based)",,not_vehicle,battery_supply_chain,,Batteries,synthetic-graphite-anode-grade,335991;327992,380110;380190
+BSC-10,"Electrolyte salts, solvents and formulated electrolyte",,not_vehicle,battery_supply_chain,,Batteries,battery-materials-foil-electrolyte,325180;325199;325998,282690;292090
+BSC-11,Separator manufacture (microporous film and coating),,not_vehicle,battery_supply_chain,,Batteries,accumulator-parts-and-separators,326113;335911,850790
+BSC-12,Current-collector foil production (copper and aluminium),,not_vehicle,battery_supply_chain,,Batteries,battery-materials-foil-electrolyte,331420;331315,741011;741012;741021;741022;760711;760719
+BSC-13,Binders and conductive additives,,not_vehicle,battery_supply_chain,,Batteries,battery-materials-foil-electrolyte,325211;325180,390469;391231;280300
+BSC-14,"Cell cans, casings, lids and other inactive cell components",,not_vehicle,battery_supply_chain,,Batteries,accumulator-parts-and-separators,332119;332439;335911,850790
+BSC-15,"Battery collection, discharge, dismantling and black-mass production",,not_vehicle,battery_supply_chain,,Batteries,battery-recycling-feed,562920;423930;331492,854913;854914;854919;262099
+BSC-16,Black-mass hydrometallurgical and pyrometallurgical refining,,not_vehicle,battery_supply_chain,,Batteries,battery-recycling-feed;lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals,331492;325180;562920,262099;810530;750300
+BSC-17,"Electrode production equipment (mixing, coating and drying, calendering, slitting)",,not_vehicle,battery_supply_chain,,Batteries,,333249;333994,847982;841939;842010
+BSC-18,"Cell assembly, formation and test equipment",,not_vehicle,battery_supply_chain,,Batteries,,333249;334515;335999,847989;851580;903033;903089;903180
+DGV-01,Combat and tactical vehicle design and systems integration,,both,defense_ground_vehicles,,,,336992;541330,
+DGV-02,Armored hull and structure fabrication,,both,defense_ground_vehicles,,,,336992;332313,871000
+DGV-03,"Powertrain and mobility systems, including hybrid-electric drive",,both,defense_ground_vehicles,,,,333618;336350;335312,840820;850153;850760
+DGV-04,Vetronics and electrical/electronic integration,,both,defense_ground_vehicles,,,,336320;334511,854430
+DGV-05,"Low-rate production, depot overhaul and sustainment",,both,defense_ground_vehicles,,,,336992;336120;811111,
+HPC-01,Heat pump and HVAC system design and refrigerant-circuit engineering,,not_vehicle,heat_pumps,,,heat-pumps-and-ac-units,333415;541330,
+HPC-02,"Compressor and motor manufacturing (hermetic rotary and scroll compressors, fan motors)",,not_vehicle,heat_pumps,,,refrigeration-and-heat-pump-compressors;electric-motors,333415;335312,841430;850140;850131
+HPC-03,Variable-speed drives and unit controls for heat pumps,,not_vehicle,heat_pumps,,,static-converters-and-inverters;automatic-controllers,335314;334512,850440;903289;903210
+HPC-04,Heat exchanger (coil) fabrication,,not_vehicle,heat_pumps,,,heat-pumps-and-ac-units,333415;332410,841950;841959;841590;841899
+HPC-05,"High-volume unit assembly, refrigerant charging and end-of-line testing",,not_vehicle,heat_pumps,,,heat-pumps-and-ac-units,333415,841861;841581;841582;841510
+ROB-01,"Robot arm, servo motor, reducer and drive design",,not_vehicle,industrial_robotics,,,electric-motors;static-converters-and-inverters,333249;335312;333612;541330,847950;850151;850152;848340;850440
+ROB-02,"Robot controller, motion-control and programming software",,not_vehicle,industrial_robotics,,,automatic-controllers,333249;335314;511210,853710;903289
+ROB-03,Machine vision and sensing for robot guidance and inspection,,not_vehicle,industrial_robotics,,,,333314;334519;541512,852580;903149;903180
+ROB-04,Precision machining and assembly of robots and their components,,not_vehicle,industrial_robotics,,,,333249;335312;333612;332991,847950;847990;848340
+ROB-05,Robot system integration and commissioning at customer plants,,not_vehicle,industrial_robotics,,,,541330;238290;811310,
+BES-01,Stationary storage system design and cell-to-system integration,,not_vehicle,stationary_storage,,Batteries;Electric Grid,li-ion-cells-and-packs,335911;541330,850760;850790
+BES-02,Power conversion system and plant controls,,not_vehicle,stationary_storage,,Batteries;Electric Grid,static-converters-and-inverters;automatic-controllers,335999,850440;850490
+BES-03,"Rack, enclosure and container manufacturing and system assembly",,not_vehicle,stationary_storage,,Batteries,li-ion-cells-and-packs,335911;332439;333415,850760;850790;860900;841582;841869
+BES-04,"Grid interconnection, site construction and commissioning",,not_vehicle,stationary_storage,,Electric Grid;Batteries,transformers;switchgear-and-protection,237130;238210;541330,850422;850423;853720;853521
+GRD-01,Grain-oriented electrical steel (GOES) production,,not_vehicle,grid,both,Electric Grid,grain-oriented-electrical-steel-goes,331110;331221,722511;722611
+GRD-02,Amorphous and nanocrystalline core alloys (rapid-solidification ribbon) and amorphous cores,,not_vehicle,grid,distribution,Electric Grid,,331110;335311,
+GRD-03,"Transformer core manufacturing (slitting, cutting, step-lap stacking, wound cores)",,not_vehicle,grid,both,Electric Grid,transformer-components,335311,850490
+GRD-04,"Transformer windings and insulation system (conductor, CTC, paper/pressboard, drying, impregnation)",,not_vehicle,grid,both,Electric Grid,transformer-components;copper-wire-and-rod,335311;331420;335929,854411;854419;740811;847981
+GRD-05,"Large power transformer design and engineering (GSU, autotransformer, HVDC converter transformer)",,not_vehicle,grid,transmission,Electric Grid,transformers,335311;541330,850423
+GRD-06,Large power transformer manufacturing and factory acceptance testing,,not_vehicle,grid,transmission,Electric Grid,transformers,335311,850422;850423
+GRD-07,"Distribution transformer manufacturing (pad-mount, pole-mount, dry-type)",,not_vehicle,grid,distribution,Electric Grid,transformers,335311,850421;850432;850433;850434
+GRD-08,"Bushings, on-load tap changers and transformer accessories",,not_vehicle,grid,transmission,Electric Grid,insulators-and-bushings;transformer-components;switchgear-and-protection,335311;335313;327110,854690;853590;850490
+GRD-09,"Line and station insulators and surge arresters (porcelain, glass, composite; ZnO)",,not_vehicle,grid,both,Electric Grid,insulators-and-bushings;switchgear-and-protection,327110;327212;335313,854610;854620;854690;853540
+GRD-10,"HV/EHV and submarine power cable and accessories (XLPE extrusion, joints, terminations)",,not_vehicle,grid,transmission,Electric Grid,power-cables;other-cables-and-conductors,335929;331420,854460;854449
+GRD-11,"Overhead conductors (ACSR, AAAC, advanced composite-core) and conductor wire",,not_vehicle,grid,both,Electric Grid,overhead-conductors;aluminium-wire-rod;copper-wire-and-rod,331318;331420;332618,761410;761490;741300;760511;740811
+GRD-12,"MV/HV switchgear and circuit breakers (AIS, GIS, vacuum, SF6-free)",,not_vehicle,grid,both,Electric Grid,switchgear-and-protection;switchgear-components,335313,853521;853529;853530;853510;853720;853590;853890
+GRD-13,"Protection relays, IEDs and substation automation (IEC 61850)",,not_vehicle,grid,both,Electric Grid,switchgear-and-protection;automatic-controllers;sensors-and-controller-parts,335314;334513;335313,903289;853720;853710
+GRD-14,"Grid power electronics systems (HVDC LCC/VSC, FACTS/STATCOM, grid-forming PCS)",,not_vehicle,grid,interface,Electric Grid;Batteries;Solar,static-converters-and-inverters;power-electronics-components;power-semiconductors,335999;335311;541330,850440;850490;850450;853210;854130
+GRD-15,"Grid-grade power semiconductor modules (press-pack IGBT, HV SiC, thyristors)",,not_vehicle,grid,interface,Electric Grid;Semiconductors,power-semiconductors,334413,854129;854130;854110
+GRD-19,"Grid equipment testing and certification infrastructure (high-power, impulse, type-test labs)",,not_vehicle,grid,both,Electric Grid,,541380;334515,903033;903039
+ACT-01,Vehicle architecture and product development,,both,auto,,Electric Vehicles,electric-and-plug-in-cars,336111;336112;541330,
+ACT-02,Body and chassis engineering,,both,auto,,,,336111;336112;33633;33634;33637,870710;870790;870830;870880
+ACT-03,"Stamping, casting, forging and machining",,both,auto,,,,33637;3315;3321;3327;33631;33635,870829;840991;848340
+ACT-04,"Precision tooling, dies and molds",,both,auto,,,,333514;333511;333517,848071;848041;820730;846229
+ACT-05,Conventional engines and transmissions,,ice,auto,,,,33631;33635;336310;336350,840734;840820;840991;840999;870840
+ACT-06,Electric motors and drivetrains,,ev,auto,,Electric Vehicles,electric-motors;motor-and-generator-parts;rare-earth-permanent-magnets;non-oriented-electrical-steel-ngo,335312;33632;33635,850132;850133;850134;850300;850511
+ACT-07,Power electronics and semiconductors,,ev,auto,,Electric Vehicles;Semiconductors;Electric Grid,power-semiconductors;static-converters-and-inverters;power-electronics-components;integrated-circuits,334413;33632;335999,854129;854121;850440;854231;854239
+ACT-08,Battery materials and components,,ev,auto,,Batteries,lithium-chemicals;nickel-intermediates-and-chemicals;cobalt-intermediates-and-chemicals;manganese-dioxide-emd;cathode-materials-and-precursors;synthetic-graphite-anode-grade;battery-materials-foil-electrolyte;accumulator-parts-and-separators,325180;331410;335911;326113,282520;283691;284190;380110;741011;760711
+ACT-09,Battery cell manufacturing,,ev,auto,,Batteries,li-ion-cells-and-packs,335911,850760
+ACT-10,Battery pack manufacturing and integration,,ev,auto,,Batteries;Electric Vehicles,li-ion-cells-and-packs,335911;33632;336390,850760;850790
+ACT-11,Battery management systems,,ev,auto,,Batteries;Electric Vehicles,li-ion-cells-and-packs;integrated-circuits,33632;334413,850790;854239
+ACT-12,Thermal management,,both,auto,,Electric Vehicles,ev-components,336390;3334,841520;870891
+ACT-13,Embedded software and vehicle controls,,both,auto,,Electric Vehicles,automatic-controllers;integrated-circuits,336111;33632;5112,854231;903289
+ACT-14,Industrial automation and robotics,,both,auto,,,,333249;333922;3361,847950;853710
+ACT-15,Manufacturing equipment,,both,auto,,Batteries;Semiconductors,semiconductor-manufacturing-equipment,3335;333249;333517,845710;846229;847989;851521;847950
+ACT-16,Final vehicle assembly,,both,auto,,Electric Vehicles,electric-and-plug-in-cars;electric-buses-trucks-and-tractors,336111;336112;336120,870322;870323;870324;870340;870360;870380
+ACT-17,"Testing, quality assurance and certification",,both,auto,,Electric Vehicles,,3361;541380,903180;902480
+ACT-18,Supplier development and coordination,,both,auto,,,,3361;3363,
+ACT-19,"Factory design, construction and production ramp-up",,both,auto,,Electric Vehicles;Batteries,,236210;541330;3361;335911,
+ACT-20,"Vehicle maintenance, diagnostics and remanufacturing",,both,auto,,Electric Vehicles;Batteries,battery-recycling-feed,8111;336390;562920,854913;854914

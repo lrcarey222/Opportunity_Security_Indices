@@ -1,0 +1,19 @@
+series,label,start_year,end_year,pct_change,measure,source_id
+PCU331110331110,Iron & steel mills (PCU331110),2019,2025,42.7194336606531,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335311335311,Transformer manufacturing industry (PCU335311),2019,2025,75.5657016326261,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335313335313,Switchgear industry (PCU335313),2019,2025,66.915649365992,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335314335314,Relay & industrial control industry (PCU335314),2019,2025,44.841656658014,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335929335929,Other communication & energy wire (PCU335929),2019,2025,75.4636211268211,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335999335999,All other electrical equipment (PCU335999),2019,2025,34.2463482573544,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+WPU101707,Cold-rolled steel sheet & strip (WPU101707; electrical-steel proxy),2019,2025,59.655410590944,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+WPU1174,Transformers & power regulators (WPU1174),2019,2025,74.7694601099177,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+WPU117409,Power & distribution transformers ex parts (WPU117409),2019,2025,80.6341109736854,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU331110331110,Iron & steel mills (PCU331110),2021,2025,-14.4471211301107,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335311335311,Transformer manufacturing industry (PCU335311),2021,2025,47.7608486253397,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335313335313,Switchgear industry (PCU335313),2021,2025,52.6676139382184,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335314335314,Relay & industrial control industry (PCU335314),2021,2025,39.3146264207192,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335929335929,Other communication & energy wire (PCU335929),2021,2025,32.3075133292222,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+PCU335999335999,All other electrical equipment (PCU335999),2021,2025,19.9606115649496,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+WPU101707,Cold-rolled steel sheet & strip (WPU101707; electrical-steel proxy),2021,2025,-31.7063962717999,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+WPU1174,Transformers & power regulators (WPU1174),2021,2025,46.2703137889651,"annual mean of monthly index, complete years only",bls_ppi_via_fred
+WPU117409,Power & distribution transformers ex parts (WPU117409),2021,2025,51.9384372324019,"annual mean of monthly index, complete years only",bls_ppi_via_fred

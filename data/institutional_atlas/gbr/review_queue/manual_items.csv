@@ -1,0 +1,14 @@
+item_id,priority,record_type,record_id,field,issue,question_for_reviewer,suggested_reviewer,status
+GBRM-001,1,programs,UK-CEIS,status,No official text was found for Clean Energy Investment and Scale. Every value rests on the NEIS policy record.,"Does the scheme exist, and what is the official source?",fiscal,open
+GBRM-002,1,institutions,uk_nwf,financial_position,The Budget of October 2026 announced total capital of £43.2 billion. The framework document of May 2026 still gives £27.8 billion.,How much of the higher amount is in force?,fiscal,open
+GBRM-003,1,programs,UK-SIZEWELL-RAB,funding,Ledger equity adds up to about £6.5 billion. The National Audit Office gives £5 billion invested before the investment decision.,"Which amount is right, and what explains the difference?",fiscal,open
+GBRM-004,1,authorities,uk_cbam,legal_status,"The carbon border charge applies to imports from 1 January 2027, a few days after the date of this Atlas.",Change the status to in force.,legal,open
+GBRM-005,1,programs,UK-OIL-GAS-LICENSING,status,"The end of new exploration licences is in the Energy Independence Bill, which was before the House of Commons on 27 December 2026.","Has the Bill passed, and in what form?",legal,open
+GBRM-006,1,committees,uk_hc_energy_security,formal_jurisdiction,"The Standing Orders of the House of Commons could not be read, because the site refuses automated access. Remits come from the committee records of Parliament.","Check Standing Orders 148, 152 and 152A by hand.",legal,open
+GBRM-007,1,programs,UK-ETS,status,Official pages describe the agreement to link the UK and EU emissions trading systems both as concluded and as signed.,"Which is right, and when does it start?",international,open
+GBRM-008,1,programs,UK-ELECTRIC-CAR-GRANT,program_authority,"No Act that gives the spending power was found for the Electric Car Grant, the charging grants, the Industrial Energy Transformation Fund, or the wind and critical minerals grants. Only the yearly Supply Acts are linked.",Which Acts give the power?,legal,open
+GBRM-009,2,programs,UK-LDES,funding,"How the storage payments are collected, and for how many years, was not confirmed.","Who pays, and for how long?",fiscal,open
+GBRM-010,2,programs,UK-UKEF-AUTO,funding,"The yearly list of UK Export Finance shows £1,071 million for Ford. The announcement says £800 million is guaranteed.",What does each amount cover?,fiscal,open
+GBRM-011,2,programs,UK-WARM-HOMES,program_appropriations,The Estimates line for affordable energy is wider than this program.,What share of the line is for this program?,fiscal,open
+GBRM-012,2,programs,UK-SEMICONDUCTORS,institution_program_role,The science department closed in 2026.,Which department is responsible for semiconductors now?,legal,open
+GBRM-013,2,arrangements,CCRM-M1,status,"UK membership of FORGE, the successor to the Minerals Security Partnership, is not confirmed.",Is the United Kingdom a formal member?,international,open

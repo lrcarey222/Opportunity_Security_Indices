@@ -1,0 +1,2993 @@
+# UK Industrial Policy Institutional Atlas: authorities. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+authorities:
+- authority_id: uk_aria_act_2022
+  title: Advanced Research and Invention Agency Act 2022
+  authority_type: research_authority
+  citation: Advanced Research and Invention Agency Act 2022 (c. 4) ss 1-5
+  enacting_law:
+    act: Advanced Research and Invention Agency Act 2022
+    act_number: 2022 c. 4
+    section: ss 1-5
+    date: '2022-02-24'
+  amendments: []
+  statutory_purpose: Sets up an agency for high-risk research.
+  permitted_instruments:
+  - rd_grant_mission
+  - demonstration_funding
+  financial_forms:
+  - grant
+  - direct_loan
+  - equity
+  authorized_activities:
+  - Sets up the agency (s 1) and its functions (s 2).
+  - Must have regard to benefits for the United Kingdom and may accept a high risk of failure (s 3).
+  - Grants to the agency (s 4).
+  - National security directions (s 5).
+  decision_maker: The agency.
+  implementing_institution_ids:
+  - uk_aria
+  - uk_dbt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Grants from voted money under s 4. The Act sets no ceiling.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The agency started on 25 January 2023.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_aria2022_text
+      location: ss 1-5
+    effective_date: '2023-01-25'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_automated_electric_vehicles_act_2018
+  title: Automated and Electric Vehicles Act 2018
+  authority_type: regulatory_authority
+  citation: Automated and Electric Vehicles Act 2018 (c. 18) Part 2 (ss 9-18)
+  enacting_law:
+    act: Automated and Electric Vehicles Act 2018
+    act_number: 2018 c. 18
+    section: Part 2
+    date: '2018-07-19'
+  amendments: []
+  statutory_purpose: Allows rules on public charge points, hydrogen refuelling and smart charging.
+  permitted_instruments:
+  - performance_standard
+  - enabling_infrastructure
+  - public_data_information
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Rules on access, standards and payment at public charge points (s 10).
+  - Rules for large fuel retailers and service areas (s 11).
+  - Rules that charge points sold or fitted must be smart (s 15).
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_dft
+  - uk_ozev
+  implementing_regulations:
+  - Public Charge Point Regulations 2023 (SI 2023/1168)
+  - Electric Vehicles (Smart Charge Points) Regulations 2021 (SI 2021/1467)
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and does not pay for a program.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: Part 2 is in force since 21 April 2021, and s 11 since 27 May 2022. Section 12 is not in force. A new power
+    on accessible charge points in the Planning and Infrastructure Act 2025 (s 50) is not in force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_aeva2018_text
+      location: ss 9-18
+    - source_id: uk_ukpga_2025_34_text
+      location: s 50
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The smart charge point regulations were seen by title and number only.
+  as_of: '2026-12-27'
+- authority_id: uk_battery_waste_regs
+  title: Battery regulations
+  authority_type: regulatory_authority
+  citation: Waste Batteries and Accumulators Regulations 2009 (SI 2009/890) regs 7, 9, 19; Batteries and Accumulators (Placing
+    on the Market) Regulations 2008 (SI 2008/2164) regs 4-8
+  enacting_law:
+    act: Waste Batteries and Accumulators Regulations 2009; Batteries and Accumulators (Placing on the Market) Regulations
+      2008
+    act_number: SI 2009/890; SI 2008/2164
+    section: regulations as cited
+    date: '2009-04-07'
+  amendments:
+  - act: Northern Ireland battery regulations
+    act_number: SI 2026/1053
+    date: null
+    summary: Replaced the rules for Northern Ireland from 17 October 2026.
+  statutory_purpose: Makes producers pay for battery collection and recycling, and limits harmful metals in batteries.
+  permitted_instruments:
+  - circularity_mandate
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Producers pay for collection, treatment and recycling (2009 Regulations regs 7, 9, 19).
+  - Limits on mercury and cadmium, and labels (2008 Regulations regs 4-8).
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_defra
+  - uk_environment_agency
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by battery producers.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force in Great Britain. New rules apply in Northern Ireland from 17 October 2026.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_batt2009_text
+      location: regs 7, 9, 19
+    - source_id: uk_auth_batpom_text
+      location: regs 4-8
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Northern Ireland instrument was read through notes in the consolidated text.
+  as_of: '2026-12-27'
+- authority_id: uk_capital_allowances_act_2001
+  title: Capital Allowances Act 2001 (full expensing and first-year allowances)
+  authority_type: tax_provision
+  citation: Capital Allowances Act 2001 (c. 2) ss 45S, 45U, 52
+  enacting_law:
+    act: Capital Allowances Act 2001
+    act_number: 2001 c. 2
+    section: ss 45S-45V, 52
+    date: '2001-03-22'
+  amendments:
+  - act: Finance (No. 2) Act 2023
+    act_number: 2023 c. 30
+    date: '2023-07-11'
+    summary: Added s 45S for spending from 1 April 2023.
+  - act: Finance Act 2024
+    act_number: 2024 c. 3
+    date: '2024-02-22'
+    summary: Removed the end date of s 45S.
+  - act: Finance Act 2026
+    act_number: 2026 c. 11
+    date: '2026-03-18'
+    summary: Added the 40% allowance for spending from 1 January 2026 and changed the main writing-down rate.
+  statutory_purpose: Lets businesses deduct the cost of plant and machinery from taxable profit.
+  permitted_instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Full expensing for companies on new main-rate plant (s 45S), at 100%.
+  - Allowance of 50% for special rate spending under s 45S.
+  - Allowance of 40% for new main-rate plant in other cases (s 45U).
+  decision_maker: Parliament sets the rates.
+  implementing_institution_ids:
+  - uk_hmrc
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Cost is tax not collected. No Estimates provision pays for it.
+  eligibility: Full expensing is for companies. The 40% allowance is for unused plant that is not special rate.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Full expensing has no end date.
+  interpretation_flags:
+  - A capital allowance is a deduction from profit. It is not a tax credit.
+  provenance:
+    sources:
+    - source_id: uk_auth_caa2001_text
+      location: ss 45S, 45U, 52
+    - source_id: uk_ukpga_2023_30_text
+      location: s 7
+    - source_id: uk_auth_fa2026_text
+      location: ss 28-29
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Finance Act 2024 change was read through notes in the consolidated text.
+  as_of: '2026-12-27'
+- authority_id: uk_carbon_price_support
+  title: Carbon price support rates of the climate change levy
+  authority_type: tax_provision
+  citation: Finance Act 2000 (c. 17) s 30 and sch 6 paras 24A, 42A
+  enacting_law:
+    act: Finance Act 2000
+    act_number: 2000 c. 17
+    section: s 30; sch 6
+    date: '2000-07-28'
+  amendments: []
+  statutory_purpose: Taxes fossil fuels used to generate electricity in Great Britain, on top of emissions trading.
+  permitted_instruments:
+  - carbon_pricing
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Fuel used in a generating station in Great Britain is taxed (sch 6 para 24A).
+  - Sets the support rates (sch 6 para 42A).
+  authorization_limits: 'Rates in sch 6 para 42A(3): gas £0.00331 per kilowatt hour, liquefied petroleum gas £0.05280 per
+    kilogram, and other fuels £1.54790 per gigajoule.'
+  decision_maker: Parliament sets the rates in Finance Acts.
+  implementing_institution_ids:
+  - uk_hmrc
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by generators to the Exchequer.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. These rates have applied since 1 April 2016. Main levy rates change on 1 April 2027 (Finance Act
+    2026 s 100).
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2000_text
+      location: s 30; sch 6 paras 24A, 42A
+    - source_id: uk_auth_fa2026_text
+      location: s 100
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_cbam
+  title: Carbon border adjustment mechanism
+  authority_type: tax_provision
+  citation: Finance Act 2026 (c. 11) Part 5 (ss 142-158) and schs 16-19
+  enacting_law:
+    act: Finance Act 2026
+    act_number: 2026 c. 11
+    section: Part 5
+    date: '2026-03-18'
+  amendments: []
+  statutory_purpose: Charges a tax on imported goods for the carbon emitted in making them.
+  permitted_instruments:
+  - carbon_pricing
+  - import_tariff_or_restriction
+  financial_forms:
+  - tax_other
+  - trade_measure
+  authorized_activities:
+  - Covers aluminium, cement, fertilisers, hydrogen, and iron and steel.
+  - The rate is based on a domestic carbon price for each sector, set each quarter (s 149).
+  - Relief for a carbon price paid abroad (s 150).
+  decision_maker: The Treasury sets the rates.
+  implementing_institution_ids:
+  - uk_hmrc
+  - uk_hmt
+  implementing_regulations:
+  - Regulations made in 2026 (SI 2026/802, 809, 830, 994, 995 and 1330)
+  geographic_scope: domestic_and_foreign
+  funding_requirements: Importers pay the tax to the Exchequer.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: enacted_not_in_force
+  status_note: Enacted on 18 March 2026. The tax applies to imports from 1 January 2027, so nothing is charged yet.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: ss 142-158; schs 16-19
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The 2026 regulations were seen by title and number only. No quarterly rate is recorded.
+  as_of: '2026-12-27'
+- authority_id: uk_cdc_act_1999
+  title: Commonwealth Development Corporation Act 1999 (British International Investment)
+  authority_type: equity_authority
+  citation: Commonwealth Development Corporation Act 1999 (c. 20) ss 15-18
+  enacting_law:
+    act: Commonwealth Development Corporation Act 1999
+    act_number: 1999 c. 20
+    section: ss 15-18
+    date: '1999-07-27'
+  amendments:
+  - act: Regulations raising the limit
+    act_number: SI 2023/853
+    date: null
+    summary: Set the limit at £9,500 million from 20 July 2023.
+  statutory_purpose: Lets the government fund the development finance body now called British International Investment.
+  permitted_instruments:
+  - public_equity
+  - concessional_loan
+  financial_forms:
+  - equity
+  - direct_loan
+  - loan_guarantee
+  authorized_activities:
+  - Government help to the body (s 15).
+  - Holding of securities by the Crown (ss 16-18).
+  authorization_limits: 'Section 15: government help may not exceed £9,500 million. Regulations may raise this to no more
+    than £12,000 million. The Crown must hold at least 25%.'
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_bii
+  - uk_fcdo
+  implementing_regulations: []
+  geographic_scope: foreign_only
+  funding_requirements: Money comes from sums voted by Parliament in the yearly Estimates.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - The section 15 limit is a legal ceiling. It is not a budget.
+  provenance:
+    sources:
+    - source_id: uk_auth_cdc1999_text
+      location: ss 15-18
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom and partners (international)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The amending regulations were read through the consolidated text.
+  as_of: '2026-12-27'
+- authority_id: uk_climate_change_act_2008
+  title: Climate Change Act 2008
+  authority_type: organic_mandate
+  citation: Climate Change Act 2008 (c. 27) ss 1, 4, 8, 32-36, 44-46
+  enacting_law:
+    act: Climate Change Act 2008
+    act_number: 2008 c. 27
+    section: Parts 1-3
+    date: '2008-11-26'
+  amendments: []
+  statutory_purpose: Sets the 2050 emissions target, five-year carbon budgets and the Climate Change Committee, and allows
+    trading schemes.
+  permitted_instruments:
+  - carbon_pricing
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  - coordination
+  authorized_activities:
+  - Net emissions must be at least 100% below 1990 levels by 2050 (s 1).
+  - Carbon budgets set by order (ss 4, 8).
+  - Climate Change Committee gives advice and reports on progress (ss 32-36).
+  - Trading schemes set by regulations (ss 44-46).
+  authorization_limits: 'Carbon budgets in tonnes of carbon dioxide equivalent: 1,950,000,000 (2023-2027), 1,725,000,000 (2028-2032),
+    965,000,000 (2033-2037) and 535,000,000 (2038-2042).'
+  decision_maker: The Secretary of State, with approval of Parliament for budgets.
+  implementing_institution_ids:
+  - uk_desnz
+  implementing_regulations:
+  - Carbon Budget Order 2011 (SI 2011/1603)
+  - Carbon Budget Order 2016 (SI 2016/785)
+  - Carbon Budget Order 2021 (SI 2021/750)
+  - Carbon Budget Order 2026 (SI 2026/695)
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and does not pay for a program.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly progress report by the Climate Change Committee, laid before Parliament (s 36).
+  legal_status: in_force_amended
+  status_note: In force. The 100% target has applied since 27 June 2019. Section 81 is not yet in force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_cca2008_text
+      location: ss 1, 4, 8, 32-36, 44-46
+    - source_id: uk_auth_cb2011_text
+      location: order
+    - source_id: uk_auth_cb2016_text
+      location: order
+    - source_id: uk_auth_cb2021_text
+      location: order
+    - source_id: uk_auth_cb2026_text
+      location: order
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_constitution_supply
+  title: Parliamentary control of public spending (supply)
+  authority_type: appropriation_authority
+  citation: Government Resources and Accounts Act 2000 (c. 20) ss 2, 5, 6, 25; Managing Public Money (April 2026) ch 2 and
+    annex 2.4
+  enacting_law:
+    act: Government Resources and Accounts Act 2000
+    act_number: 2000 c. 20
+    section: ss 2, 5, 6, 25
+    date: '2000-07-28'
+  amendments: []
+  statutory_purpose: Sets how departments use and account for money voted by Parliament. The long-standing rule is that lasting
+    new services also need their own Act.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  authorized_activities:
+  - Departments prepare resource accounts (s 5) and the Comptroller and Auditor General examines them (s 6).
+  - The Treasury must approve spending on new services.
+  - A Supply and Appropriation Act alone may support some spending, such as spending under prerogative powers for defence
+    and treaty duties.
+  authorization_limits: Without a specific Act, modest or temporary services need Treasury consent and must last no more than
+    two years, or cost no more than £2.75 million a year (Managing Public Money, box 2.6).
+  decision_maker: Parliament votes the money. HM Treasury gives consent.
+  implementing_institution_ids:
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Each year needs a new vote by Parliament.
+  reauthorization_required: false
+  reporting_oversight:
+  - Audited yearly accounts laid before the House of Commons.
+  legal_status: in_force_amended
+  status_note: In force. The rule on new services rests on an agreement of 1932 between the Treasury and the Public Accounts
+    Committee.
+  interpretation_flags:
+  - Part of this authority is convention and Treasury guidance, not an Act.
+  provenance:
+    sources:
+    - source_id: uk_auth_gra2000_text
+      location: ss 2, 5, 6, 25
+    - source_id: uk_auth_mpm_text
+      location: ch 2 and annex 2.4
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The 1932 agreement was read as described in the Treasury manual. This law does not create a specific policy
+      instrument.
+  as_of: '2026-12-27'
+- authority_id: uk_crown_estate_acts
+  title: Crown Estate Acts 1961 and 2025
+  authority_type: organic_mandate
+  citation: Crown Estate Act 1961 (c. 55) ss 1, 3, 3A, 3B; Crown Estate Act 2025 (c. 7)
+  enacting_law:
+    act: Crown Estate Act 1961
+    act_number: 1961 c. 55; 2025 c. 7
+    section: 1961 Act ss 1-3B
+    date: '1961-07-27'
+  amendments:
+  - act: Crown Estate Act 2025
+    act_number: 2025 c. 7
+    date: '2025-03-11'
+    summary: Added the power to borrow and the limit on sale of the seabed, from 11 May 2025.
+  statutory_purpose: Governs how the Crown Estate is managed, including seabed leases for offshore wind.
+  permitted_instruments:
+  - permitting_reform
+  - enabling_infrastructure
+  - supplier_development_cluster
+  financial_forms:
+  - direct_loan
+  - regulatory
+  authorized_activities:
+  - Management of the estate (s 1) and of land and leases (s 3).
+  - Power to borrow with Treasury loans or other help (s 3A).
+  - Treasury consent for lasting sale of seabed (s 3B).
+  authorization_limits: The sections read give no borrowing ceiling.
+  decision_maker: The Crown Estate Commissioners, with Treasury consent for some steps.
+  implementing_institution_ids:
+  - uk_crown_estate
+  - uk_hmt
+  - uk_crown_estate_scotland
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The estate pays its costs from its income. The Treasury may lend.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_cea1961_text
+      location: ss 1, 3, 3A, 3B
+    - source_id: uk_ukpga_2025_7_text
+      location: whole Act
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Any borrowing limit agreed with the Treasury was not checked.
+  as_of: '2026-12-27'
+- authority_id: uk_electricity_act_1989
+  title: Electricity Act 1989
+  authority_type: regulatory_authority
+  citation: Electricity Act 1989 (c. 29) ss 3A, 4, 6, 6C, 9, 10P, 11A, 25, 32-32A, 36, 37
+  enacting_law:
+    act: Electricity Act 1989
+    act_number: 1989 c. 29
+    section: Part I
+    date: '1989-07-27'
+  amendments:
+  - act: Planning and Infrastructure Act 2025
+    act_number: 2025 c. 34
+    date: '2025-12-18'
+    summary: Added the long duration storage scheme (s 10P, from 18 February 2026) and changed connection and consent rules.
+  - act: Energy Act 2023
+    act_number: 2023 c. 52
+    date: '2023-10-26'
+    summary: Set up the independent system operator and network tenders. Some changes are not yet in force.
+  statutory_purpose: Regulates generation, transmission, distribution and supply of electricity, and consents for power stations
+    and lines.
+  permitted_instruments:
+  - market_design_reform
+  - interconnection_access_rules
+  - permitting_reform
+  - demand_mandate
+  - performance_standard
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Bans unlicensed activity (s 4) and lets the Authority grant licences (s 6).
+  - Tenders for offshore and other transmission (s 6C).
+  - Scheme for long duration electricity storage (s 10P).
+  - Renewables obligation on suppliers (ss 32-32A).
+  - Consent for generating stations and overhead lines (ss 36-37).
+  - Basis for the energy company obligation on home energy efficiency (s 41B).
+  decision_maker: The Gas and Electricity Markets Authority and the Secretary of State. Scottish Ministers decide consents
+    and the renewables obligation in Scotland.
+  implementing_institution_ids:
+  - uk_ofgem
+  - uk_desnz
+  - uk_sub_scotland
+  - uk_neso
+  implementing_regulations:
+  - Renewables Obligation Order 2015 (SI 2015/1947)
+  - Electricity and Gas (Energy Company Obligation) Order 2023 (SI 2023/873)
+  geographic_scope: domestic_only
+  funding_requirements: Paid by licence holders and, through them, by customers. It is not paid from departmental budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: Part I covers Great Britain. Changes on multi-purpose interconnectors in the Energy Act 2023 are not in force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1989_29_text
+      location: ss 3A, 4, 6, 6C, 10P, 25, 32, 36, 37
+    - source_id: uk_ukpga_2025_34_text
+      location: s 26
+    - source_id: uk_auth_eco_text
+      location: preamble
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Renewables Obligation Order was seen by title and number only.
+  as_of: '2026-12-27'
+- authority_id: uk_electricity_generator_levy
+  title: Electricity generator levy
+  authority_type: tax_provision
+  citation: Finance (No. 2) Act 2023 (c. 30) Part 5 (ss 279-313)
+  enacting_law:
+    act: Finance (No. 2) Act 2023
+    act_number: 2023 c. 30
+    section: Part 5
+    date: '2023-07-11'
+  amendments:
+  - act: Taxation (Energy and Vehicles) Act 2026
+    act_number: 2026 c. 26
+    date: '2026-07-15'
+    summary: Raised the rate from 45% to 55% from 1 July 2026.
+  statutory_purpose: Taxes exceptional receipts of large low carbon electricity generators.
+  permitted_instruments: &id001
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Charges the levy on exceptional receipts (s 279).
+  - Leaves out output under contracts for difference and revenue collection contracts (s 280).
+  - Leaves out qualifying new plant (s 311A).
+  authorization_limits: The rate is 55%. The levy applies above 50,000 megawatt hours a year.
+  decision_maker: Parliament sets the rate.
+  implementing_institution_ids:
+  - uk_hmrc
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by generators to the Exchequer.
+  expiration:
+    date: '2028-03-31'
+    rule: The last qualifying period ends on 31 March 2028 (s 280).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force for periods from 1 January 2023.
+  interpretation_flags:
+  - The levy taxes receipts. It does not price carbon.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_30_text
+      location: ss 279-283, 311A
+    - source_id: uk_ukpga_2026_26_text
+      location: s 1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: No instrument category fits a tax on generation revenue. Carbon pricing is the nearest and is used as a stand-in.
+  as_of: '2026-12-27'
+- authority_id: uk_energy_act_2004
+  title: Energy Act 2004 (nuclear clean-up, offshore renewables and renewable fuels)
+  authority_type: organic_mandate
+  citation: Energy Act 2004 (c. 20) ss 1-3, 10, 21-22, 51, 84, 95, 105, 124
+  enacting_law:
+    act: Energy Act 2004
+    act_number: 2004 c. 20
+    section: Parts 1-2
+    date: '2004-07-22'
+  amendments: []
+  statutory_purpose: Sets up the Nuclear Decommissioning Authority and allows offshore renewable zones and the renewable transport
+    fuel obligation.
+  permitted_instruments:
+  - demand_mandate
+  - performance_standard
+  - enabling_infrastructure
+  financial_forms:
+  - grant
+  - regulatory
+  authorized_activities:
+  - Sets up the Nuclear Decommissioning Authority (s 1) and its functions (s 3).
+  - Government funding of the Authority (ss 21-22).
+  - Clean-up plans for offshore renewables (s 105).
+  - Renewable transport fuel obligations (s 124).
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_nda
+  - uk_desnz
+  - uk_dft
+  implementing_regulations:
+  - Renewable Transport Fuel Obligations (Sustainable Aviation Fuel) Order 2024 (SI 2024/1187)
+  geographic_scope: domestic_only
+  funding_requirements: Clean-up is paid from voted money and the income of the Authority. The fuel obligation is paid by
+    fuel suppliers, not from departmental budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Section 139 is not yet in force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_eact2004_text
+      location: ss 1-3, 21-22, 84, 95, 105, 124
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The aviation fuel order was seen by title and number only.
+  as_of: '2026-12-27'
+- authority_id: uk_energy_act_2008
+  title: Energy Act 2008
+  authority_type: regulatory_authority
+  citation: Energy Act 2008 (c. 32) ss 2-4, 17-18, 41, 45-46, 88, 100
+  enacting_law:
+    act: Energy Act 2008
+    act_number: 2008 c. 32
+    section: ss 2-4, 17-18, 41, 45-46, 88, 100
+    date: '2008-11-26'
+  amendments:
+  - act: Boiler Upgrade Scheme (Amendment to the Energy Act 2008 etc.) Regulations 2026
+    act_number: SI 2026/1121
+    date: '2026-10-21'
+    summary: Extended the heat power in s 100 to thermal storage from 22 October 2026.
+  statutory_purpose: Allows gas and carbon dioxide storage licences, feed-in tariffs, renewable heat support, smart meters
+    and nuclear clean-up funding plans.
+  permitted_instruments:
+  - production_incentive
+  - capital_grant
+  - permitting_reform
+  - performance_standard
+  financial_forms:
+  - grant
+  - regulatory
+  authorized_activities:
+  - Licences for offshore gas unloading and storage (ss 2-4).
+  - Licences for carbon dioxide storage (ss 17-18).
+  - Feed-in tariffs for small generators (s 41).
+  - Approved funding plan before a new nuclear station is built (ss 45-46).
+  - Smart meters (s 88).
+  - Renewable heat incentives, the base for the Boiler Upgrade Scheme (s 100).
+  decision_maker: The Secretary of State. The Oil and Gas Authority grants storage licences.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_nsta
+  - uk_ofgem
+  implementing_regulations:
+  - Boiler Upgrade Scheme (England and Wales) Regulations 2022
+  geographic_scope: domestic_only
+  funding_requirements: Feed-in tariffs are paid by electricity suppliers and customers. Renewable heat support is paid from
+    sums voted by Parliament.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Section 99 is not yet in force. Feed-in tariffs, smart meters and renewable heat cover Great Britain
+    only. Nuclear funding plans do not cover Scotland. The Boiler Upgrade Scheme covers England and Wales.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_eact2008_text
+      location: ss 2-4, 17-18, 41, 45-46, 88, 100
+    - source_id: uk_auth_bus2026_text
+      location: whole instrument
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_energy_act_2013
+  title: Energy Act 2013 (Contracts for Difference and Capacity Market)
+  authority_type: procurement_authority
+  citation: Energy Act 2013 (c. 32) ss 1, 6-23, 27-33, 57, 77-78, 131
+  enacting_law:
+    act: Energy Act 2013
+    act_number: 2013 c. 32
+    section: Part 2; Part 3
+    date: '2013-12-18'
+  amendments:
+  - act: Energy Prices Act 2022
+    act_number: 2022 c. 44
+    date: '2022-10-25'
+    summary: Allowed contracts for existing generators (s 6(1A)).
+  statutory_purpose: Allows long-term contracts that steady the price for low carbon power, and payments for reliable capacity.
+  permitted_instruments:
+  - price_floor_cfd
+  - long_term_offtake
+  - market_design_reform
+  - performance_standard
+  financial_forms:
+  - capacity_contract
+  - regulatory
+  authorized_activities:
+  - Regulations on contracts for difference (s 6) and choice of the contract company (s 7).
+  - Supplier obligation that pays for the contracts (s 9).
+  - Allocation rounds (ss 12-13) and cost limits (s 23).
+  - Capacity agreements and auctions (ss 27-29).
+  - Emissions limit for fossil fuel plants, at 450 g/kWh until 2044 (s 57).
+  - Sets up the Office for Nuclear Regulation (s 77).
+  authorization_limits: Section 23 lets the Secretary of State set limits on costs. The Act itself sets no sum.
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_lccc
+  - uk_neso
+  - uk_onr
+  - uk_ofgem
+  implementing_regulations:
+  - Contracts for Difference (Allocation) Regulations 2014 (SI 2014/2011)
+  - Contracts for Difference (Electricity Supplier Obligations) Regulations 2014 (SI 2014/2014)
+  - Electricity Capacity Regulations 2014 (SI 2014/2043)
+  geographic_scope: domestic_only
+  funding_requirements: Paid by licensed electricity suppliers, who pass the cost to customers. It is not paid from departmental
+    budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Contracts for difference cover the United Kingdom in law. The Capacity Market covers Great Britain.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2013_32_text
+      location: ss 1, 6-23, 27-33, 57, 77, 131
+    - source_id: uk_auth_cfdalloc_text
+      location: whole instrument
+    - source_id: uk_auth_cfdeso_text
+      location: whole instrument
+    - source_id: uk_auth_capm_text
+      location: whole instrument
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Current sums per allocation round are not in the Act.
+  as_of: '2026-12-27'
+- authority_id: uk_energy_act_2016
+  title: Energy Act 2016 (Oil and Gas Authority)
+  authority_type: organic_mandate
+  citation: Energy Act 2016 (c. 20) ss 1, 2, 8, 9, 42, 78-79
+  enacting_law:
+    act: Energy Act 2016
+    act_number: 2016 c. 20
+    section: Part 1; ss 78-79
+    date: '2016-05-12'
+  amendments: []
+  statutory_purpose: Sets up the Oil and Gas Authority as a government company and gives it functions.
+  permitted_instruments:
+  - permitting_reform
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Sets out the Oil and Gas Authority (s 1) and moves functions to it (s 2).
+  - Lists matters it must weigh (s 8).
+  - Directions by the Secretary of State (s 9).
+  - Sanction notices (s 42).
+  decision_maker: The Oil and Gas Authority and the Secretary of State.
+  implementing_institution_ids:
+  - uk_nsta
+  - uk_desnz
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by a levy on licence holders (s 13) and fees (s 12).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. A bill before Parliament would change the objectives and legal name of the body. It is not law.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_eact2016_text
+      location: ss 1, 2, 8, 9, 12, 13, 42, 78-79
+    - source_id: uk_auth_eibfact_page
+      location: factsheet on the powers of the North Sea Transition Authority
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The yearly amount of the levy is not given here.
+  as_of: '2026-12-27'
+- authority_id: uk_energy_act_2023_business_models
+  title: 'Energy Act 2023: carbon capture and hydrogen support'
+  authority_type: procurement_authority
+  citation: Energy Act 2023 (c. 52) Parts 1-3 (ss 1-142)
+  enacting_law:
+    act: Energy Act 2023
+    act_number: 2023 c. 52
+    section: Parts 1-3
+    date: '2023-10-26'
+  amendments: []
+  statutory_purpose: Allows support contracts and price regulation for carbon capture, carbon dioxide transport and storage,
+    and low carbon hydrogen.
+  permitted_instruments:
+  - price_floor_cfd
+  - long_term_offtake
+  - foak_commercial_support
+  - enabling_infrastructure
+  - market_design_reform
+  financial_forms:
+  - capacity_contract
+  - regulatory
+  authorized_activities:
+  - Licences and price control for carbon dioxide transport and storage (Part 1).
+  - Revenue support contracts (s 57) for transport and storage (ss 59-60), hydrogen transport and storage (ss 61-64), hydrogen
+    production (ss 65-66) and carbon capture (ss 67-68).
+  - Power to set a hydrogen levy (ss 69-72).
+  - Rules for hydrogen pipeline projects (Part 3).
+  decision_maker: The Secretary of State. The Gas and Electricity Markets Authority licenses transport and storage.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_ofgem
+  - uk_lccc
+  implementing_regulations:
+  - Hydrogen Production Revenue Support (Directions, Eligibility and Counterparty) Regulations 2023 (SI 2023/1419)
+  - Carbon Dioxide Transport and Storage Revenue Support (Directions and Counterparty) Regulations 2024 (SI 2024/687)
+  - Carbon Capture Revenue Support (Directions, Eligibility and Counterparty) Regulations 2024 (SI 2024/688)
+  geographic_scope: domestic_only
+  funding_requirements: The Act allows payment from voted money and, for hydrogen, from a levy on energy companies. Levy money
+    is not paid from departmental budgets.
+  reauthorization_required: false
+  reporting_oversight:
+  - Review of Part 3 as at 31 December 2040 and every five years after (s 142).
+  legal_status: in_force_amended
+  status_note: 'In force: hydrogen production contracts from 26 October 2023, and Part 1 licensing and the hydrogen levy power
+    from 26 December 2023. No regulations that charge a hydrogen levy were found. Parts 1 and 2 cover the United Kingdom.
+    Part 3 covers Great Britain.'
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: ss 1-142
+    effective_date: '2023-10-26'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The search for hydrogen levy regulations used titles only.
+  as_of: '2026-12-27'
+- authority_id: uk_energy_act_2023_system
+  title: 'Energy Act 2023: system operator, nuclear, heat networks and industry support'
+  authority_type: regulatory_authority
+  citation: Energy Act 2023 (c. 52) Parts 5-14 (ss 161-329)
+  enacting_law:
+    act: Energy Act 2023
+    act_number: 2023 c. 52
+    section: Parts 5-14
+    date: '2023-10-26'
+  amendments: []
+  statutory_purpose: Sets up the independent system operator and Great British Nuclear, and regulates heat networks, energy
+    codes, smart appliances and fuel resilience.
+  permitted_instruments:
+  - market_design_reform
+  - interconnection_access_rules
+  - performance_standard
+  - enabling_infrastructure
+  - production_incentive
+  financial_forms:
+  - grant
+  - equity
+  - regulatory
+  authorized_activities:
+  - Names the independent system operator and planner (s 162).
+  - Reform of energy codes (Part 6) and network tenders (s 203).
+  - Support payments for energy-intensive industry, paid by a levy on suppliers (ss 211-212).
+  - Heat network regulation and zones (Part 8).
+  - Smart appliances and load control (Part 9).
+  - Core fuel resilience (Part 12).
+  - 'Great British Nuclear: objects, help and directions (ss 317-329).'
+  decision_maker: The Secretary of State and the Gas and Electricity Markets Authority.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_neso
+  - uk_ofgem
+  - uk_gben
+  - uk_dbt
+  implementing_regulations:
+  - Energy-Intensive Industry Electricity Support Payments and Levy Regulations 2024 (SI 2024/409)
+  - Energy Act 2023 (Commencement No. 5, Saving Provisions) Regulations 2026 (SI 2026/846)
+  geographic_scope: domestic_only
+  funding_requirements: Help for Great British Nuclear comes from voted money. Energy-intensive industry support is paid by
+    a levy on electricity suppliers, not from departmental budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: 'Mostly in force. Not in force: ss 205-208 and 210 on multi-purpose interconnectors, and s 303 on clean-up
+    of nuclear sites. Heat network zones cover England and Wales. The parts on the system operator, codes, network tenders,
+    energy-intensive industry support, smart appliances and Great British Nuclear cover Great Britain. Heat network regulation
+    and fuel resilience cover the United Kingdom.'
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: ss 161-329
+    - source_id: uk_auth_eii_text
+      location: whole instrument
+    - source_id: uk_auth_com5_text
+      location: whole instrument
+    effective_date: '2023-10-26'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Changes after 2023 are not listed one by one.
+  as_of: '2026-12-27'
+- authority_id: uk_energy_prices_act_2022
+  title: Energy Prices Act 2022
+  authority_type: grant_authority
+  citation: Energy Prices Act 2022 (c. 44) ss 1-13, 16, 18; schs 5, 6
+  enacting_law:
+    act: Energy Prices Act 2022
+    act_number: 2022 c. 44
+    section: ss 1-24
+    date: '2022-10-25'
+  amendments:
+  - act: Energy Prices Act 2022 (Amendment) (Northern Ireland) Regulations 2026
+    act_number: SI 2026/675
+    date: '2026-06-19'
+    summary: Extended the powers of the Northern Ireland department to six years, from 20 June 2026.
+  statutory_purpose: Allowed emergency support with energy bills from October 2022.
+  permitted_instruments:
+  - price_floor_cfd
+  - market_design_reform
+  financial_forms:
+  - grant
+  - regulatory
+  authorized_activities:
+  - Domestic and non-domestic price reduction schemes (ss 1-12).
+  - General support power on energy costs (s 13).
+  - Requirement on some generators to make payments (s 16).
+  - Contracts for difference for existing generators (s 18).
+  decision_maker: The Secretary of State. The Department for the Economy in Northern Ireland holds some powers.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_sub_northern_ireland
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Money comes from sums voted by Parliament in the yearly Estimates.
+  expiration:
+    date: null
+    rule: Price reduction schemes were limited to two years from 1 October 2022, with power to extend (sch 6).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_phasing_out
+  status_note: The Act is in force. The time allowed for the main price reduction schemes has passed. Some powers go on, including
+    in Northern Ireland.
+  interpretation_flags:
+  - The use of the general power in section 13 today was not checked.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_44_text
+      location: ss 1-24; schs 5, 6
+    - source_id: uk_auth_nimisc_text
+      location: whole instrument
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Use of each remaining power was not checked.
+  as_of: '2026-12-27'
+- authority_id: uk_energy_profits_levy_act_2022
+  title: Energy profits levy
+  authority_type: tax_provision
+  citation: Energy (Oil and Gas) Profits Levy Act 2022 (c. 40) ss 1, 2, 17A
+  enacting_law:
+    act: Energy (Oil and Gas) Profits Levy Act 2022
+    act_number: 2022 c. 40
+    section: ss 1-17A
+    date: '2022-07-14'
+  amendments:
+  - act: Finance Act 2025
+    act_number: 2025 c. 8
+    date: '2025-03-20'
+    summary: Set the rate at 38% and extended the levy to 31 March 2030.
+  statutory_purpose: Taxes extra profits from oil and gas in the United Kingdom and its waters.
+  permitted_instruments: *id001
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Charges the levy (s 1).
+  - Extra allowance for spending on decarbonisation (s 2).
+  - Ends early if oil and gas prices both fall to set levels (s 17A).
+  authorization_limits: The rate is 38% from 1 November 2024. The decarbonisation allowance is 66% from 1 November 2024.
+  decision_maker: Parliament sets the rate.
+  implementing_institution_ids:
+  - uk_hmrc
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by oil and gas companies to the Exchequer.
+  expiration:
+    date: '2030-03-31'
+    rule: The levy ends on 31 March 2030, or earlier if average oil and gas prices are both at or below their 20-year averages
+      (s 17A).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force for profits since 26 May 2022.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_epl2022_text
+      location: ss 1, 2, 17A
+    - source_id: uk_ukpga_2025_8_text
+      location: ss 15-17
+    - source_id: uk_auth_fa2026_text
+      location: s 64
+    effective_date: '2022-05-26'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_environment_act_grants
+  title: Environmental and energy grant powers
+  authority_type: grant_authority
+  citation: Environmental Protection Act 1990 (c. 43) s 153; Energy Act 2023 (c. 52) ss 129, 320
+  enacting_law:
+    act: Environmental Protection Act 1990; Energy Act 2023
+    act_number: 1990 c. 43; 2023 c. 52
+    section: 1990 Act s 153; 2023 Act ss 129, 320
+    date: '1990-11-01'
+  amendments: []
+  statutory_purpose: Lets the government fund listed environmental schemes, carbon capture and hydrogen projects, and nuclear
+    projects.
+  permitted_instruments:
+  - capital_grant
+  - demonstration_funding
+  - foak_commercial_support
+  - enabling_infrastructure
+  financial_forms:
+  - grant
+  - direct_loan
+  - loan_guarantee
+  - equity
+  authorized_activities:
+  - Help for listed bodies and schemes, including schemes on vehicle emissions and energy efficiency (1990 Act s 153). The
+    list differs by nation.
+  - Help for carbon dioxide capture, transport and storage and for low carbon hydrogen (2023 Act s 129).
+  - Help for Great British Nuclear or any person for nuclear projects (2023 Act s 320).
+  decision_maker: The Secretary of State. Section 153 needs Treasury consent.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_defra
+  - uk_dft
+  - uk_gben
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Money comes from sums voted by Parliament in the yearly Estimates.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Section 129 applies from 26 October 2023. The sections read set no money ceiling.
+  interpretation_flags:
+  - This record groups two Acts that hold separate grant powers.
+  provenance:
+    sources:
+    - source_id: uk_auth_epa1990_text
+      location: s 153
+    - source_id: uk_ukpga_2023_52_text
+      location: ss 129, 320
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is for the 1990 Act. The forms of help are taken from the 2023 Act and may be narrower under
+      section 153.
+  as_of: '2026-12-27'
+- authority_id: uk_ets_order_2020
+  title: UK Emissions Trading Scheme Order 2020
+  authority_type: regulatory_authority
+  citation: Greenhouse Gas Emissions Trading Scheme Order 2020 (SI 2020/1265) arts 4, 9, 16-18, 20, 47
+  enacting_law:
+    act: Greenhouse Gas Emissions Trading Scheme Order 2020
+    act_number: SI 2020/1265
+    section: arts 4-47
+    date: '2020-11-11'
+  amendments:
+  - act: Amending order on maritime activity
+    act_number: SI 2026/392
+    date: null
+    summary: Added maritime activity from 1 July 2026.
+  statutory_purpose: Caps emissions from covered sectors and requires operators to give up allowances.
+  permitted_instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Trading period from 1 January 2021 to 31 December 2030 (art 4).
+  - Creates allowances (art 18) under a cap (art 20).
+  - Penalties for breach (art 47).
+  - Covers maritime activity from 1 July 2026.
+  authorization_limits: Covered emissions are limited by the cap in art 20. The cap figures were not copied here.
+  decision_maker: 'The UK ETS Authority: the UK government, Scottish and Welsh governments and a Northern Ireland department.'
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_environment_agency
+  - uk_sub_scotland
+  - uk_sub_wales
+  - uk_sub_northern_ireland
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Operators pay for allowances. Auction income goes to the Exchequer.
+  expiration:
+    date: '2030-12-31'
+    rule: End of the current trading period (art 4).
+  reauthorization_required: false
+  reporting_oversight:
+  - Review by 31 December 2023 and by 31 December 2028 (art 17).
+  legal_status: in_force_amended
+  status_note: In force since 12 November 2020.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_ets2020_text
+      location: arts 4, 9, 16-18, 20, 47
+    - source_id: uk_auth_cca2008_text
+      location: s 44
+    effective_date: '2020-11-12'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The amending order was read through notes in the consolidated text. The handling of auction income was not
+      read in this order.
+  as_of: '2026-12-27'
+- authority_id: uk_ev_tax_provisions
+  title: Electric vehicle tax provisions
+  authority_type: tax_provision
+  citation: Income Tax (Earnings and Pensions) Act 2003 (c. 1) s 139; Capital Allowances Act 2001 (c. 2) ss 45D, 45EA; Finance
+    Act 2023 (c. 1) s 10; Finance Act 2026 (c. 11) s 97; Taxation (Energy and Vehicles) Act 2026 (c. 26) s 3
+  enacting_law:
+    act: Income Tax (Earnings and Pensions) Act 2003 and other tax Acts
+    act_number: 2003 c. 1; 2001 c. 2; 2023 c. 1; 2026 c. 11; 2026 c. 26
+    section: sections as cited
+    date: '2003-03-06'
+  amendments: []
+  statutory_purpose: Sets lower tax for some zero-emission vehicles and charge points.
+  permitted_instruments:
+  - investment_tax_credit
+  - demand_mandate
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Company car tax percentage of 4% for zero-emission cars in 2026-27 (2003 Act s 139).
+  - Full first-year allowance for zero-emission cars and for charge points (2001 Act ss 45D, 45EA).
+  - Electric cars lost their exemption from vehicle excise duty on 1 April 2025 (Finance Act 2023 s 10).
+  - The expensive car supplement starts at £50,000 for zero-emission cars from 1 April 2026 (Finance Act 2026 s 97).
+  authorization_limits: The supplement threshold is £50,000 for zero-emission cars and £40,000 for others.
+  decision_maker: Parliament sets the rates. The Treasury may extend the first-year allowances.
+  implementing_institution_ids:
+  - uk_hmt
+  - uk_hmrc
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Cost is tax not collected. No Estimates provision pays for it.
+  expiration:
+    date: '2027-03-31'
+    rule: First-year allowances for cars and charge points end on 31 March 2027 for corporation tax and 5 April 2027 for income
+      tax, unless extended.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. A temporary £1 rate of vehicle duty for goods vehicles runs from 1 July 2026 to 30 June 2027. The
+    allowance end dates are close.
+  interpretation_flags:
+  - A first-year allowance is a deduction from profit. It is not a tax credit.
+  - A new Finance Bill is before Parliament and could change these rules.
+  provenance:
+    sources:
+    - source_id: uk_auth_itepa_text
+      location: s 139
+    - source_id: uk_auth_caa2001_text
+      location: ss 45D, 45EA, 52
+    - source_id: uk_ukpga_2023_1_text
+      location: s 10
+    - source_id: uk_auth_fa2026_text
+      location: s 97
+    - source_id: uk_ukpga_2026_26_text
+      location: s 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is for the 2003 Act.
+  as_of: '2026-12-27'
+- authority_id: uk_export_control_act_2002
+  title: Export Control Act 2002 and Export Control Order 2008
+  authority_type: export_control_authority
+  citation: Export Control Act 2002 (c. 28) ss 1-10; Export Control Order 2008 (SI 2008/3231)
+  enacting_law:
+    act: Export Control Act 2002
+    act_number: 2002 c. 28
+    section: ss 1-10
+    date: '2002-07-24'
+  amendments: []
+  statutory_purpose: Allows controls on exports, technology transfers, technical help and arms trade.
+  permitted_instruments:
+  - export_investment_controls
+  financial_forms:
+  - export_control
+  authorized_activities:
+  - Controls on goods, technology, technical help and trade (ss 1-4).
+  - Licences (s 7) and guidance on their use (s 9).
+  - The order lists controlled goods and sets offences.
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_dbt
+  - uk_ecju
+  - uk_hmrc
+  implementing_regulations:
+  - Export Control Order 2008 (SI 2008/3231)
+  geographic_scope: domestic_and_foreign
+  funding_requirements: The Act sets rules and does not pay for a program.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report to Parliament (s 10).
+  legal_status: in_force_amended
+  status_note: In force. The order was last changed in December 2026.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_eca2002_text
+      location: ss 1-10
+    - source_id: uk_auth_eco2008_text
+      location: arts 3, 26, 32
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_export_investment_guarantees_act_1991
+  title: Export and Investment Guarantees Act 1991
+  authority_type: credit_authority
+  citation: Export and Investment Guarantees Act 1991 (c. 67) ss 1-4, 6, 7, 13
+  enacting_law:
+    act: Export and Investment Guarantees Act 1991
+    act_number: 1991 c. 67
+    section: ss 1-7, 13
+    date: '1991-10-22'
+  amendments:
+  - act: Industry and Exports (Financial Assistance) Act 2026
+    act_number: 2026 c. 14
+    date: '2026-03-18'
+    summary: Replaced the limit of 82,700 million special drawing rights with £160 billion, from 18 May 2026.
+  statutory_purpose: Lets the government support exports and overseas investment through finance, guarantees and insurance.
+  permitted_instruments:
+  - export_finance_promotion
+  - loan_guarantee
+  - concessional_loan
+  financial_forms:
+  - direct_loan
+  - loan_guarantee
+  - insurance
+  authorized_activities:
+  - Help for exports (s 1).
+  - Insurance for overseas investment (s 2).
+  - Management of the portfolio (s 3).
+  - An Export Guarantees Advisory Council gives advice (s 13).
+  authorization_limits: 'Section 6(1): total commitments may not exceed £160 billion. An order may raise this by up to £15
+    billion at a time. Section 6(3): commitments under s 3 may not exceed 26,200 million special drawing rights, with up to
+    three increases of up to 2,000 million.'
+  decision_maker: The Secretary of State, acting through the Export Credits Guarantee Department, with Treasury consent.
+  implementing_institution_ids:
+  - uk_ukef
+  - uk_dbt
+  implementing_regulations: []
+  geographic_scope: domestic_and_foreign
+  funding_requirements: Premiums and interest, with voted money when needed.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report to Parliament (s 7).
+  legal_status: in_force_amended
+  status_note: In force. The new limit applies from 18 May 2026.
+  interpretation_flags:
+  - The section 6 limit is a legal ceiling. It is not a budget or a commitment.
+  provenance:
+    sources:
+    - source_id: uk_auth_eiga1991_text
+      location: ss 1-4, 6, 7, 13
+    - source_id: uk_ukpga_2026_14_text
+      location: provisions on exports
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_freeports_investment_zones
+  title: Special tax sites in freeports and investment zones
+  authority_type: tax_provision
+  citation: Finance Act 2021 (c. 26) ss 113-115; Capital Allowances Act 2001 (c. 2) ss 45O, 270BNA; Finance (No. 2) Act 2023
+    (c. 30) s 332; SI 2024/574
+  enacting_law:
+    act: Finance Act 2021
+    act_number: 2021 c. 26
+    section: ss 113-115
+    date: '2021-06-10'
+  amendments: []
+  statutory_purpose: Lets the Treasury name sites where businesses get extra tax reliefs.
+  permitted_instruments:
+  - investment_tax_credit
+  - supplier_development_cluster
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - The Treasury names special tax sites by regulations (s 113).
+  - Allowance of 100% for plant used in the sites (2001 Act s 45O).
+  - Higher allowance for buildings (2001 Act s 270BNA).
+  - Relief from stamp duty land tax (2021 Act).
+  decision_maker: The Treasury.
+  implementing_institution_ids:
+  - uk_hmt
+  - uk_hmrc
+  - uk_sub_local
+  implementing_regulations:
+  - Special Tax Sites (Applicable Sunset Date) Regulations 2024 (SI 2024/574)
+  - Separate regulations name each tax site
+  geographic_scope: domestic_only
+  funding_requirements: Cost is tax not collected. No Estimates provision pays for it.
+  expiration:
+    date: '2034-09-30'
+    rule: Reliefs end on 30 September 2031 for sites linked to English freeports and 30 September 2034 for all others.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags:
+  - A tax site relief is separate from grant funding for freeports and investment zones.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_26_text
+      location: ss 113-115
+    - source_id: uk_auth_caa2001_text
+      location: ss 45O, 270BNA
+    - source_id: uk_ukpga_2023_30_text
+      location: s 332
+    - source_id: uk_auth_sunset2024_text
+      location: whole instrument
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_gas_act_1986
+  title: Gas Act 1986
+  authority_type: regulatory_authority
+  citation: Gas Act 1986 (c. 44) ss 4AA, 5, 7, 7A, 7B, 8, 23
+  enacting_law:
+    act: Gas Act 1986
+    act_number: 1986 c. 44
+    section: Part I
+    date: '1986-07-25'
+  amendments: []
+  statutory_purpose: Regulates gas transport, shipping and supply through licences.
+  permitted_instruments:
+  - market_design_reform
+  - interconnection_access_rules
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Bans unlicensed activity (s 5).
+  - Licences for gas transporters, shippers and suppliers (ss 7-7A).
+  - Changes to licence conditions (s 23).
+  decision_maker: The Gas and Electricity Markets Authority and the Secretary of State.
+  implementing_institution_ids:
+  - uk_ofgem
+  - uk_desnz
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by licence holders and, through them, by customers. It is not paid from departmental budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force for Great Britain.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_ga1986_text
+      location: ss 4AA, 5, 7, 7A, 7B, 8, 23
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Later amendments are not listed one by one.
+  as_of: '2026-12-27'
+- authority_id: uk_gbe_act_2025
+  title: Great British Energy Act 2025
+  authority_type: equity_authority
+  citation: Great British Energy Act 2025 (c. 16) ss 1-9
+  enacting_law:
+    act: Great British Energy Act 2025
+    act_number: 2025 c. 16
+    section: ss 1-9
+    date: '2025-05-15'
+  amendments: []
+  statutory_purpose: Sets the objects and government funding of Great British Energy.
+  permitted_instruments:
+  - public_equity
+  - concessional_loan
+  - supplier_development_cluster
+  - enabling_infrastructure
+  financial_forms:
+  - equity
+  - direct_loan
+  - loan_guarantee
+  - grant
+  authorized_activities:
+  - Names the company (s 1) and limits its objects to clean energy, efficiency and supply security aims (s 3).
+  - The Secretary of State may give financial help in any form (s 4).
+  - Statement of strategic priorities (s 5) and directions (s 6).
+  authorization_limits: The Act sets no money ceiling.
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_gbe
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Money comes from sums voted by Parliament in the yearly Estimates.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly accounts (s 8).
+  - First independent review within five years (s 7).
+  legal_status: in_force
+  status_note: In force since 15 May 2025. Any funding total announced by the government is not in the Act.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_16_text
+      location: ss 1-9
+    effective_date: '2025-05-15'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_higher_education_research_act_2017
+  title: Higher Education and Research Act 2017 (UK Research and Innovation)
+  authority_type: research_authority
+  citation: Higher Education and Research Act 2017 (c. 29) Part 3 (ss 91-103)
+  enacting_law:
+    act: Higher Education and Research Act 2017
+    act_number: 2017 c. 29
+    section: Part 3
+    date: '2017-04-27'
+  amendments: []
+  statutory_purpose: Sets up UK Research and Innovation, including the research councils and Innovate UK.
+  permitted_instruments:
+  - rd_grant_mission
+  - demonstration_funding
+  financial_forms:
+  - grant
+  - direct_loan
+  - equity
+  authorized_activities:
+  - Sets up the body (s 91) and its functions (s 93).
+  - Functions of Innovate UK (s 96).
+  - Grants from the Secretary of State (s 101) and directions (s 102).
+  - Balanced funding principle, including the Haldane principle (s 103).
+  decision_maker: The body, within grants and directions from the Secretary of State.
+  implementing_institution_ids:
+  - uk_ukri
+  - uk_dbt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Grants from voted money under s 101. The Act sets no ceiling.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report and strategy (Part 3).
+  legal_status: in_force_amended
+  status_note: In force. The body started on 30 March 2018.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_hera2017_text
+      location: ss 91-103
+    - source_id: uk_auth_mog_text
+      location: arts 3-9
+    effective_date: '2018-03-30'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The forms of support used by Innovate UK were not checked against the Act.
+  as_of: '2026-12-27'
+- authority_id: uk_industrial_development_act_1982
+  title: Industrial Development Act 1982
+  authority_type: grant_authority
+  citation: Industrial Development Act 1982 (c. 52) ss 7, 8, 10, 15
+  enacting_law:
+    act: Industrial Development Act 1982
+    act_number: 1982 c. 52
+    section: ss 7-10, 15
+    date: '1982-10-28'
+  amendments:
+  - act: Industry and Exports (Financial Assistance) Act 2026
+    act_number: 2026 c. 14
+    date: '2026-03-18'
+    summary: Raised the section 8 limit from £12,000 million to £20 billion and each possible increase from £1,000 million
+      to £1.5 billion, from 18 May 2026.
+  statutory_purpose: Lets the government give financial help to industry in assisted areas (s 7) and more widely (s 8).
+  permitted_instruments:
+  - capital_grant
+  - concessional_loan
+  - loan_guarantee
+  - public_equity
+  - foak_commercial_support
+  financial_forms:
+  - grant
+  - direct_loan
+  - loan_guarantee
+  - insurance
+  - equity
+  authorized_activities:
+  - Selective help for industry in assisted areas (s 7).
+  - Selective help for industry that benefits the economy of the United Kingdom or a part of it (s 8).
+  - Forms include shares, loans, guarantees, insurance and grants.
+  - An Industrial Development Advisory Board advises on these powers (s 10).
+  authorization_limits: 'Section 8(5): the total of sums paid and guarantee liabilities may not exceed £20 billion. An order
+    may raise it up to four times, by up to £1.5 billion each time. Section 8(6) and (7): foreign currency guarantees may
+    not exceed 1,000 million special drawing rights, with up to four increases of 500 million. Section 8(8): help above £30
+    million for one project (£10 million where Scottish Ministers give it) needs a House of Commons resolution, unless it
+    is urgent.'
+  decision_maker: The Secretary of State, with Treasury consent. Scottish and Welsh Ministers hold some of the powers.
+  implementing_institution_ids:
+  - uk_dbt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Money comes from sums voted by Parliament in the yearly Estimates. The section 8 limit covers all
+    schemes under that section, not one program.
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report to Parliament (s 15).
+  legal_status: in_force_amended
+  status_note: In force. The new section 8 limits apply from 18 May 2026. Welsh amendments to ss 14 and 17 were not yet shown
+    in the text.
+  interpretation_flags:
+  - The section 8 limit is a legal ceiling. It is not a budget.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1982_52_text
+      location: ss 7, 8, 10, 15
+    - source_id: uk_ukpga_2026_14_text
+      location: s 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total help given so far against the limit was not checked.
+  as_of: '2026-12-27'
+- authority_id: uk_infrastructure_bank_act_2023
+  title: UK Infrastructure Bank Act 2023 (National Wealth Fund)
+  authority_type: equity_authority
+  citation: UK Infrastructure Bank Act 2023 (c. 10) ss 1-9
+  enacting_law:
+    act: UK Infrastructure Bank Act 2023
+    act_number: 2023 c. 10
+    section: ss 1-9
+    date: '2023-03-23'
+  amendments: []
+  statutory_purpose: Sets the objectives and government funding of the bank now called the National Wealth Fund.
+  permitted_instruments:
+  - concessional_loan
+  - loan_guarantee
+  - public_equity
+  - enabling_infrastructure
+  financial_forms:
+  - direct_loan
+  - loan_guarantee
+  - equity
+  - technical_assistance
+  authorized_activities:
+  - Objectives are to help tackle climate change and support regional and local growth (s 2).
+  - The Treasury sets strategic priorities (s 3) and may give directions (s 4).
+  - The Treasury may give financial help (s 5).
+  - The board has 5 to 14 directors (s 7).
+  authorization_limits: The Act sets no money ceiling. The framework document (May 2026) gives total financial capacity of
+    £27.8 billion, plus what is needed for the Sizewell C loan. This includes £7.7 billion of equity and up to £10 billion
+    of guarantees.
+  decision_maker: The Fund makes investment decisions. HM Treasury sets priorities.
+  implementing_institution_ids:
+  - uk_nwf
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Treasury money, borrowing from the Treasury and markets, and income.
+  reauthorization_required: false
+  reporting_oversight:
+  - Independent review within seven years, then at least every five years (s 9).
+  - Yearly report and accounts.
+  legal_status: in_force
+  status_note: In force since 23 May 2023. The Act has not been amended to use the new name.
+  interpretation_flags:
+  - Financial capacity is an administrative limit. It is not a commitment or a payment.
+  provenance:
+    sources:
+    - source_id: uk_auth_uib2023_text
+      location: ss 1-9
+    - source_id: uk_auth_nwffw_page
+      location: para 23.5
+    effective_date: '2023-05-23'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_national_audit_act_1983
+  title: National Audit Act 1983 and Budget Responsibility and National Audit Act 2011
+  authority_type: organic_mandate
+  citation: National Audit Act 1983 (c. 44) ss 6, 7; Budget Responsibility and National Audit Act 2011 (c. 4) ss 11, 16, 17,
+    20
+  enacting_law:
+    act: National Audit Act 1983
+    act_number: 1983 c. 44; 2011 c. 4
+    section: 1983 Act ss 6-7; 2011 Act Part 2
+    date: '1983-05-13'
+  amendments:
+  - act: Budget Responsibility and National Audit Act 2011
+    act_number: 2011 c. 4
+    date: '2011-03-22'
+    summary: Set up the National Audit Office in its present form, from 1 April 2012.
+  statutory_purpose: Lets the Comptroller and Auditor General examine how public bodies use their money.
+  permitted_instruments:
+  - public_data_information
+  financial_forms:
+  - none
+  authorized_activities:
+  - Studies of economy, efficiency and effectiveness (1983 Act ss 6-7).
+  - Office of Comptroller and Auditor General (2011 Act s 11), who is free to decide what to examine (s 17).
+  - National Audit Office as a body (2011 Act s 20).
+  decision_maker: The Comptroller and Auditor General.
+  implementing_institution_ids:
+  - uk_nao
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid from money voted by Parliament (2011 Act s 23).
+  reauthorization_required: false
+  reporting_oversight:
+  - Reports go to the House of Commons.
+  legal_status: in_force_amended
+  status_note: In force. Scotland, Wales and Northern Ireland have their own auditors for devolved spending.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_naa1983_text
+      location: ss 6, 7
+    - source_id: uk_auth_brna2011_text
+      location: ss 11, 16, 17, 20, 23
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_northern_ireland_energy_law
+  title: Northern Ireland energy and climate law
+  authority_type: regulatory_authority
+  citation: Electricity (Northern Ireland) Order 1992 (SI 1992/231) arts 8, 10, 39; Energy (Northern Ireland) Order 2003 (SI
+    2003/419) arts 3, 12; Climate Change Act (Northern Ireland) 2022 (c. 31) ss 1, 15; Northern Ireland Act 1998 (c. 47)
+  enacting_law:
+    act: Electricity (Northern Ireland) Order 1992 and other laws
+    act_number: SI 1992/231; SI 2003/419; 2022 c. 31; 1998 c. 47
+    section: provisions as cited
+    date: '1992-02-11'
+  amendments: []
+  statutory_purpose: Regulates energy in Northern Ireland and sets climate targets there.
+  permitted_instruments:
+  - market_design_reform
+  - performance_standard
+  - permitting_reform
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Licences for electricity (1992 Order arts 8, 10) and consent for power stations (art 39).
+  - Sets up the Northern Ireland Authority for Energy Regulation (2003 Order art 3).
+  - Net emissions at least 100% below baseline by 2050 (2022 Act s 1).
+  - At least 80% of electricity consumption from renewable sources by 2030 (2022 Act s 15).
+  decision_maker: A Northern Ireland department and the Northern Ireland energy regulator.
+  implementing_institution_ids:
+  - uk_sub_northern_ireland
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by licence holders and, through them, by customers. It is not paid from departmental budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Energy is largely devolved in Northern Ireland. Nuclear energy is listed among matters kept for the
+    UK level.
+  interpretation_flags:
+  - This record groups four laws.
+  provenance:
+    sources:
+    - source_id: uk_auth_niord_text
+      location: arts 8, 10, 39
+    - source_id: uk_energy_ni_order_2003_page
+      location: arts 3, 12
+    - source_id: uk_auth_niclimate_text
+      location: ss 1, 15
+    - source_id: uk_auth_nia1998_text
+      location: schs 2-3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (devolved administrations and local government)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is for the 1992 Order. The name of the regulator is the one used in the 2003 Order.
+  as_of: '2026-12-27'
+- authority_id: uk_nsi_act_2021
+  title: National Security and Investment Act 2021
+  authority_type: investment_screening_authority
+  citation: National Security and Investment Act 2021 (c. 25) ss 1-41, 61
+  enacting_law:
+    act: National Security and Investment Act 2021
+    act_number: 2021 c. 25
+    section: ss 1-61
+    date: '2021-04-29'
+  amendments: []
+  statutory_purpose: Lets the government review, and block or set terms on, deals that may harm national security.
+  permitted_instruments:
+  - export_investment_controls
+  financial_forms:
+  - investment_screening
+  authorized_activities:
+  - Call-in of deals (s 1).
+  - Notice before closing for listed sectors (ss 6, 14).
+  - Final orders that block, undo or set terms (s 26).
+  - Financial help linked to an order, with Treasury consent (s 30).
+  authorization_limits: Notice is required when a holding passes 25%, 50% or 75% (s 8). A first review lasts 30 working days
+    and can be extended by 45 (s 23). The highest penalty for a business is 5% of worldwide turnover or £10 million, whichever
+    is more (s 41). Help totalling £100 million or more in a year must be reported to Parliament (s 30).
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_isu
+  - uk_dbt
+  implementing_regulations:
+  - Notifiable Acquisition Regulations 2021 (SI 2021/1264)
+  geographic_scope: domestic_and_foreign
+  funding_requirements: The Act sets rules and does not pay for a program.
+  eligibility: 'Seventeen sectors need notice: advanced materials; advanced robotics; artificial intelligence; civil nuclear;
+    communications; computing hardware; critical suppliers to government; cryptographic authentication; data infrastructure;
+    defence; energy; military and dual-use; quantum technologies; satellite and space technologies; suppliers to the emergency
+    services; synthetic biology; transport.'
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly report to Parliament (s 61).
+  legal_status: in_force_amended
+  status_note: In force since 4 January 2022. The law still lists 17 sectors.
+  interpretation_flags:
+  - The government has consulted on changes to the sector list. No change was in the law text read.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_25_text
+      location: ss 1-41, 61
+    - source_id: uk_auth_nsiregs_text
+      location: schs 1-17
+    - source_id: uk_auth_mog_text
+      location: arts 3-9
+    effective_date: '2022-01-04'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_nuclear_energy_financing_act_2022
+  title: Nuclear Energy (Financing) Act 2022
+  authority_type: regulatory_authority
+  citation: Nuclear Energy (Financing) Act 2022 (c. 15) ss 2, 6-10, 15-19, 40
+  enacting_law:
+    act: Nuclear Energy (Financing) Act 2022
+    act_number: 2022 c. 15
+    section: Parts 1-3
+    date: '2022-03-31'
+  amendments: []
+  statutory_purpose: Lets a nuclear company earn a regulated return during building and running of a new station (regulated
+    asset base model).
+  permitted_instruments:
+  - price_floor_cfd
+  - market_design_reform
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  - capacity_contract
+  authorized_activities:
+  - Names a nuclear company for the model (s 2).
+  - Changes the generation licence of the company (s 6).
+  - Revenue collection contracts and an obligation on electricity suppliers (ss 15-19).
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_ofgem
+  - uk_lccc
+  - uk_sizewell_c
+  implementing_regulations:
+  - Nuclear Regulated Asset Base Model (Revenue Collection) Regulations 2023 (SI 2023/254)
+  geographic_scope: domestic_only
+  funding_requirements: Paid by licensed electricity suppliers, who pass the cost to customers. It is not paid from departmental
+    budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force, mostly from 1 June 2022. The model covers Great Britain. The Act sets no money ceiling.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_15_text
+      location: ss 2, 6-10, 15-19, 40
+    - source_id: uk_auth_rab_text
+      location: whole instrument
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_nuclear_installations_act_1965
+  title: Nuclear Installations Act 1965
+  authority_type: regulatory_authority
+  citation: Nuclear Installations Act 1965 (c. 57) ss 1, 3, 16, 18, 19
+  enacting_law:
+    act: Nuclear Installations Act 1965
+    act_number: 1965 c. 57
+    section: ss 1-19
+    date: '1965-08-05'
+  amendments:
+  - act: Energy Act 2023
+    act_number: 2023 c. 52
+    date: '2023-10-26'
+    summary: Section 305 gives effect to the Convention on Supplementary Compensation. The changed text shows from 1 January
+      2026.
+  statutory_purpose: Requires a licence for nuclear sites and sets who pays for nuclear damage.
+  permitted_instruments:
+  - performance_standard
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Bans running a nuclear installation without a site licence (s 1).
+  - Grant of site licences (s 3).
+  - Limits on operator liability (s 16) and duty to hold cover (s 19).
+  authorization_limits: 'Section 16(1): liability per event is capped at the sterling equivalent of 70 million or 160 million
+    euros for prescribed sites, 80 million euros for certain carriage of nuclear matter, and 1,200 million euros in any other
+    case.'
+  decision_maker: The appropriate national authority. In Great Britain this is the Office for Nuclear Regulation.
+  implementing_institution_ids:
+  - uk_onr
+  - uk_desnz
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Licence holders must hold cover for their liability.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. A fusion facility does not need a nuclear site licence (Energy Act 2023 s 156).
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_nia65_text
+      location: ss 1, 3, 16, 18, 19
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The conditions for each cap are shortened here.
+  as_of: '2026-12-27'
+- authority_id: uk_oil_stocking_order_2012
+  title: Oil Stocking Order 2012
+  authority_type: stockpile_authority
+  citation: Oil Stocking Order 2012 (SI 2012/2862), made under the Energy Act 1976 (c. 76) s 6
+  enacting_law:
+    act: Oil Stocking Order 2012
+    act_number: SI 2012/2862
+    section: arts 3-16
+    date: '2012-11-12'
+  amendments: []
+  statutory_purpose: Requires large oil suppliers to hold emergency stocks.
+  permitted_instruments:
+  - strategic_stockpile
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Directions to hold crude oil and fuel stocks (arts 3-5).
+  - Stocks may be held by others under approved arrangements (art 12).
+  - The 1976 Act also allows control of fuel supply and use (ss 1-2).
+  authorization_limits: The order covers substantial suppliers, meaning more than 50,000 tonnes (art 16).
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_desnz
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Suppliers hold and pay for the stocks. The government does not own them.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force since 31 December 2012.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_oil_stocking_order_text
+      location: arts 3-5, 12, 16
+    - source_id: uk_auth_ea1976_text
+      location: ss 1, 2, 6
+    effective_date: '2012-12-31'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_petroleum_act_1998
+  title: Petroleum Act 1998
+  authority_type: regulatory_authority
+  citation: Petroleum Act 1998 (c. 17) ss 2, 3, 4A, 9A, 29, 34, 45A
+  enacting_law:
+    act: Petroleum Act 1998
+    act_number: 1998 c. 17
+    section: Parts 1, 1A, 4
+    date: '1998-06-11'
+  amendments:
+  - act: Energy Act 2016
+    act_number: 2016 c. 20
+    date: '2016-05-12'
+    summary: Moved licensing to the Oil and Gas Authority.
+  statutory_purpose: Vests petroleum rights in the Crown and regulates licences and the clean-up of offshore sites.
+  permitted_instruments:
+  - permitting_reform
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Rights to petroleum belong to the Crown (s 2).
+  - Licences to search and bore for petroleum (s 3).
+  - Safeguards for onshore hydraulic fracturing (s 4A).
+  - Main objective of making the most of economic recovery (s 9A).
+  - Plans to abandon offshore installations (s 29).
+  decision_maker: The Oil and Gas Authority for licences. The Secretary of State for abandonment plans.
+  implementing_institution_ids:
+  - uk_nsta
+  - uk_desnz
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Licence holders pay fees and clean-up costs.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. A bill before Parliament would end new oil and gas exploration licences. It is not law.
+  interpretation_flags:
+  - The Energy Independence Bill is a proposal and has not changed this Act.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1998_17_text
+      location: ss 2, 3, 4A, 9A, 29, 34, 45A
+    - source_id: uk_auth_eibfact_page
+      location: North Sea factsheets
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_planning_act_2008
+  title: Planning Act 2008 (nationally significant infrastructure projects)
+  authority_type: regulatory_authority
+  citation: Planning Act 2008 (c. 29) ss 14, 15, 31, 35, 103-105, 114
+  enacting_law:
+    act: Planning Act 2008
+    act_number: 2008 c. 29
+    section: Parts 3-7
+    date: '2008-11-26'
+  amendments:
+  - act: Planning and Infrastructure Act 2025
+    act_number: 2025 c. 34
+    date: '2025-12-18'
+    summary: Changed steps before and during applications.
+  statutory_purpose: Gives one consent route for large infrastructure projects.
+  permitted_instruments:
+  - permitting_reform
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Lists the projects covered (s 14), with size limits for power stations (s 15).
+  - Requires development consent (s 31).
+  - Lets the Secretary of State bring in other projects (s 35).
+  - Decisions with or against a national policy statement (ss 103-105).
+  authorization_limits: 'Power stations covered (s 15): in England above 100 MW for wind and solar and above 50 MW for other
+    onshore plant; offshore above 100 MW; in Wales above 350 MW, not counting onshore wind.'
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_planning_inspectorate
+  - uk_desnz
+  - uk_mhclg
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Applicants pay fees.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The regime mainly covers England and Wales. The size limits shown apply from 31 December 2025.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_pla2008_text
+      location: ss 14, 15, 31, 35, 103-105, 114
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Special cases in section 15 are shortened here.
+  as_of: '2026-12-27'
+- authority_id: uk_planning_infrastructure_act_2025
+  title: Planning and Infrastructure Act 2025
+  authority_type: regulatory_authority
+  citation: Planning and Infrastructure Act 2025 (c. 34) ss 1-30, 49-50, 54, 58
+  enacting_law:
+    act: Planning and Infrastructure Act 2025
+    act_number: 2025 c. 34
+    section: ss 1-58
+    date: '2025-12-18'
+  amendments: []
+  statutory_purpose: Speeds up planning for large projects, grid connections and electricity networks.
+  permitted_instruments:
+  - permitting_reform
+  - interconnection_access_rules
+  - enabling_infrastructure
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Changes to large project consents (ss 1-13).
+  - Reform of the grid connection queue (ss 14-18).
+  - Changes to electricity consents in Scotland and elsewhere (ss 19-25).
+  - Long duration storage scheme (s 26).
+  - Benefits for homes near new transmission lines (s 27).
+  - Charge points on streets (s 49).
+  - Spatial development strategies (s 58).
+  decision_maker: The Secretary of State, Scottish Ministers and the Gas and Electricity Markets Authority.
+  implementing_institution_ids:
+  - uk_mhclg
+  - uk_desnz
+  - uk_ofgem
+  - uk_neso
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Bill discounts for homes near lines are paid through electricity suppliers. They are not paid from
+    departmental budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force in stages. Grid connection powers since 18 December 2025, storage and policy statement reviews since
+    18 February 2026, street charge points since 13 March 2026, power to take a project out of the consent route since 24
+    July 2026, planning delegation since 31 October 2026 and spatial strategies since 26 November 2026. Sections 12 and 50
+    are not in force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: ss 1-30, 49-50, 54, 58
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The funding of bill discounts was not read in the scheme rules. Extent varies by section.
+  as_of: '2026-12-27'
+- authority_id: uk_procurement_act_2023
+  title: Procurement Act 2023
+  authority_type: procurement_authority
+  citation: Procurement Act 2023 (c. 54) ss 2, 12 and schs 1-2
+  enacting_law:
+    act: Procurement Act 2023
+    act_number: 2023 c. 54
+    section: whole Act
+    date: '2023-10-26'
+  amendments: []
+  statutory_purpose: Sets how public bodies buy goods, services and works.
+  permitted_instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  authorized_activities:
+  - Aims for each purchase, including value for money and public benefit (s 12).
+  - Regard to the national procurement policy statement (s 13).
+  - Thresholds above which the full rules apply (sch 1).
+  authorization_limits: 'Thresholds from 1 January 2026, with VAT: works £5,193,000; goods and services £135,018 for central
+    government and £207,720 for other bodies; utilities £415,440.'
+  decision_maker: Each contracting authority. A Minister of the Crown sets the policy statement and thresholds.
+  implementing_institution_ids:
+  - uk_no10_cabinet_office
+  - uk_sub_wales
+  implementing_regulations:
+  - Procurement Regulations 2024 (SI 2024/692)
+  - Threshold amendment regulations (SI 2025/1200)
+  geographic_scope: domestic_only
+  funding_requirements: Each buyer pays from its own budget.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force since 24 February 2025. Devolved Scottish bodies have their own rules. The Advanced Research and Invention
+    Agency is left out.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_pa2023_text
+      location: ss 2, 12; sch 1
+    effective_date: '2025-02-24'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The regulations were seen by title and number only.
+  as_of: '2026-12-27'
+- authority_id: uk_public_charge_point_regs_2023
+  title: Public Charge Point Regulations 2023
+  authority_type: regulatory_authority
+  citation: Public Charge Point Regulations 2023 (SI 2023/1168)
+  enacting_law:
+    act: Public Charge Point Regulations 2023
+    act_number: SI 2023/1168
+    section: whole instrument
+    date: '2023-11-02'
+  amendments: []
+  statutory_purpose: Sets service rules for operators of public electric vehicle charge points.
+  permitted_instruments:
+  - performance_standard
+  - public_data_information
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Contactless payment at charge points of 8 kW and above, within one year.
+  - Payment through a roaming provider, within two years.
+  - Rapid charge points must be reliable 99% of the time on average over a year.
+  - Open data and prices shown in pence per kilowatt hour.
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_dft
+  - uk_ozev
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Operators pay the cost of meeting the rules.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: In force since 24 November 2023.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_pcp2023_text
+      location: whole instrument
+    - source_id: uk_auth_aeva2018_text
+      location: ss 9-18
+    effective_date: '2023-11-24'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_rd_tax_relief
+  title: Research and development expenditure credit
+  authority_type: tax_provision
+  citation: Corporation Tax Act 2009 (c. 4) Part 13 ch 1A (ss 1042A-1042O)
+  enacting_law:
+    act: Corporation Tax Act 2009
+    act_number: 2009 c. 4
+    section: Part 13 ch 1A
+    date: '2009-03-26'
+  amendments: []
+  statutory_purpose: Gives companies a tax credit for spending on research and development.
+  permitted_instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  authorized_activities:
+  - Merged credit for research and development spending.
+  - The Treasury may change the rate by regulations.
+  authorization_limits: The rate is 20% of qualifying spending, or 49% for a ring fence trade (s 1042G).
+  decision_maker: Parliament sets the scheme. The Treasury may change the rate.
+  implementing_institution_ids:
+  - uk_hmrc
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Cost is tax not collected or credit paid. No single program budget caps it.
+  eligibility: Companies that pay corporation tax.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force in this form since 1 April 2024.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_cta2009_text
+      location: ss 1042A-1042O
+    effective_date: '2024-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The separate support for small companies with heavy research spending was not read.
+  as_of: '2026-12-27'
+- authority_id: uk_saf_act_2026
+  title: Sustainable Aviation Fuel Act 2026
+  authority_type: regulatory_authority
+  citation: Sustainable Aviation Fuel Act 2026 (c. 9) ss 1, 4, 6
+  enacting_law:
+    act: Sustainable Aviation Fuel Act 2026
+    act_number: 2026 c. 9
+    section: whole Act
+    date: '2026-03-05'
+  amendments: []
+  statutory_purpose: Supports the making of sustainable aviation fuel in the United Kingdom through contracts that guarantee
+    revenue.
+  permitted_instruments:
+  - price_floor_cfd
+  financial_forms:
+  - capacity_contract
+  - regulatory
+  authorized_activities:
+  - Direct a designated counterparty to offer contracts that pay the difference between a strike price and a market reference
+    price (s 1).
+  - Regulations for a levy on suppliers of aviation fuel (s 6).
+  authorization_limits: The sections read set no money ceiling.
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_dft
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: The Act allows a levy on aviation fuel suppliers to meet the cost of the contracts.
+  expiration:
+    date: '2036-03-04'
+    rule: No direction to offer a contract may be given more than 10 years after the Act was passed. Regulations can extend
+      this by up to 5 years at a time (s 1(7) and (8)).
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: Section 1 has been in force since 5 May 2026. The start of the levy section was not checked.
+  interpretation_flags:
+  - The expiry date is worked out from the 10-year period in the Act.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_9_text
+      location: ss 1, 4 and 6
+    effective_date: '2026-03-05'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Act names the Secretary of State. That this is the Secretary of State for Transport is a reading of who
+      runs the program.
+  as_of: '2026-12-27'
+- authority_id: uk_science_technology_act_1965
+  title: Science and Technology Act 1965
+  authority_type: research_authority
+  citation: Science and Technology Act 1965 (c. 4) s 5
+  enacting_law:
+    act: Science and Technology Act 1965
+    act_number: 1965 c. 4
+    section: s 5
+    date: '1965-03-23'
+  amendments:
+  - act: Higher Education and Research Act 2017
+    act_number: 2017 c. 29
+    date: '2017-04-27'
+    summary: Added the detail on grants and loans in s 5(1ZA) to (1ZC).
+  statutory_purpose: Lets ministers pay for scientific research and for spreading and applying its results.
+  permitted_instruments:
+  - rd_grant_mission
+  - demonstration_funding
+  - public_data_information
+  financial_forms:
+  - grant
+  - direct_loan
+  - technical_assistance
+  authorized_activities:
+  - Carry on or support scientific research, spread its results and further its practical application (s 5(1)).
+  - Make grants or loans on conditions, including repayment (s 5(1ZA) to (1ZC)).
+  decision_maker: The Secretary of State, with Treasury consent. Scottish and Welsh Ministers hold matching powers.
+  implementing_institution_ids:
+  - uk_desnz
+  - uk_dbt
+  - uk_dft
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Money comes from sums voted by Parliament in the yearly Estimates.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The section sets no money ceiling.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_sta1965_text
+      location: s 5
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_scotland_act_1998
+  title: Scotland Act 1998
+  authority_type: organic_mandate
+  citation: Scotland Act 1998 (c. 46) ss 28-30, 67A, 90B and sch 5
+  enacting_law:
+    act: Scotland Act 1998
+    act_number: 1998 c. 46
+    section: ss 28-30, 67A, 90B; sch 5
+    date: '1998-11-19'
+  amendments:
+  - act: Scotland Act 2016
+    act_number: 2016 c. 11
+    date: '2016-03-23'
+    summary: Added devolved powers, including on the Crown Estate.
+  - act: Order on capital borrowing
+    act_number: SI 2026/713
+    date: null
+    summary: Set the present capital borrowing limit from 30 June 2026.
+  statutory_purpose: Sets up the Scottish Parliament and lists matters kept for the UK Parliament.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  authorized_activities:
+  - Law-making by the Scottish Parliament (ss 28-29).
+  - Lists reserved matters, including electricity, in sch 5 head D.
+  - Capital borrowing by Scottish Ministers (s 67A).
+  - Transfer of Crown Estate functions in Scotland (s 90B).
+  authorization_limits: Capital borrowing may not exceed £3,274.527 million (s 67A).
+  decision_maker: The Scottish Parliament and Scottish Ministers, within the limits of the Act.
+  implementing_institution_ids:
+  - uk_sub_scotland
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Block grant from the UK Parliament, devolved taxes and borrowing.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Electricity is reserved, but Scottish Ministers hold some powers handed to them under other Acts.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_sa1998_text
+      location: ss 28-30, 67A, 90B; sch 5
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (devolved administrations and local government)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: This law does not create a specific policy instrument.
+  as_of: '2026-12-27'
+- authority_id: uk_steel_industry_act_2025
+  title: Steel Industry (Special Measures) Act 2025 and Steel Industry (Nationalisation) Act 2026
+  authority_type: equity_authority
+  citation: Steel Industry (Special Measures) Act 2025 (c. 13) ss 2-8; Steel Industry (Nationalisation) Act 2026 (c. 27) ss
+    2, 4, 15, 52, 58-60
+  enacting_law:
+    act: Steel Industry (Special Measures) Act 2025; Steel Industry (Nationalisation) Act 2026
+    act_number: 2025 c. 13; 2026 c. 27
+    section: 2025 Act ss 2-8; 2026 Act ss 2-60
+    date: '2025-04-12'
+  amendments: []
+  statutory_purpose: Lets the government direct steel assets in England and take steel companies into public ownership.
+  permitted_instruments:
+  - public_equity
+  - capital_grant
+  - concessional_loan
+  financial_forms:
+  - equity
+  - grant
+  - direct_loan
+  - loan_guarantee
+  - regulatory
+  authorized_activities:
+  - Notices that control the use of steel assets in England (2025 Act ss 2-8).
+  - Transfer of shares or property to public ownership in the public interest (2026 Act ss 2, 4, 15).
+  - Compensation (2026 Act s 52).
+  - Financial help in any form (2026 Act s 58).
+  authorization_limits: The 2026 Act sets no money ceiling for help under s 58.
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_dbt
+  implementing_regulations:
+  - British Steel Limited Property Transfer Regulations 2026 (SI 2026/832)
+  - Modification of the Law (British Steel Limited Property Transfer) Regulations 2026 (SI 2026/833)
+  geographic_scope: domestic_only
+  funding_requirements: Money comes from sums voted by Parliament in the yearly Estimates.
+  expiration:
+    date: '2028-07-14'
+    rule: Transfer powers in the 2026 Act last two years beginning with 15 July 2026, the day it was passed, and can be extended
+      (s 3).
+  reauthorization_required: false
+  reporting_oversight:
+  - Yearly reports to the House of Commons (2026 Act s 59).
+  legal_status: in_force_amended
+  status_note: Both Acts are in force. The 2026 Act will repeal the 2025 Act (s 60), but that section has not been started.
+    On 16 July 2026 regulations moved the property, rights and liabilities of British Steel Limited, with some exceptions,
+    to SPV 2026 Limited, a company wholly owned by the Secretary of State.
+  interpretation_flags:
+  - The expiry date is worked out from the two-year period in the Act.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_13_text
+      location: ss 2-8
+    - source_id: uk_ukpga_2026_27_text
+      location: ss 2-4, 15, 52, 58-60
+    - source_id: uk_auth_bslmod_text
+      location: whole instrument
+    - source_id: uk_auth_bsltransfer_text
+      location: regs 1-3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is for the 2025 Act, which covers England and Wales. The 2026 Act covers the United Kingdom.
+  as_of: '2026-12-27'
+- authority_id: uk_subsidy_control_act_2022
+  title: Subsidy Control Act 2022
+  authority_type: regulatory_authority
+  citation: Subsidy Control Act 2022 (c. 23) ss 9-70 and schs 1-2; SI 2022/1246
+  enacting_law:
+    act: Subsidy Control Act 2022
+    act_number: 2022 c. 23
+    section: ss 1-70; schs 1-2
+    date: '2022-04-28'
+  amendments:
+  - act: Amending regulations
+    act_number: SI 2025/845
+    date: null
+    summary: Raised the threshold for subsidies of particular interest to £25 million, from 4 August 2025.
+  statutory_purpose: Sets the rules that public bodies must follow when they give subsidies.
+  permitted_instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Principles that each subsidy must meet (sch 1), with extra ones for energy and environment (sch 2).
+  - Bans on export and domestic content subsidies (ss 16-17), with exceptions.
+  - Limits on relocation (s 18) and rescue subsidies (ss 19-20).
+  - Public database (s 33).
+  - Advice by the Subsidy Advice Unit of the Competition and Markets Authority (ss 52-68).
+  - Review by the Competition Appeal Tribunal (s 70).
+  authorization_limits: Minimal financial assistance is up to £315,000 over three financial years (s 36). Support for services
+    of public economic interest is up to £725,000 (s 38). A report from the Authority is required above £25 million, or above
+    £5 million in a sensitive sector if the single subsidy is above £1 million. It may be asked for above £5 million. Awards
+    above £100,000 under a scheme go on the database (s 33).
+  decision_maker: Each public body decides on its own subsidies.
+  implementing_institution_ids:
+  - uk_dbt
+  implementing_regulations:
+  - Subsidies and Schemes of Interest or Particular Interest Regulations 2022 (SI 2022/1246)
+  geographic_scope: domestic_only
+  funding_requirements: The Act sets rules and does not pay for a program.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force since 4 January 2023.
+  interpretation_flags:
+  - The Act limits how support is given. It gives no power to spend.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_23_text
+      location: ss 16-70; schs 1-2
+    - source_id: uk_auth_ssopi_text
+      location: whole instrument
+    effective_date: '2023-01-04'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The amending regulations were read through the consolidated text.
+  as_of: '2026-12-27'
+- authority_id: uk_supply_appropriation_acts
+  title: Supply and Appropriation Acts
+  authority_type: appropriation_authority
+  citation: Supply and Appropriation (Main Estimates) Act 2026 (c. 25) ss 1-6 and schedules; Supply and Appropriation (Anticipation
+    and Adjustments) Act 2026 (c. 10)
+  enacting_law:
+    act: Supply and Appropriation (Main Estimates) Act 2026
+    act_number: 2026 c. 25
+    section: ss 1-6
+    date: '2026-07-15'
+  amendments: []
+  statutory_purpose: Authorises the resources and cash that departments may use in the year to 31 March 2027.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  authorized_activities:
+  - Authorises use of resources for 2026-27 (s 1).
+  - Authorises issue of cash from the Consolidated Fund (s 2).
+  - Appropriates totals to the Estimates listed in the schedules (ss 3-4).
+  authorization_limits: Section 1 adds £634,484,239,000 of resources for 2026-27 (current £527,294,965,000 and capital £107,189,274,000).
+    Section 2 adds cash of £514,775,453,000. Totals appropriated are resources of £1,154,943,006,000 (s 3) and cash of £936,824,189,000
+    (s 4).
+  decision_maker: Parliament, on Estimates presented by HM Treasury.
+  implementing_institution_ids:
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: This is the vote itself.
+  expiration:
+    date: '2027-03-31'
+    rule: The amounts are for the financial year 2026-27. A new Act is needed each year.
+  reauthorization_required: true
+  reporting_oversight: []
+  legal_status: in_force
+  status_note: Passed on 15 July 2026, with effect from 1 April 2026 (s 6). Supplementary Estimates for the year can change
+    the totals.
+  interpretation_flags:
+  - An Estimates provision is a limit on spending. It is not a payment.
+  provenance:
+    sources:
+    - source_id: uk_auth_saa2026_text
+      location: ss 1-6
+    effective_date: '2026-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The earlier 2026 Act was seen by title and number only. This law does not create a specific policy instrument.
+  as_of: '2026-12-27'
+- authority_id: uk_town_country_planning
+  title: Town and Country Planning Act 1990
+  authority_type: regulatory_authority
+  citation: Town and Country Planning Act 1990 (c. 8) ss 57, 59, 62A, 70, 77, 106
+  enacting_law:
+    act: Town and Country Planning Act 1990
+    act_number: 1990 c. 8
+    section: Part III
+    date: '1990-05-24'
+  amendments: []
+  statutory_purpose: Requires planning permission for development in England and Wales.
+  permitted_instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Planning permission is required (s 57).
+  - Development orders give general permission (s 59).
+  - Decisions by local planning authorities (s 70) or by the Secretary of State on call-in (s 77).
+  - Planning obligations agreed with developers (s 106).
+  decision_maker: Local planning authorities, the Secretary of State and Welsh Ministers.
+  implementing_institution_ids:
+  - uk_sub_local
+  - uk_mhclg
+  - uk_planning_inspectorate
+  - uk_sub_wales
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Applicants pay fees.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force in England and Wales. Scotland and Northern Ireland have their own planning laws. Some 2026 changes
+    were not yet shown in the text.
+  interpretation_flags:
+  - The Act also covers Wales. The place label shows England because no label fits both.
+  provenance:
+    sources:
+    - source_id: uk_auth_tcpa1990_text
+      location: ss 57, 59, 62A, 70, 77, 106
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: England and Wales
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-27'
+- authority_id: uk_trade_act_2021_remedies
+  title: Trade remedies and tariffs (Taxation (Cross-border Trade) Act 2018 and Trade Act 2021)
+  authority_type: trade_authority
+  citation: Taxation (Cross-border Trade) Act 2018 (c. 22) ss 8, 9, 11, 13-15 and schs 4-5A; Trade Act 2021 (c. 10) ss 2,
+    5-6
+  enacting_law:
+    act: Taxation (Cross-border Trade) Act 2018; Trade Act 2021
+    act_number: 2018 c. 22; 2021 c. 10
+    section: 2018 Act ss 8-15; 2021 Act ss 2, 6
+    date: '2018-09-13'
+  amendments:
+  - act: Finance (No. 2) Act 2023
+    act_number: 2023 c. 30
+    date: '2023-07-11'
+    summary: Changed how trade remedy advice and decisions work (sch 19).
+  - act: Finance Act 2026
+    act_number: 2026 c. 11
+    date: '2026-03-18'
+    summary: Sections 110-111 would let the Secretary of State direct the Authority to start investigations. Not yet in force.
+  statutory_purpose: Sets import duty and allows extra duties against dumping, subsidies and import surges.
+  permitted_instruments:
+  - import_tariff_or_restriction
+  - trade_remedy
+  financial_forms:
+  - trade_measure
+  authorized_activities:
+  - Customs tariff (2018 Act s 8).
+  - Dumping and subsidy duties (s 13, sch 4) and safeguards (sch 5).
+  - Trade Remedies Authority investigates and advises (2021 Act).
+  - Extra duty in an international dispute (2018 Act s 15).
+  decision_maker: The Treasury sets the tariff. The Secretary of State decides on trade remedies after advice from the Authority.
+  implementing_institution_ids:
+  - uk_tra
+  - uk_dbt
+  - uk_hmt
+  - uk_hmrc
+  implementing_regulations:
+  - Trade remedies regulations (SI 2019/450)
+  geographic_scope: domestic_and_foreign
+  funding_requirements: Importers pay the duty to the Exchequer.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. Sections 8-11 of the Trade Act 2021 and ss 110-111 of the Finance Act 2026 are not yet in force.
+  interpretation_flags:
+  - This record groups two Acts.
+  provenance:
+    sources:
+    - source_id: uk_auth_tctb2018_text
+      location: ss 8-15; schs 4-5A
+    - source_id: uk_ukpga_2021_10_text
+      location: ss 2, 6, 8-11
+    - source_id: uk_auth_fa2026_text
+      location: ss 110-111
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is for the 2018 Act.
+  as_of: '2026-12-27'
+- authority_id: uk_utilities_energy_acts
+  title: Utilities Act 2000 and Energy Acts 2010 and 2011
+  authority_type: regulatory_authority
+  citation: Utilities Act 2000 (c. 27) ss 1, 5A; Energy Act 2010 (c. 27) ss 9, 18; Energy Act 2011 (c. 16) s 82
+  enacting_law:
+    act: Utilities Act 2000; Energy Act 2010; Energy Act 2011
+    act_number: 2000 c. 27; 2010 c. 27; 2011 c. 16
+    section: 2000 Act ss 1, 5A; 2010 Act ss 9, 18; 2011 Act s 82
+    date: '2000-07-28'
+  amendments: []
+  statutory_purpose: Sets up the energy regulator and allows schemes that cut energy bills for poorer homes.
+  permitted_instruments:
+  - market_design_reform
+  - performance_standard
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Sets up the Gas and Electricity Markets Authority (2000 Act s 1).
+  - Schemes to reduce fuel poverty, the base for the Warm Home Discount (2010 Act s 9).
+  - Access to upstream petroleum infrastructure (2011 Act s 82).
+  decision_maker: The Secretary of State and the Gas and Electricity Markets Authority.
+  implementing_institution_ids:
+  - uk_ofgem
+  - uk_desnz
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Bill support under the 2010 Act is paid by energy suppliers and passed to customers. It is not paid
+    from departmental budgets.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The 2000 and 2010 Act sections cover Great Britain. Section 82 of the 2011 Act also reaches beyond
+    Great Britain. Sections 109, 110 and 117 of the 2011 Act are not yet in force.
+  interpretation_flags:
+  - This record groups three Acts.
+  provenance:
+    sources:
+    - source_id: uk_auth_ua2000_text
+      location: ss 1, 5A
+    - source_id: uk_auth_eact2010_text
+      location: ss 9, 18
+    - source_id: uk_auth_eact2011_text
+      location: s 82
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is for the 2000 Act.
+  as_of: '2026-12-27'
+- authority_id: uk_vat_energy_saving_relief
+  title: VAT zero rate for energy-saving materials
+  authority_type: tax_provision
+  citation: Value Added Tax Act 1994 (c. 23) sch 8 group 23; sch 7A group 2
+  enacting_law:
+    act: Value Added Tax Act 1994
+    act_number: 1994 c. 23
+    section: sch 8 group 23; sch 7A group 2
+    date: '1994-07-05'
+  amendments: []
+  statutory_purpose: Removes VAT on fitting energy-saving materials in homes and buildings used by charities.
+  permitted_instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  authorized_activities:
+  - Zero rate for installing listed energy-saving materials (sch 8 group 23).
+  - Reduced rate applies after the zero rate ends (sch 7A group 2).
+  decision_maker: Parliament and the Treasury.
+  implementing_institution_ids:
+  - uk_hmrc
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Cost is tax not collected. No Estimates provision pays for it.
+  expiration:
+    date: '2027-03-31'
+    rule: The zero rate ends on 31 March 2027. The reduced rate applies from 1 April 2027.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force. The zero rate has applied in Great Britain since 1 April 2022 and in Northern Ireland since 2023.
+  interpretation_flags:
+  - A zero rate of VAT is a tax relief. It is not a tax credit.
+  provenance:
+    sources:
+    - source_id: uk_auth_vata1994_text
+      location: sch 8 group 23; sch 7A group 2
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The list of materials was not copied.
+  as_of: '2026-12-27'
+- authority_id: uk_vehicle_emissions_trading_order_2023
+  title: Vehicle Emissions Trading Schemes Order 2023 (zero emission vehicle mandate)
+  authority_type: regulatory_authority
+  citation: Vehicle Emissions Trading Schemes Order 2023 (SI 2023/1394) arts 6, 28, 39, 60, 118 and sch 6
+  enacting_law:
+    act: Vehicle Emissions Trading Schemes Order 2023
+    act_number: SI 2023/1394
+    section: whole order
+    date: '2023-12-13'
+  amendments:
+  - act: Amending orders
+    act_number: SI 2024/1130; SI 2025/678; SI 2025/1101
+    date: null
+    summary: Extended the scheme to Northern Ireland from 1 January 2025, lengthened the flexibilities and changed payments
+      from 1 January 2026.
+  statutory_purpose: Requires a rising share of new cars and vans sold to be zero emission.
+  permitted_instruments:
+  - demand_mandate
+  - performance_standard
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  authorized_activities:
+  - Yearly allowances for non-zero-emission sales (sch 6).
+  - Payments for sales above allowances (arts 28, 60).
+  - Carbon dioxide trading for other cars and vans.
+  - Borrowing and conversion between schemes, within limits.
+  authorization_limits: 'Zero-emission share implied by sch 6. Cars: 22% in 2024, 28% in 2025, 33% in 2026, 38% in 2027, 52%
+    in 2028, 66% in 2029 and 80% in 2030. Vans: 10%, 16%, 24%, 34%, 46%, 58% and 70% for the same years. Payment is £12,000
+    for each car (art 28), £15,000 for each van (art 60) and £86 for each unit in the carbon dioxide schemes (art 39).'
+  decision_maker: The Secretary of State.
+  implementing_institution_ids:
+  - uk_dft
+  - uk_ozev
+  - uk_vca
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Paid by vehicle makers. It is not a subsidy and uses no departmental program money.
+  reauthorization_required: false
+  reporting_oversight:
+  - Review from time to time (art 118).
+  legal_status: in_force_amended
+  status_note: In force since 3 January 2024. A private bill to revoke the order is before the House of Commons. It is not
+    law.
+  interpretation_flags:
+  - The order sets allowances for non-zero-emission sales. The shares shown are 100% minus those figures.
+  provenance:
+    sources:
+    - source_id: uk_auth_veto2023_text
+      location: arts 6, 28, 39, 60, 118; sch 6
+    - source_id: uk_auth_cca2008_text
+      location: s 44
+    effective_date: '2024-01-03'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Flexibilities can lower the share a maker must reach in practice.
+  as_of: '2026-12-27'
+- authority_id: uk_wales_act
+  title: Government of Wales Act 2006 and Wales Act 2017
+  authority_type: organic_mandate
+  citation: Government of Wales Act 2006 (c. 32) ss 58A, 108A, 122A and sch 7A; Wales Act 2017 (c. 4)
+  enacting_law:
+    act: Government of Wales Act 2006; Wales Act 2017
+    act_number: 2006 c. 32; 2017 c. 4
+    section: 2006 Act ss 58A, 108A, 122A; sch 7A
+    date: '2006-07-25'
+  amendments:
+  - act: Wales Act 2017
+    act_number: 2017 c. 4
+    date: '2017-01-31'
+    summary: Moved to a model that lists reserved matters.
+  - act: Order on capital borrowing
+    act_number: SI 2026/825
+    date: null
+    summary: Set the present capital borrowing limit from 16 July 2026.
+  statutory_purpose: Sets the powers of the Senedd and Welsh Ministers and lists reserved matters.
+  permitted_instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - none
+  authorized_activities:
+  - Law-making by the Senedd (s 108A).
+  - Lists reserved matters, including electricity and oil and gas, in sch 7A head D.
+  - Capital borrowing by Welsh Ministers (s 122A).
+  authorization_limits: Capital borrowing may not exceed £1,100 million (s 122A).
+  decision_maker: The Senedd and Welsh Ministers, within the limits of the Acts.
+  implementing_institution_ids:
+  - uk_sub_wales
+  - uk_hmt
+  implementing_regulations: []
+  geographic_scope: domestic_only
+  funding_requirements: Block grant from the UK Parliament, devolved taxes and borrowing.
+  reauthorization_required: false
+  reporting_oversight: []
+  legal_status: in_force_amended
+  status_note: In force.
+  interpretation_flags: []
+  provenance:
+    sources:
+    - source_id: uk_auth_gwa2006_text
+      location: ss 58A, 108A, 122A; sch 7A
+    - source_id: uk_auth_wa2017_text
+      location: whole Act
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (devolved administrations and local government)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date shown is for the 2006 Act. This law does not create a specific policy instrument.
+  as_of: '2026-12-27'

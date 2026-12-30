@@ -1,0 +1,8 @@
+event_id,name,start_date,year,short
+EVT-USA-GRID-232STL-2018,"US Section 232 tariffs on steel articles including grain-oriented electrical steel (25 percent, March 2018)",2018-03-23,2018,232STL
+EVT-USA-GRID-CHN301-2018,"US Section 301 tariffs on Chinese transformers, switchgear, controls, cable and insulators (Lists 1-3, 2018-2019)",2018-07-06,2018,CHN301
+EVT-USA-GRID-232XFMR-2020,"US Section 232 investigation of transformers, cores and laminations (2020; report published 2021, no action under this investigation found)",2020-05-11,2020,232XFMR
+EVT-USA-GRID-IIJA-2021,US Infrastructure Investment and Jobs Act grid programmes (November 2021),2021-11-15,2021,IIJA
+EVT-USA-GRID-DPA-2022,Presidential Determination under DPA Title III on transformers and electric power grid components (June 2022),2022-06-06,2022,DPA
+EVT-USA-GRID-DOEDT-2024,DOE amended energy conservation standards for distribution transformers (final rule April 2024; compliance 2029),2024-04-22,2024,DOEDT
+EVT-USA-GRID-232STL-2025,US Section 232 steel duties restored to all countries (March 2025) and raised to 50 percent (June 2025),2025-03-12,2025,232STL

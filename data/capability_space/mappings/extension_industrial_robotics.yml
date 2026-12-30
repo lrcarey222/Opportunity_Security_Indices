@@ -1,17 +1,18 @@
 # STATUS: DRAFT. AI-drafted (Claude, 2026-12-20). NOT REVIEWED by a domain expert; do not cite.
 # Purpose: option-value measurement for the anchor-role phase. A third technology, industrial robots and
 # factory automation equipment, is mapped onto the EXISTING capability registry so the module can measure how
-# much of its requirement set US auto-anchored capabilities already supply. As with the grid power electronics
-# extension, no new capability is defined: every `cap` below is an existing capability_id from
+# much of its requirement set US auto-anchored capabilities already supply. No
+# new capability is defined: every `cap` below is an existing capability_id from
 # outputs/capability_space/tables/capabilities.csv. Requirements with no adequate existing capability are NOT
 # forced onto one; they are listed under `unmapped_requirements` (in that list `need` is a free-text description
 # of the requirement, with its essentiality in brackets, not a vocab value).
-# Activity ids use the ROB prefix so they never collide with the auto pilot (ACT-) or the grid extension (GPE-).
+# Activity ids use the ROB prefix so they never collide with the auto pilot (ACT-) or the grid pilot (GRD-).
 # Fields follow pilot_activities.yml (vocab in config/capability_space/vocab.yml). ice_ev is not_vehicle_specific
 # throughout: robots serve all of manufacturing and none of these requirements is vehicle-specific.
 # Codes: naics = NAICS 2017; hs6 = indicative HS 2017 codes. Most codes are broader than the activity (noted in
 # comments); robots built into a dedicated machine are classified with that machine, not under 847950.
 # Confidence is deliberately conservative; no importance weights are assigned.
+technology: industrial_robotics
 activities:
 
 - id: ROB-01

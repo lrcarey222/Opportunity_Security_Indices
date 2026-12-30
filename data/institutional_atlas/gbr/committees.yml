@@ -1,0 +1,855 @@
+# UK Industrial Policy Institutional Atlas: committees. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+committees:
+- committee_id: uk_hc_business_trade
+  congress: 59
+  chamber: House of Commons
+  name: Business, Innovation, Science and Trade Committee
+  committee_kind: select
+  formal_jurisdiction: Policy, spending and administration of the Department for Business, Innovation, Science and Trade and
+    its public bodies.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Industrial strategy
+  - Trade
+  - Business support
+  members: 11
+  chair: Liam Byrne MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2016-10-17'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_business_trade_page
+      location: remit and name
+    - source_id: uk_hc_business_trade_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right. It was called the Business and Trade Committee until 15 September 2026.
+- committee_id: uk_hc_defence
+  congress: 59
+  chamber: House of Commons
+  name: Defence Committee
+  committee_kind: select
+  formal_jurisdiction: Expenditure, administration and policy of the Ministry of Defence and its public bodies.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Defence procurement
+  members: 11
+  chair: Mr Tanmanjeet Singh Dhesi MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1979-05-03'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_defence_page
+      location: remit and name
+    - source_id: uk_hc_defence_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_economic_security
+  congress: 59
+  chamber: House of Commons
+  name: Business, Innovation, Science and Trade Sub-Committee on Economic Security, Arms and Export Controls
+  parent_id: uk_hc_business_trade
+  committee_kind: subcommittee
+  formal_jurisdiction: Key elements of the economic security regime. Scrutiny of investment screening decisions under the
+    National Security and Investment Act, and of arms exports licensed under the Export Control Act.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Investment screening
+  - Export controls
+  - Economic security
+  members: 11
+  chair: Liam Byrne MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2025-01-21'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_economic_security_page
+      location: remit and name
+    - source_id: uk_hc_economic_security_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Select committees do not examine bills by right. Its members and chair are those of the main committee.
+- committee_id: uk_hc_efra
+  congress: 59
+  chamber: House of Commons
+  name: Environment, Food and Rural Affairs Committee
+  committee_kind: select
+  formal_jurisdiction: Work of the Department for Environment, Food and Rural Affairs, including the circular economy.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Waste and recycling
+  members: 10
+  chair: Alistair Carmichael MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2001-07-16'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_efra_page
+      location: remit and name
+    - source_id: uk_hc_efra_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_energy_security
+  congress: 59
+  chamber: House of Commons
+  name: Energy Security and Net Zero Committee
+  committee_kind: select
+  formal_jurisdiction: Policy, spending and administration of the Department for Energy Security and Net Zero and its public
+    bodies, including Ofgem and the Climate Change Committee.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Energy security
+  - Electricity and networks
+  - Climate targets
+  members: 11
+  chair: Bill Esterson MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2024-10-21'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_energy_security_page
+      location: remit and name
+    - source_id: uk_hc_energy_security_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_environmental_audit
+  congress: 59
+  chamber: House of Commons
+  name: Environmental Audit Committee
+  committee_kind: select
+  formal_jurisdiction: How far the policies and programs of departments and public bodies contribute to environmental protection
+    and sustainable development, and their performance against targets.
+  rule_citation: Standing Order No. 152A of the House of Commons
+  relevant_policy_functions:
+  - Environmental performance across government
+  members: 16
+  chair: Mr Toby Perkins MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1997-11-12'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_environmental_audit_page
+      location: remit and name
+    - source_id: uk_hc_environmental_audit_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_foreign_affairs
+  congress: 59
+  chamber: House of Commons
+  name: Foreign Affairs Committee
+  committee_kind: select
+  formal_jurisdiction: Expenditure, administration and policy of the Foreign, Commonwealth and Development Office and associated
+    bodies.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Foreign policy
+  members: 11
+  chair: Emily Thornberry MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1979-05-03'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_foreign_affairs_page
+      location: remit and name
+    - source_id: uk_hc_foreign_affairs_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_housing
+  congress: 59
+  chamber: House of Commons
+  name: Housing, Communities and Local Government Committee
+  committee_kind: select
+  formal_jurisdiction: Policy, administration and spending of the Ministry of Housing, Communities and Local Government.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Planning
+  - Local government
+  members: 11
+  chair: Ms Abena Oppong-Asare MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2006-06-27'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_housing_page
+      location: remit and name
+    - source_id: uk_hc_housing_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_international_development
+  congress: 59
+  chamber: House of Commons
+  name: International Development Committee
+  committee_kind: select
+  formal_jurisdiction: Aid policy of the Foreign, Commonwealth and Development Office, and official development assistance
+    across departments.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Development finance
+  members: 11
+  chair: Sarah Champion MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1997-07-14'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_international_development_page
+      location: remit and name
+    - source_id: uk_hc_international_development_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_northern_ireland
+  congress: 59
+  chamber: House of Commons
+  name: Northern Ireland Affairs Committee
+  committee_kind: select
+  formal_jurisdiction: Expenditure, administration and policy of the Northern Ireland Office and associated bodies.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - UK policy in Northern Ireland
+  members: 13
+  chair: Tonia Antoniazzi MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1994-11-16'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_northern_ireland_page
+      location: remit and name
+    - source_id: uk_hc_northern_ireland_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_public_accounts
+  congress: 59
+  chamber: House of Commons
+  name: Public Accounts Committee
+  committee_kind: oversight
+  formal_jurisdiction: Value for money of government projects, programs and services, drawing on the work of the National
+    Audit Office.
+  rule_citation: Standing Order No. 148 of the House of Commons
+  relevant_policy_functions:
+  - Value for money
+  - Public accounts
+  members: 16
+  chair: Sir Geoffrey Clifton-Brown MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1978-11-01'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_public_accounts_page
+      location: remit and name
+    - source_id: uk_hc_public_accounts_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      It does not question the merits of policy.
+- committee_id: uk_hc_public_bill
+  congress: 59
+  chamber: House of Commons
+  name: Public Bill Committees (a new one for each bill)
+  committee_kind: special_committee
+  formal_jurisdiction: Line by line examination of one bill after its second reading. A new committee is set up for each bill
+    and ends when it reports.
+  rule_citation: Standing Orders of the House of Commons on public bills
+  relevant_policy_functions:
+  - Examination of bills
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_committees_api_page
+      location: entries of the type public bill committee
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: A type of committee, not one body, so no chair or size is given. The committee record shows such committees,
+      among them one for the Finance Bill of December 2026. The Standing Orders could not be read. Some bills go to a Committee
+      of the whole House instead.
+- committee_id: uk_hc_science_innovation
+  congress: 59
+  chamber: House of Commons
+  name: Science and Technology Committee (Commons)
+  committee_kind: select
+  formal_jurisdiction: Expenditure, administration and policy of the Government Office for Science and associated bodies,
+    and science and technology policy across government.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Research funding
+  - Science policy
+  members: 11
+  chair: Dame Chi Onwurah MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1978-11-01'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_science_innovation_page
+      location: remit and name
+    - source_id: uk_hc_science_innovation_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Select committees do not examine bills by right. It was called the Science, Innovation and Technology Committee
+      until 15 September 2026.
+- committee_id: uk_hc_scottish_affairs
+  congress: 59
+  chamber: House of Commons
+  name: Scottish Affairs Committee
+  committee_kind: select
+  formal_jurisdiction: Expenditure, administration and policies of the Scotland Office, and UK Government policy with direct
+    effects on Scotland.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - UK policy in Scotland
+  members: 11
+  chair: Patricia Ferguson MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1979-05-03'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_scottish_affairs_page
+      location: remit and name
+    - source_id: uk_hc_scottish_affairs_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_supply
+  congress: 59
+  chamber: House of Commons
+  name: House of Commons in Supply proceedings
+  committee_kind: appropriations
+  formal_jurisdiction: The House itself votes the money asked for in the Main and Supplementary Estimates and passes the Supply
+    and Appropriation Acts. This is a procedure of the whole House, not a standing committee.
+  rule_citation: Standing Orders of the House of Commons on Estimates and supply
+  relevant_policy_functions:
+  - Supply Estimates
+  - Supply and Appropriation Acts
+  effective_date: null
+  valid_from: null
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_auth_saa2026_text
+      location: whole Act
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: ai_extracted
+    verified_by: ''
+    conflict: none
+    limitations: Recorded as a procedure so that votes of money can be linked. It has no members or chair. The Standing Orders
+      could not be read. Select committees may comment on Estimates but do not vote the money.
+- committee_id: uk_hc_transport
+  congress: 59
+  chamber: House of Commons
+  name: Transport Committee
+  committee_kind: select
+  formal_jurisdiction: Scrutiny of the Department for Transport.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Vehicle policy
+  - Charging infrastructure
+  members: 11
+  chair: Ruth Cadbury MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1979-05-03'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_transport_page
+      location: remit and name
+    - source_id: uk_hc_transport_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_treasury
+  congress: 59
+  chamber: House of Commons
+  name: Treasury Committee
+  committee_kind: select
+  formal_jurisdiction: Expenditure, administration and policy of HM Treasury, HM Revenue and Customs and associated public
+    bodies.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - Taxes
+  - Public finance
+  - Public investment
+  members: 11
+  chair: Dame Meg Hillier MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1995-11-15'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_treasury_page
+      location: remit and name
+    - source_id: uk_hc_treasury_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hc_welsh_affairs
+  congress: 59
+  chamber: House of Commons
+  name: Welsh Affairs Committee
+  committee_kind: select
+  formal_jurisdiction: Expenditure, administration and policies of the Wales Office, and UK Government policy with effects
+    in Wales.
+  rule_citation: Standing Order No. 152 of the House of Commons
+  relevant_policy_functions:
+  - UK policy in Wales
+  members: 11
+  chair: Ruth Jones MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1979-05-03'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hc_welsh_affairs_page
+      location: remit and name
+    - source_id: uk_hc_welsh_affairs_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The text of the Standing Orders could not be read; the remit is the one Parliament publishes for the committee.
+      Select committees do not examine bills by right.
+- committee_id: uk_hl_constitution
+  congress: 59
+  chamber: House of Lords
+  name: Constitution Committee
+  committee_kind: select
+  formal_jurisdiction: Constitutional implications of all public bills, and broad constitutional issues.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Constitutional effect of bills
+  members: 11
+  chair: Lord Strathclyde CH
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2001-06-28'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_constitution_page
+      location: remit and name
+    - source_id: uk_hl_constitution_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_hl_delegated_powers
+  congress: 59
+  chamber: House of Lords
+  name: Delegated Powers and Regulatory Reform Committee
+  committee_kind: select
+  formal_jurisdiction: Proposals in bills to delegate legislative power, and legislative reform orders.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Delegated powers in bills
+  members: 9
+  chair: Lord Pitkeathley of Camden Town
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2010-04-21'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_delegated_powers_page
+      location: remit and name
+    - source_id: uk_hl_delegated_powers_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_hl_economic_affairs
+  congress: 59
+  chamber: House of Lords
+  name: Economic Affairs Committee
+  committee_kind: select
+  formal_jurisdiction: Economic affairs.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Economic policy
+  members: 14
+  chair: Lord Liddle
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2001-06-28'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_economic_affairs_page
+      location: remit and name
+    - source_id: uk_hl_economic_affairs_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A sub-committee examines the Finance Bill.
+- committee_id: uk_hl_environment_climate
+  congress: 59
+  chamber: House of Lords
+  name: Environment and Climate Change Committee
+  committee_kind: select
+  formal_jurisdiction: The environment and climate change.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Climate policy
+  - Environment
+  members: 13
+  chair: Baroness Sheehan
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2021-04-14'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_environment_climate_page
+      location: remit and name
+    - source_id: uk_hl_environment_climate_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_hl_industry_regulators
+  congress: 59
+  chamber: House of Lords
+  name: Industry and Regulators Committee
+  committee_kind: select
+  formal_jurisdiction: Matters relating to industry, including government policies for industrial growth, skills and competitiveness,
+    and the work of UK regulators.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Industry policy
+  - Regulators
+  members: 11
+  chair: Baroness Hayter of Kentish Town
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2021-04-14'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_industry_regulators_page
+      location: remit and name
+    - source_id: uk_hl_industry_regulators_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_hl_international_agreements
+  congress: 59
+  chamber: House of Lords
+  name: International Agreements Committee
+  committee_kind: select
+  formal_jurisdiction: Treaties laid before Parliament under the Constitutional Reform and Governance Act 2010, and the negotiation
+    and conclusion of international agreements.
+  rule_citation: Constitutional Reform and Governance Act 2010
+  relevant_policy_functions:
+  - Treaties
+  members: 12
+  chair: Lord Johnson of Lainston CBE
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2020-04-23'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_international_agreements_page
+      location: remit and name
+    - source_id: uk_hl_international_agreements_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_hl_science_technology
+  congress: 59
+  chamber: House of Lords
+  name: Science and Technology Committee (Lords)
+  committee_kind: select
+  formal_jurisdiction: Science and technology, mainly through inquiries.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Science policy
+  members: 14
+  chair: Lord Mair CBE
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1980-01-31'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_science_technology_page
+      location: remit and name
+    - source_id: uk_hl_science_technology_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_hl_secondary_legislation
+  congress: 59
+  chamber: House of Lords
+  name: Secondary Legislation Scrutiny Committee
+  committee_kind: select
+  formal_jurisdiction: Policy effects of statutory instruments and other secondary legislation subject to procedure.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Statutory instruments
+  members: 10
+  chair: Lord Watson of Invergowrie
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2003-12-17'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_hl_secondary_legislation_page
+      location: remit and name
+    - source_id: uk_hl_secondary_legislation_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_joint_national_security
+  congress: 59
+  chamber: Joint
+  name: Joint Committee on the National Security Strategy
+  committee_kind: joint
+  formal_jurisdiction: Structures for government decisions on national security, in particular the National Security Council
+    and the National Security Adviser.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - National security strategy
+  members: 21
+  chair: Matt Western MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '2010-01-13'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_joint_national_security_page
+      location: remit and name
+    - source_id: uk_joint_national_security_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The number of members is the count of current members on the date shown.
+- committee_id: uk_joint_statutory_instruments
+  congress: 59
+  chamber: Joint
+  name: Joint Committee on Statutory Instruments
+  committee_kind: joint
+  formal_jurisdiction: Statutory instruments made under powers granted by Act of Parliament.
+  rule_citation: Remit published in Parliament's committee record
+  relevant_policy_functions:
+  - Drafting and legal basis of statutory instruments
+  members: 13
+  chair: Sir Bernard Jenkin MP
+  chair_as_of: '2026-12-27'
+  effective_date: null
+  valid_from: '1978-11-01'
+  valid_to: null
+  as_of: '2026-12-27'
+  provenance:
+    sources:
+    - source_id: uk_joint_statutory_instruments_page
+      location: remit and name
+    - source_id: uk_joint_statutory_instruments_members_page
+      location: current members
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: It looks at the legal form of instruments, not at their policy.

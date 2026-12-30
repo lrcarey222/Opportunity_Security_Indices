@@ -1,0 +1,57 @@
+event_id: EVT-USA-GRID-232STL-2025
+name: "US Section 232 steel duties restored to all countries (March 2025) and raised to 50 percent (June 2025)"
+geo_ids: [USA]
+counterpart_geo_ids: [CAN, MEX, KOR, JPN]
+event_types: [tariff_change, trade_restriction]
+policy_or_market_change: >-
+  Proclamation 10896 (signed 10 February 2025, 90 FR 9817) ended the country exemptions and alternative
+  arrangements under the 2018 steel action as of 12:01 a.m. on 12 March 2025, so that imports of steel articles
+  and derivative steel articles from Argentina, Australia, Brazil, Canada, Mexico, South Korea, EU member states,
+  Japan, the UK and Ukraine became subject to the additional duty. Proclamation 10947 (signed 3 June 2025, 90 FR
+  24199) raised the steel and aluminium duties from 25 to 50 percent from 4 June 2025. Silicon-electrical steel
+  (7225/7226) is a steel article under the 2018 definition, so GOES imports from all origins paid the higher
+  duty. From 18 August 2025 the inclusions process added transformer laminations and stacked and wound cores
+  (8504.90.9634, .9638, .9642), liquid-dielectric transformers over 10 MVA (8504.23) and dry-type transformers of
+  16-500 kVA (8504.33) to the steel derivative list, with the duty applied to the metal content; 8504.31, 8504.33,
+  8504.34, other 8504.90 lines and several 8544 lines were added to the aluminium derivative list. Proclamation 11021
+  (signed 2 April 2026) moved to duties on full customs value from 6 April 2026: 50 percent on steel articles including
+  7225 and 7226; 25 percent on 8504.21, 8504.22, 8504.31-8504.33, laminations and cores; and, until 31 December 2027,
+  a total rate of 15 percent on 8504.23, 8504.34 and most other transformer parts. For
+  goods outside chapters 72-76 the duty applies only where the metal is at least 15 percent of weight. Lower rates apply to some UK goods
+  and to goods made with US metal. Proclamation 11032 (June 2026) kept these transformer lines in the same annexes.
+start_date: "2025-03-12"
+end_date: ""
+key_dates:
+  - {date: "2025-02-10", what: "Proclamation 10896 signed (90 FR 9817, published 2025-02-18)", source: "Federal Register 2025-02833"}
+  - {date: "2025-03-12", what: "Exemptions, quotas and alternative arrangements end", source: "90 FR 9817, clause on 12:01 a.m. EDT 12 March 2025"}
+  - {date: "2025-06-04", what: "Rate raised from 25 to 50 percent (Proclamation 10947)", source: "90 FR 24199-24201"}
+  - {date: "2025-08-18", what: "Transformer laminations and cores, 8504.23 and 8504.33 added as steel derivatives; duty on metal content", source: "90 FR 40326-40327, Annex I"}
+  - {date: "2026-04-06", what: "Duties on full customs value: 50 percent on 7225/7226; 25 percent on 8504.21, .22, .31-.33, laminations and cores; 15 percent total on 8504.23 and 8504.34 to 31 December 2027 (Proclamation 11021)", source: "91 FR 18201, Annex I-A p. 18210, Annex I-B pp. 18228 and 18234, Annex III pp. 18249-18250"}
+affected_industries:
+  - {system: NAICS, version: "2022", codes: ["331110", "335311"]}
+affected_products:
+  - {system: HS, version: "HTSUS 2025", description: "Steel articles incl. 7225.11, 7225.19, 7226.11, 7226.19 (silicon-electrical steel); from 18 August 2025 also laminations and cores (8504.90.9634-.9642), 8504.23 and 8504.33 as derivatives; from 6 April 2026 also 8504.21, 8504.22 and 8504.32"}
+affected_firms: ["US transformer and core makers importing GOES (e.g. from Japan, Korea, Canada)"]
+competition_measures:
+  - "Additional duty on GOES from formerly exempt partners from 12 March 2025; 50 percent from 4 June 2025 [90 FR 9817; 90 FR 24199]."
+  - "Derivative duty on cores, laminations and some transformers from 18 August 2025 (metal content) and 6 April 2026 (full value, 25 or 15 percent) [90 FR 40326; 91 FR 18201]."
+data_available:
+  - {dataset: "Census trade by HS (GOES by partner)", coverage: "2013-2025", pre_event: "2013-2024", post_event: "2025 only", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "BLS PPI cold-rolled sheet and strip (proxy) and transformers", coverage: "monthly to 2026-11", pre_event: "yes", post_event: "yes", source_id_or_url: bls_ppi_via_fred, in_module: "yes"}
+treatment_groups: ["GOES imports from formerly exempt partners"]
+comparison_groups: ["GOES imports from partners already paying the duty before 2025"]
+potential_identification:
+  - {strategy: "Partner x month difference-in-differences on GOES import prices and volumes", why_might_fail: "Simultaneous 2025 reciprocal tariffs and copper duties; cores and transformers themselves became dutiable from August 2025; one year of post data; partner mix shifts."}
+confounders: ["2025 reciprocal tariffs (IEEPA)", "Section 232 copper duties (August 2025)", "Transformer demand surge"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Until August 2025 the duty fell on imported GOES but not on imported cores or transformers, which may favour core making and assembly offshore; the later derivative duties narrow that gap by tariff line. The net effect is not measured here."}
+existing_studies: []
+suitability: unclear
+suitability_reason: >-
+  A sharp, dated change, but crowded by other 2025 trade actions and too recent for annual data.
+sources:
+  - {citation: "Proclamation 10896 of February 10, 2025, Adjusting Imports of Steel Into the United States. 90 FR 9817-9830, 18 February 2025.", url: "https://www.govinfo.gov/content/pkg/FR-2025-02-18/html/2025-02833.htm", accessed: "2026-12-22"}
+  - {citation: "Proclamation 10947 of June 3, 2025, Adjusting Imports of Aluminum and Steel Into the United States. 90 FR 24199-24216, 9 June 2025.", url: "https://www.govinfo.gov/content/pkg/FR-2025-06-09/html/2025-10524.htm", accessed: "2026-12-22"}
+  - {citation: "BIS (2025). Adoption and Procedures of the Section 232 Steel and Aluminum Tariff Inclusions Process. 90 FR 40326, 19 August 2025.", url: "https://www.govinfo.gov/content/pkg/FR-2025-08-19/html/2025-15819.htm", accessed: "2026-12-22"}
+  - {citation: "Proclamation 11021 of April 2, 2026, Strengthening Actions Taken To Adjust Imports of Aluminum, Steel, and Copper Into the United States. 91 FR 18201, 9 April 2026 (Annexes I-A, I-B and III).", url: "https://www.govinfo.gov/content/pkg/FR-2026-04-09/pdf/2026-06960.pdf", accessed: "2026-12-22"}
+  - {citation: "Proclamation 11032 of June 1, 2026, Further Adjusting the Tariff Regimes for Imports of Aluminum, Steel, and Copper Into the United States. 91 FR 34085, 4 June 2026.", url: "https://www.govinfo.gov/content/pkg/FR-2026-06-04/pdf/2026-11314.pdf", accessed: "2026-12-22"}
