@@ -5,6 +5,7 @@ exclude:
   - docs/how_neis_thinks_batteries
   - docs/industrial_policy_strength_us_battery_correction.md
   - docs/industrial_policy_strength_can_corrections.md
+  - docs/industrial_policy_strength_deu_fra_corrections.md
   - docs/industrial_policy_strength_0_10_0_switch.md
   - docs/capability_space/briefs
   # Battery memos

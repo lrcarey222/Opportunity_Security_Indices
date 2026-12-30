@@ -40,6 +40,9 @@ Mean policy strength over 66 cells, 0 to 100. No country moves more than one pla
 | Saudi Arabia | 5.0 | 5.1 | 17 -> 18 |
 | Argentina | 3.5 | 4.2 | 19 |
 
+These are the scores at the switch. Record corrections on 29 December then moved Germany to 15.4 and France to 18.0, with no change of
+rank (`industrial_policy_strength_deu_fra_corrections.md`).
+
 ## Effect on cells
 
 Of 672 cells with records, 147 move by 5 points or more, and 8 of those by 20 or more.
