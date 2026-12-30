@@ -72,6 +72,16 @@ test_that("wide to long keeps classification, uncertainty and builds valid obser
   expect_true(all(is.na(obs$value[obs$status == "not_available"])))
 })
 
+test_that("grid county codes follow the NAICS 2012 steel-mill merge and pre-2012 grouping", {
+  expect_true("331110" %in% cs_census_structure_cbp_grid_codes(2012))
+  expect_false("331110" %in% cs_census_structure_cbp_grid_codes(2011))
+  expect_true(all(c("331111", "331112") %in% cs_census_structure_cbp_grid_codes(2005)))
+  g <- cs_census_structure_cbp_county_groups(cs_census_structure_cbp_grid_codes(2005), 2005)
+  expect_equal(length(g), 3)
+  expect_true(all(lengths(g) <= 3))
+  expect_equal(length(cs_census_structure_cbp_county_groups(cs_census_structure_cbp_grid_codes(2020), 2020)), 1)
+})
+
 test_that("module-listed codes outside manufacturing are kept, matched exactly", {
   ind <- list(list(naics = "3361", role = "focal"), list(naics = "212230", role = "battery_chain"),
               list(naics = "21223", role = "battery_chain"), list(naics = "562920", role = "battery_chain"),
@@ -90,7 +100,7 @@ test_that("module-listed codes outside manufacturing are kept, matched exactly",
 test_that("module.yml battery_chain industries load and include the mining and recycling codes", {
   y <- yaml::read_yaml(file.path(root, "config", "capability_space", "module.yml"))
   roles <- vapply(y$industries, function(z) z$role, "")
-  expect_true(all(roles %in% c("focal", "ev_adjacent", "comparator", "benchmark", "battery_chain")))
+  expect_true(all(roles %in% c("focal", "ev_adjacent", "comparator", "benchmark", "battery_chain", "extension")))
   codes <- cs_census_structure_listed_codes(y$industries)
   expect_false(any(duplicated(vapply(y$industries, function(z) z$naics, ""))))
   bc <- codes[roles == "battery_chain"]

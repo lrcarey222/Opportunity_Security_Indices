@@ -19,7 +19,7 @@ cfg <- cs_config(root)
 vintage <- cs_vintage()
 today <- format(Sys.Date(), "%Y-%m-%d")
 args <- commandArgs(trailingOnly = TRUE)
-parts <- if (length(args)) args else c("nber", "ip", "g17", "ces")
+parts <- if (length(args)) args else c("nber", "ip", "g17", "ces", "ppi")
 
 read_chr <- function(p) readr::read_csv(p, col_types = readr::cols(.default = "c"), progress = FALSE)
 is_fred_csv <- function(p) !is.na(p) && file.exists(p) && grepl("^observation_date|^DATE", readLines(p, n = 1, warn = FALSE))
@@ -249,5 +249,35 @@ if ("ces" %in% parts) {
   cs_log(cfg, src, sprintf("%d of %d requested CES series returned data", length(unique(long$series_id)), length(sids)))
   obs <- cs_productivity_ces_obs(long, vintage, today)
   cs_write_normalized(cfg, long, src, "ces_long")
+  cs_write_observations(cfg, obs, src)
+}
+
+# ---- 5. BLS producer price indexes via FRED (grid pilot) ----------------------------------------------------
+# One fredgraph CSV per candidate id (probe results cached in probe_status.csv), plus the FRED series page of
+# every id that exists (title and units: base period and seasonal adjustment differ by series).
+if ("ppi" %in% parts) {
+  src <- "bls_ppi_via_fred"
+  probe_load(src)
+  cand <- cs_productivity_ppi_candidates()
+  cs_log(cfg, src, sprintf("probing %d candidate PPI series", nrow(cand)))
+  longs <- list(); keep <- character()
+  for (id in cand$series_id) {
+    p <- fred_csv(src, id, paste0(id, ".csv"))
+    if (is.na(p)) next
+    keep <- c(keep, id)
+    longs[[length(longs) + 1]] <- cs_productivity_fred_long(read_chr(p))
+  }
+  probe_save(src)
+  cs_log(cfg, src, sprintf("%d of %d candidate ids exist on FRED; absent: %s", length(keep), nrow(cand),
+                           paste(setdiff(cand$series_id, keep), collapse = ", ")))
+  long <- do.call(rbind, longs)
+  meta <- cs_productivity_ppi_meta(cand[cand$series_id %in% keep, ])
+  tu <- do.call(rbind, lapply(meta$series_id, function(id) { t <- fred_page(src, id); data.frame(series_id = id,
+    title = t[["title"]], units = t[["units"]], stringsAsFactors = FALSE) }))
+  meta <- merge(meta, tu, by = "series_id")
+  obs <- cs_productivity_ppi_obs(long, meta, vintage, today)
+  cs_write_normalized(cfg, merge(cand, probe_cache[[src]], by = "series_id", all.x = TRUE), src, "probe_candidates")
+  cs_write_normalized(cfg, meta, src, "series_meta")
+  cs_write_normalized(cfg, long, src, "fred_long")
   cs_write_observations(cfg, obs, src)
 }

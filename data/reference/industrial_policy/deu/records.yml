@@ -184,7 +184,6 @@ records:
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
     mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Components, reach: direct, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
@@ -194,7 +193,7 @@ records:
       owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
-    analyst_notes: "EU-level instrument."
+    analyst_notes: "EU-level instrument. Batteries | Refining mapping removed 2026-12-27: the import-competition need at that step is about Chinese anode material, a duty on aluminium foil does not answer it, and credit is not split by product. Same correction as the US records; see docs/industrial_policy_strength_us_battery_correction.md."
     record_status: source_checked
 
   - policy_id: EU-ADCVD-EMD
@@ -207,8 +206,7 @@ records:
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
     stated_objectives: [competitiveness]
-    mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+    mappings: []
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
@@ -217,7 +215,7 @@ records:
       owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
-    analyst_notes: "EU-level instrument."
+    analyst_notes: "EU-level instrument. Kept with no mappings since 2026-12-28, so it is not scored. It covers manganese dioxide that is not heat-treated; over 90% of its use is in carbon-zinc and alkaline dry cells (Implementing Regulation (EU) 2024/844, art. 1 and recital 187), and the regulation names no lithium-ion use. It does not answer the import-competition need at Batteries | Refining, which is about Chinese anode material. See docs/industrial_policy_strength_us_battery_correction.md."
     record_status: source_checked
 
   - policy_id: EU-SOLAR-RULES-OF-ORIGIN
@@ -968,24 +966,26 @@ records:
 
   - policy_id: DEU-EV-PURCHASE-2026
     country: DEU
-    policy_name: "EV purchase support for low- and middle-income households (EUR 3bn from 2026); the general Umweltbonus ended December 2023"
+    policy_name: "EV purchase and leasing grant for low- and middle-income households (EUR 3bn, 2026-2029); the general Umweltbonus ended December 2023"
     source_database: statute
-    source_ids: ["KTF 2026"]
-    status: announced
+    source_ids: ["KTF 2026", "Förderrichtlinie E-Auto-Förderung, 19 May 2026 (BAnz AT 19.06.2026 B3)"]
+    announcement_date: 2026-05-19
+    status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
     stated_objectives: [deployment]
     mappings:
-      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "KTF 2026"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "KTF 2026"}
       legal_form: {value: budget_appropriation, confidence: medium, source: "KTF 2026"}
+      duration_years: {value: 4, confidence: high, source: "Förderrichtlinie E-Auto-Förderung", evidence: "Cars registered 1 Jan 2026 to 31 Dec 2029."}
       reversal_risk: {value: high, confidence: low, source: "KTF 2026"}
       coverage_band: {value: segment, confidence: medium, source: "KTF 2026"}
       owner: {value: "BMUKN", confidence: high, source: "KTF 2026"}
     spillovers: []
-    analyst_notes: "Abrupt end of the Umweltbonus in December 2023 (applications closed 17 Dec, days after the KTF budget deal) makes durability a concern."
+    analyst_notes: "Abrupt end of the Umweltbonus in December 2023 (applications closed 17 Dec, days after the KTF budget deal) makes durability a concern. In force since 19 May 2026: EUR 3,000-6,000 for battery cars, EUR 1,500-4,500 for plug-in hybrids registered by 30 June 2027; household income limit EUR 80,000-90,000; 100,000 approvals by October 2026. Approvals can stop when the fund's money is used up."
     record_status: source_checked
 
   - policy_id: DEU-POWER-PLANT-STRATEGY
@@ -1044,7 +1044,7 @@ records:
     instrument_archetype: long_term_offtake
     stated_objectives: [security]
     mappings:
-      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "Pays producers, so far abroad, for hydrogen products for Europe; no deliveries by December 2026."}
       - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "H2Global / Hintco"}
@@ -1054,11 +1054,12 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "H2Global / Hintco"}
       owner: {value: "BMWE / Hintco", confidence: high, source: "H2Global / Hintco"}
     spillovers: []
+    analyst_notes: "Deployment set to direct 2026-12-27, as for JPN-H2-CFD: the contracts pay for hydrogen products."
     record_status: source_checked
 
   - policy_id: DEU-CCFD
     country: DEU
-    policy_name: "Carbon contracts for difference (Klimaschutzverträge; first round 2024, about EUR 2.8bn for 15 projects)"
+    policy_name: "Carbon contracts for difference (Klimaschutzverträge; 2024 round: 15 contracts, up to EUR 2.8bn; 2026 round: 13 projects, up to EUR 4.92bn)"
     source_database: statute
     source_ids: ["Förderrichtlinie Klimaschutzverträge"]
     status: in_force
@@ -1067,7 +1068,6 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: medium}
-      - {tech: Electric Grid, stage: Refining, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Förderrichtlinie Klimaschutzverträge"}
       targeted_constraints: {value: [pricing_externalities, price_volatility_forward_markets], confidence: high, source: "Förderrichtlinie Klimaschutzverträge"}
@@ -1076,6 +1076,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Förderrichtlinie Klimaschutzverträge"}
       owner: {value: "BMWE", confidence: high, source: "Förderrichtlinie Klimaschutzverträge"}
     spillovers: []
+    analyst_notes: "Amounts are maximums over 15 years, not payments. Electric Grid Refining removed 2026-12-27: no copper, aluminium or electrical-steel site won in 2024 or 2026; check again after the 2027 round."
     record_status: source_checked
 
   - policy_id: DEU-COAL-EXIT
@@ -1105,7 +1106,7 @@ records:
     country: DEU
     policy_name: "Structural support for coal regions (Investment Act for Coal Regions, EUR 40bn; STARK programme)"
     source_database: gta_nipo
-    source_ids: ["Strukturstärkungsgesetz Kohleregionen"]
+    source_ids: ["Strukturstärkungsgesetz Kohleregionen", "STARK funding category 12 (19 Dec 2025)"]
     nipo_ids: [151587, 151588, 151589, 151590]
     status: in_force
     instrument_type_raw: "capital grant"
@@ -1114,7 +1115,9 @@ records:
     mappings:
       - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Coal, stage: Recovery, reach: direct, confidence: medium}
-      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low, note: "Battery projects in Lusatia via STARK."}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium, note: "STARK grants: Altech (EUR 46.1m, reported as conditional; sodium-chloride batteries), Ore Energy (EUR 16.2m; iron-air), Cellovate (EUR 4.6m; cells)."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "STARK grant: AMG Lithium, battery-grade lithium salts (EUR 36m)."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "STARK grant: cylib, battery recycling (EUR 63.4m)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Strukturstärkungsgesetz Kohleregionen"}
       targeted_constraints: {value: [just_transition, fiscal_sustainability], confidence: high, source: "Strukturstärkungsgesetz Kohleregionen"}
@@ -1123,6 +1126,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Strukturstärkungsgesetz Kohleregionen"}
       owner: {value: "BMWE / Länder", confidence: high, source: "Strukturstärkungsgesetz Kohleregionen"}
     spillovers: []
+    analyst_notes: "Corrected 2026-12-27 from the four Global Trade Alert entries. One of the seven STARK projects was not identified. Coal Deployment stays: this cell is judged as a transition."
     record_status: source_checked
 
   - policy_id: DEU-GAS-STORAGE
@@ -1166,6 +1170,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "LNG-Beschleunigungsgesetz"}
       owner: {value: "BMWE / DET", confidence: high, source: "LNG-Beschleunigungsgesetz"}
     spillovers: []
+    analyst_notes: "Gas Assembly checked 2026-12-27 and kept: it covers building terminals and connecting pipelines (KfW holds 50% of the Brunsbüttel onshore terminal, SA.102163). Most permit rules of the Act lapsed on 30 June 2025."
     record_status: source_checked
 
   - policy_id: DEU-GRID-EXPANSION
@@ -1192,9 +1197,9 @@ records:
 
   - policy_id: DEU-SIEMENS-ENERGY-GUARANTEE
     country: DEU
-    policy_name: "Federal guarantee for Siemens Energy (EUR 7.5bn, 2023) and KfW guarantee line for Enercon"
+    policy_name: "KfW risk share in Enercon's EUR 1bn guarantee facility (Aug 2026); the federal guarantee for Siemens Energy (EUR 7.5bn, 2023) ended in June 2025"
     source_database: gta_nipo
-    source_ids: ["Federal guarantee"]
+    source_ids: ["KfW programme 877", "KfW notice, 20 Aug 2026", "Federal guarantee"]
     nipo_ids: [129820, 159112]
     status: in_force
     instrument_type_raw: "loan guarantee"
@@ -1202,21 +1207,20 @@ records:
     stated_objectives: [competitiveness, security]
     mappings:
       - {tech: Wind, stage: Assembly, reach: direct, confidence: high}
-      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
-      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: indirect, confidence: low, note: "Analyst judgement: the borrower is a turbine maker."}
     evidence:
-      objective_statement: {value: explicit, confidence: high, source: "Federal guarantee"}
-      targeted_constraints: {value: [counterparty_credit_risk, high_capital_cost], confidence: high, source: "Federal guarantee"}
-      legal_form: {value: board_approved_financing, confidence: high, source: "Federal guarantee"}
-      coverage_band: {value: firm_specific, confidence: medium, source: "Federal guarantee"}
-      owner: {value: "BMF / KfW", confidence: high, source: "Federal guarantee"}
+      objective_statement: {value: explicit, confidence: high, source: "KfW programme 877"}
+      targeted_constraints: {value: [counterparty_credit_risk, high_capital_cost], confidence: high, source: "KfW programme 877"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "KfW programme 877"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "KfW programme 877"}
+      owner: {value: "KfW (Germany Fund)", confidence: high, source: "KfW programme 877"}
     spillovers: []
-    analyst_notes: "Siemens Energy replaced the federally backed guarantee line with a EUR 9bn bank facility in June 2025, ahead of plan; dividend curb lifted 30 Jul 2025."
+    analyst_notes: "Siemens Energy replaced the federally backed guarantee line with a EUR 9bn bank facility in June 2025, ahead of plan; dividend curb lifted 30 Jul 2025. Corrected 2026-12-27: mappings now rest on the Enercon line only. KfW's share is not published; programme rules set at least EUR 50m and at most 50%, at market terms and free of State aid."
     record_status: source_checked
 
   - policy_id: DEU-EXPORT-CREDIT-ENERGY
     country: DEU
-    policy_name: "Euler Hermes export credit guarantees and KfW IPEX financing for German wind turbines, grid equipment and turbines"
+    policy_name: "Euler Hermes export credit guarantees and KfW IPEX financing for German wind turbines, grid equipment and gas turbines"
     source_database: gta_nipo
     source_ids: ["Euler Hermes / KfW IPEX"]
     nipo_ids: [101825, 108162, 111912, 119751, 120374, 121115, 121116, 121117, 121119, 121841, 122824, 122825, 129207, 134512, 134796, 136554, 136555, 137265, 138471, 139325, 139443, 139970, 140348, 140349, 140435, 141132, 143737, 145502, 146855, 148949, 149947, 149949, 152584, 152588, 152913, 152915, 156873, 157482, 159865, 159871, 161468, 162429, 163034, 163035, 163228, 163431]
@@ -1227,7 +1231,7 @@ records:
     mappings:
       - {tech: Wind, stage: Assembly, reach: direct, confidence: high}
       - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
-      - {tech: Gas, stage: Components, reach: direct, confidence: low, note: "Steam and gas turbine exports."}
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: medium, note: "Supplies to a new gas power plant (Uzbekistan, July 2025, entry 149947). The official list also shows gas and steam turbines (Uzbekistan, July 2024)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Euler Hermes / KfW IPEX"}
       targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "Euler Hermes / KfW IPEX"}
@@ -1236,6 +1240,7 @@ records:
       owner: {value: "BMWE / Euler Hermes / KfW", confidence: high, source: "Euler Hermes / KfW IPEX"}
       durability: {value: stable, confidence: low, source: "Euler Hermes / KfW IPEX"}
     spillovers: []
+    analyst_notes: "Gas moved from Components to Assembly 2026-12-27: the deals are for finished turbines and plant. The TGM Kanis deals are solar plants."
     record_status: source_checked
 
   - policy_id: DEU-VULCAN-LITHIUM
@@ -1268,7 +1273,7 @@ records:
     policy_name: "KfW raw materials fund (EUR 1bn, 2024) for critical-raw-material projects"
     source_database: statute
     source_ids: ["KfW Rohstofffonds"]
-    announcement_date: 2024-01-01
+    announcement_date: 2024-10-02
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -1284,6 +1289,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "KfW Rohstofffonds"}
       owner: {value: "KfW / BMWE", confidence: high, source: "KfW Rohstofffonds"}
     spillovers: []
+    analyst_notes: "Two financings signed: Vulcan Energy (lithium) and Arafura (Nolans, rare-earth oxide made on site; completion not confirmed). An increase to EUR 1.5bn was proposed with the 2027 budget; the final size is not confirmed."
     record_status: source_checked
 
   - policy_id: DEU-GEOTHERMAL-ACCELERATION
@@ -1342,7 +1348,6 @@ records:
     financial_value_usd: 4.14e+10
     mappings:
       - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Gas, stage: Extraction, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Uniper stabilisation package"}
       targeted_constraints: {value: [counterparty_credit_risk, price_volatility_forward_markets, external_constraints], confidence: high, source: "Uniper stabilisation package"}
@@ -1350,7 +1355,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Uniper stabilisation package"}
       owner: {value: "BMWK / KfW", confidence: high, source: "Uniper stabilisation package"}
     spillovers: []
-    analyst_notes: "Crisis rescue of a gas importer; under EU state-aid commitments the state must cut its 99% stake to 25% plus one share by end-2028; sale process launched May 2026."
+    analyst_notes: "Crisis rescue of a gas importer; under EU state-aid commitments the state must cut its 99% stake to 25% plus one share by end-2028; sale process launched May 2026. Gas Extraction removed 2026-12-27: Uniper buys gas from producers (Commission decision SA.103791, recitals 12-19) and sold its stake in the Yuzhno-Russkoye field in December 2017."
     record_status: source_checked
 
   - policy_id: DEU-TCTF-NET-ZERO-SCHEME
@@ -1457,7 +1462,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Federal budget"}
       owner: {value: "BMWK / BMBF", confidence: medium, source: "Federal budget"}
     spillovers: []
-    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2018-25, about EUR 1.4bn); no NIPO or PAMS entry folded."
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2018-25, about EUR 1.4bn); no NIPO or PAMS entry folded. Recovery checked 2026-12-27 and kept: recycling cluster greenBatt, about EUR 30m, funding phase to end-2024 (Bundestag paper 20/13965; budget title inferred). Battery research has its own title, 683 12, from 2026."
     record_status: source_checked
 
   - policy_id: DEU-NIP-HYDROGEN
@@ -1505,5 +1510,5 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Federal budget"}
       owner: {value: "BMWK", confidence: high, source: "Federal budget"}
     spillovers: []
-    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2021-25, about EUR 0.33bn); no NIPO or PAMS entry folded."
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2021-25, about EUR 0.33bn); no NIPO or PAMS entry folded. Batteries Deployment checked 2026-12-27 and kept: JenErgieReal (Jena, about EUR 20m) plans two batteries for 2027."
     record_status: source_checked

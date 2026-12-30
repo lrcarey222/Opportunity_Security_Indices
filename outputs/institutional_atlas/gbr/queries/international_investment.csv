@@ -1,0 +1,15 @@
+"institution_id","name","international_functions","operational_status","foreign_eligible_programs"
+"uk_bgs_cmic","British Geological Survey and UK Critical Minerals Intelligence Centre","trusted_sourcing","active",
+"uk_bii","British International Investment","development_finance","active",
+"uk_dbt","Department for Business, Innovation, Science and Trade","trade_negotiation; export_controls; investment_screening; technology_partnership","active_restructured","UK-ADCVD-SOLAR-BATTERY-INPUTS; UK-EU-EV-ROO; UK-EXPORT-CONTROLS; UK-NSI-SCREENING; UK-UKEF-ENERGY-EXPORTS"
+"uk_dft","Department for Transport",,"active","UK-ELECTRIC-CAR-GRANT; UK-SUSTAINABLE-FUELS; UK-ZEV-MANDATE"
+"uk_ecju","Export Control Joint Unit","export_controls","active","UK-EXPORT-CONTROLS"
+"uk_fcdo","Foreign, Commonwealth and Development Office","development_finance; trade_negotiation; export_controls; technology_partnership","active",
+"uk_hmrc","HM Revenue and Customs",,"active","UK-ADCVD-SOLAR-BATTERY-INPUTS; UK-CBAM; UK-EU-EV-ROO; UK-EXPORT-CONTROLS"
+"uk_hmt","HM Treasury",,"active","UK-CBAM"
+"uk_isu","Investment Security Unit","investment_screening","active_restructured","UK-NSI-SCREENING"
+"uk_no10_cabinet_office","Prime Minister's Office and Cabinet Office",,"active_restructured","UK-NSI-SCREENING"
+"uk_ozev","Office for Zero Emission Vehicles",,"active","UK-ELECTRIC-CAR-GRANT; UK-ZEV-MANDATE"
+"uk_tra","Trade Remedies Authority",,"active","UK-ADCVD-SOLAR-BATTERY-INPUTS"
+"uk_ukef","UK Export Finance","export_finance","active","UK-UKEF-ENERGY-EXPORTS"
+"uk_vca","Vehicle Certification Agency",,"active","UK-ELECTRIC-CAR-GRANT"

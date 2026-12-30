@@ -140,7 +140,8 @@ function StepBody({ step, lab, cell, policyId, onPolicy }: { step: number; lab: 
           <Explain>
             Each technology and stage has a need profile: the binding constraints a policy would have to relax (capital cost, demand, import competition,
             permits, network access and so on), weighted to sum to 1. A gateway constraint must be covered before anything else counts fully. The profile
-            is adjusted to the context: an established demand base shrinks the demand weight and moves it to cost-gap constraints.
+            is adjusted to the context: an established demand base shrinks the demand weight and moves it to cost-gap constraints, and a mature technology
+            or a leading position makes some constraints less binding.
           </Explain>
           <table className="data-table w-full text-sm" data-testid="step-need">
             <thead><tr><th className="text-left">Constraint</th><th className="text-left">Weight</th><th className="text-left">Gateway</th></tr></thead>
@@ -186,9 +187,10 @@ function StepBody({ step, lab, cell, policyId, onPolicy }: { step: number; lab: 
       return ps ? (
         <>
           <Explain>
-            Every record is scored in this cell out of 100: Fit (60: objective, binding constraint, maturity and position, supply-chain stage), Force (20:
-            materiality, coverage, additionality, certainty) and Delivery (20: implementation, bundle, conditionality, monitoring, durability). Unknown
-            evidence is unknown, not zero: the headline uses observed evidence and the range shows what unknowns could do. Caps stop a mis-targeted or
+            Every record is scored in this cell on three pillars, shown on 0-100: Fit (45 points: objective, binding constraint, supply-chain stage), Force
+            (16: materiality, coverage, legal certainty) and Delivery &amp; discipline (24: administrative capacity, political durability, conditionality,
+            additionality, evaluation and exit, enforcement). How the instrument suits the technology&apos;s maturity and the country&apos;s position is
+            shown but not scored. Unknown evidence is unknown, not zero: the headline uses observed evidence and the range shows what unknowns could do. Caps stop a mis-targeted or
             announced policy from scoring high.
           </Explain>
           <PolicyPicker cell={cell} value={ps.policy_id} onChange={onPolicy} />
@@ -203,9 +205,9 @@ function StepBody({ step, lab, cell, policyId, onPolicy }: { step: number; lab: 
       return (
         <>
           <Explain>
-            A policy contributes to a constraint by e = (instrument fit to the constraint / 3) x (fit to the cell's maturity and stage) x (its Force and
-            Delivery strength) x (its cap ratio). A constraint's coverage combines the policies: within one mechanism only the strongest counts (ten grant
-            programmes are one grant mechanism), and different mechanisms add with diminishing returns (1 - product of (1 - e)).
+            A policy contributes to a constraint by e = (instrument fit to the constraint / 3) x (fit to the supply-chain stage) x (its Force and
+            Delivery strength) x (its cap ratio). A constraint's coverage is its single best contribution: several policies on the same constraint do not
+            add up. A mix of policies gains only by covering different constraints.
           </Explain>
           {ps && <PolicyPicker cell={cell} value={ps.policy_id} onChange={onPolicy} />}
           <table className="data-table w-full text-sm" data-testid="step-contrib">

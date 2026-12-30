@@ -80,6 +80,6 @@ United States cost above China's:
 
 - The Sector page version, after expert review round 1 closes. Adding cost to the Sector, Country or Allied Industrial
   Base data changes the review release id.
-- A model that estimates costs where no one has published them. It should first reproduce published figures it was not
-  fitted to.
+- A model that estimates costs where no one has published them. One was built and tested on 27 December 2026 and is not good
+  enough to use yet (`docs/cost-model.md`).
 - A yearly bill for each product, which needs an agreed volume.

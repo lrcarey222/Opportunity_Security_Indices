@@ -1,0 +1,101 @@
+indicator_id,edition,classification_system,classification_version,classification_code,year,value,unit,status,source_id
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,1998,587,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,1999,577,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2000,583,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2001,548,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2002,490,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2003,455,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2004,438,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2005,428,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2006,427,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2007,421,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2008,414,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2009,364,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2010,351,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2011,358,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2012,366,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2013,368,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2014,373,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2015,376,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2016,376,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2017,383,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2018,391,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2019,393,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2020,375,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2021,385,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2022,399,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2023,409,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2024,418,thousand persons,reported,bea_nipa_industry_employment
+bea_nipa.fte_employees,"BEA NIPA FTE, 335 Electrical equipment, appliances & components (1998-2025)",NAICS,"NAICS 2017 basis (NIPA 6.xD, 1998+)",electrical_equipment_appliances_and_components,2025,429,thousand persons,reported,bea_nipa_industry_employment
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1990,243.608,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1991,230.25,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1992,218.867,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1993,214.15,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1994,217.625,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1995,219.125,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1996,216.975,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1997,214.975,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1998,214.808,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,1999,209.867,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2000,209.708,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2001,196.45,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2002,174.742,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2003,159.883,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2004,153.558,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2005,151.667,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2006,155.042,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2007,156.583,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2008,159.133,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2009,144.608,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2010,135.983,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2011,138.967,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2012,143.633,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2013,143.583,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2014,144.108,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2015,143.775,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2016,139.417,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2017,137.8,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2018,141.025,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2019,145.658,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2020,136.4,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2021,137.967,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2022,142.717,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2023,148.708,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2024,155.642,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3353 Electrical equipment (jobs, not FTE)",NAICS,2022,3353,2025,161.442,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1990,194.975,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1991,187.3,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1992,180.358,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1993,177.483,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1994,179.717,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1995,180.475,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1996,181.225,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1997,182.092,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1998,183.783,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,1999,183.8,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2000,190.608,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2001,180.133,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2002,151.558,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2003,139.908,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2004,137.425,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2005,135.758,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2006,138.708,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2007,138.075,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2008,136.842,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2009,120.892,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2010,118.55,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2011,125.2,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2012,127.592,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2013,125.65,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2014,127.083,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2015,130.333,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2016,132.258,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2017,136.833,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2018,146.625,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2019,149.225,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2020,143.833,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2021,144.367,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2022,154.933,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2023,166.208,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2024,169.842,thousand persons,reported,bls_ces
+bls_ces.all_employees_annual_avg,"BLS CES all employees, 3359 Other electrical equipment (jobs, not FTE)",NAICS,2022,3359,2025,175.867,thousand persons,reported,bls_ces

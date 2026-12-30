@@ -56,12 +56,21 @@ CS_PRESERVATION_DIMENSIONS <- c("direct_productivity", "cross_sector_transferabi
   "dependence_on_domestic_auto", "dependence_on_scale", "obsolescence_exposure", "recoverability",
   "competition_benefits", "competition_risks", "international_partnership_access")
 
-cs_preservation_wide <- function(pm) {
-  pm <- pm[pm$dimension %in% CS_PRESERVATION_DIMENSIONS, ]
+# The dimension list of a technology: the auto list with dependence_on_domestic_auto replaced by the
+# technology's own focal-dependence dimension (e.g. dependence_on_domestic_grid). The auto list is unchanged.
+cs_preservation_dimensions <- function(focal_dimension = "dependence_on_domestic_auto") {
+  stopifnot(length(focal_dimension) == 1, nzchar(focal_dimension))
+  d <- CS_PRESERVATION_DIMENSIONS
+  d[d == "dependence_on_domestic_auto"] <- focal_dimension
+  d
+}
+
+cs_preservation_wide <- function(pm, dimensions = CS_PRESERVATION_DIMENSIONS) {
+  pm <- pm[pm$dimension %in% dimensions, ]
   w <- stats::reshape(pm[, c("capability_id", "dimension", "evidence_status")], idvar = "capability_id",
                       timevar = "dimension", direction = "wide")
   names(w) <- sub("^evidence_status\\.", "", names(w))
-  w[, c("capability_id", intersect(CS_PRESERVATION_DIMENSIONS, names(w)))]
+  w[, c("capability_id", intersect(dimensions, names(w)))]
 }
 
 # ---- Output I, derived layer --------------------------------------------------------------------
@@ -80,8 +89,9 @@ cs_preservation_wide <- function(pm) {
 #     hypothesized. "measured" is never derived: it needs a curated override citing module observations.
 #   * cross_sector_transferability carries the ontology's curated transferability status (which can be
 #     partially_evidenced where the ontology cites evidence); obsolescence_exposure comes from the pilot
-#     mapping's ICE/EV relations and dependence_on_domestic_auto from the ontology's application domains:
-#     these two are mapping facts, so they are "hypothesized" at most.
+#     mapping's transition relations (auto: ICE/EV) and the focal-dependence dimension (auto:
+#     dependence_on_domestic_auto; grid: dependence_on_domestic_grid) from the ontology's application domains
+#     against the technology's focal_domains: these two are mapping facts, so they are "hypothesized" at most.
 #   * curated overrides (data/capability_space/curated/preservation_overrides.csv) replace a derived cell
 #     and keep the derived status in derived_status for audit.
 CS_PRESERVATION_RELATIONSHIPS <- list(
@@ -124,33 +134,44 @@ CS_PRESERVATION_SIGNS <- list(competition_benefits = c("increase", "mixed", "no_
 
 # capabilities: compiled capabilities table (capability_id, level, family_id, transferability_status,
 #   transferability_evidence, applications ';'-collapsed). links: relationship links with effect_sign joined
-#   from the Evidence Base findings. ice_ev: capability_ice_ev_summary. overrides: curated cells or NULL.
+#   from the Evidence Base findings. ice_ev: the technology's transition summary (auto:
+#   capability_ice_ev_summary; grid: capability_transition_summary_grid). overrides: curated cells or NULL.
 #   tags: optional capability-level resolution of family tags (data/capability_space/literature/
 #   link_capability_tags.csv: link_id, family_id, resolution, capability_ids). A (link, family) pair resolved
 #   "specific" reaches only the listed capabilities (basis "capability_tags_draft"); "family_general",
 #   "family_tag_doubtful" or no tag row keep the family-wide inheritance (basis "family_links"). Links that name
 #   a capability directly in capability_ids (basis "capability_links") take precedence over both. Family rows
 #   are unchanged: they take every link tagged with the family.
+# The defaults reproduce the auto pilot. Another technology passes its focal_dimension, focal_domains (module.yml
+# technologies.<id>.focal_domains), focal_label (used in notes), relation_label / relation_basis (the
+# obsolescence note and basis) and, optionally, capability_ids to keep (e.g. those its activities require, plus
+# their families).
 cs_preservation_matrix <- function(capabilities, links, ice_ev, overrides = NULL, auto_domains = "automotive",
-                                   tags = NULL) {
+                                   focal_dimension = "dependence_on_domestic_auto", focal_label = "automotive",
+                                   relation_label = "ICE/EV", relation_basis = "pilot_mapping_ice_ev",
+                                   capability_ids = NULL, tags = NULL) {
+  dims <- cs_preservation_dimensions(focal_dimension)
+  spec <- list(focal_dimension = focal_dimension, focal_domains = auto_domains, focal_label = focal_label,
+               relation_label = relation_label, relation_basis = relation_basis)
   caps <- capabilities[capabilities$level %in% c("family", "capability"), ]
+  if (!is.null(capability_ids)) caps <- caps[caps$capability_id %in% capability_ids, ]
   lk_ids <- strsplit(links$capability_ids, ";", fixed = TRUE)
-  spec <- if (!is.null(tags) && nrow(tags)) tags[tags$resolution == "specific", ] else NULL
-  spec_key <- if (is.null(spec)) character() else paste(spec$link_id, spec$family_id)
-  spec_ids <- if (is.null(spec)) list() else strsplit(spec$capability_ids, ";", fixed = TRUE)
+  tag_spec <- if (!is.null(tags) && nrow(tags)) tags[tags$resolution == "specific", ] else NULL   # not `spec` (above)
+  tag_key <- if (is.null(tag_spec)) character() else paste(tag_spec$link_id, tag_spec$family_id)
+  tag_ids <- if (is.null(tag_spec)) list() else strsplit(tag_spec$capability_ids, ";", fixed = TRUE)
   rows <- list()
   for (i in seq_len(nrow(caps))) {
     cid <- caps$capability_id[i]; fam <- caps$family_id[i]
     own <- vapply(lk_ids, function(x) cid %in% x, logical(1))
     in_fam <- vapply(lk_ids, function(x) fam %in% x, logical(1)) & !own
     tagged <- rep(FALSE, nrow(links)); general <- in_fam
-    if (caps$level[i] == "capability" && length(spec_key)) {
-      m <- match(paste(links$link_id, fam), spec_key)
+    if (caps$level[i] == "capability" && length(tag_key)) {
+      m <- match(paste(links$link_id, fam), tag_key)
       resolved <- in_fam & !is.na(m)
-      tagged <- resolved & vapply(seq_along(m), function(k) !is.na(m[k]) && cid %in% spec_ids[[m[k]]], logical(1))
+      tagged <- resolved & vapply(seq_along(m), function(k) !is.na(m[k]) && cid %in% tag_ids[[m[k]]], logical(1))
       general <- in_fam & is.na(m)
     }
-    for (dim in CS_PRESERVATION_DIMENSIONS) {
+    for (dim in dims) {
       if (dim %in% names(CS_PRESERVATION_RELATIONSHIPS)) {
         keep <- links$relationship_type %in% CS_PRESERVATION_RELATIONSHIPS[[dim]]
         if (dim %in% names(CS_PRESERVATION_SIGNS)) keep <- keep & links$effect_sign %in% CS_PRESERVATION_SIGNS[[dim]]
@@ -162,7 +183,7 @@ cs_preservation_matrix <- function(capabilities, links, ice_ev, overrides = NULL
           evidence_status = cell$status, basis = basis, n_links = cell$n, best_design = cell$best,
           effect_signs = cell$signs, link_ids = cell$links, study_ids = cell$studies, note = cell$note)
       } else {
-        rows[[length(rows) + 1]] <- .cs_mapping_cell(caps[i, ], dim, ice_ev, auto_domains)
+        rows[[length(rows) + 1]] <- .cs_mapping_cell(caps[i, ], dim, ice_ev, spec)
       }
     }
   }
@@ -212,7 +233,7 @@ cs_validate_link_tags <- function(tags, links, capabilities) {
   if (length(bad)) do.call(rbind, bad) else data.frame(link_id = character(), family_id = character(), issue = character())
 }
 
-.cs_mapping_cell <- function(cap, dim, ice_ev, auto_domains) {
+.cs_mapping_cell <- function(cap, dim, ice_ev, spec) {
   base <- data.frame(capability_id = cap$capability_id, level = cap$level, dimension = dim,
                      evidence_status = "unknown", basis = "none", n_links = 0L, best_design = NA_character_,
                      effect_signs = "", link_ids = "", study_ids = "", note = "")
@@ -224,18 +245,18 @@ cs_validate_link_tags <- function(tags, links, capabilities) {
   } else if (dim == "obsolescence_exposure") {
     r <- ice_ev[ice_ev$capability_id == cap$capability_id, ]
     if (nrow(r)) {
-      base$evidence_status <- "hypothesized"; base$basis <- "pilot_mapping_ice_ev"
-      base$note <- sprintf("%s (ICE/EV relations across %d pilot activities: %s).", r$classification[1],
-                           r$n_activities[1], r$relations[1])
+      base$evidence_status <- "hypothesized"; base$basis <- spec$relation_basis
+      base$note <- sprintf("%s (%s relations across %d pilot activities: %s).", r$classification[1],
+                           spec$relation_label, r$n_activities[1], r$relations[1])
     } else base$note <- "Not required by any pilot activity."
-  } else if (dim == "dependence_on_domestic_auto") {
+  } else if (dim == spec$focal_dimension) {
     apps <- strsplit(ifelse(is.na(cap$applications), "", cap$applications), ";", fixed = TRUE)[[1]]
     apps <- apps[nzchar(apps)]
     if (length(apps)) {
-      other <- setdiff(apps, auto_domains)
+      other <- setdiff(apps, spec$focal_domains)
       base$evidence_status <- "hypothesized"; base$basis <- "ontology_applications"
-      base$note <- sprintf("%d of %d mapped application domains are outside automotive (%s).", length(other),
-                           length(apps), if (length(other)) paste(other, collapse = ", ") else "none")
+      base$note <- sprintf("%d of %d mapped application domains are outside %s (%s).", length(other),
+                           length(apps), spec$focal_label, if (length(other)) paste(other, collapse = ", ") else "none")
     } else base$note <- "No application domains mapped."
   }
   base
@@ -243,20 +264,68 @@ cs_validate_link_tags <- function(tags, links, capabilities) {
 
 # ---- Output B: capability map of the pilot ----------------------------------------------------------
 # One row per capability required by at least one pilot activity: where it is needed, how essential,
-# how the ICE-to-EV shift touches it, and how well each requirement is supported. Counts only.
-cs_capability_map <- function(matrix, capabilities) {
+# how the technology transition touches it (auto: ICE-to-EV), and how well each requirement is supported.
+# Counts only. relation_col names the matrix's relation column and out_col the output column; the defaults
+# reproduce the auto map (grid: transition_relation -> transition_relations).
+cs_capability_map <- function(matrix, capabilities, relation_col = "ice_ev_relation", out_col = "ice_ev_relations") {
+  if (!relation_col %in% names(matrix)) stop("Capability matrix has no column ", relation_col)
   caps <- capabilities[, c("capability_id", "name", "family_id", "level", "transferability_status")]
   rows <- lapply(split(matrix, matrix$capability_id), function(d) data.frame(
     capability_id = d$capability_id[1],
     n_activities = length(unique(d$activity_id)),
     n_essential = sum(d$essentiality == "essential"),
     activities = paste(sort(unique(d$activity_id)), collapse = ";"),
-    ice_ev_relations = paste(sort(unique(d$ice_ev_relation)), collapse = ";"),
+    relations = paste(sort(unique(d[[relation_col]])), collapse = ";"),
     requirement_natures = paste(sort(unique(d$requirement_nature)), collapse = ";"),
     n_strong = sum(d$evidence_strength == "strong"), n_moderate = sum(d$evidence_strength == "moderate"),
     n_weak = sum(d$evidence_strength == "weak"),
     n_low_confidence = sum(d$confidence == "low")))
-  out <- merge(do.call(rbind, rows), caps, by = "capability_id", all.x = TRUE)
+  out <- do.call(rbind, rows)
+  names(out)[names(out) == "relations"] <- out_col
+  out <- merge(out, caps, by = "capability_id", all.x = TRUE)
   out[order(out$family_id, out$capability_id), c("capability_id", "name", "family_id", "level", setdiff(names(out),
     c("capability_id", "name", "family_id", "level")))]
+}
+
+# ---- Registry spec helpers ----------------------------------------------------------------------------
+# Colour palette of a technology's transition relations: one colour per role (new, increasing, declining,
+# shared, not_specific) mapped to the technology's own values (module.yml technologies.<id>.transition_values).
+# The auto palette is the original Output B palette.
+CS_TRANSITION_ROLE_COLOURS <- c(shared = "#7A8B99", increasing = "#2E86AB", new = "#1B998B", declining = "#E07A5F",
+                                not_specific = "#C9B79C")
+
+cs_transition_palette <- function(transition_values) {
+  tv <- unlist(transition_values)
+  vals <- c(shared = "shared", tv[intersect(c("increasing", "new", "declining", "not_specific"), names(tv))])
+  if (anyDuplicated(vals)) stop("Duplicate transition values: ", paste(vals[duplicated(vals)], collapse = ", "))
+  stats::setNames(unname(CS_TRANSITION_ROLE_COLOURS[names(vals)]), unname(vals))
+}
+
+# Capability ids a technology's matrix touches: the required ids, their base capability (manifestation ids are
+# <capability>-<suffix>) and their families. Used to keep the grid preservation matrix to grid capabilities.
+cs_required_capability_ids <- function(matrix, capabilities) {
+  req <- unique(matrix$capability_id)
+  base <- capabilities$parent_id[match(req, capabilities$capability_id)]
+  base <- base[!is.na(base) & nzchar(base)]
+  ids <- unique(c(req, base))
+  fam <- capabilities$family_id[match(ids, capabilities$capability_id)]
+  unique(c(ids, fam[!is.na(fam) & nzchar(fam)]))
+}
+
+# Curated preservation overrides of one technology. A file without a technology column is treated as auto
+# (the column was added for the grid pilot; blank means auto). The technology column is dropped.
+cs_preservation_overrides_for <- function(overrides, technology = "auto") {
+  if (is.null(overrides) || !nrow(overrides)) return(NULL)
+  tech <- if ("technology" %in% names(overrides)) overrides$technology else rep(NA_character_, nrow(overrides))
+  tech[is.na(tech) | !nzchar(tech)] <- "auto"
+  out <- overrides[tech == technology, setdiff(names(overrides), "technology"), drop = FALSE]
+  rownames(out) <- NULL
+  if (nrow(out)) out else NULL
+}
+
+# Empty-state evidence inventory: the auto inventory's columns with zero rows, so a technology without
+# literature links still writes a well-formed file.
+cs_evidence_inventory_empty <- function(columns) {
+  as.data.frame(stats::setNames(replicate(length(columns), character(0), simplify = FALSE), columns),
+                stringsAsFactors = FALSE)
 }

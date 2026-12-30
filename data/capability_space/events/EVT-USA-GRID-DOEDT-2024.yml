@@ -1,0 +1,39 @@
+event_id: EVT-USA-GRID-DOEDT-2024
+name: "DOE amended energy conservation standards for distribution transformers (final rule April 2024; compliance 2029)"
+geo_ids: [USA]
+counterpart_geo_ids: []
+event_types: [regulatory_change]
+policy_or_market_change: >-
+  DOE published amended energy conservation standards for distribution transformers on 22 April 2024 (89 FR
+  29834), effective 8 July 2024, with compliance required on and after 23 April 2029. The final rule followed a
+  January 2023 proposal. DOE states that it adopted standards under which manufacturers can choose either
+  grain-oriented electrical steel or amorphous cores for the vast majority of shipments, and limited the shipments
+  that can realistically only be met with amorphous cores. The rule shapes the core-material mix of US distribution transformers from 2029.
+start_date: "2024-04-22"
+end_date: ""
+key_dates:
+  - {date: "2024-04-22", what: "Final rule published (89 FR 29834)", source: "Federal Register 2024-07480"}
+  - {date: "2024-07-08", what: "Rule effective", source: "89 FR 29834, DATES"}
+  - {date: "2029-04-23", what: "Compliance with amended standards required", source: "89 FR 29834, DATES"}
+affected_industries:
+  - {system: NAICS, version: "2017", codes: ["335311", "331110"]}
+affected_products:
+  - {system: HS, version: "HS2022", description: "Distribution transformers (part of 8504.21, 8504.22, 8504.31-8504.33); GOES 7225.11/7226.11 and amorphous ribbon (no HS6 of its own)"}
+affected_firms: ["US distribution-transformer makers", "GOES and amorphous-ribbon producers"]
+competition_measures:
+  - "Efficiency levels apply to domestic and imported units alike; no trade measure."
+data_available:
+  - {dataset: "Census trade by HS (GOES, 8504.21-8504.34)", coverage: "2013-2025", pre_event: "yes", post_event: "2024-2025 only", source_id_or_url: census_trade_hs, in_module: "yes"}
+treatment_groups: []
+comparison_groups: []
+potential_identification:
+  - {strategy: "None yet: compliance starts 2029", why_might_fail: "No post-compliance data; anticipation effects confounded by the 2022-2025 shortage."}
+confounders: ["Transformer shortage 2021-2025", "Section 232 steel duties (2018, 2025)"]
+capability_mechanisms:
+  - {family: CAP-PRO, mechanism: "The standard level determines whether US core makers must shift to amorphous cores (new process capability) or can stay with GOES (existing capability)."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  A dated regulatory marker; its main effect lies after 2029, outside the data.
+sources:
+  - {citation: "DOE (2024). Energy Conservation Program: Energy Conservation Standards for Distribution Transformers. Final rule. 89 FR 29834, 22 April 2024.", url: "https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07480.htm", accessed: "2026-12-22"}

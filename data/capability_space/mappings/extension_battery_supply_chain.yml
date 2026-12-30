@@ -32,7 +32,7 @@
 #   ACT-08, and cs_ice_ev_summary counts ACT- rows only.
 # - scope is not_vehicle throughout: the vehicle_scope field (ice | ev | both | not_vehicle) has no value for
 #   "supplies EV and non-vehicle cells alike". It is NOT a statement that these activities do not serve vehicles.
-# - Activity ids use the BSC prefix so they never collide with ACT/GPE/BES/HPC/ROB/DGV.
+# - Activity ids use the BSC prefix so they never collide with ACT/GRD/BES/HPC/ROB/DGV.
 #
 # Codes. naics = NAICS 2017, every code checked present in Census CBP 2022 (NAICS2017 basis) in
 # outputs/capability_space/normalized/census_cbp. hs6 = HS 2017/2022 codes checked against
@@ -42,6 +42,7 @@
 # given where they differ. aib_nodes are node ids from config/aib_strategic_compacts.yml (SC-BATTERIES) and
 # config/aib_node_functions.yml; codes outside the dictionary map to no node.
 # Confidence is deliberately conservative. Evidence strings are engineering statements about the activity.
+technology: battery_supply_chain
 activities:
 
 # ================================================================ BSC-S1 mining_extraction

@@ -1,0 +1,1061 @@
+{
+  "schema": "neis-institutional-atlas-roadmap/0.1.0",
+  "as_of": "2026-12-27",
+  "note": "Identifies relevant institutions, authorities, programs, financing mechanisms and committees for each capability cell. Not a roadmap and not a recommendation.",
+  "cells": [
+    {
+      "cell": "Batteries|Assembly",
+      "tech": "Batteries",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "UK-DRIVE35-ATF",
+          "name": "DRIVE35 and Automotive Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-EU-EV-ROO",
+          "name": "Rules of origin for electric vehicles in trade with the European Union",
+          "status": "active",
+          "financial_forms": ["trade_measure", "domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-FARADAY",
+          "name": "Faraday Battery Challenge",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["uk_apc", "uk_cma", "uk_dbt", "uk_faraday_institution", "uk_hmrc", "uk_hmt", "uk_national_labs", "uk_ukri"],
+      "authorities": ["uk_higher_education_research_act_2017", "uk_industrial_development_act_1982", "uk_science_technology_act_1965", "uk_supply_appropriation_acts", "uk_trade_act_2021_remedies"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "demonstration_funding", "domestic_content_rule", "import_tariff_or_restriction", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Components",
+      "tech": "Batteries",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "UK-DRIVE35-ATF",
+          "name": "DRIVE35 and Automotive Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-EU-EV-ROO",
+          "name": "Rules of origin for electric vehicles in trade with the European Union",
+          "status": "active",
+          "financial_forms": ["trade_measure", "domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-FARADAY",
+          "name": "Faraday Battery Challenge",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-NATIONAL-WEALTH-FUND",
+          "name": "National Wealth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-UKEF-AUTO",
+          "name": "Export Development Guarantees for car makers",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_apc", "uk_cma", "uk_dbt", "uk_faraday_institution", "uk_hmrc", "uk_hmt", "uk_national_labs", "uk_nwf", "uk_ukef", "uk_ukri"],
+      "authorities": ["uk_export_investment_guarantees_act_1991", "uk_higher_education_research_act_2017", "uk_industrial_development_act_1982", "uk_infrastructure_bank_act_2023", "uk_science_technology_act_1965", "uk_supply_appropriation_acts", "uk_trade_act_2021_remedies"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "domestic_content_rule", "export_finance_promotion", "import_tariff_or_restriction", "loan_guarantee", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Deployment",
+      "tech": "Batteries",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-CAPACITY-MARKET",
+          "name": "Capacity Market",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-LDES",
+          "name": "Long duration electricity storage cap and floor scheme",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-GRID-CONNECTIONS-REFORM",
+          "name": "Grid connections reform",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-NZIP",
+          "name": "Net Zero Innovation Portfolio",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-WARM-HOMES",
+          "name": "Warm Homes Plan",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-VAT-RELIEF",
+          "name": "VAT relief on energy-saving materials",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-NATIONAL-WEALTH-FUND",
+          "name": "National Wealth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_hmrc", "uk_hmt", "uk_lccc", "uk_neso", "uk_nwf", "uk_ofgem", "uk_sub_local"],
+      "authorities": ["uk_electricity_act_1989", "uk_energy_act_2013", "uk_environment_act_grants", "uk_infrastructure_bank_act_2023", "uk_planning_infrastructure_act_2025", "uk_science_technology_act_1965", "uk_supply_appropriation_acts", "uk_vat_energy_saving_relief"],
+      "committees": ["uk_hc_business_trade", "uk_hc_efra", "uk_hc_energy_security", "uk_hc_housing", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "market_design_reform", "price_floor_cfd", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Extraction",
+      "tech": "Batteries",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "UK-DRIVE35-ATF",
+          "name": "DRIVE35 and Automotive Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-NATIONAL-WEALTH-FUND",
+          "name": "National Wealth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_apc", "uk_cma", "uk_dbt", "uk_hmt", "uk_nwf", "uk_ukri"],
+      "authorities": ["uk_higher_education_research_act_2017", "uk_industrial_development_act_1982", "uk_infrastructure_bank_act_2023", "uk_science_technology_act_1965", "uk_supply_appropriation_acts"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "loan_guarantee", "public_equity", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Recovery",
+      "tech": "Batteries",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "UK-BATTERY-RECYCLING",
+          "name": "Producer responsibility and recycling rules for batteries",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-DRIVE35-ATF",
+          "name": "DRIVE35 and Automotive Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-FARADAY",
+          "name": "Faraday Battery Challenge",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["uk_apc", "uk_cma", "uk_dbt", "uk_defra", "uk_environment_agency", "uk_faraday_institution", "uk_hmt", "uk_national_labs", "uk_ukri"],
+      "authorities": ["uk_battery_waste_regs", "uk_higher_education_research_act_2017", "uk_industrial_development_act_1982", "uk_science_technology_act_1965", "uk_supply_appropriation_acts"],
+      "committees": ["uk_hc_business_trade", "uk_hc_efra", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "circularity_mandate", "demonstration_funding", "rd_grant_mission"]
+    },
+    {
+      "cell": "Batteries|Refining",
+      "tech": "Batteries",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "UK-CRITICAL-MINERALS",
+          "name": "Critical Minerals Strategy and Programme",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-DRIVE35-ATF",
+          "name": "DRIVE35 and Automotive Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-FARADAY",
+          "name": "Faraday Battery Challenge",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-NATIONAL-WEALTH-FUND",
+          "name": "National Wealth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_apc", "uk_bgs_cmic", "uk_cma", "uk_dbt", "uk_faraday_institution", "uk_hmt", "uk_national_labs", "uk_nwf", "uk_ukri"],
+      "authorities": ["uk_higher_education_research_act_2017", "uk_industrial_development_act_1982", "uk_infrastructure_bank_act_2023", "uk_science_technology_act_1965", "uk_supply_appropriation_acts"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "loan_guarantee", "public_equity", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Coal|Deployment",
+      "tech": "Coal",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-COAL-PHASEOUT",
+          "name": "End of coal power",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-CARBON-PRICE-SUPPORT",
+          "name": "Carbon Price Support",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_hmrc", "uk_hmt"],
+      "authorities": ["uk_carbon_price_support", "uk_energy_act_2013"],
+      "committees": ["uk_hc_energy_security", "uk_hc_treasury"],
+      "instruments": ["carbon_pricing", "performance_standard"]
+    },
+    {
+      "cell": "Electric Grid|Assembly",
+      "tech": "Electric Grid",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "UK-RIIO-NETWORKS",
+          "name": "Network price controls (RIIO)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_ofgem"],
+      "authorities": ["uk_electricity_act_1989", "uk_gas_act_1986"],
+      "committees": ["uk_hc_energy_security"],
+      "instruments": ["enabling_infrastructure", "market_design_reform"]
+    },
+    {
+      "cell": "Electric Grid|Components",
+      "tech": "Electric Grid",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "UK-GREAT-BRITISH-ENERGY",
+          "name": "Great British Energy investment",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-UKEF-ENERGY-EXPORTS",
+          "name": "UK Export Finance support for energy exports",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "insurance", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-WIND-GRID-MFG",
+          "name": "Support for offshore wind and grid manufacturing",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant", "trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["uk_cma", "uk_dbt", "uk_desnz", "uk_gbe", "uk_hmt", "uk_ukef"],
+      "authorities": ["uk_export_investment_guarantees_act_1991", "uk_gbe_act_2025", "uk_supply_appropriation_acts", "uk_trade_act_2021_remedies"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "export_finance_promotion", "import_tariff_or_restriction", "loan_guarantee", "public_equity"]
+    },
+    {
+      "cell": "Electric Grid|Deployment",
+      "tech": "Electric Grid",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-CAPACITY-MARKET",
+          "name": "Capacity Market",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-LDES",
+          "name": "Long duration electricity storage cap and floor scheme",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-GRID-CONNECTIONS-REFORM",
+          "name": "Grid connections reform",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-PLANNING-REFORM",
+          "name": "Planning reform for energy projects",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-RIIO-NETWORKS",
+          "name": "Network price controls (RIIO)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-NATIONAL-WEALTH-FUND",
+          "name": "National Wealth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_hmt", "uk_lccc", "uk_mhclg", "uk_neso", "uk_nwf", "uk_ofgem", "uk_planning_inspectorate"],
+      "authorities": ["uk_electricity_act_1989", "uk_energy_act_2013", "uk_gas_act_1986", "uk_infrastructure_bank_act_2023", "uk_planning_act_2008", "uk_planning_infrastructure_act_2025", "uk_supply_appropriation_acts", "uk_town_country_planning"],
+      "committees": ["uk_hc_energy_security", "uk_hc_housing", "uk_hc_public_accounts", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["concessional_loan", "enabling_infrastructure", "interconnection_access_rules", "loan_guarantee", "market_design_reform", "permitting_reform", "price_floor_cfd", "public_equity"]
+    },
+    {
+      "cell": "Electric Vehicles|Assembly",
+      "tech": "Electric Vehicles",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "UK-DRIVE35-ATF",
+          "name": "DRIVE35 and Automotive Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-ELECTRIC-CAR-GRANT",
+          "name": "Electric Car Grant",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "UK-EU-EV-ROO",
+          "name": "Rules of origin for electric vehicles in trade with the European Union",
+          "status": "active",
+          "financial_forms": ["trade_measure", "domestic_preference"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-UKEF-AUTO",
+          "name": "Export Development Guarantees for car makers",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-ZEV-MANDATE",
+          "name": "Zero Emission Vehicle Mandate",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["uk_apc", "uk_cma", "uk_dbt", "uk_dft", "uk_hmrc", "uk_hmt", "uk_ozev", "uk_ukef", "uk_ukri", "uk_vca"],
+      "authorities": ["uk_climate_change_act_2008", "uk_export_investment_guarantees_act_1991", "uk_higher_education_research_act_2017", "uk_industrial_development_act_1982", "uk_science_technology_act_1965", "uk_supply_appropriation_acts", "uk_trade_act_2021_remedies", "uk_vehicle_emissions_trading_order_2023"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_environmental_audit", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_transport", "uk_hc_treasury", "uk_hl_environment_climate"],
+      "instruments": ["capital_grant", "demand_mandate", "demonstration_funding", "domestic_content_rule", "export_finance_promotion", "import_tariff_or_restriction", "loan_guarantee", "performance_standard", "rd_grant_mission"]
+    },
+    {
+      "cell": "Electric Vehicles|Components",
+      "tech": "Electric Vehicles",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "UK-CRITICAL-MINERALS",
+          "name": "Critical Minerals Strategy and Programme",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-DRIVE35-ATF",
+          "name": "DRIVE35 and Automotive Transformation Fund",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-UKEF-AUTO",
+          "name": "Export Development Guarantees for car makers",
+          "status": "active",
+          "financial_forms": ["loan_guarantee"],
+          "basis": ["potential_applicability"]
+        }
+      ],
+      "institutions": ["uk_apc", "uk_bgs_cmic", "uk_cma", "uk_dbt", "uk_hmt", "uk_ukef", "uk_ukri"],
+      "authorities": ["uk_export_investment_guarantees_act_1991", "uk_higher_education_research_act_2017", "uk_industrial_development_act_1982", "uk_science_technology_act_1965", "uk_supply_appropriation_acts"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "demonstration_funding", "export_finance_promotion", "loan_guarantee", "rd_grant_mission", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Electric Vehicles|Deployment",
+      "tech": "Electric Vehicles",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-ELECTRIC-CAR-GRANT",
+          "name": "Electric Car Grant",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-EV-CHARGING",
+          "name": "Support and rules for electric vehicle charging",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-FULL-EXPENSING",
+          "name": "Full expensing and first-year allowances",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-ZEV-MANDATE",
+          "name": "Zero Emission Vehicle Mandate",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["uk_dft", "uk_hmrc", "uk_hmt", "uk_ozev", "uk_sub_local", "uk_vca"],
+      "authorities": ["uk_automated_electric_vehicles_act_2018", "uk_capital_allowances_act_2001", "uk_climate_change_act_2008", "uk_public_charge_point_regs_2023", "uk_supply_appropriation_acts", "uk_vehicle_emissions_trading_order_2023"],
+      "committees": ["uk_hc_energy_security", "uk_hc_environmental_audit", "uk_hc_public_accounts", "uk_hc_supply", "uk_hc_transport", "uk_hc_treasury", "uk_hl_environment_climate"],
+      "instruments": ["capital_grant", "demand_mandate", "enabling_infrastructure", "investment_tax_credit", "performance_standard", "standards_certification_testing"]
+    },
+    {
+      "cell": "Gas|Deployment",
+      "tech": "Gas",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-CAPACITY-MARKET",
+          "name": "Capacity Market",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-RIIO-NETWORKS",
+          "name": "Network price controls (RIIO)",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-CCUS",
+          "name": "Carbon capture and storage clusters",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-GAS-SUPPLY-SECURITY",
+          "name": "Security of gas supply",
+          "status": "active",
+          "financial_forms": ["regulatory", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-ETS",
+          "name": "UK Emissions Trading Scheme",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-CARBON-PRICE-SUPPORT",
+          "name": "Carbon Price Support",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_environment_agency", "uk_hmrc", "uk_hmt", "uk_lccc", "uk_neso", "uk_nsta", "uk_ofgem", "uk_sub_northern_ireland", "uk_sub_scotland", "uk_sub_wales"],
+      "authorities": ["uk_carbon_price_support", "uk_climate_change_act_2008", "uk_electricity_act_1989", "uk_energy_act_2013", "uk_energy_act_2023_business_models", "uk_ets_order_2020", "uk_gas_act_1986"],
+      "committees": ["uk_hc_energy_security", "uk_hc_environmental_audit", "uk_hc_treasury", "uk_hl_environment_climate"],
+      "instruments": ["carbon_pricing", "enabling_infrastructure", "foak_commercial_support", "market_design_reform"]
+    },
+    {
+      "cell": "Gas|Extraction",
+      "tech": "Gas",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "UK-METHANE",
+          "name": "Flaring and venting rules for oil and gas",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-OIL-GAS-LICENSING",
+          "name": "Oil and gas licensing",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-ENERGY-PROFITS-LEVY",
+          "name": "Energy Profits Levy",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_hmrc", "uk_hmt", "uk_nsta"],
+      "authorities": ["uk_energy_act_2016", "uk_energy_profits_levy_act_2022", "uk_petroleum_act_1998"],
+      "committees": ["uk_hc_energy_security", "uk_hc_treasury"],
+      "instruments": ["carbon_pricing", "performance_standard", "permitting_reform"]
+    },
+    {
+      "cell": "Green Hydrogen|Components",
+      "tech": "Green Hydrogen",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "UK-GREAT-BRITISH-ENERGY",
+          "name": "Great British Energy investment",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-H2-SUPPORT",
+          "name": "Hydrogen production support",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["indirect_enabling"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_gbe", "uk_lccc"],
+      "authorities": ["uk_energy_act_2023_business_models", "uk_gbe_act_2025"],
+      "committees": ["uk_hc_energy_security"],
+      "instruments": ["capital_grant", "concessional_loan", "price_floor_cfd", "public_equity"]
+    },
+    {
+      "cell": "Green Hydrogen|Deployment",
+      "tech": "Green Hydrogen",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-H2-SUPPORT",
+          "name": "Hydrogen production support",
+          "status": "active",
+          "financial_forms": ["grant", "regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-ETS",
+          "name": "UK Emissions Trading Scheme",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "UK-NZIP",
+          "name": "Net Zero Innovation Portfolio",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-SUSTAINABLE-FUELS",
+          "name": "Sustainable aviation fuel mandate and revenue support",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_dft", "uk_environment_agency", "uk_lccc", "uk_sub_northern_ireland", "uk_sub_scotland", "uk_sub_wales"],
+      "authorities": ["uk_climate_change_act_2008", "uk_energy_act_2004", "uk_energy_act_2023_business_models", "uk_ets_order_2020", "uk_saf_act_2026", "uk_science_technology_act_1965", "uk_supply_appropriation_acts"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_environmental_audit", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_transport", "uk_hc_treasury", "uk_hl_environment_climate"],
+      "instruments": ["capital_grant", "carbon_pricing", "demand_mandate", "demonstration_funding", "price_floor_cfd", "rd_grant_mission"]
+    },
+    {
+      "cell": "Green Hydrogen|Refining",
+      "tech": "Green Hydrogen",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "UK-CBAM",
+          "name": "Carbon border adjustment mechanism",
+          "status": "authorized_not_funded",
+          "financial_forms": ["tax_other", "trade_measure"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["uk_hmrc", "uk_hmt"],
+      "authorities": ["uk_cbam"],
+      "committees": ["uk_hc_treasury"],
+      "instruments": ["carbon_pricing", "import_tariff_or_restriction"]
+    },
+    {
+      "cell": "Nuclear|Assembly",
+      "tech": "Nuclear",
+      "stage": "Assembly",
+      "programs": [
+        {
+          "program_id": "UK-SIZEWELL-RAB",
+          "name": "Sizewell C nuclear power station",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "UK-SMR-PROGRAMME",
+          "name": "Small modular reactor programme",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_gben", "uk_lccc", "uk_nwf", "uk_ofgem", "uk_onr", "uk_sizewell_c"],
+      "authorities": ["uk_energy_act_2023_system", "uk_infrastructure_bank_act_2023", "uk_nuclear_energy_financing_act_2022", "uk_nuclear_installations_act_1965"],
+      "committees": ["uk_hc_energy_security", "uk_hc_treasury"],
+      "instruments": ["concessional_loan", "foak_commercial_support", "market_design_reform", "public_equity"]
+    },
+    {
+      "cell": "Nuclear|Components",
+      "tech": "Nuclear",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "UK-SIZEWELL-RAB",
+          "name": "Sizewell C nuclear power station",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "regulatory"],
+          "basis": ["indirect_enabling"]
+        },
+        {
+          "program_id": "UK-SMR-PROGRAMME",
+          "name": "Small modular reactor programme",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_gben", "uk_lccc", "uk_nwf", "uk_ofgem", "uk_onr", "uk_sizewell_c"],
+      "authorities": ["uk_energy_act_2023_system", "uk_infrastructure_bank_act_2023", "uk_nuclear_energy_financing_act_2022", "uk_nuclear_installations_act_1965"],
+      "committees": ["uk_hc_energy_security", "uk_hc_treasury"],
+      "instruments": ["concessional_loan", "foak_commercial_support", "market_design_reform", "public_equity"]
+    },
+    {
+      "cell": "Nuclear|Deployment",
+      "tech": "Nuclear",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-CFD",
+          "name": "Contracts for Difference",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-CAPACITY-MARKET",
+          "name": "Capacity Market",
+          "status": "active",
+          "financial_forms": ["capacity_contract"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-PLANNING-REFORM",
+          "name": "Planning reform for energy projects",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "UK-SIZEWELL-RAB",
+          "name": "Sizewell C nuclear power station",
+          "status": "active",
+          "financial_forms": ["equity", "direct_loan", "regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-SMR-PROGRAMME",
+          "name": "Small modular reactor programme",
+          "status": "active",
+          "financial_forms": ["procurement", "equity", "direct_loan"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_gben", "uk_lccc", "uk_mhclg", "uk_neso", "uk_nwf", "uk_ofgem", "uk_onr", "uk_planning_inspectorate", "uk_sizewell_c"],
+      "authorities": ["uk_energy_act_2013", "uk_energy_act_2023_system", "uk_infrastructure_bank_act_2023", "uk_nuclear_energy_financing_act_2022", "uk_nuclear_installations_act_1965", "uk_planning_act_2008", "uk_planning_infrastructure_act_2025", "uk_subsidy_control_act_2022", "uk_town_country_planning"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_housing", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "foak_commercial_support", "market_design_reform", "permitting_reform", "price_floor_cfd", "public_equity"]
+    },
+    {
+      "cell": "Nuclear|Recovery",
+      "tech": "Nuclear",
+      "stage": "Recovery",
+      "programs": [
+        {
+          "program_id": "UK-NUCLEAR-DECOMMISSIONING",
+          "name": "Nuclear decommissioning",
+          "status": "active",
+          "financial_forms": ["procurement"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_nda", "uk_onr"],
+      "authorities": ["uk_energy_act_2004"],
+      "committees": ["uk_hc_energy_security"],
+      "instruments": ["enabling_infrastructure"]
+    },
+    {
+      "cell": "Nuclear|Refining",
+      "tech": "Nuclear",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "UK-NUCLEAR-FUEL",
+          "name": "Nuclear fuel support",
+          "status": "active",
+          "financial_forms": ["grant"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_desnz"],
+      "authorities": ["uk_science_technology_act_1965"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_science_innovation"],
+      "instruments": ["capital_grant"]
+    },
+    {
+      "cell": "Oil|Deployment",
+      "tech": "Oil",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-FUEL-STOCKS",
+          "name": "Emergency oil stocks",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["uk_desnz"],
+      "authorities": ["uk_oil_stocking_order_2012"],
+      "committees": ["uk_hc_energy_security"],
+      "instruments": ["strategic_stockpile"]
+    },
+    {
+      "cell": "Oil|Extraction",
+      "tech": "Oil",
+      "stage": "Extraction",
+      "programs": [
+        {
+          "program_id": "UK-METHANE",
+          "name": "Flaring and venting rules for oil and gas",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-OIL-GAS-LICENSING",
+          "name": "Oil and gas licensing",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-ENERGY-PROFITS-LEVY",
+          "name": "Energy Profits Levy",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["explicit_targeting"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_hmrc", "uk_hmt", "uk_nsta"],
+      "authorities": ["uk_energy_act_2016", "uk_energy_profits_levy_act_2022", "uk_petroleum_act_1998"],
+      "committees": ["uk_hc_energy_security", "uk_hc_treasury"],
+      "instruments": ["carbon_pricing", "performance_standard", "permitting_reform"]
+    },
+    {
+      "cell": "Oil|Refining",
+      "tech": "Oil",
+      "stage": "Refining",
+      "programs": [
+        {
+          "program_id": "UK-FUEL-STOCKS",
+          "name": "Emergency oil stocks",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        }
+      ],
+      "institutions": ["uk_desnz"],
+      "authorities": ["uk_oil_stocking_order_2012"],
+      "committees": ["uk_hc_energy_security"],
+      "instruments": ["strategic_stockpile"]
+    },
+    {
+      "cell": "Solar|Deployment",
+      "tech": "Solar",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-CFD",
+          "name": "Contracts for Difference",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-RENEWABLES-OBLIGATION",
+          "name": "Renewables Obligation and Feed-in Tariffs",
+          "status": "active_legacy_only",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-GREAT-BRITISH-ENERGY",
+          "name": "Great British Energy investment",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-GRID-CONNECTIONS-REFORM",
+          "name": "Grid connections reform",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-PLANNING-REFORM",
+          "name": "Planning reform for energy projects",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-WARM-HOMES",
+          "name": "Warm Homes Plan",
+          "status": "active",
+          "financial_forms": ["grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-VAT-RELIEF",
+          "name": "VAT relief on energy-saving materials",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-NATIONAL-WEALTH-FUND",
+          "name": "National Wealth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_desnz", "uk_gbe", "uk_hmrc", "uk_hmt", "uk_lccc", "uk_mhclg", "uk_neso", "uk_nwf", "uk_ofgem", "uk_planning_inspectorate", "uk_sub_local"],
+      "authorities": ["uk_electricity_act_1989", "uk_energy_act_2008", "uk_energy_act_2013", "uk_energy_prices_act_2022", "uk_environment_act_grants", "uk_gbe_act_2025", "uk_infrastructure_bank_act_2023", "uk_planning_act_2008", "uk_planning_infrastructure_act_2025", "uk_subsidy_control_act_2022", "uk_supply_appropriation_acts", "uk_town_country_planning", "uk_vat_energy_saving_relief"],
+      "committees": ["uk_hc_business_trade", "uk_hc_efra", "uk_hc_energy_security", "uk_hc_housing", "uk_hc_public_accounts", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "permitting_reform", "price_floor_cfd", "public_equity"]
+    },
+    {
+      "cell": "Wind|Components",
+      "tech": "Wind",
+      "stage": "Components",
+      "programs": [
+        {
+          "program_id": "UK-CFD",
+          "name": "Contracts for Difference",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-GREAT-BRITISH-ENERGY",
+          "name": "Great British Energy investment",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-CRITICAL-MINERALS",
+          "name": "Critical Minerals Strategy and Programme",
+          "status": "active",
+          "financial_forms": ["grant", "coordination"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-STEEL-SUPPORT",
+          "name": "Support for the steel industry",
+          "status": "active",
+          "financial_forms": ["grant", "loan_guarantee", "equity", "trade_measure"],
+          "basis": ["potential_applicability"]
+        },
+        {
+          "program_id": "UK-UKEF-ENERGY-EXPORTS",
+          "name": "UK Export Finance support for energy exports",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "insurance", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-WIND-GRID-MFG",
+          "name": "Support for offshore wind and grid manufacturing",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant", "trade_measure"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_bgs_cmic", "uk_cma", "uk_dbt", "uk_desnz", "uk_gbe", "uk_hmrc", "uk_hmt", "uk_lccc", "uk_neso", "uk_ukef", "uk_ukri"],
+      "authorities": ["uk_energy_act_2013", "uk_export_investment_guarantees_act_1991", "uk_gbe_act_2025", "uk_industrial_development_act_1982", "uk_steel_industry_act_2025", "uk_subsidy_control_act_2022", "uk_supply_appropriation_acts", "uk_trade_act_2021_remedies"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_public_accounts", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "demonstration_funding", "export_finance_promotion", "import_tariff_or_restriction", "loan_guarantee", "price_floor_cfd", "public_equity", "strategy_or_announcement"]
+    },
+    {
+      "cell": "Wind|Deployment",
+      "tech": "Wind",
+      "stage": "Deployment",
+      "programs": [
+        {
+          "program_id": "UK-CFD",
+          "name": "Contracts for Difference",
+          "status": "active",
+          "financial_forms": ["regulatory", "grant"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-RENEWABLES-OBLIGATION",
+          "name": "Renewables Obligation and Feed-in Tariffs",
+          "status": "active_legacy_only",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-GREAT-BRITISH-ENERGY",
+          "name": "Great British Energy investment",
+          "status": "active",
+          "financial_forms": ["equity", "grant", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-GRID-CONNECTIONS-REFORM",
+          "name": "Grid connections reform",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-PLANNING-REFORM",
+          "name": "Planning reform for energy projects",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["explicit_targeting"]
+        },
+        {
+          "program_id": "UK-CROWN-ESTATE-LEASING",
+          "name": "Seabed leasing for offshore wind",
+          "status": "active",
+          "financial_forms": ["regulatory"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-NZIP",
+          "name": "Net Zero Innovation Portfolio",
+          "status": "closed_to_new_awards",
+          "financial_forms": ["grant", "procurement"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-VAT-RELIEF",
+          "name": "VAT relief on energy-saving materials",
+          "status": "active",
+          "financial_forms": ["tax_other"],
+          "basis": ["formal_eligibility"]
+        },
+        {
+          "program_id": "UK-NATIONAL-WEALTH-FUND",
+          "name": "National Wealth Fund",
+          "status": "active",
+          "financial_forms": ["direct_loan", "loan_guarantee", "equity"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-UKEF-ENERGY-EXPORTS",
+          "name": "UK Export Finance support for energy exports",
+          "status": "active",
+          "financial_forms": ["loan_guarantee", "insurance", "direct_loan"],
+          "basis": ["observed_use"]
+        },
+        {
+          "program_id": "UK-WIND-GRID-MFG",
+          "name": "Support for offshore wind and grid manufacturing",
+          "status": "active_legacy_only",
+          "financial_forms": ["grant", "trade_measure"],
+          "basis": ["observed_use"]
+        }
+      ],
+      "institutions": ["uk_cma", "uk_crown_estate", "uk_crown_estate_scotland", "uk_dbt", "uk_desnz", "uk_gbe", "uk_hmrc", "uk_hmt", "uk_lccc", "uk_mhclg", "uk_neso", "uk_nwf", "uk_ofgem", "uk_planning_inspectorate", "uk_ukef"],
+      "authorities": ["uk_crown_estate_acts", "uk_electricity_act_1989", "uk_energy_act_2008", "uk_energy_act_2013", "uk_energy_prices_act_2022", "uk_export_investment_guarantees_act_1991", "uk_gbe_act_2025", "uk_infrastructure_bank_act_2023", "uk_planning_act_2008", "uk_planning_infrastructure_act_2025", "uk_science_technology_act_1965", "uk_subsidy_control_act_2022", "uk_supply_appropriation_acts", "uk_town_country_planning", "uk_trade_act_2021_remedies", "uk_vat_energy_saving_relief"],
+      "committees": ["uk_hc_business_trade", "uk_hc_energy_security", "uk_hc_housing", "uk_hc_public_accounts", "uk_hc_science_innovation", "uk_hc_supply", "uk_hc_treasury"],
+      "instruments": ["capital_grant", "concessional_loan", "demand_mandate", "demonstration_funding", "enabling_infrastructure", "export_finance_promotion", "import_tariff_or_restriction", "interconnection_access_rules", "investment_tax_credit", "loan_guarantee", "permitting_reform", "price_floor_cfd", "public_equity", "rd_grant_mission"]
+    }
+  ]
+}

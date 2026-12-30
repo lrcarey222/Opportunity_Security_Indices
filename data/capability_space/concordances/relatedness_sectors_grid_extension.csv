@@ -1,0 +1,8 @@
+sector_id,label,naics_2017,role,method,native_system,native_code,mapping_quality,note
+grid_power_electronics,"Power electronics and other electrical equipment (inverters, converters, UPS)",335999,extension,patent,CPC_subclass,H02M,ambiguous,Power conversion for all uses (EV drives and consumer supplies included); grid-specific converter patents (Y02E40 / H02J3) have no subclass of their own
+grid_power_electronics,"Power electronics and other electrical equipment (inverters, converters, UPS)",335999,extension,io,BEA_IO_detail_2017,335999,partial,All other miscellaneous electrical equipment: static power converters and UPS plus unrelated items
+grid_power_electronics,"Power electronics and other electrical equipment (inverters, converters, UPS)",335999,extension,colocation,NAICS2012_CBP_county,335999,partial,All other miscellaneous electrical equipment; county detail usable 2012-2016
+grid_wire_cable,Communication and energy wire and cable,33592,extension,patent,CPC_subclass,H01B,partial,Cables conductors and insulators; includes signal and data cables
+grid_wire_cable,Communication and energy wire and cable,33592,extension,patent,CPC_subclass,H02G,inferred,Installation of cables and lines incl. overhead lines and joints
+grid_wire_cable,Communication and energy wire and cable,33592,extension,io,BEA_IO_detail_2017,335920,partial,Includes communication and fibre-optic cable (335921)
+grid_wire_cable,Communication and energy wire and cable,33592,extension,colocation,NAICS2012_CBP_county,33592,partial,Includes fibre-optic cable (335921); county detail usable 2012-2016

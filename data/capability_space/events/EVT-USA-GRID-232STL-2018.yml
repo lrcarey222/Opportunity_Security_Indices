@@ -1,0 +1,47 @@
+event_id: EVT-USA-GRID-232STL-2018
+name: "US Section 232 tariffs on steel articles including grain-oriented electrical steel (25 percent, March 2018)"
+geo_ids: [USA]
+counterpart_geo_ids: []
+event_types: [tariff_change, trade_restriction]
+policy_or_market_change: >-
+  Proclamation 9705 imposed an additional 25 percent duty on imports of "steel articles", defined at the HTS
+  6-digit level as 7206.10 through 7216.50, 7216.99 through 7301.10, 7302.10, 7302.40 through 7302.90 and
+  7304.10 through 7306.90. Flat-rolled silicon-electrical steel (HS 7225.11, 7225.19, 7226.11, 7226.19,
+  including grain-oriented electrical steel for transformer cores) falls inside the 7216.99-7301.10 range, so
+  GOES imports were covered from 23 March 2018. Laminations, stacked and wound cores (HS 8504.90) and finished
+  transformers (8504.21-8504.34) were not steel articles under this definition; Commerce opened a separate
+  Section 232 investigation of them in 2020 (EVT-USA-GRID-232XFMR-2020), and some became dutiable as steel
+  derivatives in August 2025 (EVT-USA-GRID-232STL-2025). Country exemptions and quota
+  agreements followed in 2018 and later years.
+start_date: "2018-03-23"
+end_date: ""
+key_dates:
+  - {date: "2018-03-08", what: "Proclamation 9705 signed (83 FR 11625, published 2018-03-15)", source: "Federal Register 2018-05478"}
+  - {date: "2018-03-23", what: "Additional 25 percent duty applies to steel articles entered on or after 12:01 a.m. EDT (all countries except Canada and Mexico in the proclamation as signed)", source: "83 FR 11625, clause 2 and pp. 11627-11628"}
+  - {date: "2020-01-24", what: "Proclamation 9980 extends the duties to some derivative steel articles (nails, staples, bumper and body stampings); transformer laminations and cores are not among them", source: "85 FR 5281"}
+  - {date: "2025-03-12", what: "Exemptions and alternative arrangements end (see EVT-USA-GRID-232STL-2025)", source: "90 FR 9817"}
+affected_industries:
+  - {system: NAICS, version: "2017", codes: ["331110", "335311"]}
+affected_products:
+  - {system: HS, version: "HTSUS 2018", description: "Steel articles per Proclamation 9705 clause 1, including 7225.11, 7225.19, 7226.11, 7226.19 (silicon-electrical steel); not 8504 transformers or their parts"}
+affected_firms: ["US transformer and core makers buying imported GOES", "Cleveland-Cliffs (formerly AK Steel), the only US GOES producer"]
+competition_measures:
+  - "Additional duty 25 percent on silicon-electrical steel from 23 March 2018 [83 FR 11625]; no rate on cores or transformers."
+data_available:
+  - {dataset: "Census trade by HS (722511, 722519, 722611, 722619 and 850490 by partner)", coverage: "2013-2025", pre_event: "2013-2017", post_event: "2018-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "BLS PPI cold-rolled sheet and strip (WPU101707; electrical-steel proxy) and transformers (WPU117409, PCU335311)", coverage: "1982-2026 monthly", pre_event: "yes", post_event: "yes", source_id_or_url: bls_ppi_via_fred, in_module: "yes"}
+treatment_groups: ["GOES and other steel articles under the tariff"]
+comparison_groups: ["Cores and laminations (8504.90) and finished transformers (8504.21-34), which were not steel articles"]
+potential_identification:
+  - {strategy: "Compare imports of GOES with imports of cores and laminations before and after March 2018", why_might_fail: "Core imports are an obvious substitute for taxed GOES (the downstream-substitution concern raised in the 2020 investigation); country exemptions and quotas change over time; HS 8504.90 mixes core parts with converter parts."}
+confounders: ["Section 301 duties on Chinese transformers and parts (2018-2019)", "COVID-19 demand and supply shocks", "Post-2021 transformer demand surge"]
+capability_mechanisms:
+  - {family: CAP-SCN, mechanism: "Raising the cost of imported GOES for US core and transformer makers may shift core making abroad (input tariff with untaxed downstream product) or protect the single domestic GOES producer (contested)."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  A national-security tariff on a broad steel definition; the GOES and transformer effects are a small part of it
+  and the untaxed downstream products make the contrast informative descriptively but hard to read causally.
+sources:
+  - {citation: "Proclamation 9705 of March 8, 2018, Adjusting Imports of Steel Into the United States. 83 FR 11625-11630, 15 March 2018.", url: "https://www.govinfo.gov/content/pkg/FR-2018-03-15/html/2018-05478.htm", accessed: "2026-12-22"}
+  - {citation: "Proclamation 9980 of January 24, 2020, Adjusting Imports of Derivative Aluminum Articles and Derivative Steel Articles Into the United States. 85 FR 5281, 29 January 2020.", url: "https://www.govinfo.gov/content/pkg/FR-2020-01-29/html/2020-01806.htm", accessed: "2026-12-22"}

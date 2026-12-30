@@ -1,0 +1,48 @@
+stage,strength,strength_lower,strength_upper,strength_before_cap,intensity,n_policies,confidence,barrier,gateway,weight,coverage,n_policies_on_barrier,best_policy
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Missing forward markets / price volatility,True,0.25,0.4444,1,US-EXIM-VAULT
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,High capital cost / cost of capital,False,0.24,0.6875,3,US-USG-EQUITY-MINERALS
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,"Land, permits and local consent",False,0.2,0.8,1,US-MINERALS-PERMITTING
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Import dependence / concentrated supply,False,0.1,0.6667,3,US-EXIM-VAULT
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,External constraints and international leverage,False,0.1,0,0,
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Demand creation / anchor demand,False,0.06,0,0,
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Missing public data and resource information,False,0.05,1,1,US-ENERGY-ACT-2020-MINERALS
+Extraction,55.28,16.45,69.75,55.28,63.04,7,low,Below-cost import competition / overcapacity,False,0,0.2692,1,US-301-CHINA-BATT
+Refining,50,36.34,50,51.7,77.84,12,low,Below-cost import competition / overcapacity,False,0.24,0.8077,2,US-301-CHINA-BATT-MATERIALS
+Refining,50,36.34,50,51.7,77.84,12,low,Import dependence / concentrated supply,False,0.2,0.6667,3,US-EXIM-VAULT
+Refining,50,36.34,50,51.7,77.84,12,low,High capital cost / cost of capital,False,0.18,0.7455,8,US-BIL-BATTERY-GRANTS
+Refining,50,36.34,50,51.7,77.84,12,low,Demand creation / anchor demand,True,0.12,0,0,
+Refining,50,36.34,50,51.7,77.84,12,low,Technology performance risk,False,0.1,0,0,
+Refining,50,36.34,50,51.7,77.84,12,low,External constraints and international leverage,False,0.1,0,0,
+Refining,50,36.34,50,51.7,77.84,12,low,Learning-curve cost gap,False,0.06,0.9281,1,US-45X-BATT
+Refining,50,36.34,50,51.7,77.84,12,low,Missing forward markets / price volatility,False,0,0.4444,1,US-EXIM-VAULT
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Import dependence / concentrated supply,False,0.235,0.8731,3,US-FEOC-45X-BATT
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Learning-curve cost gap,False,0.1766,0.9281,1,US-45X-BATT
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,High capital cost / cost of capital,False,0.1766,0.7455,4,US-BIL-BATTERY-GRANTS
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Demand creation / anchor demand,True,0.1758,0.2857,1,US-NDAA-FY26-BATTERY-FEOC
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,State capacity and workforce skills,False,0.118,0.5333,1,US-DOE-BATTERY-WORKFORCE
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Information asymmetry / quality signalling,False,0.118,0,0,
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Below-cost import competition / overcapacity,False,0,0.8077,2,US-301-CHINA-BATT
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,R&D underinvestment,False,0,0.36,1,US-DOE-STORAGE-RDD
+Components,61.39,40.79,66.32,61.39,91.45,10,insufficient,Technology performance risk,False,0,0.24,1,US-DOE-STORAGE-RDD
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,Learning-curve cost gap,False,0.2714,0.9281,1,US-45X-BATT
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,Below-cost import competition / overcapacity,False,0.2041,0.8077,2,US-301-CHINA-BATT
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,Demand creation / anchor demand,True,0.1668,0.4667,2,US-DOMESTIC-CONTENT-BONUS
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,High capital cost / cost of capital,False,0.1357,0.7455,4,US-BIL-BATTERY-GRANTS
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,Import dependence / concentrated supply,False,0.111,0.8731,4,US-FEOC-45X-BATT
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,State capacity and workforce skills,False,0.111,0.5333,1,US-DOE-BATTERY-WORKFORCE
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,R&D underinvestment,False,0,0.36,1,US-DOE-STORAGE-RDD
+Assembly,75.19,54.3,80.41,75.19,92.2,11,low,Technology performance risk,False,0,0.24,1,US-DOE-STORAGE-RDD
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,Network infrastructure and coordination,False,0.235,0.5,1,US-FERC-INTERCONNECTION
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,Market design / natural monopoly governance,True,0.235,0.25,1,US-FERC-INTERCONNECTION
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,High capital cost / cost of capital,False,0.176,0.8,3,US-RURAL-TRIBAL-ENERGY-FINANCE
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,Demand creation / anchor demand,False,0.118,0,0,
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,"Land, permits and local consent",False,0.118,0,0,
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,Information asymmetry / quality signalling,False,0.118,0,0,
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,Technology performance risk,False,0,0.54,2,US-DOE-GRID-RDD
+Deployment,31.7,14.53,46.54,31.7,78.77,7,low,R&D underinvestment,False,0,0.09,1,US-DOE-STORAGE-RDD
+Recovery,13.45,6.03,26.15,13.45,43.21,3,insufficient,End-of-life harm / missing circularity,True,0.278,0,0,
+Recovery,13.45,6.03,26.15,13.45,43.21,3,insufficient,Missing forward markets / price volatility,False,0.222,0,0,
+Recovery,13.45,6.03,26.15,13.45,43.21,3,insufficient,High capital cost / cost of capital,False,0.167,0.6889,2,US-BIL-BATTERY-GRANTS
+Recovery,13.45,6.03,26.15,13.45,43.21,3,insufficient,Import dependence / concentrated supply,False,0.111,0.1754,1,US-BIS-BLACKMASS-EXPORTS
+Recovery,13.45,6.03,26.15,13.45,43.21,3,insufficient,Technology performance risk,False,0.111,0,0,
+Recovery,13.45,6.03,26.15,13.45,43.21,3,insufficient,Demand creation / anchor demand,False,0.111,0,0,

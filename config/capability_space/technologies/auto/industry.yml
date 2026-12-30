@@ -1,0 +1,155 @@
+# Diagnostics A (industrial transformation) and G (competitive exposure) for the auto pilot: the code lists,
+# labels and titles scripts/capability_space/diag_industry.R uses for --technology=auto. layout: auto runs the
+# auto-specific sections (assemblies, NIPA editions, curated 1974-1995 history); the outputs are those of the
+# pre-spec script (golden check 2026-12-22). Codes are strings; keep them quoted.
+technology: auto
+layout: auto
+output_subdir: ""          # outputs/capability_space/diagnostics/<A_...|G_...>
+
+events:
+  ids: [EVT-USA-JPN-IMP-1974, EVT-USA-JPN-VER-1981, EVT-USA-JPN-FDI-1982, EVT-USA-KOR-ENT-1986,
+        EVT-USA-MEX-NAFTA-1994, EVT-CHN-WTO-2001, EVT-USA-KOR-FDI-2005, EVT-CHN-NEV-2009,
+        EVT-USA-CHN-301-2018, EVT-USA-MEX-USMCA-2020, EVT-USA-IRA-2022, EVT-USA-CHN-301-2024]
+  atlas_ids: [EVT-CHN-WTO-2001, EVT-USA-CHN-301-2018, EVT-USA-IRA-2022]
+
+industry_colours: {"3361 Motor vehicles": "#1b6ca8", "3362 Bodies & trailers": "#8c6d31", "3363 Parts": "#d95f02",
+                   "31-33 Manufacturing": "grey35"}
+industry_labels: {"3361": "3361 Motor vehicles", "3362": "3362 Bodies & trailers", "3363": "3363 Parts",
+                  "31-33": "31-33 Manufacturing"}
+
+inputs:
+  bls_codes: ["3361", "3362", "3363", "336", "3364", "3353", "3344", "33631", "33632", "33635", "33621"]
+  bls_indicators: [labor_productivity, tfp, real_output_index, sectoral_output, hours, hours_index, employment,
+                   employment_index, capital_productivity, capital_input_index, combined_inputs_index,
+                   intermediate_inputs_index]     # prefixed with bls_ip.
+  ces_codes: ["31-33", "3361", "3362", "3363", "3361-3363"]
+  ces_indicators: [bls_ces.all_employees_annual_avg, bls_ces.production_employees_annual_avg,
+                   bls_ces.avg_weekly_hours_production_annual_avg]
+  frb_codes: ["31-33", "3361", "3362", "3363", "3361-3363", "33611", "336111", "336112", "336120"]
+  frb_indicators: [frb_g17.ip_index_sa, frb_g17.capacity_utilization, frb_g17.assemblies_autos,
+                   frb_g17.assemblies_light_trucks, frb_g17.assemblies_trucks, frb_g17.assemblies_heavy_medium_trucks,
+                   frb_g17.assemblies_total_sa]
+  mfg_code: "31-33"
+
+A1:
+  codes: ["3361", "3362", "3363"]
+  base_years: [1997, 2017]
+  measures: {bls_ip.employment: "Employment", bls_ip.hours: "Hours worked", bls_ip.real_output_index: "Real output",
+             bls_ip.labor_productivity: "Labor productivity", bls_ip.tfp: "Total factor productivity"}
+  title: "US motor vehicles (3361), bodies (3362) and parts (3363) vs manufacturing, index %d = 100"
+A2:
+  codes: ["3361", "3362", "3363", "336"]
+  comparator_codes: ["3364", "3353", "3344", "33631", "33632", "33635", "33621"]
+  series_labels: {"3361": "3361 Motor vehicles", "3362": "3362 Bodies & trailers", "3363": "3363 Parts",
+                  "336": "336 Transp. equipment", "31-33": "31-33 Mfg (derived)"}
+  series_order: ["3361 Motor vehicles", "3363 Parts", "3362 Bodies & trailers", "336 Transp. equipment", "31-33 Mfg (derived)"]
+  title: "Real output growth = labor productivity growth + hours growth (log changes, % per year)"
+A3:
+  codes: ["3361", "3363"]
+  lp_tfp_period_codes: ["3361", "3363", "3362"]
+  title: "Labor productivity is not total factor productivity: vehicles (3361) vs parts (3363)"
+A3b:
+  fa_codes: [motor_vehicles_bodies_and_trailers_and_parts, manufacturing]
+  fa_indicators: [bea_fa.net_stock_qi_all, bea_fa.net_stock_qi_equipment, bea_fa.investment_all, bea_fa.investment_qi_all,
+                  bea_fa.net_stock_all]
+  nipa_codes: [motor_vehicles_and_equipment, motor_vehicles_bodies_and_trailers_and_parts, manufacturing]
+  nipa_indicators: [bea_nipa.fte_employees, bea_nipa.fte_employees_sic1987, bea_nipa.fte_employees_sic1972,
+                    bea_nipa.fte_employees_sic_pre1972]
+  hours_sum_codes: ["3361", "3362", "3363"]
+  specs:
+    - {ind: motor_vehicles_bodies_and_trailers_and_parts, lab: "Motor vehicles, bodies, trailers & parts (3361-3363)",
+       den: nipa_fte, den_code: motor_vehicles_bodies_and_trailers_and_parts, den_lab: "per FTE employee",
+       den_id: "bea_nipa.fte_employees (NAICS, 1998+)"}
+    - {ind: motor_vehicles_bodies_and_trailers_and_parts, lab: "Motor vehicles, bodies, trailers & parts (3361-3363)",
+       den: bls_hours_sum, den_lab: "per hour worked", den_id: "sum of bls_ip.hours for 3361+3362+3363 (derived)"}
+    - {ind: manufacturing, lab: "Manufacturing", den: nipa_fte, den_code: manufacturing, den_lab: "per FTE employee",
+       den_id: "bea_nipa.fte_employees (NAICS, 1998+)"}
+  title: "Capital intensity (derived): real net stock of fixed assets per FTE employee or per hour"
+A4:
+  assembly_indicators: [frb_g17.assemblies_autos, frb_g17.assemblies_light_trucks, frb_g17.assemblies_trucks,
+                        frb_g17.assemblies_heavy_medium_trucks, frb_g17.assemblies_total_sa, frb_g17.capacity_utilization]
+  utilization_codes: ["3361-3363", "33611", "31-33"]
+  plot_assemblies: [frb_g17.assemblies_autos, frb_g17.assemblies_light_trucks, frb_g17.assemblies_trucks,
+                    frb_g17.assemblies_total_sa]
+  labels: {frb_g17.assemblies_autos: "Autos", frb_g17.assemblies_light_trucks: "Light trucks",
+           frb_g17.assemblies_trucks: "All trucks (incl. heavy & medium)",
+           frb_g17.assemblies_heavy_medium_trucks: "Heavy & medium trucks", frb_g17.assemblies_total_sa: "Total assemblies"}
+  utilization_labels: {"3361-3363": "Utilization: motor vehicles & parts (3361-3363)",
+                       "33611": "Utilization: automobiles & light trucks (33611)", "31-33": "Utilization: manufacturing (31-33)"}
+  title: "Physical production: US motor vehicle assemblies (autos vs trucks) and capacity utilization, 1967-2026"
+A5:
+  nipa_codes: [motor_vehicles_and_equipment, motor_vehicles_bodies_and_trailers_and_parts]
+  ces_codes: ["3361", "3363", "3361-3363"]
+  ces_plot_exclude: ["3361-3363"]
+  editions: {bea_nipa.fte_employees_sic_pre1972: "SIC pre-1972 edition (NIPA 6.5A, 1929-1948)",
+             bea_nipa.fte_employees_sic1972: "SIC 1972 edition (NIPA 6.5B, 1948-1987)",
+             bea_nipa.fte_employees_sic1987: "SIC 1987 edition (NIPA 6.5C, 1987-2000)",
+             bea_nipa.fte_employees: "NAICS edition (NIPA 6.5D, 1998-2025; 3361-3363)"}
+  title: "US motor vehicle industry employment since 1929: separate classification editions, not spliced"
+A6:
+  gdp_codes: ["3361MV", "31G"]
+  ugdp_regex: "^336|^3362|^3363"
+  code_labels: {"31G": "31G Manufacturing", "3361MV": "3361MV Motor vehicles, bodies & parts", "336111": "336111 Automobiles",
+                "336112": "336112 Light trucks & utility vehicles", "33612": "33612 Heavy duty trucks",
+                "3362BP": "3362BP Bodies, trailers & parts (3362+3363)"}
+  title: "BEA real value added vs real gross output, 1997-2025 (chain-type quantity indexes)"
+
+G1:
+  trade_codes: ["3361", "3363", "3362", "33611", "336111", "336112", "336110", "335911", "335910"]
+  asm_codes: ["3361", "3363", "3362", "33611", "336111", "336112", "335911"]
+  ecn_codes: ["3361", "3363", "3362", "33611", "336110", "336111", "336112", "335911", "335910"]
+  bea_regex: "^3361|^3362|^3363|^33591"
+  # series: trade code(s) and years; asm/ecn codes; bea = detail codes summed, or bea_regex_codes = all detail codes
+  # matching a regex (3363 and 3362 have several BEA_IO detail lines)
+  series:
+    - {id: "3361", lab: "3361 Motor vehicles", trade: "3361", years: [2013, 2025], asm: "3361", ecn: ["3361"], bea: ["336111", "336112", "336120"]}
+    - {id: "3363", lab: "3363 Motor vehicle parts", trade: "3363", years: [2013, 2025], asm: "3363", ecn: ["3363"], bea_regex_codes: "^3363"}
+    - {id: "3362", lab: "3362 Bodies & trailers", trade: "3362", years: [2013, 2025], asm: "3362", ecn: ["3362"], bea_regex_codes: "^3362"}
+    - {id: "336111", lab: "336111 Automobiles (to 2022)", trade: "336111", years: [2013, 2022], asm: "336111", ecn: ["336111"], bea: ["336111"]}
+    - {id: "336112", lab: "336112 Light trucks & SUVs (to 2022)", trade: "336112", years: [2013, 2022], asm: "336112", ecn: ["336112"], bea: ["336112"]}
+    - {id: "33611", lab: "33611 = 336111+336112 (336110 from 2023)", trade: "33611", years: [2013, 2025], asm: "33611", ecn: ["33611"], bea: ["336111", "336112"]}
+    - {id: "335911", lab: "335911 Storage batteries (to 2022)", trade: "335911", years: [2013, 2022], asm: "335911", ecn: ["335911"], bea: ["335911"]}
+    - {id: "335910", lab: "335910 Batteries (2022 NAICS; incl. primary)", trade: "335910", years: [2023, 2025], asm: "", ecn: ["335910"], bea: ["335911", "335912"]}
+  extra_notes:
+    - {id: "33611", from_year: 2023, note: "; trade 33611 parent vs NAICS 2022 336110"}
+    - {id: "335910", from_year: 0, note: "; 335910 includes primary batteries (old 335912)"}
+  plot_ids: ["3361", "3363", "336111", "336112", "335911", "335910"]
+  title: "Import penetration = imports / (domestic output - exports + imports), 2013-2025"
+G2:
+  partners: [CHN, JPN, KOR, MEX, CAN, DEU, EU27]
+  overlapping: [EU27]
+  hs_regex: "^8703|^8708|^850760"
+  # prefix groups (all HS6 under a heading) then exact-code groups
+  prefix_groups:
+    - {prefix: "^8703", group: "8703 Passenger vehicles (all HS6 under 8703)"}
+    - {prefix: "^8708", group: "8708 Motor vehicle parts (all HS6 under 8708)"}
+  code_groups:
+    - {codes: ["870380"], group: "870380 Battery-electric vehicles (BEV)"}
+    - {codes: ["870360", "870370"], group: "870360+870370 Plug-in hybrids (PHEV)"}
+    - {codes: ["850760"], group: "850760 Lithium-ion accumulators"}
+  partner_colours: {CHN: "#d7301f", JPN: "#1b6ca8", KOR: "#7570b3", MEX: "#1b9e77", CAN: "#e6ab02", DEU: "#666666",
+                    EU27: "#a6761d", "Other (rest of world)": "#bbbbbb"}
+  title: "Partner shares of US imports: vehicles by powertrain, Li-ion cells and parts, 2013-2025"
+G3:
+  countries: [USA, CHN, JPN, KOR, DEU, MEX]
+  basket_prefix: "basket:"
+  basket_regex: "^basket:[^:]+$"   # auto groups have no technology segment (grid ones are basket:grid:<group>)
+  basket_exclude_regex: "^basket:battery_chain_"   # battery supply-chain groups of the same concordance (Output K)
+  country_colours: {USA: "#1b6ca8", CHN: "#d7301f", JPN: "#7570b3", KOR: "#1b9e77", DEU: "#666666", MEX: "#e6ab02"}
+  title_rca: "Revealed comparative advantage in automotive basket groups, 1995-2024"
+  title_share: "World export shares in automotive basket groups, 1995-2024"
+G4:
+  curated_indicators: [auto_hist.us_import_share_new_cars, auto_hist.jpn_car_exports_to_us, auto_hist.jpn_us_ver_limit,
+                       auto_hist.jpn_transplant_us_production, auto_hist.us_new_car_sales_total, auto_hist.us_imported_car_sales]
+G5:
+  amne_codes: ["3368", "3361", "3363"]
+  amne_focal: "3368"
+  ubo: ["", JPN, DEU, KOR, CAN, GBR, FRA, ITA, NLD, CHN, MEX, CHE, SWE]
+  nipa_den_code: motor_vehicles_bodies_and_trailers_and_parts
+  ces_den_code: "3361-3363"
+  title: "Employment in majority-foreign-owned US affiliates, motor vehicles, bodies, trailers & parts, 2007-2024"
+G6:
+  patent_domains: [electric_vehicle, conventional_vehicle, battery]
+  domain_labels: {electric_vehicle: "EV patents", conventional_vehicle: "Conventional-vehicle patents", battery: "Battery patents"}
+  lp_codes: ["3361", "3363"]
+  pen_codes: ["3361", "3363"]

@@ -1,6 +1,6 @@
 # Technology extension: defense tactical and combat ground vehicles (wheeled and tracked; conventional diesel and
 # hybrid-electric drive). Activity ids use the DGV prefix so they never collide with the auto pilot (ACT-) or the
-# grid power-electronics extension (GPE-).
+# grid equipment pilot (GRD-).
 # Status: DRAFT. AI-drafted (Claude, 2026-12-20). NOT REVIEWED: every row needs expert review before use.
 # Purpose: option-value measurement for the anchor-role phase. The rows say which requirements of defense ground
 #   vehicle work are met by capabilities already in the registry (and so may be supplied by the US automotive
@@ -18,6 +18,7 @@
 #   naics        NAICS 2017 (all codes present in Census CBP 2023). hs6: HS2017/HS2022. Breadth noted per activity.
 #   evidence     engineering statements about what the activity requires, not claims about US industry.
 # Confidence is deliberately conservative: no row has been checked by a defense-vehicle engineer.
+technology: defense_ground_vehicles
 activities:
 
 - id: DGV-01

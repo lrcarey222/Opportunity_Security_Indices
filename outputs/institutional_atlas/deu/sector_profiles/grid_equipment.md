@@ -97,7 +97,7 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | public_finance_performance | modelled_result | jansen2020offshore-f2 | jansen2020offshore: Nature Energy 5(8): 614-622 (2020) | [cross-country finding] Implied effective subsidy per MWh has been falling about 10 EUR/MWh per year over the last five years of auctions; the cheapest projects are subsidy-free if real wholesale prices grow above about 0.28% a year, and the 2019 UK round may be negative-subsidy. |
 
 ## Coverage bases and data limitations
-- Programs by basis: 8 formal eligibility or explicit targeting, 1 observed use, 1 indirect enabling or potential applicability (independently sourced). For comparison, 4 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
+- Programs by basis: 8 formal eligibility or explicit targeting, 1 observed use, 1 indirect enabling or potential applicability (independently sourced). For comparison, 2 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
 - Broad eligibility is not evidence of active sectoral support; observed use is limited to awards in the NEIS German subsidy ledger that the Atlas links to a program (grants, loans, guarantees, equity) and to awards the research batches documented.
 - Länder programs are recorded at a general level only.
 - Verification: 1 AI-extracted, 9 source-checked, 0 researcher-verified.

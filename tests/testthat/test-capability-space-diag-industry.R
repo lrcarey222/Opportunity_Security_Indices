@@ -78,3 +78,48 @@ test_that("event table and edition overlaps are built from plain inputs", {
   expect_equal(ov$year, 1999:2000)
   expect_equal(ov$ratio_b_over_a, c(1.27, 1.28))
 })
+
+test_that("technology argument defaults to auto, takes the last flag and rejects odd ids", {
+  expect_equal(cs_diag_industry_technology(character()), "auto")
+  expect_equal(cs_diag_industry_technology(c("--technology=auto", "--technology=grid")), "grid")
+  expect_error(cs_diag_industry_technology("--technology=../x"), "Invalid")
+})
+
+test_that("named yaml maps become named character vectors with keys kept", {
+  v <- cs_diag_industry_named(list("3361" = "Motor vehicles", "31-33" = "Manufacturing"))
+  expect_equal(unname(v["31-33"]), "Manufacturing")
+  expect_equal(names(v), c("3361", "31-33"))
+  expect_length(cs_diag_industry_named(NULL), 0)
+})
+
+test_that("yml events are appended only when the table lacks them", {
+  tab <- list(list(event_id = "EVT-A", name = "table version", start_date = "2000"))
+  yml <- list(list(event_id = "EVT-A", name = "yml version", start_date = "2000"),
+              list(event_id = "EVT-B", name = "new", start_date = "2018-07-06"))
+  m <- cs_diag_industry_merge_events(tab, yml)
+  expect_equal(vapply(m, function(e) e$name, ""), c("table version", "new"))
+})
+
+test_that("HS6 group map refuses codes in two groups", {
+  b <- data.frame(hs6 = c("850421", "850422", "850490"), product_group = c("liq", "liq", "parts"))
+  expect_equal(unname(cs_diag_industry_hs_group_map(b)["850490"]), "parts")
+  b2 <- rbind(b, data.frame(hs6 = "850490", product_group = "liq"))
+  expect_error(cs_diag_industry_hs_group_map(b2), "more than one product group")
+})
+
+test_that("monthly rebasing uses the complete base-year mean and leaves incomplete bases NA", {
+  df <- data.frame(series = c(rep("a", 13), rep("b", 2)),
+                   period = c(sprintf("2019-%02d", 1:12), "2020-01", "2019-01", "2020-01"),
+                   value = c(rep(c(90, 110), 6), 150, 50, 60))
+  out <- cs_diag_industry_rebase_monthly(df, 2019)
+  expect_equal(out$index[out$series == "a" & out$period == "2020-01"], 150)
+  expect_true(all(is.na(out$index[out$series == "b"])))
+})
+
+test_that("complete sums drop years where a detail line is missing", {
+  df <- data.frame(code = c("x", "y", "x"), year = c(2020, 2020, 2021), value = c(1, 2, 5))
+  out <- cs_diag_industry_complete_sum(df, c("x", "y"))
+  expect_equal(out$year, 2020)
+  expect_equal(out$value, 3)
+  expect_equal(nrow(cs_diag_industry_complete_sum(df, "z")), 0)
+})

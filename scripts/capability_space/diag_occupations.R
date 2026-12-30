@@ -4,7 +4,10 @@
 #             (occupational_composition.csv, occupational_composition_acs.csv, onet_knowledge_profile.csv)
 #   Scored capability -> occupation concordance: outputs/capability_space/tables/capability_concordances_scored.csv
 # Inputs: observations/bls_oews, normalized/acs_pums_ind_occ, normalized/onet_db, concordances, ontology.
-# Run from the repo root:  Rscript scripts/capability_space/diag_occupations.R
+# Run from the repo root:  Rscript scripts/capability_space/diag_occupations.R [--technology=auto|grid]
+#   --technology=<id> (default auto) reads config/capability_space/technologies/<id>/occupations.yml (industry,
+#   occupation and sector lists, labels). auto writes to diagnostics/C_occupational_profile and E_relatedness;
+#   other technologies write to diagnostics/<id>/C_occupational_profile and diagnostics/<id>/E_relatedness.
 # Options (env): OPSI_CS_DIAG_NO_FETCH=1 skips the small BLS API pull of cross-industry detailed OEWS
 #                employment used only for the transferability indicator (cached under data/raw).
 
@@ -16,9 +19,18 @@ suppressPackageStartupMessages({ library(data.table); library(ggplot2) })
 root <- cs_find_root()
 cs_source_engine(root)
 cfg <- cs_config(root)
+tech <- cs_diag_occupations_parse_technology(commandArgs(TRUE))
+spec <- cs_tech_spec(cfg, tech, "occupations")
+if (is.null(spec)) stop("No spec config/capability_space/technologies/", tech, "/occupations.yml")
+spec_problems <- cs_diag_occupations_spec_check(spec)
+if (length(spec_problems)) stop("occupations spec for ", tech, ": ", paste(spec_problems, collapse = "; "))
+tag <- spec$column_tag
+tagn <- function(x) cs_diag_occupations_tag_names(x, tag)
+message("technology: ", tech)
 
-dir_c <- cs_path(cfg, "diagnostics", "C_occupational_profile")
-dir_e <- cs_path(cfg, "diagnostics", "E_relatedness")
+sub_dir <- if (nzchar(spec$output_subdir %||% "")) spec$output_subdir else character()
+dir_c <- do.call(cs_path, c(list(cfg, "diagnostics"), as.list(sub_dir), list("C_occupational_profile")))
+dir_e <- do.call(cs_path, c(list(cfg, "diagnostics"), as.list(sub_dir), list("E_relatedness")))
 for (d in c(dir_c, dir_e, cs_path(cfg, "tables"))) dir.create(d, recursive = TRUE, showWarnings = FALSE)
 wcsv <- function(x, dir, name) { fwrite(x, file.path(dir, name)); message("wrote ", name, " (", nrow(x), " rows)") }
 save_png <- function(p, name) ggsave(file.path(dir_c, name), p, width = 10, height = 6, dpi = 150, bg = "white")
@@ -94,7 +106,7 @@ pl <- pl[, .(share = sum(share, na.rm = TRUE)), by = .(industry_code, industry_l
 resid <- pl[, .(share = max(0, 1 - sum(share))), by = .(industry_code, industry_label, tier)][, grp := "Not published (suppressed)"]
 pl <- rbind(pl, resid)
 short <- function(x, n) ifelse(nchar(x) > n, paste0(substr(x, 1, n - 1), "."), x)
-pl[, lab := paste0(fifelse(tier == "focal", "> ", ""), short(sub("^OEWS aggregate: ", "", industry_label), 42), " (", industry_code, ")")]
+pl[, lab := paste0(fifelse(industry_code %in% unlist(spec$c1$focal_industries), "> ", ""), short(sub("^OEWS aggregate: ", "", industry_label), 42), " (", industry_code, ")")]
 ord <- pl[grp == "Production", .(lab, s = share)][order(s)]$lab
 pl[, lab := factor(lab, levels = ord)]
 grp_levels <- c(major_lab[major %in% grp_keep][match(grp_keep, major)]$major_label, "Other groups", "Not published (suppressed)")
@@ -103,19 +115,17 @@ p1 <- ggplot(pl, aes(share, lab, fill = grp)) + geom_col(width = 0.8) +
   scale_x_continuous(labels = scales::percent, expand = c(0, 0)) +
   scale_fill_manual(values = c("#1f4e79", "#c55a11", "#548235", "#7f6000", "#8064a2", "#5b9bd5", "#bf9000", "#d99694", "#bfbfbf", "#f2f2f2"), drop = FALSE) +
   labs(title = "Occupational composition by SOC major group, May 2025",
-       subtitle = "Share of industry employment; '>' = automotive (NAICS 3361-3363); sorted by production share",
+       subtitle = spec$c1$subtitle,
        x = "Share of industry employment (%)", y = NULL, fill = NULL,
-       caption = paste0(note_oews, "\nOEWS aggregates 3330A1/3320A1/3320A2 as published; suppressed major-group cells shown as 'Not published'.")) +
+       caption = paste0(note_oews, "\n", spec$c1$caption)) +
   theme_cs + theme(axis.text.y = element_text(size = 7.5), legend.text = element_text(size = 7.5)) + guides(fill = guide_legend(nrow = 2))
 save_png(p1, "C1_oews_major_group_composition.png")
 
 # ======================================================================================================
 # C2 Selected detailed occupations (OEWS, 9 industries with detailed SOC)
 # ======================================================================================================
-det_inds <- c("336100", "336200", "336300", "336400", "335300", "334400", "333500", "3330A1", "334500")
-sel <- c("11-9041", "15-1252", "17-2011", "17-2071", "17-2072", "17-2112", "17-2131", "17-2141", "17-3023", "17-3026",
-         "17-3027", "49-9041", "49-9071", "51-1011", "51-2090", "51-2031", "51-4031", "51-4041",
-         "51-4111", "51-4121", "51-9061", "51-9124", "53-7051", "53-7062")
+det_inds <- unlist(spec$c2$industries)
+sel <- unlist(spec$c2$occupations)
 c2 <- oews[industry %in% det_inds & soc %in% c(sel, "00-0000"), .(industry, soc, value, status, title)]
 c2t <- c2[soc == "00-0000", .(industry, total = value)]
 c2 <- merge(c2[soc != "00-0000"], c2t, by = "industry")
@@ -127,7 +137,7 @@ ttl <- rbind(ttl, data.table(soc = setdiff(sel, ttl$soc), title = occ_titles[mat
 c2[, title := ttl$title[match(soc, ttl$soc)]]
 c2[, title := sub(";.*$", "", title)]
 c2[grepl("series returned no data", title) | is.na(title) | !nzchar(title), title := occ_titles$title[match(paste0(soc, ".00"), occ_titles$onetsoc_code)]]
-c2[soc == "51-2090", title := "Miscellaneous Assemblers and Fabricators (OEWS broad)"]
+for (k in names(spec$c2$title_overrides)) c2[soc == k, title := spec$c2$title_overrides[[k]]]
 c2t2 <- oews[industry %in% det_inds & soc == "00-0000", .(industry, total2 = value)]
 c2 <- merge(c2[, !"total"], c2t2, by = "industry")
 c2[, share := value / total2]
@@ -138,16 +148,15 @@ c2o <- c2[, .(source_id = "bls_oews", indicator_id = "oews.employment", classifi
 wcsv(c2o, dir_c, "C2_oews_selected_occupations.csv")
 c2p <- copy(c2o)
 c2p[, occ := factor(paste0(occupation_title, " (", classification_code, ")"), levels = rev(unique(paste0(c2o$occupation_title, " (", c2o$classification_code, ")"))))]
-short_ind <- c("336100" = "Vehicles", "336200" = "Bodies &\ntrailers", "336300" = "Parts", "336400" = "Aerospace", "335300" = "Electrical\nequipment",
-               "334400" = "Semicond. &\nelec. comp.", "333500" = "Metalwork.\nmachinery", "3330A1" = "Other\nmachinery", "334500" = "Instruments")
+short_ind <- unlist(spec$c2$short_labels)
 c2p[, ind := factor(paste0(short_ind[industry_code], "\n", industry_code), levels = paste0(short_ind[det_inds], "\n", det_inds))]
 c2p[, lab := fifelse(status == "reported", sprintf("%.1f", 100 * share), fifelse(status == "not_published", "s", "-"))]
 p2 <- ggplot(c2p, aes(ind, occ, fill = 100 * share)) + geom_tile(colour = "white") + geom_text(aes(label = lab), size = 2.4) +
   scale_fill_gradient(low = "#eef3f8", high = "#1f4e79", na.value = "grey92", trans = "sqrt", name = "% of industry employment") +
   labs(title = "Selected detailed occupations, % of industry employment, May 2025",
-       subtitle = "Automotive (336100 vehicles, 336200 bodies, 336300 parts) vs advanced-manufacturing comparators",
+       subtitle = spec$c2$subtitle,
        x = NULL, y = NULL,
-       caption = paste0(note_oews, "\ns = requested but not published (suppressed); - = not requested for that industry. 3330A1 = NAICS 3331+3332+3334+3339.")) +
+       caption = paste0(note_oews, "\n", spec$c2$caption)) +
   theme_cs + theme(axis.text.x = element_text(size = 7), axis.text.y = element_text(size = 7), legend.position = "bottom", legend.key.width = unit(1.2, "cm"), panel.grid = element_blank())
 save_png(p2, "C2_oews_selected_occupations.png")
 
@@ -191,53 +200,55 @@ c3b <- c3b[, .(source_id = "bls_oews", indicator_id = "oews.employment", classif
 c3 <- rbind(c3a, c3b)
 wcsv(c3, dir_c, "C3_occupational_intensities.csv")
 
-adv <- c("3570", "3580", "3590", "3390", "3380", "3365", "3490", "3170", "3180", "3070", "3080", "3291", "3670", "3680",
-         "2880", "2780", "2770", "2370", "2670", "3470", "MFG")
+adv <- unlist(spec$c3$industries)
 p3d <- c3a[industry_code %in% adv & metric %in% c("engineering", "stem", "production", "maintenance")]
 p3d[, lab := paste0(short(sub("^MFG-", "", industry_label), 48), " (", industry_code, ")")]
 p3d[, lab := factor(lab, levels = p3d[metric == "engineering"][order(value)]$lab)]
-p3d[, grp := fifelse(industry_code == "3570", "Motor vehicles & equipment (3361-3363)", fifelse(industry_code == "MFG", "All manufacturing", "Comparator"))]
+hl <- rbindlist(lapply(spec$c3$highlight, as.data.table))
+p3d[, grp := fifelse(industry_code %in% hl$indp, hl$label[match(industry_code, hl$indp)], spec$c3$comparator$label)]
 p3d[, metric := factor(metric, levels = c("engineering", "stem", "production", "maintenance"),
                        labels = c("Engineering\n(SOC 17-2, 17-3)", "STEM\n(see README)", "Production\n(SOC 51)", "Maintenance & repair\n(SOC 49)"))]
 p3 <- ggplot(p3d, aes(value, lab, colour = grp)) + geom_segment(aes(x = 0, xend = value, yend = lab), colour = "grey80") + geom_point(size = 2) +
   facet_wrap(~metric, nrow = 1, scales = "free_x") + scale_x_continuous(labels = scales::percent_format(accuracy = 1)) +
-  scale_colour_manual(values = c("Motor vehicles & equipment (3361-3363)" = "#c00000", "All manufacturing" = "black", "Comparator" = "#5b9bd5")) +
-  labs(title = "Occupational intensities, automotive vs other manufacturing industries, 2023-2024",
+  scale_colour_manual(values = setNames(c(hl$colour, spec$c3$comparator$colour), c(hl$label, spec$c3$comparator$label))) +
+  labs(title = spec$c3$title,
        subtitle = "Share of employed persons by occupation category (ACS industries; ordered by engineering share)",
        x = "Share of industry employment (%)", y = NULL, colour = NULL,
-       caption = paste0(note_acs, "\nMean of 2023 and 2024 survey years. OCCP mapped to SOC 2018 via data/capability_space/concordances/acs_occ_soc.csv.")) +
+       caption = paste0(note_acs, "\n", spec$c3$caption)) +
   theme_cs + theme(axis.text.y = element_text(size = 7), strip.text = element_text(size = 8))
 save_png(p3, "C3_occupational_intensities.png")
 
 # ======================================================================================================
-# C4 Occupational specialization: location quotients, autos (INDP 3570) vs all manufacturing (ACS)
+# C4 Occupational specialization: location quotients, focal INDP (auto 3570; grid proxy 3490) vs all manufacturing (ACS)
 # ======================================================================================================
-au <- a2[indp == "3570", .(occp, emp_auto = employment, n_auto = sample_n)]
+focal_indp <- spec$c4$focal_indp
+au <- a2[indp == focal_indp, .(occp, emp_focal = employment, n_focal = sample_n)]
 mf <- a2[indp == "MFG", .(occp, emp_mfg = employment, n_mfg = sample_n)]
 c4 <- merge(mf, au, by = "occp", all.x = TRUE)
-c4[is.na(emp_auto), `:=`(emp_auto = 0, n_auto = 0L)]   # no sample persons in autos for this occupation: an estimate of zero, not missing
-tot_auto <- sum(c4$emp_auto); tot_mfg <- sum(c4$emp_mfg)
-c4[, lq := cs_diag_occupations_lq(emp_auto, tot_auto, emp_mfg, tot_mfg)]
+c4[is.na(emp_focal), `:=`(emp_focal = 0, n_focal = 0L)]   # no sample persons in the focal industry for this occupation: an estimate of zero, not missing
+tot_focal <- sum(c4$emp_focal); tot_mfg <- sum(c4$emp_mfg)
+c4[, lq := cs_diag_occupations_lq(emp_focal, tot_focal, emp_mfg, tot_mfg)]
 labs18 <- unique(acs[occ_version == "2018" & occp != "ALL", .(occp, occp_label)], by = "occp")
 c4 <- merge(c4, labs18, by = "occp", all.x = TRUE)
 socs18 <- occ_conc[from_version == "2018", .(soc2018 = paste(unique(to_code), collapse = ";")), by = .(occp = from_code)]
 c4 <- merge(c4, socs18, by = "occp", all.x = TRUE)
 c4o <- c4[, .(source_id = "acs_pums_ind_occ", indicator_id = "acs_indocc.employment", classification_system = "ACS_OCC", classification_version = "OCC2018",
-              classification_code = occp, occupation_label = occp_label, soc2018, industry_code = "3570", reference = "All manufacturing (INDP 1070-3990)",
-              period = "2023-2024 (mean)", emp_auto, share_auto = emp_auto / tot_auto, emp_mfg, share_mfg = emp_mfg / tot_mfg, lq,
-              sample_n_auto = n_auto, quality = fifelse(n_auto >= 30, "ok", "caution_n_lt_30"))][order(-lq)]
-wcsv(c4o, dir_c, "C4_auto_occupation_location_quotients.csv")
-p4d <- c4o[sample_n_auto >= 30 & emp_auto >= 3000][order(-lq)][1:25]
+              classification_code = occp, occupation_label = occp_label, soc2018, industry_code = focal_indp, reference = "All manufacturing (INDP 1070-3990)",
+              period = "2023-2024 (mean)", emp_focal, share_focal = emp_focal / tot_focal, emp_mfg, share_mfg = emp_mfg / tot_mfg, lq,
+              sample_n_focal = n_focal, quality = fifelse(n_focal >= 30, "ok", "caution_n_lt_30"))][order(-lq)]
+p4d <- c4o[sample_n_focal >= spec$c4$min_sample & emp_focal >= spec$c4$min_employment][order(-lq)][1:25]
+setnames(c4o, tagn(names(c4o)))
+wcsv(c4o, dir_c, paste0(spec$c4$file, ".csv"))
 p4d[, lab := factor(paste0(sub("^[A-Z]{3}-", "", occupation_label), " (", classification_code, ")"), levels = rev(paste0(sub("^[A-Z]{3}-", "", occupation_label), " (", classification_code, ")")))]
 p4 <- ggplot(p4d, aes(lq, lab)) + geom_col(fill = "#1f4e79", width = 0.7) + geom_vline(xintercept = 1, linetype = "dashed") +
-  geom_text(aes(label = sprintf("%s k", format(round(emp_auto / 1000, 1), nsmall = 1))), hjust = -0.15, size = 2.6) +
+  geom_text(aes(label = sprintf("%s k", format(round(emp_focal / 1000, 1), nsmall = 1))), hjust = -0.15, size = 2.6) +
   scale_x_continuous(expand = expansion(mult = c(0, 0.12))) +
-  labs(title = "Occupations most concentrated in motor vehicles & parts relative to all manufacturing, 2023-2024",
-       subtitle = "Location quotient = occupation share of auto (INDP 3570) employment / share of all-manufacturing employment; labels = auto employment",
+  labs(title = spec$c4$title,
+       subtitle = spec$c4$subtitle,
        x = "Location quotient (1 = same share as all manufacturing)", y = NULL,
-       caption = paste0(note_acs, "\nTop 25 occupations with >= 3,000 auto employed and >= 30 sample persons (2 years pooled). INDP 3570 combines NAICS 3361-3363.")) +
+       caption = paste0(note_acs, "\n", spec$c4$caption)) +
   theme_cs + theme(axis.text.y = element_text(size = 7.5))
-save_png(p4, "C4_auto_occupation_location_quotients.png")
+save_png(p4, paste0(spec$c4$file, ".png"))
 
 # ======================================================================================================
 # C5 Technical knowledge concentration and job zone (employment-weighted O*NET)
@@ -287,7 +298,7 @@ p5 <- ggplot(p5d, aes(element_name, lab, fill = value)) + geom_tile(colour = "wh
   scale_x_discrete(labels = function(x) gsub(" and ", "\nand ", x)) +
   labs(title = "Employment-weighted O*NET knowledge importance by industry",
        subtitle = "Mean importance (1-5) over the industry's occupations, 2023-2024 ACS weights; JZ = weighted O*NET job zone (ordinal 1-5)",
-       x = NULL, y = NULL, caption = paste0(note_acs, " ", note_onet, "\nRatings are job requirements, not workforce endowments; rows ordered by Engineering and Technology.")) +
+       x = NULL, y = NULL, caption = paste0(note_acs, " ", note_onet, "\n", spec$c5$caption)) +
   theme_cs + theme(axis.text.y = element_text(size = 7), axis.text.x = element_text(size = 8), legend.position = "right", panel.grid = element_blank())
 save_png(p5, "C5_knowledge_concentration.png")
 
@@ -298,14 +309,7 @@ win <- data.table(occ_version = c("2002", "2010", "2012", "2018"),
                   window = c("OCC2002/SOC2000 (2005-2008)", "OCC2010/SOC2010 (2010)", "OCC2012/SOC2010 (2012-2017)", "OCC2018/SOC2018 (2019-2024)"))
 # Fixed INDP codes, present in every code set 2002-2022 (labels change: 3390 is 'electronic components
 # n.e.c.' before 2023 and 'semiconductor ... other electronic component' from 2023; 3580+3590 = aerospace).
-hist_inds <- function(y) {
-  l <- unique(acs[year == y, .(indp)])
-  rbind(data.table(group = "Motor vehicles & equipment (INDP 3570)", indp = "3570"),
-        data.table(group = "Aerospace (INDP 3580+3590)", indp = c("3580", "3590")),
-        data.table(group = "Electronic components (INDP 3390)", indp = "3390"),
-        data.table(group = "Instruments (INDP 3380)", indp = "3380"),
-        data.table(group = "All manufacturing", indp = l[mfg_codes(indp)]$indp))[, year := y]
-}
+hist_inds <- function(y) as.data.table(cs_diag_occupations_hist_groups(spec$c6$groups, acs[year == y]$indp, y))
 hi <- rbindlist(lapply(sort(unique(acs$year)), hist_inds))
 ah <- merge(acs[occp != "ALL"], hi, by = c("year", "indp"), allow.cartesian = TRUE)
 ah <- ah[, .(employment = sum(employment), sample_n = sum(sample_n), indp_codes = paste(sort(unique(indp)), collapse = ";")), by = .(year, group, occp, occ_version, ind_version)]
@@ -334,7 +338,7 @@ c6 <- c6[, .(source_id = "acs_pums_ind_occ", indicator_id = "acs_indocc.employme
 wcsv(c6, dir_c, "C6_acs_occupational_structure_history.csv")
 
 brk <- c(2009, 2011, 2018)
-p6d <- c6[industry_group == "Motor vehicles & equipment (INDP 3570)" & measure == "soc_major_group" & category %in% c("51", "17", "49", "11", "13", "53", "15", "43")]
+p6d <- c6[industry_group == spec$c6$focal_group & measure == "soc_major_group" & category %in% c("51", "17", "49", "11", "13", "53", "15", "43")]
 p6d <- merge(p6d, major_lab, by.x = "category", by.y = "major")
 p6d[, year := as.integer(period)]
 p6 <- ggplot(p6d, aes(year, share, colour = major_label, group = interaction(major_label, code_window))) +
@@ -342,24 +346,23 @@ p6 <- ggplot(p6d, aes(year, share, colour = major_label, group = interaction(maj
   scale_y_continuous(labels = scales::percent_format(accuracy = 1)) + scale_x_continuous(breaks = sort(unique(p6d$year))) +
   scale_colour_brewer(palette = "Dark2") +
   annotate("text", x = brk, y = max(p6d$share), label = c("OCC 2010", "OCC 2012", "OCC 2018"), hjust = -0.05, size = 2.7, colour = "grey40") +
-  labs(title = "Occupational structure of motor vehicle & parts manufacturing (ACS INDP 3570), 2005-2024",
+  labs(title = spec$c6$title_major,
        subtitle = "Share of employed persons by SOC major group; lines are broken at occupation-code revisions (compare within windows)",
        x = "ACS survey year", y = "Share of industry employment (%)", colour = NULL,
-       caption = paste0(note_acs, "\nOCCP -> SOC major group via acs_occ_soc.csv (codes spanning groups split equally). 2020 not used.\nINDP 3570 = NAICS 3361+3362+3363 in every year; 2005 uses 2002-based SOC 2000 codes.")) +
+       caption = paste0(note_acs, "\n", spec$c6$caption_major)) +
   theme_cs + guides(colour = guide_legend(nrow = 2))
-save_png(p6, "C6a_auto_major_group_history.png")
+save_png(p6, paste0(spec$c6$file_major, ".png"))
 p6e <- c6[measure == "occupation_category" & category %in% c("engineering", "production")]
 p6e[, year := as.integer(period)]
 p6e[, category := factor(category, levels = c("engineering", "production"), labels = c("Engineering (SOC 17-2, 17-3)", "Production (SOC 51)"))]
 p6b <- ggplot(p6e, aes(year, share, colour = industry_group, group = interaction(industry_group, code_window))) +
   geom_vline(xintercept = brk, linetype = "dotted", colour = "grey50") + geom_line() + geom_point(size = 1.3) +
   facet_wrap(~category, scales = "free_y") + scale_y_continuous(labels = scales::percent_format(accuracy = 1)) +
-  scale_colour_manual(values = c("Motor vehicles & equipment (INDP 3570)" = "#c00000", "All manufacturing" = "black", "Aerospace (INDP 3580+3590)" = "#5b9bd5",
-                                 "Electronic components (INDP 3390)" = "#548235", "Instruments (INDP 3380)" = "#bf9000")) +
-  labs(title = "Engineering and production shares of employment, automotive vs other manufacturing, 2005-2024",
+  scale_colour_manual(values = setNames(vapply(spec$c6$groups, `[[`, "", "colour"), vapply(spec$c6$groups, `[[`, "", "group"))) +
+  labs(title = spec$c6$title_categories,
        subtitle = "ACS industries; lines broken at occupation-code revisions (2010, 2012, 2018); dotted lines mark the breaks",
        x = "ACS survey year", y = "Share of industry employment (%)", colour = NULL,
-       caption = paste0(note_acs, "\nFixed INDP codes in every year; INDP labels and boundaries shift with the 2007/2012/2017/2022 industry code sets.")) +
+       caption = paste0(note_acs, "\n", spec$c6$caption_categories)) +
   theme_cs + guides(colour = guide_legend(nrow = 2))
 save_png(p6b, "C6b_engineering_production_history.png")
 
@@ -372,8 +375,9 @@ sec_long <- function(s, method, n_basis, map, extra_note = "") {
   key_a <- map[, .(codes = paste(sort(native_code), collapse = "+")), by = sector_id]
   d[, same := key_a$codes[match(sector_a, key_a$sector_id)] == key_a$codes[match(sector_b, key_a$sector_id)]]
   d <- d[same == FALSE]
-  shared <- function(x) fifelse(x %in% c("auto_vehicles", "auto_bodies", "auto_parts") & any(duplicated(map[sector_id %in% c("auto_vehicles", "auto_bodies", "auto_parts")]$native_code)),
-                                "; auto sector shares one vector (ACS INDP 3570)", "")
+  shv <- unlist(spec$relatedness$shared_vector_sectors)
+  shared <- function(x) fifelse(x %in% shv & any(duplicated(map[sector_id %in% shv]$native_code)),
+                                spec$relatedness$shared_vector_note, "")
   d[, note := paste0(extra_note, shared(sector_a), shared(sector_b))]
   d[, .(sector_a, sector_b, similarity = round(similarity, 6), method, n_basis, note)][order(sector_a, -similarity)]
 }
@@ -414,24 +418,25 @@ wcsv(e3, dir_e, "onet_knowledge_profile.csv")
 wcsv(prof[, .(sector_id = industry, element_id, element_name = cm$element_name[match(element_id, cm$element_id)], profile_importance = profile,
               source_id = "acs_pums_ind_occ+onet_db", indicator_id = "onet.*_importance weighted by acs_indocc.employment", period = "2023")],
      dir_c, "E_onet_sector_profiles.csv")
-# Agreement of the focal sector's similarity ranking across methods; the other auto sectors are dropped
-# (in the ACS methods they share the focal vector, which would inflate rank agreement).
-drop_auto <- function(S, f) { k <- setdiff(rownames(S), setdiff(c("auto_vehicles", "auto_bodies", "auto_parts"), f)); S[k, k] }
-agree <- rbindlist(lapply(c("auto_parts", "auto_vehicles"), function(f) as.data.table(cs_method_agreement(
+# Agreement of the focal sector's similarity ranking across methods; sectors sharing one ACS vector are reduced to
+# one (the focal, or the spec's shared_keep), since duplicated vectors would inflate rank agreement.
+drop_auto <- function(S, f) cs_diag_occupations_drop_shared(S, f, unlist(spec$relatedness$shared_vector_sectors), spec$relatedness$shared_keep)
+agree <- rbindlist(lapply(unlist(spec$relatedness$agreement_focals), function(f) as.data.table(cs_method_agreement(
   list(occupational_composition = drop_auto(S_oews, f), occupational_composition_acs = drop_auto(S_acs, f), onet_knowledge_profile = drop_auto(S_on, f)), f))))
 wcsv(agree, dir_e, "occupations_method_agreement.csv")
 
-p7d <- rbind(e1[sector_a == "auto_parts"], e2[sector_a == "auto_parts"], e3[sector_a == "auto_parts"])
-p7d <- p7d[!sector_b %in% c("auto_vehicles", "auto_bodies") | method == "occupational_composition"]
+cf <- spec$relatedness$chart_focal
+p7d <- rbind(e1[sector_a == cf], e2[sector_a == cf], e3[sector_a == cf])
+p7d <- p7d[!sector_b %in% unlist(spec$relatedness$chart_drop_in_acs) | method == "occupational_composition"]
 p7d[, sector_b := factor(sector_b, levels = rev(sort(unique(sector_b))))]
 p7 <- ggplot(p7d, aes(similarity, sector_b)) + geom_point(colour = "#1f4e79", size = 2) +
   facet_wrap(~method, nrow = 1, scales = "free_x") +
-  labs(title = "Occupational relatedness of auto parts (NAICS 3363) to other sectors: three separate methods",
-       subtitle = "Methods are not combined and their scales differ (shares cosine vs centred-profile cosine); ACS methods use INDP 3570 = 3361-3363",
+  labs(title = spec$relatedness$chart_title,
+       subtitle = spec$relatedness$chart_subtitle,
        x = "Similarity (method-specific scale)", y = NULL,
-       caption = paste("Sources: bls_oews (May 2025), acs_pums_ind_occ (2023), onet_db 31.1.\nOEWS method covers only industries with detailed SOC; relatedness is potential overlap, not feasibility.")) +
+       caption = spec$relatedness$chart_caption) +
   theme_cs + theme(axis.text.y = element_text(size = 7.5))
-save_png(p7, "C7_auto_parts_occupational_relatedness.png")
+save_png(p7, paste0(spec$relatedness$chart_file, ".png"))
 
 # ======================================================================================================
 # Scored capability -> occupation concordance and validation
@@ -450,7 +455,7 @@ sc <- as.data.table(cs_capability_occupation_scores(onet_cap, as.data.frame(cap_
 sc[, code_label := occ_titles$title[match(onetsoc_code, occ_titles$onetsoc_code)]]
 conc <- sc[, .(capability_id, system = "ONET_SOC", version = "O*NET 31.1", code = onetsoc_code, code_label, mapping_quality = "inferred",
                method = "onet_profile_zscore", score = round(score, 4), note = sprintf("rank %d of 15; n_elements %d", rank, n_elements))]
-wcsv(conc, cs_path(cfg, "tables"), "capability_concordances_scored.csv")
+if (isTRUE(spec$write_scored_concordance)) wcsv(conc, cs_path(cfg, "tables"), "capability_concordances_scored.csv")
 
 alls <- as.data.table(cs_diag_occupations_all_scores(onet_cap, as.data.frame(cap_el)))
 alls[, soc := substr(onetsoc_code, 1, 7)]
@@ -463,10 +468,18 @@ val[, n_elements := cap_el[, .N, by = capability_id]$N[match(capability_id, cap_
 val[, `:=`(source_id = "onet_db", indicator_id = "onet.knowledge_importance+onet.essential_skills_importance+onet.transferable_skills_importance",
            classification_system = "SOC", classification_version = "SOC 2018 (O*NET-SOC 2019 truncated)")]
 
+# Capabilities in scope for validation and C8: every capability (auto) or those named in an activities file (grid)
+scope_caps <- if (is.list(spec$capability_scope) && !is.null(spec$capability_scope$activities_file)) {
+  cs_diag_occupations_activity_capabilities(yaml::read_yaml(cs_path(cfg, "mappings", spec$capability_scope$activities_file)))
+} else unique(vapply(caps, `[[`, "", "id"))
+scope_caps <- setdiff(scope_caps, unlist(cfg$technologies[[tech]]$exclude_capabilities))
+message("capabilities in scope: ", length(scope_caps))
+val <- val[capability_id %in% scope_caps]
+
 # Transferability: cross-industry detailed OEWS employment for the scored occupations (small cached API pull)
-top_soc <- unique(sc[, .(capability_id, soc = substr(onetsoc_code, 1, 7))])
+top_soc <- unique(sc[capability_id %in% scope_caps, .(capability_id, soc = substr(onetsoc_code, 1, 7))])
 need <- sort(unique(top_soc$soc))
-focal <- c("336100", "336200", "336300")
+focal <- unlist(spec$c8$focal_industries)
 xfile <- file.path(dir_c, "oews_cross_industry_detailed_for_transferability.csv")
 fetch_ok <- FALSE
 if (Sys.getenv("OPSI_CS_DIAG_NO_FETCH", "") != "1") {
@@ -501,46 +514,47 @@ if (Sys.getenv("OPSI_CS_DIAG_NO_FETCH", "") != "1") {
 if (file.exists(xfile)) {
   g <- fread(xfile, colClasses = list(character = c("industry_code", "classification_code")))
   xind <- g[industry_code == "000000", .(soc = classification_code, employment = value)]
-  auto_all <- rbind(oews[industry %in% focal, .(industry, soc, value)], g[industry_code %in% focal, .(industry = industry_code, soc = classification_code, value)])
-  auto_all <- unique(auto_all, by = c("industry", "soc"))
-  auto <- auto_all[soc %in% need, .(employment = if (all(is.na(value))) NA_real_ else sum(value, na.rm = TRUE)), by = soc]
-  tr <- as.data.table(cs_diag_occupations_transferability(as.data.frame(top_soc), as.data.frame(xind), as.data.frame(auto)))
+  focal_all <- rbind(oews[industry %in% focal, .(industry, soc, value)], g[industry_code %in% focal, .(industry = industry_code, soc = classification_code, value)])
+  focal_all <- unique(focal_all, by = c("industry", "soc"))
+  focal_emp <- focal_all[soc %in% need, .(employment = if (all(is.na(value))) NA_real_ else sum(value, na.rm = TRUE)), by = soc]
+  tr <- as.data.table(cs_diag_occupations_transferability(as.data.frame(top_soc), as.data.frame(xind), as.data.frame(focal_emp)))
 } else {
-  tr <- data.table(capability_id = character(), soc = character(), employment_xind = numeric(), employment_auto = numeric(), auto_share = numeric())
+  tr <- data.table(capability_id = character(), soc = character(), employment_xind = numeric(), employment_focal = numeric(), focal_share = numeric())
 }
-# Benchmark: the automotive share of all US wage-and-salary employment (OEWS 00-0000). An occupation whose
-# auto share exceeds this is more auto-concentrated than employment as a whole.
-auto_share_all <- sum(tot[industry %in% focal]$total) / tot[industry == "000000"]$total
+# Benchmark: the focal industries' share of all US wage-and-salary employment (OEWS 00-0000). An occupation whose
+# focal share exceeds this is more concentrated in the focal industries than employment as a whole.
+focal_share_all <- sum(tot[industry %in% focal]$total) / tot[industry == "000000"]$total
 wcsv(val[order(capability_id)], dir_c, "capability_occupation_validation.csv")
 wcsv(unresolved, dir_c, "capability_element_names_unresolved.csv")
 soc_titles <- unique(occ_titles[, .(soc = substr(onetsoc_code, 1, 7), title)], by = "soc")
 tr[, occupation_label := soc_titles$title[match(soc, soc_titles$soc)]]
-tr[, note := sprintf("auto_share = OEWS NAICS 3361+3362+3363 employment / OEWS cross-industry employment of the occupation; NA where either is unpublished. Benchmark: autos are %.4f of all OEWS employment. Occupation-level only; nothing is summed to the capability.", auto_share_all)]
-wcsv(tr[order(capability_id, soc)], dir_c, "C8_signature_occupations_auto_share.csv")
+tr[, note := sprintf(spec$c8$note, focal_share_all)]
+p8d <- merge(tr[!is.na(focal_share)], val[, .(capability_id, capability_name)], by = "capability_id")
+setnames(tr, tagn(names(tr)))
+wcsv(tr[order(capability_id, soc)], dir_c, paste0(spec$c8$file, ".csv"))
 
-p8d <- merge(tr[!is.na(auto_share)], val[, .(capability_id, capability_name)], by = "capability_id")
 if (nrow(p8d)) {
-  med <- p8d[, .(m = median(auto_share)), by = .(capability_id, capability_name)]
+  med <- p8d[, .(m = median(focal_share)), by = .(capability_id, capability_name)]
   lev <- med[order(m)][, paste0(capability_id, " ", substr(capability_name, 1, 45))]
   p8d[, lab := factor(paste0(capability_id, " ", substr(capability_name, 1, 45)), levels = lev)]
-  p8 <- ggplot(p8d, aes(auto_share, lab)) + geom_vline(xintercept = auto_share_all, linetype = "dashed") +
+  p8 <- ggplot(p8d, aes(focal_share, lab)) + geom_vline(xintercept = focal_share_all, linetype = "dashed") +
     geom_point(colour = "#1f4e79", alpha = 0.5, size = 1) + scale_x_log10(labels = scales::percent) +
-    labs(title = "How auto-concentrated are the occupations that score highest for each capability?",
-         subtitle = sprintf("One point per top-15 scored occupation: auto (NAICS 3361-3363) share of its employment. Dashed line: autos' %.2f%% share of all employment.\nOccupation-level values; nothing is summed to a capability. Unpublished cells omitted.", 100 * auto_share_all),
-         x = "Auto share of the occupation's employment (log scale)", y = NULL,
-         caption = paste0(note_oews, " ", note_onet, "\nOccupation scores = mean importance z-score over the capability's O*NET knowledge/skill elements: a ranking heuristic to pick signature occupations, not a capability score.")) +
-    theme_cs + theme(axis.text.y = element_text(size = 5.5))
-  save_png(p8, "C8_capability_transferability.png")
+    labs(title = spec$c8$title,
+         subtitle = sprintf(spec$c8$subtitle, 100 * focal_share_all),
+         x = spec$c8$x_label, y = NULL,
+         caption = paste0(note_oews, " ", note_onet, "\n", spec$c8$caption)) +
+    theme_cs + theme(axis.text.y = element_text(size = spec$c8$text_size %||% 5.5))
+  save_png(p8, paste0(spec$c8$chart_file, ".png"))
 }
 
 # Console summary for the report
 message("SUMMARY")
-print(c3a[industry_code %in% c("3570", "MFG", "3580", "3390") , .(industry_code, metric, value = round(value, 4))])
-print(c1[industry_code %in% c("336100", "336300", "000000") & classification_code %in% c("17-0000", "51-0000", "49-0000"), .(industry_code, classification_code, share = round(share, 3), lq = round(lq_vs_cross_industry, 2))])
-print(c4o[sample_n_auto >= 30 & emp_auto >= 3000][1:10, .(classification_code, occupation_label, emp_auto, lq = round(lq, 2))])
-print(c5[industry_code %in% c("3570", "MFG", "3580", "336100", "336300", "336400"), .(industry_system, industry_code, element_name, v = round(value, 2), cov = round(coverage_employment_share, 2))])
-print(e1[sector_a == "auto_parts"]); print(e2[sector_a == "auto_parts"][1:8]); print(e3[sector_a == "auto_parts"][1:8]); print(agree)
+print(c3a[industry_code %in% c(focal_indp, "MFG", "3580", "3390") , .(industry_code, metric, value = round(value, 4))])
+print(c1[industry_code %in% c(unlist(spec$c1$focal_industries), "000000") & classification_code %in% c("17-0000", "51-0000", "49-0000"), .(industry_code, classification_code, share = round(share, 3), lq = round(lq_vs_cross_industry, 2))])
+print(p4d[1:10, .(classification_code, occupation_label, emp_focal, lq = round(lq, 2))])
+print(c5[industry_code %in% c(focal_indp, "MFG", "3580", det_inds[1:3]), .(industry_system, industry_code, element_name, v = round(value, 2), cov = round(coverage_employment_share, 2))])
+print(e1[sector_a == cf]); print(e2[sector_a == cf][1:8]); print(e3[sector_a == cf][1:8]); print(agree)
 print(val[, .(mean_share_in_top = mean(share_curated_in_top, na.rm = TRUE), median_pct = median(median_curated_pct_rank, na.rm = TRUE),
               caps_zero_overlap = sum(n_overlap == 0), n = .N)])
-print(summary(tr$auto_share)); print(val[, .(capability_id, n_curated, n_overlap, median_curated_pct_rank, curated_low)][order(n_overlap)][1:12]); print(unresolved)
+print(summary(tr[[tagn("focal_share")]])); print(val[, .(capability_id, n_curated, n_overlap, median_curated_pct_rank, curated_low)][order(n_overlap)][1:12]); print(unresolved)
 message("fetch_ok=", fetch_ok)

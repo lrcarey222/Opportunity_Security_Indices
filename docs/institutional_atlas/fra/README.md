@@ -10,7 +10,7 @@ Status: v0.1 (2026-12-24), AI-provisional; nothing is researcher-verified yet.
 | [METHODOLOGY_FRA.md](METHODOLOGY_FRA.md) | How the shared schema maps onto French institutions, law, Parliament and budget; the boundary with the EU Atlas |
 | [COVERAGE_AND_LIMITATIONS.md](COVERAGE_AND_LIMITATIONS.md) | Coverage achieved, known gaps, how to read the data |
 | [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What was built, verification results, review priorities |
-| [IPS_CORRECTIONS_RECOMMENDED.md](IPS_CORRECTIONS_RECOMMENDED.md) | Differences from the Industrial Policy Strength records (not applied) |
+| [IPS_CORRECTIONS_RECOMMENDED.md](IPS_CORRECTIONS_RECOMMENDED.md) | Differences from the Industrial Policy Strength records (partly applied) |
 | `../METHODOLOGY.md`, `../DATA_DICTIONARY.md`, `../EXPORT_SPECIFICATIONS.md` | Shared rules, fields and exports (apply unless METHODOLOGY_FRA.md says otherwise) |
 
 Data: `data/institutional_atlas/fra/` (registries `*.yml`, `crosswalks/`, `sources/`, `review_queue/`).

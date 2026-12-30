@@ -1,0 +1,247 @@
+# Outputs D (innovation profile), E (patent / input-output / co-location relatedness) and F (production network):
+# spec for the US grid equipment pilot. Read by scripts/capability_space/diag_networks.R --technology=grid.
+# Same keys as technologies/auto/networks.yml. Descriptive only: no scores, no recommendations.
+# Patent domains: the GRD- rows of data/capability_space/concordances/patents_cpc_scope.csv (grid layer, matched
+# separately from the auto rows). I-O: BEA detail 2017 grid codes; the summary series exist only at 335.
+technology: grid
+output_subdir: grid
+# Grid-only relatedness sectors and their method mappings (long format); the shared relatedness_sectors*.csv
+# files are not changed, so the auto outputs and other scripts are unaffected.
+extra_sectors_file: relatedness_sectors_grid_extension.csv
+
+# --- D. Innovation profile ---------------------------------------------------------------------------------
+D:
+  # Patent-level tables cover auto-layer and grid-layer patents (tables with suffix _auto_grid): grid patents are read
+  # against their neighbours in vehicles, batteries, power electronics and machines. D3/D4 then select the grid layer.
+  patent_scope: {layers: [auto, grid], table_suffix: "_auto_grid"}
+  csv_domains: [grid_transformers, grid_switchgear_protection, grid_cables_insulation, grid_power_electronics, smart_grid,
+                electrical_steel, grid_steel_alloys_broad, adjacent_grid, power_electronics, battery, electric_vehicle]
+  main_domains: [grid_transformers, grid_switchgear_protection, grid_cables_insulation, grid_power_electronics, smart_grid,
+                 electrical_steel, grid_steel_alloys_broad, power_electronics]
+  d3_layer: grid
+  # Subclass-level focal set (D5 links, D6 citations): electrical-equipment subclasses holding the grid scope rows.
+  focal_subclasses: [H01B, H01F, H01H, H01T, H02B, H02G, H02H, H02J]
+  # Patent-level focal set (D4): patents matched by a grid-layer scope row.
+  focal_layer: grid
+  focal_noun: grid
+  adjacent:
+    "B60L EV propulsion & charging": [B60L]
+    "H01M batteries": [H01M]
+    "H02M power conversion": [H02M]
+    "H02K/H02P machines & drives": [H02K, H02P]
+    "H01L/H10* semiconductors": [H01L, H10]
+    "H02S/H10F photovoltaics": [H02S, H10F]
+    "F03D wind": [F03D]
+    "G01R electrical measurement": [G01R]
+    "G05B control": [G05B]
+    "G06 computing": [G06]
+    "H04 communication": [H04]
+  d4_ncol: 4
+  d4_by_domain: true
+  d4_domains: [grid_transformers, grid_switchgear_protection, grid_cables_insulation, grid_power_electronics, smart_grid,
+               electrical_steel, grid_steel_alloys_broad]
+  d5_adjacent_subclasses: [B60L, H01M, H02M, H02K, H02P, H01L, H10D, G01R, G05B, C21D, C22C, H01C, Y02E, Y04S]
+  d5_links_scope: focal
+  heatmap_extra: [H01C, Y04S, Y02E, C21D, C22C, H02M, H02K, H02P, H01L, H10D, H01M, B60L, G01R, G05B]
+  focal_group: "grid subclasses (focal set)"
+  citation_groups:
+    H01M: "battery (H01M)"
+    H02M: "power conversion & machines (H02M, H02K, H02P)"
+    H02K: "power conversion & machines (H02M, H02K, H02P)"
+    H02P: "power conversion & machines (H02M, H02K, H02P)"
+    H01L: "semiconductors & PV (H01L, H10*, H02S)"
+    H10D: "semiconductors & PV (H01L, H10*, H02S)"
+    H10F: "semiconductors & PV (H01L, H10*, H02S)"
+    H02S: "semiconductors & PV (H01L, H10*, H02S)"
+    C21D: "steel & alloys (C21D, C22C)"
+    C22C: "steel & alloys (C21D, C22C)"
+    G05B: "control, measurement, computing & communication (G05B, G01R, G06, H04)"
+    G01R: "control, measurement, computing & communication (G05B, G01R, G06, H04)"
+    H04B: "control, measurement, computing & communication (G05B, G01R, G06, H04)"
+    H04L: "control, measurement, computing & communication (G05B, G01R, G06, H04)"
+    H04Q: "control, measurement, computing & communication (G05B, G01R, G06, H04)"
+    H04W: "control, measurement, computing & communication (G05B, G01R, G06, H04)"
+  group_rename:
+    "other vehicle subclasses (B60/B62)": "vehicles incl. EV (B60/B62)"
+    "computing (G06)": "control, measurement, computing & communication (G05B, G01R, G06, H04)"
+  # At most 8 groups (the fixed categorical palette) plus other_group.
+  group_levels: ["grid subclasses (focal set)", "vehicles incl. EV (B60/B62)", "battery (H01M)",
+                 "power conversion & machines (H02M, H02K, H02P)", "semiconductors & PV (H01L, H10*, H02S)",
+                 "steel & alloys (C21D, C22C)", "control, measurement, computing & communication (G05B, G01R, G06, H04)",
+                 "Y tagging schemes"]
+  other_group: "other (incl. other electrical classes H01/H05, unclassified pre-1976)"
+  direction_sources: "sources: cited by grid-subclass patents"
+  direction_users: "users: in-scope non-grid-subclass patents citing grid subclasses"
+
+# --- E. Relatedness ----------------------------------------------------------------------------------------
+E:
+  focals: [grid_equipment, grid_power_electronics, grid_wire_cable]
+  own_sectors: [grid_equipment, grid_power_electronics, grid_wire_cable]
+  # Co-location universe (counties with an establishment in any of these codes, CBP 2012-2016): the auto pilot's
+  # county codes plus the grid ones.
+  colocation_universe_naics: ["3361", "336111", "336112", "336120", "3362", "3363", "33631", "33632", "33633", "33634",
+                              "33635", "33636", "33637", "33639", "335911", "335312", "334413", "3364", "3353",
+                              "333514", "333511",
+                              "335311", "335313", "335314", "335999", "33592", "33593", "331110"]
+
+# --- F. Production network ---------------------------------------------------------------------------------
+F:
+  buyers:
+    "335311 Transformers": ["335311"]
+    "335313 Switchgear & switchboard apparatus": ["335313"]
+    "335314 Relays & industrial controls": ["335314"]
+    "335920 Communication & energy wire & cable": ["335920"]
+    "335930 Wiring devices": ["335930"]
+    "335999 Other electrical equipment (incl. inverters, UPS)": ["335999"]
+  f1_ncol: 3
+  own_codes: ["335311", "335313", "335314", "335920", "335930", "335999"]
+  own_label: "grid equipment industry"
+  summary_target: "335"
+  summary_target_label: "335 (electrical equipment, appliances and components)"
+  summary_coverage_flag: "summary_335_broader_than_grid: 335 also covers lighting (3351), household appliances (3352), motors and generators (335312), batteries (33591) and carbon/graphite products"
+  f3:
+    type: commodity_users_by_row
+    rows: ["335311", "335313", "335314", "335920", "335930", "335999"]
+    user_groups:
+      "Electric utilities (221100)": ["221100"]
+      "Power & communication structures (233240)": ["233240"]
+      "Other construction (23xxxx)": {pattern: "^23"}
+      "Grid equipment makers (own codes)": ["335311", "335313", "335314", "335920", "335930", "335999"]
+      "Motor vehicles (3361-3363)": {pattern: "^336[123]"}
+      "Other manufacturing (31-33)": {pattern: "^3[1-3]"}
+    fd_labels:
+      F01000: "Personal consumption (households)"
+      F02E00: "Private fixed investment: equipment"
+      F02S00: "Private fixed investment: nonresidential structures"
+      F02R00: "Private fixed investment: residential"
+      F02N00: "Private fixed investment: IP products"
+      F03000: "Change in private inventories"
+      F04000: "Exports"
+      "^F(06|07|10)[ESN]00$": "Government gross investment"
+      "^F(06|07|10)C00$": "Government consumption"
+    csv: F3_grid_commodity_users_detail_2017
+    indicator_id: "use_before_redefinitions_pro (rows 335311/335313/335314/335920/335930/335999)"
+    note: "Share of total use of each grid commodity (intermediate + final, excl. imports column); millions USD"
+  # F4: grid equipment is bought mostly as capital (utility and other private fixed investment), so instead of
+  # the auto 'share of intermediate sales' this reports final-demand / investment channels and BEA Fixed Assets.
+  f4:
+    type: capital_demand
+    # F3 user group -> channel; unlisted groups are intermediate use by other industries or other final demand.
+    channels:
+      "Private fixed investment: equipment": "Investment (private and government)"
+      "Private fixed investment: nonresidential structures": "Investment (private and government)"
+      "Private fixed investment: residential": "Investment (private and government)"
+      "Private fixed investment: IP products": "Investment (private and government)"
+      "Government gross investment": "Investment (private and government)"
+      "Power & communication structures (233240)": "Construction (installed in structures)"
+      "Other construction (23xxxx)": "Construction (installed in structures)"
+      "Exports": "Exports"
+    channel_other_intermediate: "Intermediate use by other industries"
+    channel_other_final: "Other final demand (consumption, inventories)"
+    summary_columns:
+      "Private fixed investment: equipment": ["F02E"]
+      "Private fixed investment: structures": ["F02S"]
+      "Private fixed investment: residential": ["F02R"]
+      "Government gross investment": ["F06S", "F06E", "F06N", "F07S", "F07E", "F07N", "F10S", "F10E", "F10N"]
+      "Construction (23, intermediate)": ["23"]
+      "Utilities (22, intermediate)": ["22"]
+      "Exports": ["F040"]
+    fixed_assets:
+      industry: "2211"
+      industry_label: "Electric power (BEA 2211)"
+      assets:
+        EI60: "Electric transmission and distribution equipment"
+        SU30: "Electric power structures"
+        SU60: "Wind and solar structures"
+      first_year: 1990
+    share_detail_indicator: io_drv.share_sales_to_grid_detail
+    detail_csv: F4_share_of_output_sold_to_grid_detail_2017
+    own_flag_column: is_grid_equipment_code
+  f5_own_group: "grid equipment industries"
+  f5_summary_codes: ["335", "333", "334", "331", "332", "3361MV", "3364OT", "326"]
+  f6_focals:
+    GRID_EQUIPMENT: {codes: ["335311", "335313", "335314"], label: "Transformers, switchgear, relays (335311/313/314)"}
+    GRID_WIRE_DEVICES: {codes: ["335920", "335930"], label: "Wire, cable and wiring devices (335920/335930)"}
+    GRID_POWER_ELECTRONICS: {codes: ["335999"], label: "Other electrical equipment incl. inverters (335999)"}
+  f6_csv: F6_industries_sharing_inputs_with_grid_detail_2017
+  f6_png: F6_industries_sharing_inputs_with_grid
+
+# --- Derived I-O observations written by scripts/capability_space/fetch_bea_io_mne.R ---------------------------
+io_targets:
+  summary: ["335"]
+  detail: ["335311", "335313", "335314", "335920", "335930", "335999"]
+  share_of_sales:
+    - {indicator: io_drv.share_sales_to_335_summary, level: summary, targets: ["335"]}
+    - {indicator: io_drv.share_sales_to_grid_detail, level: detail, targets: ["335311", "335313", "335314", "335920", "335930", "335999"]}
+
+# --- Chart texts ---------------------------------------------------------------------------------------------
+charts:
+  coverage: "Coverage: patent domains are inferred from CPC groups and include non-grid uses (H01F inductors, H01H switches, C22C38 all steel alloys); NAICS/BEA codes are broader than grid equipment (335311 includes specialty transformers, 335999 bundles inverters with unrelated items, 335920 includes communication cable)."
+  # Per-output notes used instead of `coverage` on the D (patents) and F (industry data) charts.
+  coverage_D: "Coverage: patent domains are inferred from CPC groups and include non-grid uses (H01F inductors, H01H switches, C22C38 all steel alloys)."
+  coverage_F: "Coverage: NAICS/BEA codes are broader than grid equipment (335311 includes specialty transformers, 335999 bundles inverters with unrelated items, 335920 includes communication cable)."
+  strip_wrap: 30
+  D1:
+    title: "US utility patents in grid-equipment domains, 1976-2025"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), uspto_pv.grants_frac / grants_by_filing_year_frac. Grid domains = GRD- rows of\npatents_cpc_scope.csv (inferred from CPC; matched separately from the auto rows); CPC current applied retroactively. Filing years 2022-2025 truncated."
+  D2:
+    title: "Inventor-country shares of US-granted patents in grid domains (grant year)"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), uspto_pv.grants_frac. US grants only:\nhome bias over-represents US inventors; foreign applicants file selectively in the US. Domains inferred from CPC."
+  D3:
+    title: "Grid-layer patents by innovation type (inferred from CPC), grant year"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), patents_in_scope_auto_grid table (patents matched by a GRD- scope row).\nType is a CPC-based hint, not an examination of claims; Y04S/Y02E tags and retroactive CPC reclassification affect levels."
+  D4:
+    title: "Share of grid patents also classified in adjacent CPC subclasses, by grant year"
+    subtitle: "Grid patents = patents matched by a GRD- scope row (all seven grid domains, incl. all steel alloys C22C38); whole counts"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), patents_in_scope_auto_grid. CPC current applied retroactively (H10D/H10F 2025, Y04S 2011),\nso early shares use today's scheme. Co-classification shows overlapping subject matter, not knowledge flows."
+  D4_domain:
+    title: "Co-classification of grid patents by grid domain, granted 2016-2025"
+    subtitle: "Share of each domain's patents also classified in the adjacent subclass group; whole counts"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), patents_in_scope_auto_grid. A patent in two grid domains counts in both.\nCo-classification shows overlapping subject matter, not knowledge flows."
+  D5:
+    title: "Co-classification among grid and adjacent in-scope CPC subclasses, patents granted 2021-2025"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), cooccurrence_subclass_period5_in_scope_auto_grid (in-scope\npatents of both layers). Subclasses are broader than the grid scope rows. Co-classification is overlapping subject matter, not a knowledge flow."
+  D6:
+    title: "Citation flows around grid CPC subclasses (H01B/F/H/T, H02B/G/H/J), by grant period of the citing patent"
+    subtitle: "Left: what grid-subclass patents cite. Right: which in-scope subclasses outside the grid set cite grid subclasses"
+    caption: "Source: USPTO PatentsView PVGPATDIS (2026-03-12), citation_flows_subclass_in_scope_auto_grid (US patent-to-patent citations only).\nIn-scope patents of both layers; H02J includes battery charging (H02J7). Citations include examiner-added ones: a partial, noisy trace of knowledge flows."
+  F1:
+    title: "Largest direct inputs of US grid-equipment industries, 2017 detail benchmark"
+    caption: "Source: BEA I-O detail 2017 (2024 vintage): use and import matrices before redefinitions. Imported part assumes each buyer imports\nthe economy-wide import share of a commodity. I-O linkages are transactions, not knowledge spillovers."
+  F2_direct:
+    title: "Top summary-level suppliers of electrical equipment, appliances and components (335): direct requirements, 1997-2023"
+    caption: "Source: BEA I-O summary, 2024 comprehensive-update vintage (xlsx): use and import matrices before redefinitions. Summary 335 is broader than\ngrid equipment (lighting, appliances, motors, batteries). Non-benchmark years partly modelled; import proportionality. Transactions, not spillovers."
+  F2_total:
+    title: "Top suppliers of 335: total (direct + indirect) requirements, 1997-2023"
+    caption: "Source: BEA I-O summary, 2024 vintage (xlsx): CxC_Domestic published; all-origin CxC recomputed from after-redefinitions make/use.\nSummary 335 is broader than grid equipment (lighting, appliances, motors, batteries). Transactions, not knowledge spillovers."
+  F3:
+    title: "Who uses US grid-equipment commodities? Detail benchmark 2017"
+    subtitle: "Share of each commodity's total use (intermediate and final, before redefinitions, producers' prices)"
+    caption: "Source: BEA I-O detail 2017 (2024 vintage), use table before redefinitions. Equipment installed by contractors appears as construction\nintermediate use; utilities' own equipment purchases appear as private fixed investment. Transactions, not knowledge spillovers."
+  F4_capital:
+    title: "Grid-equipment commodities by demand channel: investment, construction and other uses, 2017"
+    subtitle: "Share of total use (all origins) by channel: investment (private and government), built into structures (construction), other"
+    caption: "Source: BEA I-O detail 2017 (2024 vintage), use table before redefinitions (final-demand and construction columns).\nInvestment columns cover all buyers, not only utilities. Transactions, not knowledge spillovers."
+  F4_summary:
+    title: "Where summary commodity 335 goes: investment, construction, utilities and exports, 1997-2023"
+    subtitle: "Share of total commodity use (before redefinitions, producers' prices); 335 is broader than grid equipment"
+    caption: "Source: BEA I-O summary, 2024 vintage (xlsx), use table before redefinitions. Summary 335 includes lighting, appliances, motors and batteries.\nNon-benchmark years partly modelled. Transactions, not knowledge spillovers."
+  F4_fixed_assets:
+    title: "Private investment in electric transmission and distribution equipment and power structures, 1990-2025"
+    subtitle: "BEA Fixed Assets detailed investment by industry and asset; left: nominal, right: real (fixed-cost 2017 dollars)"
+    caption: "Source: BEA Fixed Assets detailed nonresidential investment (bea_fa_detail.investment_current / _real, vintage 2026-12-21). Detailed\nindustry-by-asset estimates are lower quality than published aggregates. EI60 covers all electrical T&D and industrial apparatus bought, not only grid."
+  F4_detail:
+    title: "Commodities most dependent on US grid-equipment makers' purchases, 2017"
+    subtitle: "Domestically produced intermediate sales to 335311/313/314/920/930/999 / total commodity output"
+    caption: "Source: cs_derived_bea_io io_drv.share_sales_to_grid_detail (BEA I-O detail 2017, 2024 vintage). Direct intermediate sales only;\nimport proportionality; 335999 includes non-grid items. Transactions, not knowledge spillovers."
+  F5_detail:
+    title: "Rasmussen backward and forward linkage indices, US detail industries, 2017 (grid equipment highlighted)"
+    caption: "Source: cs_derived_bea_io io_drv.rasmussen_backward_detail / forward_detail (BEA IxI total requirements, detail 2017, 2024 vintage).\nDemand-pull centrality in money flows; forward index is a weak supply-side measure. Not knowledge spillovers."
+  F5_summary:
+    title: "Rasmussen backward linkage, electrical equipment (335) vs other manufacturing, summary level 1997-2025"
+    caption: "Source: cs_derived_bea_io io_drv.rasmussen_backward_summary (BEA API IxI total requirements, 2026 annual-update vintage).\nSummary 335 is broader than grid equipment. Transactions, not knowledge spillovers."
+  F6:
+    title: "Detail industries whose input mix most resembles grid equipment's, 2017"
+    caption: "Source: BEA I-O detail 2017 (2024 vintage), direct requirements CxI after redefinitions. Shared purchased inputs,\nnot shared know-how; I-O linkages are transactions, not knowledge spillovers."
+  E_agreement:
+    caption: "Sources: grid/E_relatedness/*.csv (patents: USPTO PatentsView; I-O: BEA detail 2017; co-location: CBP 2012-16; occupational methods\nwhere present). Similarity is potential overlap, not feasibility of redeployment; methods are not combined."

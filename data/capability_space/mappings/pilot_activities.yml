@@ -15,6 +15,7 @@
 # aib_slug of the electro-industrial dictionary sub-sector); naics = NAICS 2017; hs6 = indicative codes in
 # data/capability_space/concordances/auto_trade_hs6.csv. ICE-only activities have no AIB node (the AIB basket
 # covers electro-industrial technologies only).
+technology: auto
 activities:
 
 - id: ACT-01

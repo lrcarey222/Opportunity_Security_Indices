@@ -1,0 +1,5 @@
+"group","version","comparisons","median_abs_error","publisher_disagreement","as_close_as_publishers","share_in_band_or_range","band_or_range","median_signed_error","no_lean","model_error_where_simple","simple_rule_error","beats_simple_rule","error_80","passed"
+"batteries","location_only",10,7.55,23.738,TRUE,0.7,TRUE,6.92,TRUE,7.55,59.889,TRUE,17.827,TRUE
+"solar","location_only",44,18.341,23.468,TRUE,0.545,FALSE,-18.341,FALSE,18.341,9.045,FALSE,45.151,FALSE
+"batteries","full",10,11.359,23.738,TRUE,0.3,FALSE,10.417,FALSE,11.359,59.889,TRUE,40.806,FALSE
+"solar","full",44,15.12,23.468,TRUE,0.864,TRUE,5.306,TRUE,15.12,9.045,FALSE,31.626,FALSE

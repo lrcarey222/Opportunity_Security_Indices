@@ -102,3 +102,38 @@ test_that("CES ids, NAICS mapping, parsing and derived annual averages", {
 test_that("NAICS prefix candidates keep manufacturing only", {
   expect_equal(cs_productivity_naics_prefixes(c("336111", "336112", "311111", "541330", "33611"), 4), c("3111", "3361"))
 })
+
+test_that("PPI candidates are unique and map to vocab classification systems", {
+  cand <- cs_productivity_ppi_candidates()
+  expect_false(any(duplicated(cand$series_id)))
+  expect_true(all(grepl("^(PCU|WPU)", cand$series_id)))
+  expect_true(all(c("PCU335311335311", "WPU117409", "WPU101707") %in% cand$series_id))
+  meta <- cs_productivity_ppi_meta(cand)
+  expect_true(all(meta$classification_system %in% c("NAICS", "CEN_PROD", "NONE")))
+  expect_equal(meta$indicator_id[meta$series_id == "PCU335311335311P"], "bls_ppi.industry_primary_products_index")
+  expect_equal(meta$classification_code[meta$series_id == "PCU3353113353111"], "3353111")
+  expect_equal(meta$classification_system[meta$series_id == "WPU1174"], "NONE")
+  expect_match(cs_productivity_ppi_grid_role("WPU101707"), "proxy")
+})
+
+test_that("PPI observations are monthly, keep missing months and get distinct ids", {
+  long <- cs_productivity_fred_long(data.frame(observation_date = c("2024-01-01", "2024-02-01", "2024-03-01"),
+                                               WPU117409 = c("350.1", ".", "352"), stringsAsFactors = FALSE))
+  meta <- cs_productivity_ppi_meta(cs_productivity_ppi_candidates()[cs_productivity_ppi_candidates()$series_id == "WPU117409", ])
+  meta$title <- "PPI by Commodity: Power and Distribution Transformers"; meta$units <- "Index Dec 1999=100, NSA"
+  obs <- cs_productivity_ppi_obs(long, meta, "2026-12-21", "2026-12-21")
+  expect_equal(obs$period, c("2024-01", "2024-02", "2024-03"))
+  expect_false(any(duplicated(obs$observation_id)))
+  expect_equal(obs$status, c("reported", "missing", "reported"))
+  expect_true(is.na(obs$value[2]))
+  expect_match(obs$quality_note[1], "Dec 1999=100")
+})
+
+test_that("PPI annual mean uses complete calendar years only", {
+  obs <- data.frame(source_series_id = "X", status = "reported", period_type = "monthly",
+                    period = c(sprintf("2024-%02d", 1:12), sprintf("2025-%02d", 1:6)),
+                    value = c(rep(100, 12), rep(110, 6)), stringsAsFactors = FALSE)
+  a <- cs_productivity_ppi_annual_mean(obs)
+  expect_equal(a$year, "2024")
+  expect_equal(a$value, 100)
+})

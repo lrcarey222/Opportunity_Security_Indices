@@ -32,7 +32,7 @@ Sector coverage from sources other than the IPS records (a program can appear in
 | Solar | 4 | 4 | 0 |
 | Wind | 4 | 4 | 1 |
 
-Of 52 inherited Industrial Policy Strength mappings, 36 independently supported, 16 no independent evidence. Verdicts of the AI mapping review: 33 confirmed, 7 reclassified, 3 too broad, 9 unsupported. Suggested corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (not applied).
+Of 51 inherited Industrial Policy Strength mappings, 36 independently supported, 15 no independent evidence. Verdicts of the AI mapping review: 33 confirmed, 7 reclassified, 3 too broad, 8 unsupported. Suggested corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (partly applied).
 
 The NEIS French subsidy ledger covers 15 programs (100 of 102 ledger records are linked; years 2018-2025):
 €40.6bn payments, €12.9bn equity, €9.2bn grants and similar awards, €6.0bn guarantees, €3.6bn approved but not yet used, €2.5bn tax revenue forgone, €0.1bn loan principal, €0.1bn budget estimates. These are different measures and are never added.
