@@ -189,5 +189,5 @@ test_that("the fast solver returns real portfolios close to the full solver, und
   f <- pg_solve_fast(m, maximize = "affordability", limit = 4, cycles = 1); s <- pg_solve(m, maximize = "affordability", time_limit_s = 15, quick = TRUE); v <- pg_value(m, f$x, "affordability")
   expect_true(ok(f$x)); expect_equal(v, pg_value(m, s$x, "affordability"), tolerance = 2e-3); expect_gte(f$bound, v - 1e-3 * abs(v)); i <- m$var$type == "I"; expect_equal(f$x[seq_along(i)][i], round(f$x[seq_along(i)][i]))
   expect_equal(pg_solve_fast(m, maximize = "affordability", need = 1.1 * f$bound)$status, "infeasible")     # ruled out by the ceiling
-  g <- pg_solve_fast(m, maximize = "gdp", limit = 3, cycles = 1); h <- pg_solve_fast(m, maximize = "gdp", start = pg_units(m, g$x), limit = 3, cycles = 1); expect_true(ok(g$x)); expect_gte(pg_value(m, h$x, "gdp"), pg_value(m, g$x, "gdp") * (1 - 2e-3))
+  g <- pg_solve_fast(m, maximize = "gdp", limit = 3, cycles = 1); h <- pg_solve_fast(m, maximize = "gdp", start = pg_units(m, g$x), limit = 3, cycles = 1); k <- pg_solve_fast(m, maximize = "gdp", starts = list(pg_units(m, g$x) * 0, pg_units(m, g$x)), limit = 3, cycles = 1); expect_true(ok(k$x)); expect_gte(pg_value(m, k$x, "gdp"), pg_value(m, g$x, "gdp") * (1 - 2e-3)); expect_true(ok(g$x)); expect_gte(pg_value(m, h$x, "gdp"), pg_value(m, g$x, "gdp") * (1 - 2e-3))
 })

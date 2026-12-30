@@ -55,7 +55,7 @@ Rscript scripts/68_build_io_multipliers.R           # economic impact step 1: US
 Rscript scripts/69_portfolio_gdp_jobs.R             # economic impact step 2: GDP, direct and supplier jobs, and the battery trade balance of each solved portfolio
 Rscript scripts/82_portfolio_macro_scenarios.R      # net jobs by labour-market slack and plant location; federal cost and leverage by interest rate and lender
 Rscript scripts/100_portfolio_goals.R [--workers=6] [--budgets=1000] [--time-limit=300] [--merge]   # the most of each goal, a balance, or targets (docs/portfolio/GOALS.md)
-Rscript scripts/101_portfolio_ideal_package.R [--workers=10] [--basis=net,gross,change] [--questions=climate]   # the ideal package per goal, tariffs included (4-5 hours; docs/portfolio/GOALS.md)
+Rscript scripts/101_portfolio_ideal_package.R [--workers=10] [--basis=net,gross,change] [--questions=climate]   # the ideal package per goal, tariffs included (5-6 hours; docs/portfolio/GOALS.md)
 Rscript scripts/62_naatbatt_crosscheck.R   # NAATBatt cross-check of the battery plant pipeline (workbook path: OPSI_NAATBATT_XLSX)
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```

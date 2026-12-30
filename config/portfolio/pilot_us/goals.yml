@@ -38,5 +38,8 @@ ideal:                            # scripts/101: the model sets the duty on each
     climate_half_safe: {maximize: climate, minimums: {security: 0.5}}
     climate_half_safe_growth: {maximize: climate, minimums: {security: 0.5, gdp: 10000, states: 5}}   # and more GDP than today, spread over five states
   min_gain: 0.01                  # answers within this share of the best count as equal, and the one with the lowest duties wins
+  contender_gap: 0.05             # after the search, combinations within this share of the best are each solved again from the leading portfolios
+  contenders: 16                  # at most this many per question and round
+  leading_portfolios: 8           # how many different portfolios each contender is given
   random_starts: 10               # combinations drawn across the whole grid, besides the eight packages on the menu
   seed: 20261228

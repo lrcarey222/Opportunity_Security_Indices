@@ -5,7 +5,8 @@
 # A duty changes prices, demand, plant economics and which plants get built, so each combination of duties is its own dataset
 # (scripts/61 --override). Combinations are searched: the menu's packages and random ones first, then outwards from the best ones until
 # nothing improves. Each is solved quickly (R/goals/pm_goal_search.R), starting from the best portfolio so far; close contenders are then
-# solved again for longer, and the winner at length. The answer is the best found, not proven the best: `most_with_these_duties` is a
+# solved again for longer. One quick solve can undersell a combination by 1-3%, so every contender within `contender_gap` of the best is
+# then given each of the leading portfolios to work from, until that changes nothing. The winner is solved at length. The answer is the best found, not proven the best: `most_with_these_duties` is a
 # ceiling for the winning duties only.
 # Combinations that squeeze US makers (duties on their inputs above those on their product) are left out: goals.yml `max_squeeze_share`.
 # Method and limits: docs/portfolio/GOALS.md. Functions: R/goals/.
@@ -74,10 +75,10 @@ at <- new.env(); models <- function(k, b) { if (!identical(at$k, k)) { at$k <- k
   at$m[[b]] }
 stamp <- function(j, q) file.path(rund, paste0(j$k, "-", hash(deparse(list(q, budget, j$stage))), ".rds"))   # q includes the start and the value to reach
 job <- function(j) lapply(j$qs, function(q) { f <- stamp(j, q); if (file.exists(f)) return(readRDS(f)$row); m <- models(j$k, q$basis); final <- j$stage == "final"; idle <- is.null(q$maximize) && is.null(q$balance)
-  from <- if (!is.null(q$start)) readRDS(file.path(rund, q$start))$units; long <- NULL
+  unit <- function(f) readRDS(file.path(rund, f))$units; from <- if (!is.null(q$start)) unit(q$start); starts <- if (length(q$starts)) lapply(q$starts, unit) else if (final && !is.null(from)) list(from) else list(); long <- NULL
   if (final && !idle) { long <- pg_solve(m, maximize = q$maximize, targets = q$minimums %||% list(), balance = q$balance, time_limit_s = tf, quick = TRUE)   # the full solver: a ceiling, and perhaps a better start
     if (long$status == "optimal") { u <- pg_units(m, long$x); from <- if (is.null(from)) u else pmax(u, from[names(u)], na.rm = TRUE) } }
-  s <- if (idle) pg_solve(m, time_limit_s = tf) else pg_solve_fast(m, maximize = q$maximize, targets = q$minimums %||% list(), balance = q$balance, start = from, need = q$need, quick = !final, limit = if (j$stage == "quick") tl else 2 * tl, cycles = c(quick = 1, longer = 2, final = 3)[[j$stage]])
+  s <- if (idle) pg_solve(m, time_limit_s = tf) else pg_solve_fast(m, maximize = q$maximize, targets = q$minimums %||% list(), balance = q$balance, start = from, starts = starts, need = q$need, quick = !final, limit = if (j$stage == "quick") tl else 2 * tl, cycles = c(quick = 1, longer = 2, polish = 2, final = 3)[[j$stage]])
   ok <- s$status == "optimal"; r <- data.frame(question = q$name, basis = q$basis, combination = j$k, stage = j$stage, status = s$status, ceiling = s$bound %||% NA_real_, value = if (!ok || idle) NA_real_ else if (!is.null(q$balance)) s$progress else pg_value(m, s$x, q$maximize), file = basename(f))
   z <- list(row = r, units = if (ok) pg_units(m, s$x)); if (final && ok) { p <- at$p; rp <- pg_report(m, s$x); rv <- pg_duty_by_year(m, attr(rp, "x")); ds <- (1 + p$sc$discount_rate)^-(m$years - m$years[1]); rp$duty_revenue_pv <- sum(rv * ds)
     rp$market_credit_pv <- p$g$regime$market_credit_pv; rp$net_federal_pv <- rp$fiscal_pv + rp$market_credit_pv - rp$duty_revenue_pv; rp$national_cost_pv <- pg_national_cost(rp$net_value_pv, p$g$regime, p$sc$mcpf, rp$duty_revenue_pv - rp$market_credit_pv, p$g$regime$foreign_rent_pv - pm_trade_pv(0, rp$rent_saved_2035, bc$trade$pv))
@@ -126,16 +127,31 @@ search <- function(qs, rounds = 12) {
     if (r == rounds) say("stopped at the round limit: some questions were still moving")
     say("round %d: %d solves, %d longer ones, %d datasets built", r, n1, length(long), nb) }
   d }
+# every contender gets every leading portfolio to work from; when that finds a new leader, the combinations next to it are tried too
+polish <- function(qs, d, rounds = 6) { done <- list()
+  pick <- function(z) { z <- z[z$status == "optimal", ]; z <- z[order(-z$value), ]; z[!duplicated(z$combination), ] }
+  for (r in seq_len(rounds)) { todo <- list(); fresh <- list(); was <- list()
+    for (i in seq_along(qs)) { q <- qs[[i]]; z <- pick(d[d$question == q$name & d$basis == q$basis, ]); if (!nrow(z)) next; best <- max(z$value); was[[i]] <- best
+      z <- z[z$value >= best - id$contender_gap * max(1, abs(best)) & z$ceiling >= best - gain(best), ]
+      if (r > 1) fresh <- c(fresh, lapply(setdiff(near(leader(z)[1]), d$combination[d$question == q$name & d$basis == q$basis]), aim, q = q, z = z))
+      z <- z[seq_len(min(nrow(z), id$contenders)), ]; pool <- z$file[!duplicated(lapply(z$file, function(f) { u <- readRDS(file.path(rund, f))$units; u[grepl("_DOM_|_NAT_", names(u))] }))]; pool <- pool[seq_len(min(length(pool), id$leading_portfolios))]
+      for (k in z$combination) { seen <- done[[paste(q$name, q$basis, k)]]; if (all(pool %in% seen)) next; done[[paste(q$name, q$basis, k)]] <- c(seen, pool); a <- q; a$start <- z$file[z$combination == k]; a$starts <- unique(c(a$start, pool)); todo <- c(todo, list(list(k = k, q = a))) } }
+    if (!length(todo) && !length(fresh)) break
+    nb <- prepare(vapply(fresh, `[[`, "", "k")); if (length(fresh)) d <- rbind(d, note(solve_all(fresh))); if (length(todo)) d <- rbind(d, note(solve_all(todo, "polish")))
+    up <- vapply(seq_along(qs), function(i) if (i > length(was) || is.null(was[[i]])) 0 else max(d$value[d$question == qs[[i]]$name & d$basis == qs[[i]]$basis], na.rm = TRUE) / was[[i]] - 1, 0); up <- up * sign(vapply(seq_along(qs), function(i) if (i > length(was) || is.null(was[[i]])) 1 else was[[i]], 0))
+    say("polish %d: %d solves, %d new combinations (%d datasets built); best answers rose by up to %.2f%% (%s)", r, length(todo), length(fresh), nb, 100 * max(up), paste(qs[[which.max(up)]]$name, qs[[which.max(up)]]$basis))
+    if (r == rounds) say("polish stopped at the round limit") }
+  d }
 goals <- unlist(gy$goals); only <- strsplit(opt("questions", ""), ",")[[1]]; ob <- strsplit(opt("basis", ""), ",")[[1]]
 want <- function(b) { w <- unlist(id$basis[[b]]); if (identical(w, "all")) w <- c(goals, names(id$with_minimums), "balanced"); if (length(only)) w <- intersect(w, only); w }
 bases <- names(id$basis); if (length(ob)) bases <- intersect(bases, ob); bg <- unlist(gy$balance_goals)
 qs <- unlist(lapply(bases, function(b) { w <- want(b); w <- if ("balanced" %in% w) union(w, bg) else w; lapply(setdiff(w, "balanced"), function(n) if (n %in% goals) list(name = n, basis = b, maximize = n) else
   c(list(name = n, basis = b), list(maximize = id$with_minimums[[n]]$maximize, minimums = id$with_minimums[[n]]$minimums))) }), recursive = FALSE)
 got <- function(rows) lapply(rows, function(r) readRDS(file.path(rund, r$file)))
-d1 <- search(qs); idle <- got(solve_all(list(list(k = "today", q = list(name = "today", basis = "idle"))), "final"))[[1]]; today <- idle$run
+d1 <- polish(qs, search(qs)); idle <- got(solve_all(list(list(k = "today", q = list(name = "today", basis = "idle"))), "final"))[[1]]; today <- idle$run
 bq <- unlist(lapply(bases, function(b) if ("balanced" %in% want(b)) list(list(name = "balanced", basis = b, balance = do.call(rbind, lapply(bg, function(g) { z <- d1[d1$question == g & d1$basis == b & d1$status == "optimal", ]
   data.frame(goal = g, start = today[[g]], best = max(z$value)) }))))), recursive = FALSE)
-if (length(bq)) d1 <- rbind(d1, search(bq))
+if (length(bq)) d1 <- rbind(d1, polish(bq, search(bq)))
 fin <- lapply(c(qs, bq), function(q) { z <- d1[d1$question == q$name & d1$basis == q$basis & d1$status == "optimal", ]; k <- leader(z)[1]; if (is.na(k)) { say("NO ANSWER: %s, %s", q$name, q$basis); return(NULL) }
   z <- z[z$combination == k, ]; q$start <- z$file[which.max(z$value)]; list(k = k, q = q) }); fin <- Filter(Negate(is.null), fin)
 res <- c(list(idle), got(solve_all(fin, "final"))); for (r in res) if (is.null(r$run)) say("NO FINAL ANSWER: %s, %s", r$row$question, r$row$basis); res <- Filter(function(r) !is.null(r$run), res); say("final solves done")
@@ -148,6 +164,7 @@ out <- bind(lapply(res, function(r) { k <- r$run$combination; dv <- if (k == "to
   for (n in names(prod)) z[[paste0("duty_", n)]] <- as.numeric(dv[[prod[[n]][[1]]]]); al <- d1[d1$question == z$question & d1$basis == z$basis, ]
   z$federal_change_pv <- z$net_federal_pv - today$net_federal_pv                      # against today's duties and no new money
   z$best_in_search <- if (nrow(al)) max(al$value, z[["value"]], na.rm = TRUE) else NA_real_   # any duties; above `value` when lower duties came within `min_gain`
+  # least_room (not budget room): the smallest gap at any US stage between what duties add to its price and to its input costs, as a share of the Chinese price
   z$combinations_tried <- length(unique(al$combination)); z$least_room <- if (k == "today") min(pg_duty_room(bc$trade, "current", bc$intensity)) else room(k); cbind(budget_usd_m = budget, z) }))
 sg <- function(d) { n <- vapply(d, is.numeric, logical(1)); d[n] <- lapply(d[n], function(v) ifelse(abs(v) < 1e-5, 0, signif(v, 6))); d }
 w <- function(d, f) utils::write.csv(sg(d), file.path(od, f), row.names = FALSE, na = "")
