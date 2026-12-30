@@ -123,8 +123,8 @@ test_that("PAM counts partner precursor once in every case but its own named cas
   old <- bc$settings_cases$precursor_twice$set; expect_equal(old[["baseline.central.pcam.par.2030"]], 85); expect_equal(old[["baseline.central.pcam.par.2035"]], 110); expect_true(old[["allied.PCAM_ALLY_OFFTAKE.enabled"]])
   iv <- C("config/portfolio/pilot_battery_chain/interventions.csv"); expect_false(any(c("PCAM_ALLY_OFFTAKE", "PCAM_COMMITTED_PAR") %in% iv$intervention_id))
   named <- Filter(Negate(is.null), lapply(pf$cases, function(k) k$pam_case)); expect_identical(named, list(precursor_twice = "precursor_twice")); expect_true(all(unlist(named) %in% names(bc$settings_cases)))
-  r <- C(O, "portfolios/runs.csv"); f <- function(cs, p) r$fiscal_pv[r$case == cs & r$portfolio == p]; expect_gt(f("central", "high_cover"), 1.02 * f("precursor_twice", "high_cover")); expect_equal(f("central", "half_cover"), f("precursor_twice", "half_cover"), tolerance = 1e-3); expect_gt(f("central", "car_output"), 5 * f("precursor_twice", "car_output"))
-  s <- C(O, "portfolios/stages.csv"); s <- s[s$portfolio == "no_new_money" & s$pam_capability == "US_PCAM", ]; expect_true(all(s$coverage[s$case != "precursor_twice"] < 0.05)); expect_gt(s$coverage[s$case == "precursor_twice"], 0.9)
+  r <- C(O, "portfolios/runs.csv"); f <- function(cs, p) r$fiscal_pv[r$case == cs & r$portfolio == p]; expect_gt(f("central", "high_cover"), 1.02 * f("precursor_twice", "high_cover")); expect_gt(f("central", "half_cover"), f("precursor_twice", "half_cover")); expect_lt(f("central", "half_cover"), 1.05 * f("precursor_twice", "half_cover")); expect_equal(f("precursor_twice", "car_output") / f("central", "car_output"), 1 / 3, tolerance = 0.05)   # a third of the cost, as EG-17 says
+  s <- C(O, "portfolios/stages.csv"); s <- s[s$portfolio == "no_new_money" & s$pam_capability == "US_PCAM", ]; expect_true(all(s$coverage[s$case != "precursor_twice"] < 0.05)); w <- s[s$case == "precursor_twice", ]; own <- s$trusted_supply[s$case == "central"]; expect_equal(own + (w$trusted_supply - own) / bc$crisis_survival_partner, 89, tolerance = 1e-6); expect_equal(w$coverage, (own + bc$crisis_survival_partner * (89 - own)) / w$demand, tolerance = 1e-6)   # 89 kt was counted until 2026-12-28; partner trade now arrives at the crisis delivery rate, so 95% of need became 86%
   k <- C(O, "portfolios/stages.csv"); k <- k[k$case == "central" & k$portfolio == "no_new_money", ]; g <- Filter(function(x) x$id == "EG-17", Y(CF, "evidence_gaps.yml")$gaps)[[1]]$effect
   for (t in sprintf(c("%.0f%% of precursor need", "%.0f%% of nickel cathode need"), 100 * k$coverage[match(c("US_PCAM", "US_CAM_NMC"), k$pam_capability)])) expect_true(grepl(t, g, fixed = TRUE), info = t)
 })
@@ -135,9 +135,9 @@ test_that("PAM's stored results and the central case agree with no special case"
   expect_equal(f("car_output"), p("EVLOSS30_2035"), tolerance = 0.02); expect_equal(f("value_led"), p("EVVALUE_EXPECTED_2035"), tolerance = 0.02)   # PAM may buy part of a precursor plant, this integration only whole ones
 })
 
-test_that("the six faults explain the whole move from commit 11afa2d9", {
+test_that("the seven corrections explain the whole move from commit 11afa2d9", {
   a <- C(O, "pam_faults/attribution.csv"); for (s in unique(a$scenario)) { d <- a[a$scenario == s, ]; expect_equal(sum(d$effect_average), d$corrected[1] - d$all_faults[1], tolerance = 1e-6) }
-  expect_equal(a$all_faults[a$scenario == "CELLS80_2035"][1], 12823.84, tolerance = 1e-4); expect_equal(sum(a$scenario == "CELLS80_2035"), 6)
+  expect_equal(a$all_faults[a$scenario == "CELLS80_2035"][1], 12823.84, tolerance = 1e-4); expect_equal(sum(a$scenario == "CELLS80_2035"), 7)
 })
 
 test_that("each reading of the law binds: nothing signed after its power or money ends, no family it leaves out, and a wider reach never does worse", {
@@ -216,6 +216,14 @@ test_that("a stockpile that cannot be resold costs its full price, and the gap r
   for (t in c(sprintf("$%.1fbn, not $%.1fbn", k("car_output", "fiscal_pv_no_resale") / 1000, k("car_output", "fiscal_pv") / 1000), sprintf("%.1f%% to %.1f%%", 100 * k("car_output", "odds_low"), 100 * k("car_output", "odds_high")), sprintf("$%.1fbn, not $%.1fbn", k("half_cover", "fiscal_pv_no_resale") / 1000, k("half_cover", "fiscal_pv") / 1000))) expect_true(grepl(t, g, fixed = TRUE), info = t)
 })
 
+test_that("the gap register quotes the input screen, the iron case and the size of the 80% plan as they are on file", {
+  q <- function(i) { g <- Filter(function(x) x$id == i, Y(CF, "evidence_gaps.yml")$gaps)[[1]]; paste(g$gap, g$effect) }; D <- "outputs/portfolio/pilot_us/battery_chain"; has <- function(i, t) for (k in t) expect_true(grepl(k, q(i), fixed = TRUE), info = paste(i, k))
+  s <- C(D, "input_screen/fixed_portfolio.csv"); s <- s[s$portfolio == "80%" & s$inputs == "ALL", ]; v <- function(k) sprintf("%.0f%%", 100 * s$lowest_coverage[s$case == k]); has("EG-07", c(paste("covers about", v("central")), paste("range of", v("adverse"), "to", v("favourable"))))
+  i <- C(D, "input_screen/sensitivities.csv"); has("EG-21", sprintf("covers %.0f%%", 100 * i$lowest_coverage[i$id == "fepo4_35_alone"]))
+  p <- C(O, "portfolios/projects.csv"); n <- sum(p$us_offers[p$case == "central" & p$portfolio == "high_cover" & p$pam_capability == "US_CAM_LFP" & !p$follows_unaided]); cap <- Y("config/portfolio/pilot_us/battery_chain.yml")$plants$cathode_lfp_us$capacity / 1000
+  a <- C(D, "research/pipeline_plants.csv"); a <- a[a$stage == "cam" & a$chem_group == "lfp" & a$status != "cancelled" & a$chinese_link != "owned", ]; expect_true(all(a$status == "announced")); has("EG-22", c(sprintf("%.0f plants, or %.0f kt", n, n * cap), sprintf("announced %.0f kt", sum(a$nameplate))))
+  st <- C(O, "pam_faults/states.csv"); st <- st$fiscal_pv[st$state %in% c("corrected", "allied") & st$scenario == "CELLS50_2035"]; has("EG-23", sprintf("half of cells cost $%.1fbn, against $%.1fbn now", min(st) / 1000, max(st) / 1000))
+})
 test_that("sources that copy PAM are declared, so agreement with them is not counted as confirmation", {
   f <- vapply(module$not_independent, function(x) x$file, character(1)); expect_true(any(grepl("us_battery_chain_facilities", f))); expect_true(any(grepl("pcam.par", f)))
 })

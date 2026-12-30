@@ -4,7 +4,7 @@
 
 **Status, 29 December 2026: the stored results are rebuilt.** That covers every `outputs/portfolio/pilot_battery_chain*` folder, the duty comparison and its sensitivity cases, the joint uncertainty draws, the political profile, the GDP, jobs and trade results, and the memo's data tables. They agree with the test runs below. Current figures are in [BATTERY_CHAIN.md](BATTERY_CHAIN.md).
 
-**Not yet rebuilt:** the NEIS integration <!-- PENDING: neis -->. Do not quote it next to the figures here. The input screen was rerun on 29 December: [INPUT_SCREEN.md](INPUT_SCREEN.md).
+The NEIS integration was rebuilt too, with its [battery page](../integration/us_battery_assessment/index.html) and the lay note on [how NEIS thinks](../how_neis_thinks_batteries/index.html). The input screen was rerun on 29 December: [INPUT_SCREEN.md](INPUT_SCREEN.md).
 
 ## Main result
 
@@ -40,6 +40,24 @@ Evidence for the shares: `outputs/portfolio/pilot_us/battery_chain/research/lfp_
 - **If China cuts off the US only,** allies keep their Chinese inputs and only the delivery rate applies.
 - **Allied precursor** gets 0.90 × 0.80 (nickel). This has no effect today, because no allied precursor is counted.
 - **Without chain links** (`--links=off`) the iron loss is left out, as the other losses of Chinese inputs are.
+
+## How much rests on the two judgements
+
+The iron share and the delivery rate are both judged. Each was changed alone and the central dataset solved again (2035, one-year cutoff; test runs of 29 December, all solved to optimal, not stored).
+
+| | No new money | 50% | 80% | US LFP cathode plants at 80% |
+|---|---|---|---|---|
+| **As set** (iron 0.60, delivery 0.90) | **10.8%** | **$6.7bn** | **$24.5bn** | **14** |
+| Iron 0.30 | 16.8% | $5.5bn | $23.6bn | 12 |
+| Iron 0.45 | 13.8% | $6.1bn | $24.0bn | 13 |
+| Iron 0.90 | 4.7% | $7.9bn | $25.5bn | 16 |
+| Delivery 0.75 | 9.4% | $7.4bn | $25.9bn | 14 |
+| Delivery 1.00 | 11.7% | $6.1bn | $22.3bn | 13 |
+
+- **The 80% cost moves by less than 10% either way.** The 50% cost moves by up to 18%.
+- **Starting coverage moves most:** 5% to 17%. It is below the old 25% in every case.
+- **0.60 may be cautious for 2035.** The research note asks for a test at 0.45, because Korean makers plan to switch to iron oxide. That saves $0.4bn at 80%.
+- These runs change one number at a time. They do not test both together, or whether 14 plants can be built.
 
 ## Does the 90% also apply to existing allied trade?
 

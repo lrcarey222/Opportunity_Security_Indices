@@ -97,6 +97,29 @@ sources:
       - data/reference/cost_model/secondary_checks.csv
     status: integrated
 
+  - source_id: battery_input_screen_evidence
+    name: Battery input evidence, plants, use per GWh and Chinese shares for electrolyte, foils, separator, metal sulphates and iron phosphate
+    publisher: This project (NEIS, RMI), compiled from the company, government and trade-press pages listed in each research note, the NAATBatt database and UN Comtrade
+    licence: Per source, in the research notes (facts cited, no text or tables reproduced)
+    redistribution: cite_only
+    retrieved: "2026-12-28"
+    published: Mostly 2023 to 2026, by source
+    coverage: Nine inputs; United States and allied plants; expected supply in 2035
+    units: kt a year; million square metres a year; use per GWh of cells
+    frequency: By hand
+    limitations: Feeds a screen, not a costed result, plus the Chinese iron phosphate share (0.60) in the battery allocation model. Several plant facts were seen only as search snippets. Allied shipments to the US, start odds and most shares are judgement. Not yet reviewed by an expert.
+    consumers:
+      - script:102_screen_battery_inputs.R
+      - script:61_build_portfolio_battery_chain.R
+    location:
+      - config/portfolio/pilot_us/input_screen.yml
+      - outputs/portfolio/pilot_us/battery_chain/research/input_electrolyte.md
+      - outputs/portfolio/pilot_us/battery_chain/research/input_foils.md
+      - outputs/portfolio/pilot_us/battery_chain/research/input_metal_salts.md
+      - outputs/portfolio/pilot_us/battery_chain/research/input_separator.md
+      - outputs/portfolio/pilot_us/battery_chain/research/lfp_partner_iron.md
+    status: integrated
+
   - source_id: irena_solar_cost_tool
     name: Solar PV Supply Chain Cost Tool, workbook v1 (six-country recalculation)
     publisher: International Renewable Energy Agency (IRENA)

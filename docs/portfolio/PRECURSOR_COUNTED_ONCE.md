@@ -278,8 +278,7 @@ Federal cost rises under every set of duties. National cost falls slightly under
 
 ## Agreement with the NEIS integration
 
-<!-- PENDING: neis -->
-*True on 23 December. The integration has not yet been rebuilt on the correction of 28 December.*
+*Still true on 29 December, when the integration was rebuilt on the correction of 28 December.*
 
 The integration's special case `precursor_once` is gone: its central case and PAM's stored results now give the same cost for every portfolio both solve, and a test checks it. The inverted case `precursor_twice` puts the old figures back in the runs where it matters.
 

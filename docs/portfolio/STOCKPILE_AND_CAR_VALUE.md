@@ -58,7 +58,7 @@ No evidence can settle this one, so quote break-even odds next to any result tha
 
 ## What was rebuilt
 
-On 23 December everything that uses the battery dataset was rebuilt on the settled values. It was rebuilt again on 29 December for the allied-supply correction, including the uncertainty draws. Only the NEIS battery page is still to follow: <!-- PENDING: neis -->
+On 23 December everything that uses the battery dataset was rebuilt on the settled values. It was rebuilt again on 29 December for the allied-supply correction, including the uncertainty draws and the NEIS battery page. The list covers:
 
 - the battery memo and the NEIS battery page, whose low car value is now $10,000;
 - the uncertainty, tariff, 3-year, slip, export and net-zero cases ([BATTERY_CHAIN.md](BATTERY_CHAIN.md));

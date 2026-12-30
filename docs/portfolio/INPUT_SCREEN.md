@@ -161,7 +161,7 @@ How it is modelled: the model's links allow one intensity per material, but pipe
 
 ## What this means for "80% of cells for $24.5bn"
 
-- **Do not quote it without its scope.** The claim holds for the seven stages in the model. Suggested wording: *"$24.5bn would secure the lithium, cathode, precursor, graphite and cell capacity for 80% of US demand in 2035. It does not cover electrolyte salt, separator film, copper foil or nickel sulphate, which at central estimates would hold output to about 42%, with a very wide range. It also assumes the new US cathode plants run on iron powder, not iron phosphate."*
+- **Do not quote it without its scope.** The claim holds for the seven stages in the model. Suggested wording: *"In the model, $24.5bn is the least federal cost of the lithium, cathode, precursor, graphite and cell capacity for 80% of US demand in 2035. It assumes 14 new US LFP cathode plants get built, about five times the non-Chinese capacity announced so far. It does not cover electrolyte salt, separator film, copper foil or nickel sulphate, which at central estimates would hold output to about 42%, with a very wide range. It also assumes the new US cathode plants run on iron powder, not iron phosphate."*
 - **$24.5bn is not the full price of 80%.** The missing inputs would add cost. This screen does not say how much.
 - **The first money still buys a lot; the rest waits on salt and separator.** Coverage rises from 10% with no money to 41% for $6.7bn. The next $17.8bn adds less than one point until those two inputs are fixed.
 - **The 50% result is closer to holding.** Its only gaps are salt (3.8 kt) and separator (9% of need).

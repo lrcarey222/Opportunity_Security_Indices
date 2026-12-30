@@ -1,5 +1,15 @@
 # Audit 04: Portfolio Allocation Model (PAM)
 
+> **Historical record. Do not quote its figures.** It describes PAM as committed on 22 December 2026, before the integration was built. PAM was corrected on 23 and 28 December and every result was rebuilt. Current figures are in [`BATTERY_CHAIN.md`](../../portfolio/BATTERY_CHAIN.md) and [`ALLIED_SUPPLY_CORRECTED.md`](../../portfolio/ALLIED_SUPPLY_CORRECTED.md).
+>
+> Faults in section 11 that have been fixed since:
+> - **2 (precursor):** counted once since 23 December.
+> - **4 (no crisis discount):** since 28 December all allied supply is delivered at 90%. Korean LFP cathode also loses the share made with Chinese iron phosphate, which the table in section 4 files under lithium.
+> - **10 (Explorer labels):** now read from the links.
+> - **14 (stale side runs):** all rebuilt on 29 December.
+>
+> Fault 1 (the graphite figure) is still open. The others were not checked again for this note.
+
 Date: 2026-12-22. Scope: what the US battery model does, what it exports, what reads it, and what is missing or wrong for connecting it to the other three modules.
 
 **Basis.** Everything describes the committed state of this worktree, HEAD `eed175df`. While this audit was under way another session began editing `R/portfolio/pm_build.R`, `pm_data.R`, `pm_model.R` and `pm_scenario.R` here, uncommitted (it adds `authority_ends`, `enforce_end_dates` and `contract_years`). Line numbers below are for the committed files; `pm_data.R` after line 83 and `pm_model.R` after line 54 shift by a few lines in the working copy. **[I]** marks my own inference or arithmetic. Everything else was read in the file cited. I ran no solves, builds or tests; I ran three small read-only calculations on committed CSVs.

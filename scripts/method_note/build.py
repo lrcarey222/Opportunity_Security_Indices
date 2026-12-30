@@ -57,7 +57,8 @@ def ips():
 
 def ladder():
     """Cells kept in a cutoff -> least federal cost, $bn."""
-    out = {25: 0.0}
+    kept = next(r for r in rows(ASSESS / "objectives.csv") if (r["case"], r["portfolio"]) == ("central", "no_new_money"))
+    out = {round(float(kept["security_cells_kept"]) * 100): 0.0}
     for r in rows(ROOT / "docs" / "portfolio" / "pam_battery_memo" / "data" / "path.csv"):
         m = re.fullmatch(r"floor:0\.(\d)", r["target"])
         if r["strategy"] == "all" and m and r["status"] == "optimal":
@@ -160,7 +161,7 @@ def fig_duties(reg):
             '<p class="fig-s">Cost of keeping 80% of US cell demand supplied through a one-year cutoff in 2035, under different duties. Present value, 2027 to 2052.</p>'
             '<p class="key"><span class="chip"><i class="y-mid"></i>Federal cost</span><span class="chip"><i class="y-small"></i>Extra cost to battery buyers</span></p>'
             f'<div class="brow duty3 hd"><div>Duties</div><div></div><div class="cum">Cost to the country</div></div><div class="bars">{h}</div>'
-            '<figcaption>The cost to the country is not the sum of the two bars. It nets out tariff revenue and money that passes to US producers, and adds real extra costs. Source: PAM, settled results of 23 December 2026.</figcaption></figure>')
+            '<figcaption>The cost to the country is not the sum of the two bars. It nets out tariff revenue and money that passes to US producers, and adds real extra costs. Source: PAM, results of 29 December 2026.</figcaption></figure>')
 
 
 GATE = {"Extraction": "Steady prices", "Refining": "A committed buyer", "Components": "A committed buyer", "Assembly": "A committed buyer",
@@ -188,10 +189,10 @@ def fig_ladder(lad):
         bar = f'<div class="pb"><i class="b-mid" style="width:{v / top * 84:.1f}%"></i><span>${v:.1f}bn</span></div>' if v else '<div class="pb"><span>$0</span></div>'
         h += f'<div class="brow duty3"><div class="lab">{lab}</div><div>{bar}</div><div class="cum"><span class="ml">Cost of this step </span>{step}</div></div>'
         prev = v
-    return ('<figure><p class="fig-t">Keeping half the cells is cheap. Keeping most of them is not</p>'
+    return ('<figure><p class="fig-t">Keeping up to 60% of cells is fairly cheap. Each step after that costs far more</p>'
             '<p class="fig-s">Least federal cost of keeping each share of US cell demand supplied through a one-year Chinese cutoff in 2035. Present value, 2027 to 2052.</p>'
             f'<div class="brow duty3 hd"><div>Cells kept</div><div>Total federal cost</div><div class="cum">Cost of this step</div></div><div class="bars">{h}</div>'
-            '<figcaption>Goods are priced without duties. Read the shares as upper limits, because PAM leaves out some inputs. Source: PAM, settled results of 23 December 2026.</figcaption></figure>')
+            '<figcaption>Goods are priced without duties. Read the shares as upper limits, because PAM leaves out some inputs. Source: PAM, results of 29 December 2026.</figcaption></figure>')
 
 
 CHOICE = {"compete_partner": "Partner", "secure_input": "Secure", "compete_preserve": "Preserve", "deploy_medium": "Medium priority", "compete_catch_up": "Catch Up"}

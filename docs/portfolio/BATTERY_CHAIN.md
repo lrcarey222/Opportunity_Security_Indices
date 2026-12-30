@@ -130,7 +130,7 @@ What changed:
 | Supported US LFP cathode plants at 80% | 9 | **14** |
 | EV output lost in a cutoff, no new policy | $15.1bn | **$17.2bn** |
 
-**What drives the result now is US LFP cathode.** Allied cathode is worth about a third of its volume in a 1-year cutoff (0.90 × 0.40 = 0.36), so the model builds US plants instead of buying from Korea.
+**What changed the result is US LFP cathode.** At 50% it is nine-tenths of the cost ($6.1bn of $6.7bn). At 80% it is $9.5bn of $24.5bn, a little less than US LFP cell plants ($10.1bn). Allied cathode is worth about a third of its volume in a 1-year cutoff (0.90 × 0.40 = 0.36), so the model builds US plants instead of buying from Korea.
 
 **$24.5bn is a best case, not a forecast:**
 
