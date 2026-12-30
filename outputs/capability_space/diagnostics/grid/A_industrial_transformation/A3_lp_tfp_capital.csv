@@ -1,0 +1,375 @@
+classification_code,industry,measure,year,index_2017,source_id,indicator_id,classification_system,classification_version
+3353,3353 Electrical equipment,Capital input,1987,135.114,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1988,133.91,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1989,133.3,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1990,133.034,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1991,131.341,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1992,130.058,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1993,129.356,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1994,129.722,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1995,131.033,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1996,133.281,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1997,132.447,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1998,133.979,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,1999,135.348,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2000,135.056,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2001,133.49,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2002,129.488,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2003,125.051,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2004,121.753,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2005,119.497,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2006,117.626,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2007,117.829,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2008,116.451,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2009,114.067,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2010,110.156,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2011,108.319,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2012,107.537,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2013,106.185,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2014,105.069,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2015,103.673,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2016,100.925,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2017,100,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2018,100.358,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2019,100.877,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2020,99.63,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2021,98.931,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2022,98.922,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input,2023,97.824,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1987,101.941,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1988,102.439,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1989,103.64,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1990,105.35,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1991,106.13,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1992,106.627,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1993,107.28,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1994,107.548,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1995,108.647,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1996,110.821,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1997,113.136,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1998,116.989,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,1999,119.186,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2000,122.37,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2001,124.999,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2002,123.389,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2003,119.716,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2004,115.496,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2005,111.806,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2006,109.538,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2007,109.527,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2008,109.264,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2009,108.278,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2010,104.778,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2011,103.549,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2012,103.775,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2013,102.57,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2014,101.335,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2015,102.265,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2016,102.156,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2017,100,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2018,98.772,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2019,98.246,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2020,96.766,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2021,94.458,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2022,96.171,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input,2023,97.933,bls_ip_via_fred,bls_ip.capital_input_index,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1987,86.985,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1988,95.114,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1989,94.521,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1990,91.369,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1991,86.745,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1992,90.438,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1993,97.813,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1994,103.959,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1995,112.078,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1996,111.488,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1997,111.893,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1998,109.009,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,1999,104.665,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2000,107.133,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2001,97.44,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2002,92.509,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2003,93.157,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2004,98.818,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2005,103.831,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2006,109.817,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2007,115.632,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2008,115.307,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2009,93.945,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2010,94.921,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2011,101.668,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2012,100.466,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2013,100.565,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2014,103.504,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2015,99.234,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2016,97.326,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2017,100,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2018,104.537,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2019,105.504,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2020,100.729,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2021,106.25,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2022,98.283,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Capital productivity,2023,105.984,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1987,100.508,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1988,101.834,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1989,96.462,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1990,91.783,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1991,86.106,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1992,91.58,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1993,96.133,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1994,101.477,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1995,102.597,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1996,105.62,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1997,109.214,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1998,111.62,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,1999,118.079,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2000,124.828,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2001,104.882,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2002,90.776,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2003,90.233,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2004,92.093,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2005,98.784,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2006,99.692,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2007,101.841,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2008,98.62,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2009,78.079,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2010,91.601,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2011,98.422,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2012,102.665,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2013,104.106,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2014,107.93,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2015,108.048,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2016,106.897,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2017,100,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2018,102.813,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2019,102.147,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2020,101.008,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2021,105.661,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2022,129.399,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Capital productivity,2023,102.25,bls_ip_via_fred,bls_ip.capital_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1987,66.174,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1988,70.142,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1989,69.75,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1990,71.294,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1991,70.538,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1992,76.728,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1993,83.165,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1994,86.121,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1995,95.216,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1996,97.696,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1997,97.455,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1998,97.993,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,1999,96.566,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2000,98.297,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2001,97.897,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2002,100.092,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2003,102.167,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2004,111.51,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2005,118.559,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2006,120.577,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2007,125.808,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2008,120.813,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2009,109.845,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2010,110.298,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2011,112.601,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2012,104.126,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2013,104.952,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2014,109.179,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2015,104.628,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2016,101.586,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2017,100,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2018,104.098,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2019,106.176,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2020,108.825,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2021,111.191,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2022,100.271,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2023,99.632,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2024,94.119,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Labor productivity,2025,89.15,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1987,70.658,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1988,70.533,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1989,68.3,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1990,68.656,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1991,67.805,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1992,74.11,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1993,78.597,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1994,80.451,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1995,82.899,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1996,86.727,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1997,89.94,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1998,95.354,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,1999,103.446,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2000,108.942,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2001,101.495,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2002,102.559,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2003,104.762,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2004,105.421,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2005,110.768,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2006,106.589,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2007,112.132,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2008,110.904,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2009,103.85,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2010,117.178,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2011,118.44,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2012,119.562,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2013,120.372,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2014,122.846,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2015,120.875,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2016,114.093,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2017,100,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2018,97.532,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2019,95.361,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2020,99.214,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2021,98.927,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2022,116.267,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2023,90.085,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2024,91.173,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3359,3359 Other electrical equipment,Labor productivity,2025,89.097,bls_ip_via_fred,bls_ip.labor_productivity,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1987,98.766,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1988,104.042,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1989,102.128,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1990,101.443,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1991,98.555,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1992,102.81,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1993,107.306,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1994,110.807,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1995,116.318,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1996,115.281,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1997,112.218,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1998,108.86,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,1999,105.237,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2000,106.202,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2001,101.413,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2002,101.72,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2003,104.019,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2004,110.167,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2005,109.325,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2006,112.558,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2007,114.416,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2008,112.894,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2009,103.938,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2010,107.61,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2011,110.002,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2012,103.577,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2013,103.778,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2014,104.852,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2015,99.374,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2016,97.518,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2017,100,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2018,102.082,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2019,101.486,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2020,101.841,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2021,109.375,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2022,96.752,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Total factor productivity,2023,94.277,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1987,86.7,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1988,87.2,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1989,83.536,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1990,83.759,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1991,83.308,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1992,86.024,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1993,87.773,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1994,90.209,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1995,92.52,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1996,92.948,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1997,93.303,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1998,94.049,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,1999,94.483,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2000,95.587,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2001,90.138,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2002,92.671,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2003,96.155,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2004,96.274,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2005,97.867,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2006,97.041,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2007,98.544,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2008,96.689,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2009,92.103,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2010,101.964,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2011,104.85,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2012,104.692,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2013,103.996,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2014,104.271,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2015,103.56,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2016,104.018,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2017,100,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2018,101.403,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2019,99.574,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2020,99.807,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2021,104.513,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2022,110.9,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3359,3359 Other electrical equipment,Total factor productivity,2023,94.265,bls_ip_via_fred,bls_ip.tfp,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1987,76.0751325968717,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1988,73.7450780626153,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1989,73.7927712977674,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1990,78.028552324422,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1991,81.3161299908989,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1992,84.8399848660778,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1993,85.0243197055344,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1994,82.8412871748696,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1995,84.9556202467631,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1996,87.6289473165151,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1997,87.0966469168601,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1998,89.8934528522162,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),1999,92.2617586912066,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2000,91.7524932742738,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2001,100.469646109614,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2002,108.197899345739,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2003,109.670771065741,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2004,112.843968673247,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2005,114.185108741352,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2006,109.798467268433,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2007,108.799711908697,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2008,104.774886633556,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2009,116.925836707498,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2010,116.19953796981,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2011,110.754491262871,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2012,103.643127692589,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2013,104.361799365092,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2014,105.481432400687,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2015,105.436960346599,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2016,104.377818226947,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2017,100,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2018,99.5802780285967,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2019,100.636478815631,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2020,108.037476414583,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2021,104.649022594567,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2022,102.023514851485,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3353,3353 Electrical equipment,Capital input per hour (derived),2023,94.0064000922536,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1987,70.3012289146656,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1988,69.2628077268947,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1989,70.8054081012209,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1990,74.8027861996493,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1991,78.7466425274905,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1992,80.9233244537541,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1993,81.7589452425409,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1994,79.2805278095168,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1995,80.8006663543131,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1996,82.1121344368457,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1997,82.3513997466917,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1998,85.4277264595276,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),1999,87.6071328815254,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2000,87.2731162857041,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2001,96.7701728716198,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2002,112.981174229938,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2003,116.100626491068,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2004,114.472614823478,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2005,112.13005586144,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2006,106.918496827721,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2007,110.105051520483,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2008,112.456644126759,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2009,133.006584119497,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2010,127.92157054256,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2011,120.338648196356,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2012,116.459801589083,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2013,115.623943185661,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2014,113.8199054262,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2015,111.871396847276,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2016,106.731582961562,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2017,100,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2018,94.8636189012678,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2019,93.3568991894486,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2020,98.2236387997889,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2021,93.6265958290381,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2022,89.851727971747,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017
+3359,3359 Other electrical equipment,Capital input per hour (derived),2023,88.1025207362493,bls_ip_via_fred,bls_ip.capital_input_index/bls_ip.hours_index,NAICS,2017

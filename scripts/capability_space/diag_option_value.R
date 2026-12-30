@@ -1,6 +1,6 @@
 # Industrial Capability Space diagnostics, Output J3 (anchor role): option value of the US auto pilot's
-# capabilities. For each non-auto technology mapped onto the capability registry (extension_*.yml), how many of
-# its requirements name a capability an auto pilot activity (ACT-*) already requires, and how many requirements
+# capabilities. For each non-auto technology mapped onto the capability registry (grid_activities.yml,
+# extension_*.yml), how many of its requirements name a capability an auto pilot activity (ACT-*) already requires, and how many requirements
 # the registry cannot describe at all (unmapped_requirements). Descriptive counts; no score.
 # Pure helpers: R/capability_space/cs_option_value.R (+ cs_extend.R, cs_ontology.R, cs_schema.R).
 #
@@ -55,7 +55,9 @@ meta <- rbindlist(lapply(names(maps), function(nm) {
   hdr <- readLines(map_files[basename(map_files) == nm], n = 25, warn = FALSE)
   st <- grep("^#\\s*status:", hdr, ignore.case = TRUE, value = TRUE)[1]
   st <- if (is.na(st)) NA_character_ else sub("[.]+$", "", trimws(sub("^#\\s*status:\\s*", "", st, ignore.case = TRUE)))
-  lab <- gsub("_", " ", sub("^extension_", "", sub("\\.ya?ml$", "", nm)))
+  # technologies with a module.yml entry (the grid pilot) use its label without the country; the others the file name
+  spec <- cfg$technologies[[if (is.null(maps[[nm]]$technology)) "auto" else maps[[nm]]$technology]]
+  lab <- if (!is.null(spec$label)) sub("^US ", "", spec$label) else gsub("_", " ", sub("^extension_", "", sub("\\.ya?ml$", "", nm)))
   lab <- paste0(toupper(substr(lab, 1, 1)), substring(lab, 2))
   px <- unique(cs_activity_prefix(vapply(maps[[nm]]$activities, `[[`, "", "id")))
   data.table(file = nm, technology = px, technology_label = lab, mapping_status = st)
@@ -174,7 +176,7 @@ readme <- c(
   "# J3. Option value: how much of other technologies' requirements the US auto pilot's capabilities already name",
   "",
   "**What is shown.**",
-  "- `J3_option_value_by_requirement.csv`: one row per requirement of each non-auto technology mapped onto the capability registry (activity x capability, from `data/capability_space/mappings/extension_*.yml`), plus one row per `unmapped_requirements` entry (`row_type = unmapped_requirement`, with the nearest existing capability and why it does not cover the need).",
+  "- `J3_option_value_by_requirement.csv`: one row per requirement of each non-auto technology mapped onto the capability registry (activity x capability, from `grid_activities.yml` and `extension_*.yml` in `data/capability_space/mappings/`), plus one row per `unmapped_requirements` entry (`row_type = unmapped_requirement`, with the nearest existing capability and why it does not cover the need).",
   sprintf("- Each mapped requirement is placed in one class, compared with the %d auto pilot activities (`ACT-*` in `pilot_activities.yml`; other extensions never count as auto):", n_auto_act),
   "  - `auto_anchored_essential`: the exact capability id is required by at least one auto activity and is `essential` to at least one;",
   "  - `same_capability`: the exact id is required by auto activities, but only as complementary or substitutable;",
@@ -199,7 +201,7 @@ readme <- c(
   "**What this does not show.**",
   sprintf("- **High overlap is largely built in.** The capability registry was written for the auto pilot: %d of its %d capabilities and manifestations are required by at least one auto activity, and %d share a base capability with one. A requirement can only land in `not_in_auto` if it uses one of the other %d, so near-total overlap of mapped requirements is expected and is not by itself evidence of an anchor role. The informative counts are the `unmapped_requirements` (needs the registry, and hence the auto-derived capability set, does not describe) and the split between `auto_anchored_essential` and the weaker classes.",
           n_reg_auto, n_reg, n_reg_auto_base, n_reg - n_reg_auto),
-  "- **The mappings are hypotheses.** Every technology except the grid power electronics extension was AI-drafted in December 2026 and has not been reviewed by a domain expert (`mapping_status`). The grid extension was built to validate the architecture, not as an empirical pilot, and records no unmapped requirements: its unmapped count is `not recorded` (NA), not zero.",
+  "- **The mappings are hypotheses.** Every technology was AI-drafted in December 2026 and has not been reviewed by a domain expert (`mapping_status`). The grid equipment pilot (GRD) added new capabilities to the registry where none fitted, instead of listing unmapped requirements, so its unmapped count is `not recorded` (NA), not zero, and its needs outside the auto set appear as `not_in_auto`.",
   "- **Unweighted counts.** Every requirement row counts once, whatever its cost, scarcity or importance; the module assigns no importance weights. A technology with many rows on a few broad capabilities (e.g. CAP-TST-002, CAP-MFG-003) can show high overlap for that reason.",
   "- **Overlap is potential, not feasibility.** A shared capability id says the same kind of capability is named on both sides. It does not say US auto firms, plants or workers have it at the level, scale or certification another industry needs, that they could switch, or at what cost. It says nothing about US capability levels at all.",
   "- **Granularity.** Capabilities are registry-level categories. A same-id match can hide differences inside the category (several drafters flagged partial fits as low confidence); `same_base_capability` is weaker still.",

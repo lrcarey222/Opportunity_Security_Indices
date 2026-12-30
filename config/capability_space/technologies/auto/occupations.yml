@@ -1,0 +1,99 @@
+# Output C (occupational profile) and Output E occupational relatedness methods: spec for the auto pilot.
+# Read by scripts/capability_space/diag_occupations.R --technology=auto (the default). These are the code lists
+# and labels that used to be literals in the script; the auto outputs do not change when this file is used.
+# Codes are strings: OEWS industry codes ("336100", "3330A1"), ACS INDP codes ("3570"; "MFG" = all
+# manufacturing, INDP 1070-3990), SOC codes ("17-2141"), relatedness sector ids (relatedness_sectors*.csv).
+technology: auto
+# Outputs go to <diagnostics>/<output_subdir>/C_occupational_profile and .../E_relatedness ("" = top level).
+output_subdir: ""
+# Word used in focal column names: emp_<tag>, share_<tag>, sample_n_<tag>, employment_<tag>, <tag>_share.
+column_tag: auto
+# Only the auto run writes the shared, technology-independent tables/capability_concordances_scored.csv.
+write_scored_concordance: true
+# Capabilities covered by validation and C8: all (every capability in the ontology) or an activities file.
+capability_scope: all
+
+c1:
+  focal_industries: ["336100", "336200", "336300"]   # marked '>' in the chart
+  subtitle: "Share of industry employment; '>' = automotive (NAICS 3361-3363); sorted by production share"
+  caption: "OEWS aggregates 3330A1/3320A1/3320A2 as published; suppressed major-group cells shown as 'Not published'."
+
+c2:
+  industries: ["336100", "336200", "336300", "336400", "335300", "334400", "333500", "3330A1", "334500"]
+  short_labels:
+    "336100": "Vehicles"
+    "336200": "Bodies &\ntrailers"
+    "336300": "Parts"
+    "336400": "Aerospace"
+    "335300": "Electrical\nequipment"
+    "334400": "Semicond. &\nelec. comp."
+    "333500": "Metalwork.\nmachinery"
+    "3330A1": "Other\nmachinery"
+    "334500": "Instruments"
+  occupations: ["11-9041", "15-1252", "17-2011", "17-2071", "17-2072", "17-2112", "17-2131", "17-2141", "17-3023", "17-3026",
+                "17-3027", "49-9041", "49-9071", "51-1011", "51-2090", "51-2031", "51-4031", "51-4041",
+                "51-4111", "51-4121", "51-9061", "51-9124", "53-7051", "53-7062"]
+  title_overrides:
+    "51-2090": "Miscellaneous Assemblers and Fabricators (OEWS broad)"
+  subtitle: "Automotive (336100 vehicles, 336200 bodies, 336300 parts) vs advanced-manufacturing comparators"
+  caption: "s = requested but not published (suppressed); - = not requested for that industry. 3330A1 = NAICS 3331+3332+3334+3339."
+
+c3:
+  industries: ["3570", "3580", "3590", "3390", "3380", "3365", "3490", "3170", "3180", "3070", "3080", "3291", "3670", "3680",
+               "2880", "2780", "2770", "2370", "2670", "3470", "MFG"]
+  highlight:
+    - {indp: "3570", label: "Motor vehicles & equipment (3361-3363)", colour: "#c00000"}
+    - {indp: "MFG", label: "All manufacturing", colour: "black"}
+  comparator: {label: "Comparator", colour: "#5b9bd5"}
+  title: "Occupational intensities, automotive vs other manufacturing industries, 2023-2024"
+  caption: "Mean of 2023 and 2024 survey years. OCCP mapped to SOC 2018 via data/capability_space/concordances/acs_occ_soc.csv."
+
+c4:
+  focal_indp: "3570"
+  file: "C4_auto_occupation_location_quotients"
+  min_employment: 3000
+  min_sample: 30
+  title: "Occupations most concentrated in motor vehicles & parts relative to all manufacturing, 2023-2024"
+  subtitle: "Location quotient = occupation share of auto (INDP 3570) employment / share of all-manufacturing employment; labels = auto employment"
+  caption: "Top 25 occupations with >= 3,000 auto employed and >= 30 sample persons (2 years pooled). INDP 3570 combines NAICS 3361-3363."
+
+c5:
+  caption: "Ratings are job requirements, not workforce endowments; rows ordered by Engineering and Technology."
+
+c6:
+  groups:
+    - {group: "Motor vehicles & equipment (INDP 3570)", indp: ["3570"], colour: "#c00000"}
+    - {group: "Aerospace (INDP 3580+3590)", indp: ["3580", "3590"], colour: "#5b9bd5"}
+    - {group: "Electronic components (INDP 3390)", indp: ["3390"], colour: "#548235"}
+    - {group: "Instruments (INDP 3380)", indp: ["3380"], colour: "#bf9000"}
+    - {group: "All manufacturing", indp: ["MFG"], colour: "black"}
+  focal_group: "Motor vehicles & equipment (INDP 3570)"
+  file_major: "C6a_auto_major_group_history"
+  title_major: "Occupational structure of motor vehicle & parts manufacturing (ACS INDP 3570), 2005-2024"
+  caption_major: "OCCP -> SOC major group via acs_occ_soc.csv (codes spanning groups split equally). 2020 not used.\nINDP 3570 = NAICS 3361+3362+3363 in every year; 2005 uses 2002-based SOC 2000 codes."
+  title_categories: "Engineering and production shares of employment, automotive vs other manufacturing, 2005-2024"
+  caption_categories: "Fixed INDP codes in every year; INDP labels and boundaries shift with the 2007/2012/2017/2022 industry code sets."
+
+relatedness:
+  # Sectors that share one ACS vector (INDP 3570); used for the table note and dropped from method agreement.
+  shared_vector_sectors: ["auto_vehicles", "auto_bodies", "auto_parts"]
+  shared_vector_note: "; auto sector shares one vector (ACS INDP 3570)"
+  shared_keep: "auto_parts"          # representative kept in agreement when the focal is outside the shared set
+  agreement_focals: ["auto_parts", "auto_vehicles"]
+  chart_focal: "auto_parts"
+  chart_drop_in_acs: ["auto_vehicles", "auto_bodies"]
+  chart_file: "C7_auto_parts_occupational_relatedness"
+  chart_title: "Occupational relatedness of auto parts (NAICS 3363) to other sectors: three separate methods"
+  chart_subtitle: "Methods are not combined and their scales differ (shares cosine vs centred-profile cosine); ACS methods use INDP 3570 = 3361-3363"
+  chart_caption: "Sources: bls_oews (May 2025), acs_pums_ind_occ (2023), onet_db 31.1.\nOEWS method covers only industries with detailed SOC; relatedness is potential overlap, not feasibility."
+
+c8:
+  focal_industries: ["336100", "336200", "336300"]
+  file: "C8_signature_occupations_auto_share"
+  chart_file: "C8_capability_transferability"
+  note: "auto_share = OEWS NAICS 3361+3362+3363 employment / OEWS cross-industry employment of the occupation; NA where either is unpublished. Benchmark: autos are %.4f of all OEWS employment. Occupation-level only; nothing is summed to the capability."
+  title: "How auto-concentrated are the occupations that score highest for each capability?"
+  subtitle: "One point per top-15 scored occupation: auto (NAICS 3361-3363) share of its employment. Dashed line: autos' %.2f%% share of all employment.\nOccupation-level values; nothing is summed to a capability. Unpublished cells omitted."
+  x_label: "Auto share of the occupation's employment (log scale)"
+  caption: "Occupation scores = mean importance z-score over the capability's O*NET knowledge/skill elements: a ranking heuristic to pick signature occupations, not a capability score."
+  text_size: 5.5

@@ -1,0 +1,40 @@
+# Registry diagnostics spec (Outputs B, H, I) for the US grid equipment pilot. Read by
+# scripts/capability_space/diag_registry.R --technology=grid (cs_tech_spec(cfg, "grid", "registry")).
+# The transition palette, label and focal domains come from config/capability_space/module.yml technologies.grid.
+# Mapping: data/capability_space/mappings/grid_activities.yml (AI-drafted, not yet expert-reviewed;
+# docs/capability_space/GRID_PILOT.md).
+technology: grid
+out_subdir: grid
+tables:
+  matrix: capability_matrix_grid.csv
+  transition_summary: capability_transition_summary_grid.csv
+relation_column: transition_relation
+map_relations_column: transition_relations
+# No grid literature links exist yet: Output H writes an explicit empty state plus the candidate list below.
+# When links are added, put them in data/capability_space/literature/links_grid_*.csv and list the glob here.
+literature_links: []
+preservation:
+  focal_dimension: dependence_on_domestic_grid
+  focal_label: grid equipment, power electronics and renewable inverters
+  relation_label: legacy/modernized-grid
+  relation_basis: pilot_mapping_transition
+  restrict_to_required: true
+charts:
+  caption: "Source: RMI NEIS Industrial Capability Space (grid pilot mapping, AI-drafted and not yet expert-reviewed). Descriptive; no scores."
+  # Printed on every grid chart.
+  coverage: "Coverage: the manufacturing chain from electrical steel to HV testing (substation EPC/O&M, grid software and meters are out of scope). Grid NAICS codes (e.g. 335311, 335313, 335999, 331110) are broader than grid equipment, and several grid HS codes (850440, 850490, 854129) are shared with EVs and data centres."
+  B_title: "Output B (grid). Capabilities required by US grid equipment production activities"
+  B_subtitle: "Colour: how the shift from legacy to modernized grid equipment (inverter-based, HVDC, SF6-free, digital) touches the requirement.\nShade: essentiality. Curated mapping, not measured."
+  B_fill: "Transition relation"
+  B_size: [12, 13]
+  I_title: "Output I (grid). Capability preservation research matrix: state of evidence"
+  I_subtitle: "Each cell says what is known, not how much a capability is worth. No grid literature links yet, so every link-based cell is unknown."
+  I_size: [11, 10]
+# Candidate studies for grid relationship links (Output H). NOT screened, NOT in the Evidence Base and NOT linked:
+# listed so a reviewer can decide what to add. Verify each citation before use.
+candidate_studies:
+  - {title: "Electric Grid Supply Chain Review: Large Power Transformers and High Voltage Direct Current Systems", publisher: "US Department of Energy", year: 2022, relationship_types: "scale_capability_accumulation;production_network_propagation", note: "Part of DOE's February 2022 one-year supply-chain reviews; import dependence and lead times for LPTs and HVDC."}
+  - {title: "Large Power Transformers and the U.S. Electric Grid", publisher: "US Department of Energy, Office of Electricity", year: 2014, relationship_types: "exit_capability_depreciation;production_network_propagation", note: "Update of the 2012 report; domestic LPT production capacity and GOES supply."}
+  - {title: "The Effect of Imports of Laminations for Stacked Cores, Wound Cores and Electrical Transformers on the National Security (Section 232 investigation)", publisher: "US Department of Commerce, Bureau of Industry and Security", year: 2020, relationship_types: "import_exposure_productivity;exit_capability_depreciation", note: "GOES, core and transformer imports and the domestic electrical-steel base."}
+  - {title: "Major Drivers of Long-Term Distribution Transformer Supply Challenges", publisher: "National Renewable Energy Laboratory", year: 2024, relationship_types: "scale_capability_accumulation", note: "Distribution transformer shortage after 2021; capacity and materials constraints."}
+  - {title: "Energy Conservation Program: Energy Conservation Standards for Distribution Transformers (final rule)", publisher: "US Department of Energy (Federal Register)", year: 2024, relationship_types: "industrial_policy_outcomes", note: "Efficiency standard levels and the GOES versus amorphous-core outcome (GRD-02)."}

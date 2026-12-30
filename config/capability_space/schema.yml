@@ -44,12 +44,14 @@ tables:
       mapping_id: {type: character, required: true}
       capability_id: {type: character, required: true, fk: capabilities.capability_id}
       activity_id: {type: character, required: true, fk: pilot_activities.activity_id}
+      technology: {type: character, required: true, vocab: technology}   # the pilot the activity belongs to
       technology_id: {type: character}           # OSI technology (energy_hs6_master tech) or 'Automotive (ICE)'
       node_id: {type: list}                      # AIB node ids (aib_slug of the dictionary sub_sector)
       industrial_process: {type: character}
       requirement_nature: {type: character, required: true, vocab: requirement_nature}
       essentiality: {type: character, required: true, vocab: essentiality}
       ice_ev_relation: {type: character, required: true, vocab: ice_ev_relation}
+      transition_relation: {type: character, required: true, vocab: transition_relation}   # = ice_ev_relation for auto
       evidence: {type: character, required: true}
       evidence_refs: {type: list}
       basis: {type: character, required: true, vocab: mapping_basis}
@@ -64,6 +66,8 @@ tables:
       name: {type: character, required: true}
       description: {type: character}
       vehicle_scope: {type: character, required: true}   # ice | ev | both
+      technology: {type: character, required: true, vocab: technology}
+      segment: {type: character}                          # grid: transmission | distribution | both | interface
       osi_technology: {type: list}
       aib_nodes: {type: list}
       naics: {type: list}

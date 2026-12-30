@@ -1,0 +1,41 @@
+event_id: EVT-USA-GRID-DPA-2022
+name: "Presidential Determination under DPA Title III on transformers and electric power grid components (June 2022)"
+geo_ids: [USA]
+counterpart_geo_ids: []
+event_types: [subsidy_program, regulatory_change]
+policy_or_market_change: >-
+  Presidential Determination No. 2022-19 of 6 June 2022 (87 FR 35079, published 9 June 2022) determined under
+  section 303 of the Defense Production Act that transformers and electric power grid components are industrial
+  resources essential to the national defense, that US industry cannot reasonably be expected to provide the
+  capability in a timely manner without Presidential action, and waived section 303(a)(1)-(a)(6) requirements to
+  expand domestic production capability. The determination authorises purchases, purchase commitments or other
+  section 303 actions by the Secretary of Energy; it does not itself fund a programme, and no award amounts are
+  curated here.
+start_date: "2022-06-06"
+end_date: ""
+key_dates:
+  - {date: "2022-06-06", what: "Determination signed", source: "87 FR 35079"}
+  - {date: "2022-06-09", what: "Published in the Federal Register", source: "Federal Register 2022-12587"}
+affected_industries:
+  - {system: NAICS, version: "2017", codes: ["335311", "335313", "335314", "331110"]}
+affected_products:
+  - {system: HS, version: "HS2017", description: "Transformers (8504.21-8504.34) and grid components; scope set by DOE implementation"}
+affected_firms: ["US transformer and grid-component makers (potential beneficiaries)"]
+competition_measures:
+  - "Authority only; no funding amount recorded [87 FR 35079]."
+data_available:
+  - {dataset: "Census ASM/ECN shipments 335311, 335313 (ASM ends 2021; ECN 2022)", coverage: "2002-2022", pre_event: "yes", post_event: "2022 only", source_id_or_url: "census_asm; census_ecn", in_module: "yes"}
+  - {dataset: "BLS IP and CES employment 3353", coverage: "to 2025", pre_event: "yes", post_event: "yes", source_id_or_url: "bls_ip_via_fred; bls_ces", in_module: "yes"}
+treatment_groups: []
+comparison_groups: []
+potential_identification:
+  - {strategy: "None: authority without a recorded, dated allocation", why_might_fail: "Implementation and funding not observed in the module."}
+confounders: ["IIJA (2021) and IRA (2022) demand", "Transformer shortage and price rise", "DOE efficiency rule process (2023-2024)"]
+capability_mechanisms:
+  - {family: CAP-SCL, mechanism: "Federal purchase commitments could de-risk capacity expansion for transformers and components; whether used for grid equipment is not documented here."}
+existing_studies: []
+suitability: neither
+suitability_reason: >-
+  A dated statement that domestic capability was judged insufficient; useful as a marker, not as an intervention with measured size.
+sources:
+  - {citation: "Presidential Determination No. 2022-19 of June 6, 2022, Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Transformers and Electric Power Grid Components. 87 FR 35079-35080, 9 June 2022.", url: "https://www.govinfo.gov/content/pkg/FR-2022-06-09/html/2022-12587.htm", accessed: "2026-12-22"}

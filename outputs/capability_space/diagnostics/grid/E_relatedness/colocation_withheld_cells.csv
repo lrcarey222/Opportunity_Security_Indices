@@ -1,0 +1,12 @@
+sector_id,counties_in_universe,counties_all_years_withheld,counties_some_year_withheld,counties_positive_reported,sector_year_cells,withheld_cells,nonzero_reported_cells,source_id,indicator_id,classification
+aerospace,2143,358,579,107,10715,2314,347,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+auto_bodies,2143,589,927,149,10715,3754,463,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+auto_parts,2143,739,1224,382,10715,4907,1287,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+auto_vehicles,2143,161,289,11,10715,1076,29,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+batteries,2143,75,135,5,10715,509,14,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+grid_equipment,2143,512,763,178,10715,3204,623,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+grid_power_electronics,2143,201,421,78,10715,1561,224,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+grid_wire_cable,2143,141,232,28,10715,925,78,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+metalworking_machinery,2143,670,938,152,10715,4033,484,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+motors_generators,2143,209,338,25,10715,1347,79,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)
+semiconductors,2143,141,330,56,10715,1110,169,census_cbp,census_cbp.employment,NAICS2012 (CBP 2012-2016)

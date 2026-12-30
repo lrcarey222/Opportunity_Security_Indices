@@ -324,3 +324,24 @@ cs_bea_io_mne_counterpart <- function(country_code) {
   unname(ifelse(country_code == "000", NA_character_,
          ifelse(country_code %in% names(iso), iso[country_code], paste0("BEA-CTY-", country_code))))
 }
+
+# --- technology I-O targets (config/capability_space/technologies/<tech>/networks.yml io_targets) ------------
+
+# Target industries of one share-of-sales indicator: a regex over the table's industry codes (`pattern`) or an
+# explicit code list (`targets`; codes absent from the table are dropped later by cs_bea_io_mne_share_of_sales).
+cs_bea_io_mne_target_codes <- function(codes, targets = NULL, pattern = NULL) {
+  if (!is.null(pattern)) codes[grepl(pattern, codes)] else as.character(unlist(targets))
+}
+
+# Union of one io_targets field ("summary", "detail") over technology specs, first technology first.
+cs_bea_io_mne_io_targets <- function(specs, what) {
+  unique(as.character(unlist(lapply(specs, function(s) s[[what]]))))
+}
+
+# All share-of-sales definitions over technology specs, in order; an indicator listed twice is kept once.
+cs_bea_io_mne_share_specs <- function(specs) {
+  out <- unlist(lapply(specs, function(s) s$share_of_sales), recursive = FALSE)
+  if (!length(out)) return(list())
+  ids <- vapply(out, function(x) x$indicator, "")
+  out[!duplicated(ids)]
+}

@@ -60,8 +60,8 @@ test_that("the curated ontology compiles and validates", {
 })
 
 test_that("ICE/EV summary classifies by relation set", {
-  # GPE-01 is an extension activity: its not_vehicle_specific row must not reclassify the auto capability
-  apps <- data.frame(activity_id = c("ACT-01", "ACT-02", "ACT-01", "ACT-03", "GPE-01"),
+  # GRD-01 is a grid-pilot activity: its not_vehicle_specific row must not reclassify the auto capability
+  apps <- data.frame(activity_id = c("ACT-01", "ACT-02", "ACT-01", "ACT-03", "GRD-01"),
                      capability_id = c("CAP-DES-007", "CAP-DES-007", "CAP-PRO-003", "CAP-MFG-002", "CAP-PRO-003"),
                      ice_ev_relation = c("ice_declining", "ice_declining", "ev_new", "shared", "not_vehicle_specific"))
   caps <- data.frame(capability_id = c("CAP-DES-007", "CAP-PRO-003", "CAP-MFG-002"), name = c("a", "b", "c"))

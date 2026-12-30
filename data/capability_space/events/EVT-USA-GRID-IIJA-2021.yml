@@ -1,0 +1,44 @@
+event_id: EVT-USA-GRID-IIJA-2021
+name: "US Infrastructure Investment and Jobs Act grid programmes (November 2021)"
+geo_ids: [USA]
+counterpart_geo_ids: []
+event_types: [subsidy_program]
+policy_or_market_change: >-
+  The Infrastructure Investment and Jobs Act (Public Law 117-58, enacted 15 November 2021) created federal grid
+  programmes run by DOE (Grid Deployment Office), among them section 40101 grants for preventing outages and
+  enhancing the resilience of the electric grid (USD 5 billion authorised; formula grants to states, territories
+  and tribes plus competitive grants to utilities) and the section 40106 Transmission Facilitation Program (a USD
+  2.5 billion revolving fund for new transmission lines). These are demand-side programmes for utility and
+  transmission investment: they raise demand for transformers, switchgear and cable rather than subsidise their
+  manufacture. The USD 5 billion is authorised for
+  FY2022-FY2026; the USD 2.5 billion is a ceiling on outstanding repayable balances at any one time.
+start_date: "2021-11-15"
+end_date: ""
+key_dates:
+  - {date: "2021-11-15", what: "IIJA signed (Public Law 117-58)", source: "Public Law 117-58, 135 Stat. 429"}
+  - {date: "2022-09", what: "DOE Grid Deployment Office grid and transmission program guide published", source: "DOE GDO program guide (September 2022)"}
+affected_industries:
+  - {system: NAICS, version: "2017", codes: ["335311", "335313", "335314", "335929"]}
+affected_products:
+  - {system: HS, version: "HS2017", description: "Demand for 8504.21-8504.23 transformers, 8535/8537 switchgear, 8544.60 cable (US-made or imported)"}
+affected_firms: ["Utilities and transmission developers (buyers)", "US and foreign grid-equipment suppliers"]
+competition_measures:
+  - "No numbers curated beyond the authorised amounts above; no domestic-content measure for grid equipment is recorded here."
+data_available:
+  - {dataset: "BLS PPI for transformers, switchgear and energy wire", coverage: "monthly to 2026", pre_event: "yes", post_event: "yes", source_id_or_url: bls_ppi_via_fred, in_module: "yes"}
+  - {dataset: "Census trade by HS (grid basket)", coverage: "2013-2025", pre_event: "2013-2021", post_event: "2022-2025", source_id_or_url: census_trade_hs, in_module: "yes"}
+  - {dataset: "Curated lead times (grid_lead_times_prices.csv)", coverage: "2014-2025 (sparse)", pre_event: "sparse", post_event: "yes", source_id_or_url: "data/capability_space/curated/grid_lead_times_prices.csv", in_module: "yes"}
+treatment_groups: []
+comparison_groups: []
+potential_identification:
+  - {strategy: "None credible at national level: one simultaneous demand shock", why_might_fail: "Overlaps with post-COVID demand, data-centre load growth, renewables build-out and IRA (2022)."}
+confounders: ["Post-2021 demand growth (data centres, electrification, renewables)", "IRA (2022)", "Section 232 and 301 duties", "Interest rates"]
+capability_mechanisms:
+  - {family: CAP-SCL, mechanism: "Sustained public demand for grid equipment may justify capacity additions by transformer and switchgear makers; capacity response lags orders (lead times)."}
+existing_studies: []
+suitability: descriptive_benchmark
+suitability_reason: >-
+  A dated marker for the start of federal grid funding; the demand surge it contributes to has many concurrent causes.
+sources:
+  - {citation: "Infrastructure Investment and Jobs Act, Public Law 117-58, 15 November 2021 (sections 40101(j) and 40106(d)).", url: "https://www.govinfo.gov/content/pkg/PLAW-117publ58/html/PLAW-117publ58.htm", accessed: "2026-12-22"}
+  - {citation: "DOE Grid Deployment Office (2022). Grid and Transmission Program Guide, September 2022.", url: "https://www.energy.gov/sites/default/files/2022-10/FINAL_GDO_Grid%20and%20Transmission%20Program%20Guide_091522%5B19%5D.pdf", accessed: "2026-12-22"}

@@ -1,4 +1,4 @@
-# Industrial Capability Space: helpers for diagnostics A (US automotive industrial transformation) and
+# Industrial Capability Space: helpers for diagnostics A (US industrial transformation; auto and grid pilots) and
 # G (historical competitive exposure). Pure functions (no IO); scripts/capability_space/diag_industry.R
 # reads the observations and writes the outputs. Descriptive only.
 
@@ -137,4 +137,62 @@ cs_diag_industry_overlap <- function(a, b, label_a, label_b) {
   if (!nrow(m)) return(data.frame())
   data.frame(year = m$year, series_a = unname(label_a), value_a = m$value_a, series_b = unname(label_b),
              value_b = m$value_b, ratio_b_over_a = m$value_b / m$value_a, stringsAsFactors = FALSE, row.names = NULL)
+}
+
+# --- technology specs (config/capability_space/technologies/<tech>/industry.yml) -------------------------
+# Command-line arguments -> technology id (--technology=<id>; default auto). Ids are lower-case words.
+cs_diag_industry_technology <- function(args, default = "auto") {
+  hit <- grep("^--technology=", args, value = TRUE)
+  tech <- if (length(hit)) sub("^--technology=", "", hit[length(hit)]) else default
+  if (!grepl("^[a-z][a-z0-9_]*$", tech)) stop("Invalid --technology value: ", tech)
+  tech
+}
+
+# Named yaml mapping -> named character vector (keys kept as written, e.g. "3361" or "31-33").
+cs_diag_industry_named <- function(x) {
+  if (is.null(x) || !length(x)) return(setNames(character(), character()))
+  v <- vapply(x, function(e) as.character(e)[1], character(1))
+  setNames(v, names(x))
+}
+
+# Event lists from the compiled table and from yml files: table rows first, yml events whose id is not in the table
+# appended (new event files show up before the registry build is rerun). Both inputs are lists of event lists.
+cs_diag_industry_merge_events <- function(table_events, yml_events) {
+  ids <- vapply(table_events, function(e) as.character(e$event_id), character(1))
+  extra <- Filter(function(e) !as.character(e$event_id) %in% ids, yml_events)
+  c(table_events, extra)
+}
+
+# HS6 code -> product group from a basket concordance (data.frame with hs6, product_group). Codes in several
+# groups are an error (shares would double count).
+cs_diag_industry_hs_group_map <- function(basket, code = "hs6", group = "product_group") {
+  b <- unique(basket[, c(code, group)])
+  dup <- b[[code]][duplicated(b[[code]])]
+  if (length(dup)) stop("HS6 codes in more than one product group: ", paste(unique(dup), collapse = ", "))
+  setNames(as.character(b[[group]]), as.character(b[[code]]))
+}
+
+# Monthly index series rebased so that the mean of the complete base year = 100, per series. Series without
+# 12 months in the base year get NA (kept, not dropped). df: series, period 'YYYY-MM', value.
+cs_diag_industry_rebase_monthly <- function(df, base_year, series = "series") {
+  d <- df[!is.na(df$value), , drop = FALSE]
+  yr <- as.integer(substr(d$period, 1, 4))
+  b <- d[yr == base_year, , drop = FALSE]
+  bm <- stats::aggregate(b$value, by = list(s = b[[series]]), FUN = function(v) if (length(v) == 12) mean(v) else NA_real_)
+  base <- setNames(bm$x, bm$s)[as.character(df[[series]])]
+  df$base_mean <- unname(base)
+  df$index <- ifelse(is.na(df$base_mean) | df$base_mean <= 0, NA_real_, 100 * df$value / df$base_mean)
+  df$base_year <- base_year
+  df
+}
+
+# Sum of detail lines where every listed line is present in the year (else the year is dropped, not
+# under-counted). df: code, year, value.
+cs_diag_industry_complete_sum <- function(df, codes) {
+  d <- df[df$code %in% codes & !is.na(df$value), , drop = FALSE]
+  if (!nrow(d)) return(data.frame(year = integer(), value = numeric()))
+  s <- stats::aggregate(value ~ year, data = d, FUN = sum)
+  n <- stats::aggregate(code ~ year, data = d, FUN = function(x) length(unique(x)))
+  m <- merge(s, n, by = "year")
+  m[m$code == length(unique(codes)), c("year", "value")]
 }
