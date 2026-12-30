@@ -1,0 +1,31 @@
+# Tariff faced by each supplier in each import market (scripts/69_build_tariffs_faced.R, docs/tariffs_faced.md).
+# Override this file with OPSI_TARIFFS_FACED.
+
+# Trade year of the weights and of rivals' shares (Comtrade dyads, scripts/98).
+trade_year: 2024
+# CIF/FOB factor applied to exporters' declarations where the importer reports none (config/partnership.yml).
+cif_fob_factor: 1.06
+
+importers: data/reference/tariff_importers.csv
+preference_groups: data/reference/tariff_preference_groups.csv
+newer_agreements: data/reference/tariff_newer_agreements.csv
+partner_codes: data/reference/census_partner_codes.csv
+
+# A cell's tariff is reported when codes with a known rate make up at least this share of the importer's cell imports.
+min_coverage: 0.5
+# Suppliers reported for a cell: those with at least this share of all exports in the cell to the listed importers.
+min_supplier_share: 0.005
+# A baseline figure is flagged when at least this share of its weight is at an MFN rate raised after the preference year
+# for a supplier that has preferences in the market but none recorded for those codes.
+flag_raised_share: 0.1
+
+# Basket codes created by HS2022, which the 2021 preference schedules cannot list: the HS2017 code they came from. A
+# preference on the old code is carried over and flagged.
+code_parents:
+  "854142": "854140"
+  "854143": "854140"
+
+# United States: duties actually collected (Census, through the Trade War Tracker), which include the 2025-26 actions.
+us_current:
+  # Months pooled when a supplier shipped nothing of an HS6 code in the data month.
+  fallback_months: 3

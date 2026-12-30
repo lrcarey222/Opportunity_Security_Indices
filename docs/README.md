@@ -35,6 +35,7 @@ The repository overview is the [top-level README](../README.md). The Explorer's 
 | [partnership_memos.md](partnership_memos.md) | Partnership Memos (`scripts/34`) |
 | [partnership_agreements.md](partnership_agreements.md) | Partnership agreements layer (`scripts/41`-`43`) |
 | [us_trade_restrictiveness.md](us_trade_restrictiveness.md) | US trade restrictiveness by technology x stage (`scripts/28`) |
+| [tariffs_faced.md](tariffs_faced.md) | Tariff faced by each supplier in each import market, and its margin over rivals (`scripts/69`) |
 | [comtrade_ingestion_and_timeseries.md](comtrade_ingestion_and_timeseries.md) | Comtrade year selection and time series |
 | [electro_industrial_dictionary/README.md](electro_industrial_dictionary/README.md) | The electro-industrial HS6 dictionary behind the AIB nodes |
 | [institutional_atlas/README.md](institutional_atlas/README.md) | US Industrial Policy Institutional Atlas: institutions, authorities, programs, Congress (`scripts/70`-`74`) |

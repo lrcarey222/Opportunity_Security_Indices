@@ -34,9 +34,24 @@ sources:
     limitations: Third-party reconstruction of US tariff schedules; statutory rates come from the tracker's engine (scripts/utils/tracker_statutory_rates.py).
     consumers:
       - script:28_build_us_trade_restrictiveness.R
+      - script:69_build_tariffs_faced.R
       - script:trade_fence_explainer/01_build_data.R
     location:
       - data/raw/trade_war_tracker
+    status: integrated
+
+  - source_id: wits_trains_tariffs_basket
+    name: WITS TRAINS applied bilateral and MFN tariffs, HS6, energy basket
+    publisher: World Bank WITS (UNCTAD TRAINS data)
+    url: https://wits.worldbank.org/
+    licence: World Bank Data Catalog 0040255, public, custom licence; UNCTAD TRAINS terms apply
+    coverage: Importers of data/reference/tariff_importers.csv; preferences to 2021 for most, MFN to 2023
+    frequency: annual
+    limitations: No preferences after 2021 and no 2025-26 tariff action, safeguard, anti-dumping or countervailing duty. Preference groups come without their members. Publish derived figures only.
+    consumers:
+      - script:69_build_tariffs_faced.R
+    location:
+      - data/raw/wits_tariffs
     status: integrated
 
   - source_id: iea_etp_2026
