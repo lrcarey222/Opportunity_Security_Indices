@@ -15,5 +15,5 @@
 "clusters","Industrial clusters and shared infrastructure","cross_cutting",0,0,0,0,0,0,0
 "capital_mobilization","Public and private capital mobilization","cross_cutting",0,0,0,0,1,0,0
 "hydrogen","Hydrogen","other",0,0,0,2,3,0,1
-"geothermal","Geothermal","other",0,0,0,3,0,0,3
+"geothermal","Geothermal","other",0,0,0,3,0,0,2
 "fossil","Oil gas and coal","other",0,0,0,4,2,0,1

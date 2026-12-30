@@ -2,7 +2,7 @@
 "critical_minerals","Critical minerals and rare earths","priority",0,0,0,4,2,0,5
 "batteries","Batteries and energy storage","priority",0,0,0,2,5,1,8
 "evs","Electric vehicles","priority",0,0,0,5,1,0,6
-"grid_equipment","Grid equipment and electrical infrastructure","priority",0,0,0,8,1,1,4
+"grid_equipment","Grid equipment and electrical infrastructure","priority",0,0,0,8,1,1,2
 "nuclear","Nuclear energy","priority",0,0,0,3,0,0,0
 "solar","Solar","priority",0,0,0,3,0,0,1
 "wind","Wind","priority",0,0,0,4,2,2,6

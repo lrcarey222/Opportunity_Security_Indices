@@ -32,7 +32,7 @@ Sector coverage from sources other than the IPS records (a program can appear in
 | Solar | 3 | 0 | 0 |
 | Wind | 4 | 2 | 2 |
 
-Of 59 inherited Industrial Policy Strength mappings, 37 independently supported, 8 indirect or potential only, 14 no independent evidence. Verdicts of the AI mapping review: 41 confirmed, 2 not reviewed, 3 outdated, 7 reclassified, 1 too broad, 5 unsupported. Suggested corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (not applied).
+Of 58 inherited Industrial Policy Strength mappings, 37 independently supported, 7 indirect or potential only, 14 no independent evidence. Verdicts of the AI mapping review: 41 confirmed, 5 not reviewed, 2 outdated, 6 reclassified, 1 too broad, 3 unsupported. Suggested corrections: `IPS_CORRECTIONS_RECOMMENDED.md` (partly applied).
 
 The NEIS German subsidy ledger covers 23 programs (198 of 239 ledger records are linked; years 2018-2026):
 €114.5bn payments, €27.7bn equity, €13.1bn grants and similar awards, €0.9bn loan principal, €0.5bn guarantees, €0.3bn estimated concessional value of loans. These are different measures and are never added.
