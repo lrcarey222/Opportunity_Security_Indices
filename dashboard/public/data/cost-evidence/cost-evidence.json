@@ -1,7 +1,7 @@
 {
   "schema": "osi-cost-evidence",
   "version": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "bands": {
     "small_max": 15,
     "large_min": 50,
@@ -33,6 +33,11 @@
     {
       "id": "AUS",
       "label": "Australia"
+    },
+    {
+      "id": "BRA",
+      "label": "Brazil",
+      "note": "Only wind has a figure for Brazil."
     }
   ],
   "sources": [
@@ -44,7 +49,7 @@
       "url": "https://www.iea.org/reports/energy-technology-perspectives-2026",
       "licence": "CC BY 4.0",
       "reuse": "open",
-      "counts": "Full production cost including a return on capital, before tax credits unless stated. Costs for 2024 battery cells and whole modules are measured from the bars of Figures 7.28 and 7.22."
+      "counts": "Full production cost including a return on capital, before tax credits unless stated. Costs for 2024 battery cells, whole modules and wind parts are measured from the bars of Figures 7.28, 7.22, 7.25 and 7.26. The wind charts are labelled USD million per MW, which looks like a mistake for USD per kW and is read that way."
     },
     {
       "id": "iea_etp_2024",
@@ -54,7 +59,17 @@
       "url": "https://www.iea.org/reports/energy-technology-perspectives-2024",
       "licence": "CC BY 4.0",
       "reuse": "open",
-      "counts": "Full production cost for 2023 with China = 100, before tax credits. For batteries and solar it covers only the last step, with parts bought from China."
+      "counts": "Full production cost for 2023 with China = 100, before tax credits. For batteries and solar it covers only the last step, with parts bought from China. For wind every part is made locally."
+    },
+    {
+      "id": "iea_solar_2022",
+      "label": "IEA 2022",
+      "publisher": "IEA",
+      "citation": "IEA (2022), Special Report on Solar PV Global Supply Chains, p. 87",
+      "url": "https://www.iea.org/reports/solar-pv-global-supply-chains",
+      "licence": "All rights reserved",
+      "reuse": "cite_only",
+      "counts": "No figure in the table comes from this report. It is named beside Europe's whole solar module, to show what the IEA said for 2022. Plant cost is in, materials cost the same everywhere, and the 36% is measured from the bars."
     },
     {
       "id": "stanford_batteries",
@@ -115,6 +130,26 @@
       "licence": "Free to reuse with credit (report); workbook carries no terms of its own",
       "reuse": "cite_only",
       "counts": "Full cost with a 15% margin, same plant size in every country. Several inputs come from NLR. The recalculation matches all four country totals IRENA publishes."
+    },
+    {
+      "id": "roland_berger",
+      "label": "Roland Berger",
+      "publisher": "Roland Berger",
+      "citation": "Roland Berger for Agora Energiewende (2023), EU Clean Tech Industry, slides 67, 77, 119 and 132",
+      "url": "https://www.agora-energiewende.org/publications/ensuring-resilience-in-europes-energy-transition",
+      "licence": "None stated on the slides (Agora's report is CC BY-NC-SA 4.0)",
+      "reuse": "cite_only",
+      "counts": "Materials, energy, labour and overhead, for 2022. Plant cost is left out, so none of its gaps is counted here. The slides call the Chinese figures best in class, so they may be lower than at a typical Chinese plant. IEA, IRENA, NREL and Fraunhofer ISE reports are among the study's sources."
+    },
+    {
+      "id": "glwn_wind",
+      "label": "GLWN",
+      "publisher": "GLWN",
+      "citation": "GLWN for the US Department of Energy (2014), U.S. Wind Energy Manufacturing and Supply Chain: A Competitiveness Analysis",
+      "url": "https://www.osti.gov/servlets/purl/1156678",
+      "licence": "None stated",
+      "reuse": "cite_only",
+      "counts": "Quotes from two tower makers in the United States and two in China, for a 5 MW turbine. Too old to count."
     }
   ],
   "products": [
@@ -125,7 +160,7 @@
       "stage": "Assembly",
       "node": "li-ion-cells-and-packs",
       "hs6": ["850760"],
-      "note": "Nickel-based (NMC) cells, except the IEA 2024 rows, which use the world average mix and are not counted. No like-for-like source that can be reused was found for LFP cells.",
+      "note": "Nickel-based (NMC) cells, except the IEA 2024 rows, which use the world average mix, and one LFP row. Neither is counted. Nor are Roland Berger's figures, which leave plant cost out.",
       "capacity": {
         "kind": "capacity",
         "covers": "battery cells of every type",
@@ -177,6 +212,13 @@
           "n_estimates": 0
         },
         "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
           "status": "not_measured",
           "low": null,
           "high": null,
@@ -519,6 +561,66 @@
           "locator": "p. 248 (ETP26-049)",
           "extraction": "text",
           "note": "Almost 10% above China in 2025 even after credits, because imported materials and parts cost more."
+        },
+        {
+          "id": "CELL-RB-CHN",
+          "source": "roland_berger",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 77,
+          "unit": "EUR/kWh",
+          "year": 2022,
+          "locator": "Slide 119, bar label",
+          "extraction": "chart_label",
+          "note": "Nickel-based cell. Plant cost is left out. The slide calls it best in class, so it may be lower than at a typical Chinese plant. Agora's report on the study says best in class means South Korea and China. Slide 132 dates the EU figure to 2022, and this one is read the same way."
+        },
+        {
+          "id": "CELL-RB-EU",
+          "source": "roland_berger",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "context",
+          "case": "baseline",
+          "value": 112,
+          "unit": "EUR/kWh",
+          "gap": 45.4545,
+          "basis": "cost_vs_cost",
+          "year": 2022,
+          "locator": "Slide 119, bar label",
+          "extraction": "chart_label",
+          "note": "Nickel-based cell. Not counted, because plant cost is left out. Materials are 28 of the 35 euros of difference. The slide prints 46%, and Agora's report on the study 49% (113 against 76). Slide 132 repeats this cost, dates it to 2022 and marks it indicative."
+        },
+        {
+          "id": "CELL-RB-CHNLFP",
+          "source": "roland_berger",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 62,
+          "unit": "EUR/kWh",
+          "year": 2022,
+          "locator": "Slide 119, bar label",
+          "extraction": "chart_label",
+          "note": "LFP cell. Plant cost is left out. The slide calls it best in class, so it may be lower than at a typical Chinese plant."
+        },
+        {
+          "id": "CELL-RB-EULFP",
+          "source": "roland_berger",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "context",
+          "case": "baseline",
+          "value": 90,
+          "unit": "EUR/kWh",
+          "gap": 45.1613,
+          "basis": "cost_vs_cost",
+          "year": 2022,
+          "locator": "Slide 119, bar label",
+          "extraction": "chart_label",
+          "note": "LFP cell, with its cost split scaled from the study's nickel-based cell (slide 132), so it is not a second figure. Plant cost is left out. The slide prints 46%."
         }
       ]
     },
@@ -575,6 +677,13 @@
           "n_estimates": 0
         },
         "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
           "status": "not_measured",
           "low": null,
           "high": null,
@@ -692,6 +801,13 @@
           "n_estimates": 0
         },
         "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
           "status": "not_measured",
           "low": null,
           "high": null,
@@ -822,6 +938,13 @@
           "high": null,
           "n_publishers": 0,
           "n_estimates": 0
+        },
+        "BRA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
         }
       },
       "rows": [
@@ -924,6 +1047,13 @@
           "n_estimates": 0
         },
         "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
           "status": "not_measured",
           "low": null,
           "high": null,
@@ -1035,6 +1165,13 @@
           "high": 41.2944,
           "n_publishers": 1,
           "n_estimates": 1
+        },
+        "BRA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
         }
       },
       "rows": [
@@ -1260,6 +1397,13 @@
           "high": 61.6085,
           "n_publishers": 1,
           "n_estimates": 1
+        },
+        "BRA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
         }
       },
       "rows": [
@@ -1494,6 +1638,13 @@
           "high": 58.8133,
           "n_publishers": 1,
           "n_estimates": 1
+        },
+        "BRA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
         }
       },
       "rows": [
@@ -1742,6 +1893,13 @@
           "high": 26.6556,
           "n_publishers": 1,
           "n_estimates": 1
+        },
+        "BRA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
         }
       },
       "rows": [
@@ -1933,7 +2091,7 @@
       "stage": "Assembly",
       "node": "pv-modules-and-generators",
       "hs6": ["854143"],
-      "note": "Every step from polysilicon to module made in the same economy. Rows that assume bought-in parts are shown and not counted.",
+      "note": "Every step from polysilicon to module made in the same economy. Rows that assume bought-in parts are shown and not counted. Nor is Roland Berger's 34% for the EU counted, because it leaves plant cost out. It is also for 2022, and the counted figures are for 2024 and 2025. For 2022 the IEA's own chart put Europe about 36% above China, with materials at the same cost everywhere.",
       "readings": {
         "USA": {
           "status": "material_to_large",
@@ -1976,6 +2134,13 @@
           "high": 42.2358,
           "n_publishers": 1,
           "n_estimates": 1
+        },
+        "BRA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
         }
       },
       "rows": [
@@ -2300,6 +2465,36 @@
           "note": "IRENA publishes 0.256 (Table 10)."
         },
         {
+          "id": "MODC-RB-CHN",
+          "source": "roland_berger",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 199,
+          "unit": "EUR/kW",
+          "year": 2022,
+          "locator": "Slide 67, bar label",
+          "extraction": "chart_label",
+          "note": "Plant cost is left out. The slide calls it best in class, so it may be lower than at a typical Chinese plant. Slide 132 dates the EU figure to 2022, and this one is read the same way."
+        },
+        {
+          "id": "MODC-RB-EU",
+          "source": "roland_berger",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "context",
+          "case": "baseline",
+          "value": 266,
+          "unit": "EUR/kW",
+          "gap": 33.6683,
+          "basis": "cost_vs_cost",
+          "year": 2022,
+          "locator": "Slide 67, bar label",
+          "extraction": "chart_label",
+          "note": "Not counted, because plant cost is left out. That probably makes the gap smaller: in the IEA's figure for 2024, plant cost is 18 of the 110 points and plant size another 19. The year matters too. For 2022 the IEA's own chart (Special Report on Solar PV Global Supply Chains, p. 87) put Europe about 36% above China, with materials at the same cost everywhere. Silicon is counted as a material of the wafer, and the slide does not say where it is made. Slide 132 repeats this cost and marks it indicative."
+        },
+        {
           "id": "MODC-IEA26-CHNP",
           "source": "iea_etp_2026",
           "economy": "China",
@@ -2346,6 +2541,621 @@
           "note": "United States cost after tax credits against the Chinese selling price."
         }
       ]
+    },
+    {
+      "id": "nacelle",
+      "label": "Wind nacelles",
+      "tech": "Wind",
+      "stage": "Components",
+      "node": "motor-and-generator-parts",
+      "hs6": ["850300"],
+      "note": "The gearbox, generator, converter, hub and housing at the top of the tower, with every part made in the same economy. One study only, averaged over onshore and offshore turbines. The Explorer has no separate step for nacelles, so they sit with parts of generators.",
+      "readings": {
+        "USA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "EUR": {
+          "status": "large",
+          "low": 77.5958,
+          "high": 77.5958,
+          "n_publishers": 1,
+          "n_estimates": 1
+        },
+        "KOR": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "IND": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "SEA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
+          "status": "material",
+          "low": 40.0888,
+          "high": 40.0888,
+          "n_publishers": 1,
+          "n_estimates": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "NAC-IEA26-CHN",
+          "source": "iea_etp_2026",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 360.2,
+          "unit": "USD/kW",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar."
+        },
+        {
+          "id": "NAC-IEA26-EU",
+          "source": "iea_etp_2026",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 639.7,
+          "unit": "USD/kW",
+          "gap": 77.5958,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar. Every part is assumed to be made in the same economy. The text says about 75%. Figure 7.19 gives about 20% to 60% for advanced economies as a group, which does not fit with this figure."
+        },
+        {
+          "id": "NAC-IEA26-BRA",
+          "source": "iea_etp_2026",
+          "economy": "Brazil",
+          "group": "BRA",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 504.6,
+          "unit": "USD/kW",
+          "gap": 40.0888,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar. Every part is assumed to be made in the same economy. Figure 7.19 gives about 10% to 31% for emerging economies as a group, which does not fit with this figure."
+        },
+        {
+          "id": "NAC-IEA26-EUCN",
+          "source": "iea_etp_2026",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "context",
+          "case": "baseline",
+          "value": 401.2,
+          "unit": "USD/kW",
+          "gap": 11.3826,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.26, p. 337, bar height",
+          "extraction": "chart_measured",
+          "note": "Assembled in the EU from Chinese parts, so not a nacelle made in the EU. The text says just 10%."
+        }
+      ]
+    },
+    {
+      "id": "blade",
+      "label": "Wind blades",
+      "tech": "Wind",
+      "stage": "Components",
+      "node": "wind-blades-and-hubs",
+      "hs6": ["841290"],
+      "note": "One study only. It assumes that carbon fibre, glass fibre and resin cost the same everywhere, which narrows the gap.",
+      "readings": {
+        "USA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "EUR": {
+          "status": "material",
+          "low": 43.2292,
+          "high": 43.2292,
+          "n_publishers": 1,
+          "n_estimates": 1
+        },
+        "KOR": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "IND": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "SEA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
+          "status": "small",
+          "low": 7.8125,
+          "high": 7.8125,
+          "n_publishers": 1,
+          "n_estimates": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "BLA-IEA26-CHN",
+          "source": "iea_etp_2026",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 57.6,
+          "unit": "USD/kW",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar."
+        },
+        {
+          "id": "BLA-IEA26-EU",
+          "source": "iea_etp_2026",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 82.5,
+          "unit": "USD/kW",
+          "gap": 43.2292,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar. Carbon fibre, glass fibre and resin are assumed to cost the same everywhere. Labour is most of the gap."
+        },
+        {
+          "id": "BLA-IEA26-BRA",
+          "source": "iea_etp_2026",
+          "economy": "Brazil",
+          "group": "BRA",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 62.1,
+          "unit": "USD/kW",
+          "gap": 7.8125,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar. Carbon fibre, glass fibre and resin are assumed to cost the same everywhere."
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "label": "Wind towers",
+      "tech": "Wind",
+      "stage": "Components",
+      "node": "wind-towers",
+      "hs6": ["730820"],
+      "note": "Steel towers. One recent study, and an older one that is shown and not counted.",
+      "readings": {
+        "USA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "EUR": {
+          "status": "material",
+          "low": 25.5066,
+          "high": 25.5066,
+          "n_publishers": 1,
+          "n_estimates": 1
+        },
+        "KOR": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "IND": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "SEA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
+          "status": "small",
+          "low": 6.5554,
+          "high": 6.5554,
+          "n_publishers": 1,
+          "n_estimates": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "TOW-IEA26-CHN",
+          "source": "iea_etp_2026",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 83.9,
+          "unit": "USD/kW",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar."
+        },
+        {
+          "id": "TOW-IEA26-EU",
+          "source": "iea_etp_2026",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 105.3,
+          "unit": "USD/kW",
+          "gap": 25.5066,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar."
+        },
+        {
+          "id": "TOW-IEA26-BRA",
+          "source": "iea_etp_2026",
+          "economy": "Brazil",
+          "group": "BRA",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 89.4,
+          "unit": "USD/kW",
+          "gap": 6.5554,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, bar height",
+          "extraction": "chart_measured",
+          "note": "Measured from the bar."
+        },
+        {
+          "id": "TOW-GLWN-CHN",
+          "source": "glwn_wind",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 525707,
+          "unit": "USD/tower",
+          "year": 2013,
+          "locator": "Fig. 1.1.3a, PDF p. 45, bar labels",
+          "extraction": "derived",
+          "note": "Materials, labour, plant costs, overhead and engineering, added up here from the chart. Profit, freight and the US tariff are left out."
+        },
+        {
+          "id": "TOW-GLWN-USA",
+          "source": "glwn_wind",
+          "economy": "United States",
+          "group": "USA",
+          "role": "context",
+          "case": "baseline",
+          "value": 594680,
+          "unit": "USD/tower",
+          "gap": 13.12,
+          "basis": "cost_vs_cost",
+          "year": 2013,
+          "locator": "Fig. 1.1.3a, PDF p. 45, bar labels",
+          "extraction": "derived",
+          "note": "Not counted because it is old: suppliers' quotes gathered in 2013 and 2014 for the tower of a 5 MW turbine. Added up here from the chart without profit, freight and the US tariff. The report says 15%, with profit."
+        }
+      ]
+    },
+    {
+      "id": "wind-turbine",
+      "label": "Whole wind turbine",
+      "tech": "Wind",
+      "stage": "Assembly",
+      "node": "wind-turbine-generating-sets",
+      "hs6": ["850231"],
+      "note": "Nacelle, blades and tower made in the same economy. For Europe only the IEA's 65% counts. Roland Berger's 14% leaves plant cost out, so it is shown and not counted. If it counted, the page would say that sources disagree. Plant cost explains little of the distance, which is mostly labour and energy. The IEA's own 2024 edition also said 14%, and the text of its 2026 edition implies about 60%. Read the 65% with care.",
+      "readings": {
+        "USA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "EUR": {
+          "status": "large",
+          "low": 64.9392,
+          "high": 64.9392,
+          "n_publishers": 1,
+          "n_estimates": 1
+        },
+        "KOR": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "IND": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "SEA": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "AUS": {
+          "status": "not_measured",
+          "low": null,
+          "high": null,
+          "n_publishers": 0,
+          "n_estimates": 0
+        },
+        "BRA": {
+          "status": "material",
+          "low": 30.7754,
+          "high": 30.7754,
+          "n_publishers": 1,
+          "n_estimates": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "TUR-IEA26-CHN",
+          "source": "iea_etp_2026",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 501.7,
+          "unit": "USD/kW",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, sum of three bars",
+          "extraction": "derived",
+          "note": "Nacelle, blades and tower added up here from Figure 7.25. This is well above the Chinese selling price the IEA quotes, so use the gap and not the level."
+        },
+        {
+          "id": "TUR-IEA26-EU",
+          "source": "iea_etp_2026",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 827.5,
+          "unit": "USD/kW",
+          "gap": 64.9392,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, sum of three bars",
+          "extraction": "derived",
+          "note": "Nacelle, blades and tower added up here from Figure 7.25. The report prints no total for the EU. Its text implies about 60% (p. 337). At 60% the page would still say large."
+        },
+        {
+          "id": "TUR-IEA26-BRA",
+          "source": "iea_etp_2026",
+          "economy": "Brazil",
+          "group": "BRA",
+          "role": "estimate",
+          "case": "baseline",
+          "value": 656.1,
+          "unit": "USD/kW",
+          "gap": 30.7754,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "Figure 7.25, p. 336, sum of three bars",
+          "extraction": "derived",
+          "note": "Nacelle, blades and tower added up here from Figure 7.25. The text says about 30%."
+        },
+        {
+          "id": "TUR-IEA26-EUIN",
+          "source": "iea_etp_2026",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "context",
+          "case": "baseline",
+          "gap": 15,
+          "basis": "cost_vs_cost",
+          "year": 2024,
+          "locator": "p. 337",
+          "extraction": "text",
+          "note": "Made in Europe with labour-intensive parts imported from India, so not a turbine made in one economy."
+        },
+        {
+          "id": "TUR-RB-CHN",
+          "source": "roland_berger",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 602,
+          "unit": "EUR/kW",
+          "year": 2022,
+          "locator": "Slide 77, bar label",
+          "extraction": "chart_label",
+          "note": "Onshore. Plant cost is left out. Slide 132 dates the EU figure to 2022, and this one is read the same way."
+        },
+        {
+          "id": "TUR-RB-EU",
+          "source": "roland_berger",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "context",
+          "case": "baseline",
+          "value": 685,
+          "unit": "EUR/kW",
+          "gap": 13.7874,
+          "basis": "cost_vs_cost",
+          "year": 2022,
+          "locator": "Slide 77, bar label",
+          "extraction": "chart_label",
+          "note": "Onshore. Not counted, because plant cost is left out. Materials and overhead are the same in both places, so labour is nearly all of the gap. The slide does not say where parts are made. The offshore figure (slide 89) is also 14%, scaled from this one. Slide 132 repeats this cost, dates it to 2022 and marks it indicative."
+        },
+        {
+          "id": "TUR-IEA24-CHN",
+          "source": "iea_etp_2024",
+          "economy": "China",
+          "group": "CHN",
+          "role": "china",
+          "case": "baseline",
+          "value": 100,
+          "unit": "index",
+          "year": 2023,
+          "locator": "Figure 1.28, p. 75 (values from Relative_Costs_IEA.csv)",
+          "extraction": "data_file"
+        },
+        {
+          "id": "TUR-IEA24-USA",
+          "source": "iea_etp_2024",
+          "economy": "United States",
+          "group": "USA",
+          "role": "context",
+          "case": "baseline",
+          "value": 113.9,
+          "unit": "index",
+          "gap": 13.9,
+          "basis": "cost_vs_cost",
+          "year": 2023,
+          "locator": "Figure 1.28, p. 75 (values from Relative_Costs_IEA.csv)",
+          "extraction": "data_file",
+          "note": "Older edition with every part made in the same economy. The IEA's figure for the EU was 14% in this edition, and the bars in its 2026 edition add up to 65%, so its figures for other economies are shown and not counted."
+        },
+        {
+          "id": "TUR-IEA24-EU",
+          "source": "iea_etp_2024",
+          "economy": "European Union",
+          "group": "EUR",
+          "role": "context",
+          "case": "baseline",
+          "value": 114.06,
+          "unit": "index",
+          "gap": 14.06,
+          "basis": "cost_vs_cost",
+          "year": 2023,
+          "locator": "Figure 1.28, p. 75 (values from Relative_Costs_IEA.csv)",
+          "extraction": "data_file",
+          "note": "Older edition, replaced by the IEA's 2026 bars, which add up to 65%. Every part is made in the same economy."
+        },
+        {
+          "id": "TUR-IEA24-KOR",
+          "source": "iea_etp_2024",
+          "economy": "Korea",
+          "group": "KOR",
+          "role": "context",
+          "case": "baseline",
+          "value": 109.7,
+          "unit": "index",
+          "gap": 9.7,
+          "basis": "cost_vs_cost",
+          "year": 2023,
+          "locator": "Figure 1.28, p. 75 (values from Relative_Costs_IEA.csv)",
+          "extraction": "data_file",
+          "note": "Older edition with every part made in the same economy. The IEA's figure for the EU was 14% in this edition, and the bars in its 2026 edition add up to 65%, so its figures for other economies are shown and not counted."
+        },
+        {
+          "id": "TUR-IEA24-IND",
+          "source": "iea_etp_2024",
+          "economy": "India",
+          "group": "IND",
+          "role": "context",
+          "case": "baseline",
+          "value": 102.21,
+          "unit": "index",
+          "gap": 2.21,
+          "basis": "cost_vs_cost",
+          "year": 2023,
+          "locator": "Figure 1.28, p. 75 (values from Relative_Costs_IEA.csv)",
+          "extraction": "data_file",
+          "note": "Older edition with every part made in the same economy. The IEA's figure for the EU was 14% in this edition, and the bars in its 2026 edition add up to 65%, so its figures for other economies are shown and not counted."
+        },
+        {
+          "id": "TUR-IEA24-SEA",
+          "source": "iea_etp_2024",
+          "economy": "Other Southeast Asia",
+          "group": "SEA",
+          "role": "context",
+          "case": "baseline",
+          "value": 103.07,
+          "unit": "index",
+          "gap": 3.07,
+          "basis": "cost_vs_cost",
+          "year": 2023,
+          "locator": "Figure 1.28, p. 75 (values from Relative_Costs_IEA.csv)",
+          "extraction": "data_file",
+          "note": "Older edition with every part made in the same economy. The IEA's figure for the EU was 14% in this edition, and the bars in its 2026 edition add up to 65%, so its figures for other economies are shown and not counted."
+        }
+      ]
     }
   ],
   "not_found": [
@@ -2359,7 +3169,7 @@
       "label": "LFP cells and cathode",
       "tech": "Batteries",
       "stage": "Refining, Assembly",
-      "note": "Cells: costs for China, and a Germany to China gap in a briefing left out below for its licence. Cathode: nothing found."
+      "note": "Cells: costs for China, and two gaps that do not count. One is in a briefing that uses licensed data, left out below. The other is Roland Berger's for the EU, scaled from its nickel-based cell and shown under battery cells. Cathode: nothing found."
     },
     {
       "label": "Battery cells in India and Southeast Asia",
@@ -2392,8 +3202,14 @@
       "note": "Contract prices only."
     },
     {
+      "label": "Wind turbines and parts in the United States and Asia",
+      "tech": "Wind",
+      "stage": "Components, Assembly",
+      "note": "Only older figures, shown and not counted: the IEA's 2024 edition (2% to 14% for whole turbines) and suppliers' quotes for towers from 2013."
+    },
+    {
       "label": "Japan",
-      "tech": "Batteries and Solar",
+      "tech": "Batteries, Solar and Wind",
       "stage": "All",
       "note": "None of the sources read gives a figure for Japan."
     }
@@ -2414,6 +3230,22 @@
     {
       "label": "The Explorer's own US battery plant estimates",
       "reason": "They compare plant cost with market prices, some Korean and some Chinese, so they are not the same measure."
+    },
+    {
+      "label": "Turbines made in India (GWEC and MEC+, 2023)",
+      "reason": "A report that quotes it calls it a cost in one place and a price in another. The original could not be opened."
+    },
+    {
+      "label": "Onshore wind parts in the EU and the United States (European Commission, 2025)",
+      "reason": "One range for both, with no method or source."
+    },
+    {
+      "label": "GLWN's other figures (2014)",
+      "reason": "Its authors call the German tower quotes inflated, and its one Chinese blade maker used US and European materials."
+    },
+    {
+      "label": "Wind turbine selling prices",
+      "reason": "They are prices, not costs, and Chinese contracts often leave out delivery, installation and the tower."
     }
   ]
 }

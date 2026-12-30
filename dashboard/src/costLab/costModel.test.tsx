@@ -28,25 +28,28 @@ describe('the shipped file', () => {
     }
   });
 
-  it('carries no modelled cost, and both runs of the test', () => {
+  it('carries no modelled cost, and every run of the test', () => {
     expect(Object.keys(m).sort()).toEqual(['as_of', 'groups', 'makeup', 'runs', 'schema', 'sources', 'version']);
-    expect(m.runs.map((r) => r.label)).toEqual(['First run: the result of the test', 'Corrected run: not a fresh test']);
+    expect(m.runs.map((r) => r.label)).toEqual(['First run: the result of the test', 'Corrected run: not a fresh test', 'Third run, with two more published gaps: not a fresh test']);
     for (const r of m.runs) for (const g of r.groups) for (const v of g.versions) {
       expect(v.checks.map((c) => c.id)).toEqual(CHECKS.map((c) => c.id));
       expect(v.passed).toBe(v.checks.every((c) => c.passed));
     }
   });
 
-  it('supports what the page says about the two runs', () => {
+  it('supports what the page says about the runs', () => {
     const passed = (i: number) => m.runs[i].groups.flatMap((g) => g.versions.filter((v) => v.passed).map((v) => `${g.id} ${v.id}`));
     expect(passed(0)).toEqual([]);
-    expect(passed(1)).toEqual(['batteries location_only']);
-    const v = m.runs[1].groups.find((g) => g.id === 'batteries')?.versions.find((x) => x.id === 'location_only');
-    const c = v?.checks.find((x) => x.id === 'band_or_range');
-    expect(v?.comparisons).toBe(10);
-    expect(m.runs[1].groups.find((g) => g.id === 'batteries')?.from_one_study).toBe(9);
-    expect(c?.result).toBeGreaterThanOrEqual(c?.mark ?? 0);
-    expect((c?.result ?? 0) - 10).toBeLessThan(c?.mark ?? 0);   // one comparison fewer and it misses
+    for (const [i, n] of [[1, 10], [2, 11]]) {
+      expect(passed(i)).toEqual(['batteries location_only']);
+      const g = m.runs[i].groups.find((x) => x.id === 'batteries');
+      const v = g?.versions.find((x) => x.id === 'location_only');
+      const c = v?.checks.find((x) => x.id === 'band_or_range');
+      expect(v?.comparisons).toBe(n);
+      expect(g?.from_one_study).toBe(9);
+      expect(c?.result).toBeGreaterThanOrEqual(c?.mark ?? 0);
+      expect((c?.result ?? 0) - 100 / n).toBeLessThan(c?.mark ?? 0);   // one comparison fewer and it misses
+    }
   });
 
   it('supports what the page says about the make-up', () => {
@@ -57,7 +60,7 @@ describe('the shipped file', () => {
 });
 
 describe('the page', () => {
-  it('shows one bar a product and the results of both runs', () => {
+  it('shows one bar a product and the results of every run', () => {
     page(m);
     expect(within(screen.getByTestId('cost-makeup')).getAllByRole('img')).toHaveLength(m.makeup.length);
     const t = within(screen.getByTestId('cost-model-test'));

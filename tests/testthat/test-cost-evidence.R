@@ -78,7 +78,8 @@ test_that("the IRENA and IEA rows still match the files they were taken from", {
 
   # the IEA 2026 text figures sit in the shared extract; the others are measured from bars and checked against the text
   measured <- ce_rows$source == "iea_etp_2026" & ce_rows$extraction == "chart_measured"
-  iea <- ce_rows[ce_rows$source == "iea_etp_2026" & !measured, ]
+  wind_only <- ce_rows$row_id %in% c("TUR-IEA26-CHN", "TUR-IEA26-EU", "TUR-IEA26-BRA", "TUR-IEA26-EUIN")   # not in the extract, checked below
+  iea <- ce_rows[ce_rows$source == "iea_etp_2026" & !measured & !wind_only, ]
   id <- sub(".*(ETP26-\\d+).*", "\\1", iea$locator)
   e <- match(id, ce_etp$etp_id)
   expect_false(anyNA(e))
@@ -90,7 +91,49 @@ test_that("the IRENA and IEA rows still match the files they were taken from", {
   expect_equal(unname(v["CELL-IEA26-EU"] / v["CELL-IEA26-CHN"]), 1.5, tolerance = 0.03)
   expect_equal(unname(v["CELL-IEA26-KOR"] / v["CELL-IEA26-CHN"]), 1.2, tolerance = 0.03)       # "around one-fifth higher"
   expect_equal(unname(v["CELL-IEA26-USA"] - v["CELL-IEA26-USACR24"]), 35, tolerance = 0.01)    # the credit, "up to USD 35/kWh"
-  expect_equal(sum(measured), 9L)
+  expect_equal(sum(measured), 19L)
+})
+
+test_that("Roland Berger's gaps are what its slides print, and none is counted, because plant cost is left out", {
+  r <- ce_add_gaps(ce_rows); g <- setNames(r$gap_pct, r$row_id)
+  expect_equal(round(g[["MODC-RB-EU"]]), 34)                    # the slide prints +34%
+  expect_lt(abs(g[["CELL-RB-EU"]] - 46), 1)                     # +46%, from figures before rounding
+  expect_lt(abs(g[["CELL-RB-EULFP"]] - 46), 1)
+  rb <- r[r$source == "roland_berger" & r$group != "CHN", ]
+  expect_setequal(rb$row_id, c("CELL-RB-EU", "CELL-RB-EULFP", "MODC-RB-EU", "TUR-RB-EU"))
+  expect_true(all(rb$role == "context"))
+  expect_true(all(grepl("Plant cost is left out", r$note[r$source == "roland_berger"], ignore.case = TRUE)))
+  read <- function(p) { e <- r[r$product == p & r$group == "EUR" & r$role == "estimate", ]; x <- ce_reading(e$gap_pct, e$source, ce_cfg$bands); list(x$status, round(x$low), round(x$high), x$n_publishers) }
+  expect_equal(read("module-chain"), list("large", 57, 110, 3L))
+  expect_equal(read("battery-cells"), list("material_to_large", 33, 52, 2L))
+  # the note and docs/cost-evidence.md: plant cost and plant size in the IEA's 2026 figure (Figure 7.22, USD per kW)
+  expect_equal(round(100 * c(20.32, 21.89) / 114.68), c(18, 19))
+  expect_equal(read("wind-turbine"), list("large", 65, 65, 1L))
+  # docs/cost-evidence.md: what counting them would do. Battery cells would not move
+  with_rb <- function(p) { e <- r[r$product == p & r$group == "EUR" & (r$role == "estimate" | r$row_id %in% paste0(c("CELL", "MODC", "TUR"), "-RB-EU")), ]; ce_reading(e$gap_pct, e$source, ce_cfg$bands)$status }
+  expect_equal(c(with_rb("module-chain"), with_rb("wind-turbine"), with_rb("battery-cells")), c("disputed", "disputed", "material_to_large"))
+})
+
+test_that("the wind rows add up and agree with what their sources say in words", {
+  v <- setNames(ce_rows$value, ce_rows$row_id)
+  g <- setNames(ce_add_gaps(ce_rows)$gap_pct, ce_rows$row_id)
+  for (k in c("CHN", "EU", "BRA")) expect_equal(v[[paste0("TUR-IEA26-", k)]], sum(v[paste0(c("NAC", "BLA", "TOW"), "-IEA26-", k)]), tolerance = 1e-9)
+  expect_equal(g[["NAC-IEA26-EU"]], 75, tolerance = 0.05)       # "about 75% more expensive"
+  expect_equal(g[["TUR-IEA26-BRA"]], 30, tolerance = 0.05)      # "about 30% more than a Chinese turbine"
+  expect_lt(abs(g[["NAC-IEA26-EUCN"]] - 10), 2)                 # "just 10%" with Chinese parts
+  expect_lt(abs(g[["TUR-IEA26-EU"]] - 15 / 0.25), 6)            # with Indian parts 15% more, "cutting 75% of the production cost gap"
+  # the older edition, "2% to 14%" on the page and in the notes
+  expect_equal(range(round(g[paste0("TUR-IEA24-", c("USA", "KOR", "IND", "SEA"))])), c(2, 14))
+  expect_equal(round(unname(g[paste0("TUR-IEA24-", c("USA", "EU", "KOR", "IND", "SEA"))])), c(14, 14, 10, 2, 3))
+  # Figure 7.20 (p. 329) draws the same two gaps the other way round: China below the EU by 43.7% and 30.2%
+  expect_equal(100 * (1 - v[["NAC-IEA26-CHN"]] / v[["NAC-IEA26-EU"]]), 43.7, tolerance = 0.01)
+  expect_equal(100 * (1 - v[["BLA-IEA26-CHN"]] / v[["BLA-IEA26-EU"]]), 30.2, tolerance = 0.01)
+  expect_equal(round(g[["TUR-RB-EU"]]), 14)                     # the slide prints +14%
+  expect_equal(v[["TOW-GLWN-USA"]], 380251 + 51352 + 55354 + 87723 + 20000)
+  expect_equal(v[["TOW-GLWN-CHN"]], 369200 + 23237 + 101438 + 22008 + 9824)
+  # nothing older or bought in is counted: the United States has no counted wind figure
+  wind <- ce_rows[ce_rows$product %in% c("nacelle", "blade", "tower", "wind-turbine"), ]
+  expect_setequal(wind$row_id[wind$role == "estimate"], c(outer(c("NAC", "BLA", "TOW", "TUR"), c("EU", "BRA"), paste, sep = "-IEA26-")))
 })
 
 test_that("capacity outside China comes from the IEA extract", {

@@ -23,6 +23,7 @@ function Block({ title, children }: { title: string; children: React.ReactNode }
 export function ProductDetail({ b, product: p, group }: { b: CostBundle; product: CostProduct; group: GroupId }) {
   const label = (id: string) => b.sources.find((s) => s.id === id)?.label ?? id;
   const here = b.groups.find((g) => g.id === group) as CostBundle['groups'][number];
+  const place = here.label === 'United States' ? 'the United States' : here.label;
   const r = p.readings[group];
   const home = p.rows.filter((x) => x.group === group && x.role === 'home');
   const others = b.groups.filter((g) => g.id !== group && p.readings[g.id].status !== 'not_measured')
@@ -46,7 +47,11 @@ export function ProductDetail({ b, product: p, group }: { b: CostBundle; product
       <div className="grid gap-5 md:grid-cols-3">
         <Block title="How far above China's cost?">
           {r.status === 'not_measured' ? (
-            <p className="text-sm text-paper-dim">Not measured. No like-for-like figure was found for {here.label}.</p>
+            <p className="text-sm text-paper-dim">
+              Not measured. {p.rows.some((x) => x.group === group)
+                ? `None of the figures found for ${place} counts. They are in the table below, with the reason.`
+                : `No like-for-like figure was found for ${place}.`}
+            </p>
           ) : (
             <>
               <p className="text-lg text-paper" data-testid="cost-reading">{rangeText(r)}</p>
@@ -59,7 +64,7 @@ export function ProductDetail({ b, product: p, group }: { b: CostBundle; product
           )}
         </Block>
 
-        <Block title={`Can ${here.label === 'United States' ? 'the United States' : here.label} close the gap?`}>
+        <Block title={`Can ${place} close the gap?`}>
           {home.length === 0 ? (
             <p className="text-sm text-paper-dim">This table holds no figure after support or improvements.</p>
           ) : (

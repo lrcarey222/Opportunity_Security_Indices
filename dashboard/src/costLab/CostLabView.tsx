@@ -1,4 +1,4 @@
-// /lab/cost-evidence: published production costs for batteries, graphite and solar, as a gap to China. A test page (no
+// /lab/cost-evidence: published production costs for batteries, graphite, solar and wind, as a gap to China. A test page (no
 // tab, no link from the Explorer) while expert review round 1 is open. Nothing here feeds a score or a choice.
 //   ?economy=USA&product=battery-cells
 
@@ -8,7 +8,7 @@ import { Disclosure, FilterRow, Loading, Notice, PageHead, Select } from '../com
 import { stageDisplay } from '../lib/stages.ts';
 import { TipBox, useHtmlTip } from '../sector/charts/HtmlTip.tsx';
 import { useTitle } from '../shell/title.ts';
-import { gapText, loadCostEvidence, rangeText, sourcesText, STATUS_LABEL, valueText, type CostBundle, type CostRow } from './data.ts';
+import { gapText, loadCostEvidence, rangeText, sourcesText, STATUS_LABEL, uncountedText, valueText, type CostBundle, type CostRow } from './data.ts';
 import { GapStrip, StripAxis } from './GapStrip.tsx';
 import { CostMakeup, ModelTest } from './CostMakeup.tsx';
 import { loadCostModel, type ModelBundle } from './model.ts';
@@ -46,7 +46,7 @@ export function CostLab({ bundle: b, model }: { bundle: CostBundle; model?: Mode
       <PageHead
         eyebrow="Test page, not linked from the Explorer"
         title="What it costs to make, compared with China"
-        lede="Published production costs for batteries, graphite and solar. Each dot is one figure from a published source, compared with China's cost in the same source. IRENA's figures are recalculated here with its own workbook. Sources often disagree, so the page shows ranges rather than one number."
+        lede="Published production costs for batteries, graphite, solar and wind. Each dot is one figure from a published source, compared with China's cost in the same source. IRENA's figures are recalculated here with its own workbook, and the IEA's whole wind turbine is added up here from its charts. Sources often disagree, so the page shows ranges rather than one number."
       />
       <Notice kind="warning" title="This page does not change any choice">
         The figures are not used in the Explorer's scores or strategic choices. They are new and have not had expert review.
@@ -72,10 +72,10 @@ export function CostLab({ bundle: b, model }: { bundle: CostBundle; model?: Mode
                       <span className={`block text-sm ${on ? 'font-medium text-paper' : 'text-paper-dim hover:text-paper'}`}>{p.label}</span>
                       <span className={`block text-xs ${on ? 'text-paper-dim' : 'text-paper-mute'}`}>{stageDisplay(p.stage)}</span>
                     </button>
-                    <GapStrip rows={p.rows.filter((x) => x.group === group && x.role === 'estimate')} bands={b.bands} sourceLabel={label} onShow={show} onHide={hide} />
+                    <GapStrip rows={p.rows.filter((x) => x.group === group && x.role === 'estimate')} uncounted={p.rows.some((x) => x.group === group)} bands={b.bands} sourceLabel={label} onShow={show} onHide={hide} />
                     <div className="px-2 text-sm">
                       <span className="block text-paper">{STATUS_LABEL[r.status]}</span>
-                      {r.status !== 'not_measured' && <span className={`block text-xs ${on ? 'text-paper-dim' : 'text-paper-mute'}`}>{rangeText(r)}, {sourcesText(r)}</span>}
+                      {r.status !== 'not_measured' && <span className={`block text-xs ${on ? 'text-paper-dim' : 'text-paper-mute'}`}>{rangeText(r)}, {sourcesText(r)}{uncountedText(p, group)}</span>}
                     </div>
                   </div>
                 );
@@ -106,7 +106,7 @@ export function CostLab({ bundle: b, model }: { bundle: CostBundle; model?: Mode
                     <td className="whitespace-nowrap text-paper">{p.label}</td>
                     {b.groups.map((g) => {
                       const r = p.readings[g.id];
-                      return <td key={g.id}>{r.status === 'not_measured' ? <span className="text-paper-mute">Not measured</span> : <>{rangeText(r)}<div className="text-xs text-paper-mute">{STATUS_LABEL[r.status]}, {sourcesText(r)}</div></>}</td>;
+                      return <td key={g.id}>{r.status === 'not_measured' ? <span className="text-paper-mute">Not measured</span> : <>{rangeText(r)}<div className="text-xs text-paper-mute">{STATUS_LABEL[r.status]}, {sourcesText(r)}{uncountedText(p, g.id)}</div></>}</td>;
                     })}
                   </tr>
                 ))}

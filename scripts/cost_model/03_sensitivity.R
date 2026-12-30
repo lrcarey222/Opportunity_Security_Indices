@@ -23,7 +23,7 @@ run <- function(params, locations, shares = base$shares, d0 = tested) {
   m <- cm_read_inputs(p, params, locations, shares)
   do.call(rbind, lapply(CM_VERSIONS, function(v) {
     d <- d0
-    d$estimate <- vapply(seq_len(nrow(d)), function(i) cm_gap(m$shares, cfg$products[[d$product[i]]], unlist(cfg$matching$economies[[d$economy[i]]]), m$ratios_for(v)), numeric(1))
+    d$estimate <- cm_estimates(d, m$shares, cfg, m$ratios_for(v))
     do.call(rbind, lapply(unique(d$product_group), function(g) {
       r <- cm_test(d[d$product_group == g, ], all_d, cfg$test$marks, base$bands, cfg$test$min_comparisons_per_group)
       data.frame(group = g, version = v, comparisons = r$n, median_abs_error = r$median_abs_error, share_in_band_or_range = r$share_hit, median_signed_error = r$median_signed_error,

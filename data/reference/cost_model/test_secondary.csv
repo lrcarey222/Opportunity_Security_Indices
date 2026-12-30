@@ -37,3 +37,7 @@
 "PART-IEA26-BAT-KOR-ENERGY","cause","battery-cells","KOR","full","energy",0.7,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",3.805
 "PART-IEA26-BAT-KOR-LABOUR","cause","battery-cells","KOR","full","labour",2.4,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",20.58
 "PART-IEA26-BAT-KOR-INEFFICIENCY","cause","battery-cells","KOR","full","yield",1.5,"IEA 2026","Fig 7.28 p.340, bars","Part of the gap.",0
+"GAP-RB-MODC-EU-LOC","gap","module-chain","EU","location_only",,33.7,"Roland Berger 2023","Slide 67, bar labels","Not like for like: the slide leaves plant cost out and the model here has it in. The test compares the two without it.",38.656
+"GAP-RB-CELL-EU-LOC","gap","battery-cells","EU","location_only",,45.5,"Roland Berger 2023","Slide 119, bar labels","Not like for like: the slide leaves plant cost out and the model here has it in. The test compares the two without it.",32.198
+"GAP-RB-MODC-EU-FULL","gap","module-chain","EU","full",,33.7,"Roland Berger 2023","Slide 67, bar labels","Not like for like: the slide leaves plant cost out and the model here has it in. The test compares the two without it.",74.811
+"GAP-RB-CELL-EU-FULL","gap","battery-cells","EU","full",,45.5,"Roland Berger 2023","Slide 119, bar labels","Not like for like: the slide leaves plant cost out and the model here has it in. The test compares the two without it.",54.561

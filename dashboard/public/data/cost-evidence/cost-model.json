@@ -1,7 +1,7 @@
 {
   "schema": "osi-cost-model",
   "version": 1,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "groups": [
     {
       "id": "solar",
@@ -503,6 +503,150 @@
                   "id": "beats_simple_rule",
                   "result": 15.1,
                   "mark": 9,
+                  "passed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Third run, with two more published gaps: not a fresh test",
+      "groups": [
+        {
+          "id": "batteries",
+          "label": "Batteries",
+          "from_one_study": 9,
+          "versions": [
+            {
+              "id": "location_only",
+              "comparisons": 11,
+              "passed": true,
+              "checks": [
+                {
+                  "id": "as_close_as_publishers",
+                  "result": 7.9,
+                  "mark": 17.2,
+                  "passed": true
+                },
+                {
+                  "id": "band_or_range",
+                  "result": 72.7,
+                  "mark": 66.7,
+                  "passed": true
+                },
+                {
+                  "id": "no_lean",
+                  "result": 6.6,
+                  "mark": 10,
+                  "passed": true
+                },
+                {
+                  "id": "beats_simple_rule",
+                  "result": 7.9,
+                  "mark": 57.3,
+                  "passed": true
+                }
+              ]
+            },
+            {
+              "id": "full",
+              "comparisons": 11,
+              "passed": false,
+              "checks": [
+                {
+                  "id": "as_close_as_publishers",
+                  "result": 11,
+                  "mark": 17.2,
+                  "passed": true
+                },
+                {
+                  "id": "band_or_range",
+                  "result": 36.4,
+                  "mark": 66.7,
+                  "passed": false
+                },
+                {
+                  "id": "no_lean",
+                  "result": 9.9,
+                  "mark": 10,
+                  "passed": true
+                },
+                {
+                  "id": "beats_simple_rule",
+                  "result": 11,
+                  "mark": 57.3,
+                  "passed": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solar",
+          "label": "Solar",
+          "from_one_study": 25,
+          "versions": [
+            {
+              "id": "location_only",
+              "comparisons": 45,
+              "passed": false,
+              "checks": [
+                {
+                  "id": "as_close_as_publishers",
+                  "result": 18.3,
+                  "mark": 24.8,
+                  "passed": true
+                },
+                {
+                  "id": "band_or_range",
+                  "result": 57.8,
+                  "mark": 66.7,
+                  "passed": false
+                },
+                {
+                  "id": "no_lean",
+                  "result": -18.3,
+                  "mark": 10,
+                  "passed": false
+                },
+                {
+                  "id": "beats_simple_rule",
+                  "result": 18.3,
+                  "mark": 11.1,
+                  "passed": false
+                }
+              ]
+            },
+            {
+              "id": "full",
+              "comparisons": 45,
+              "passed": false,
+              "checks": [
+                {
+                  "id": "as_close_as_publishers",
+                  "result": 16.4,
+                  "mark": 24.8,
+                  "passed": true
+                },
+                {
+                  "id": "band_or_range",
+                  "result": 86.7,
+                  "mark": 66.7,
+                  "passed": true
+                },
+                {
+                  "id": "no_lean",
+                  "result": 5.6,
+                  "mark": 10,
+                  "passed": true
+                },
+                {
+                  "id": "beats_simple_rule",
+                  "result": 16.4,
+                  "mark": 11.1,
                   "passed": false
                 }
               ]

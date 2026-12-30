@@ -80,6 +80,21 @@ test_that("bought-in parts can be held at their price in China", {
   expect_equal(cm_gap_parts_at_china_price(toy_shares, pr, "XXX", toy_ratios("location_only")), 0.5 * alone)   # half the cost is bought in
 })
 
+test_that("plant cost can be left out of a chain, and the rest keeps its proportions", {
+  np <- cm_without_plant(toy_shares)
+  expect_false("capex" %in% np$component)
+  expect_equal(as.numeric(tapply(np$share, np$product, sum)), c(1, 1))
+  # by hand: the ore costs 0.8 without its plant, so the cell costs 0.5 x 0.8 + 0.3 + 0.2 = 0.9
+  expect_equal(np$share[np$product == "cell"], c(0.5 * 0.8, 0.3, 0.2) / 0.9)
+  r <- toy_ratios("location_only")
+  ore <- (0.4 + 0.2 * 2 + 0.1 * 4 + 0.1) / 0.8
+  expect_equal(cm_gap(np, list(shares = "cell", chain = TRUE), "XXX", r), 100 * ((0.4 * ore + 0.3 + 0.2 * 4) / 0.9 - 1))
+  # only the rows the config names are compared this way
+  cfg <- list(products = list(cell = list(shares = "cell", chain = TRUE)), matching = list(economies = list(X = "XXX"), without_plant_cost = "b"))
+  d <- data.frame(row_id = c("a", "b"), product = "cell", economy = "X")
+  expect_equal(cm_estimates(d, toy_shares, cfg, r), c(cm_gap(toy_shares, cfg$products$cell, "XXX", r), cm_gap(np, cfg$products$cell, "XXX", r)))
+})
+
 test_that("the most specific parameter wins", {
   pr <- data.frame(product = c("*", "solar", "solar", "wafer"), economy = c("*", "advanced", "EU", "AUS"), parameter = "plant_cost", value = 1:4)
   eco <- list(EU = list(class = "advanced"), DEU = list(class = "advanced", like = "EU"), AUS = list(class = "advanced"), IND = list(class = "emerging"))
@@ -158,10 +173,37 @@ test_that("every shipped input says where it comes from, and its range holds its
 
 test_that("the stored comparisons are what the shipped inputs give", {
   d <- ref("test_comparisons.csv")
-  now <- vapply(seq_len(nrow(d)), function(i) cm_gap(m$shares, m$cfg$products[[d$product[i]]], unlist(m$cfg$matching$economies[[d$economy[i]]]), m$ratios_for(d$version[i])), numeric(1))
-  expect_equal(d$estimate, now, tolerance = 1e-4)
+  for (v in CM_VERSIONS) expect_equal(d$estimate[d$version == v], cm_estimates(d[d$version == v, ], m$shares, m$cfg, m$ratios_for(v)), tolerance = 1e-4)
   a <- cm_comparisons(m$evidence, m$cfg)
   expect_equal(d$published, a$published[match(d$row_id, a$row_id)], tolerance = 1e-4)
+})
+
+test_that("the side checks and the sensitivity file belong to the shipped inputs", {
+  stored <- ref("test_secondary.csv"); now <- m$secondary
+  expect_identical(stored$check_id, now$check_id)
+  expect_equal(stored$published, now$published, tolerance = 1e-3)
+  expect_equal(stored$estimate, cm_side_checks(now, m$shares, m$cfg, m$ratios_for), tolerance = 1e-3)
+  s <- ref("sensitivity.csv"); as_set <- s[s$input == "none", ]; test <- ref("test_summary.csv")
+  same <- c("group", "version", "comparisons", "median_abs_error", "share_in_band_or_range", "median_signed_error", "beats_simple_rule", "passed")
+  test <- test[match(paste(as_set$group, as_set$version), paste(test$group, test$version)), ]
+  rownames(as_set) <- rownames(test) <- NULL
+  expect_equal(as_set[same], test[same])
+})
+
+test_that("wind stays out of the test, and leaving it out decides no verdict", {
+  wind <- unlist(m$cfg$matching$not_in_test)
+  counted <- m$evidence$product[m$evidence$role == "estimate"]
+  expect_true(all(wind %in% counted))
+  d <- ref("test_comparisons.csv"); s <- ref("test_summary.csv")
+  expect_false(any(d$product %in% wind))
+  expect_setequal(s$group, c("solar", "batteries"))
+  expect_false(any(cm_comparisons(m$evidence, m$cfg)$product %in% wind))
+  with_wind <- m$cfg; with_wind$matching$not_in_test <- NULL
+  all_d <- cm_comparisons(m$evidence, with_wind)
+  for (i in seq_len(nrow(s))) {
+    r <- cm_test(d[d$version == s$version[i] & d$product_group == s$group[i], ], all_d, m$cfg$test$marks, m$bands, m$cfg$test$min_comparisons_per_group)
+    expect_identical(c(r$checks$beats_simple_rule, r$passed), c(s$beats_simple_rule[i], s$passed[i]))
+  }
 })
 
 test_that("the stored results are what the comparisons give, and each verdict is all four marks", {
@@ -173,24 +215,96 @@ test_that("the stored results are what the comparisons give, and each verdict is
   }
 })
 
-test_that("the corrected run's one pass rests on the restated Stanford cathode figures, as the page and note say", {
-  hit <- function(keep) {
-    cfg <- m$cfg; cfg$matching$restated <- cfg$matching$restated[grepl(keep, names(cfg$matching$restated))]
-    all_d <- cm_comparisons(m$evidence, cfg); d <- all_d[all_d$product_group %in% "batteries", ]
-    d$estimate <- vapply(seq_len(nrow(d)), function(i) cm_gap(m$shares, cfg$products[[d$product[i]]], unlist(cfg$matching$economies[[d$economy[i]]]), m$ratios_for("location_only")), numeric(1))
-    cm_test(d, all_d, cfg$test$marks, m$bands, 5)[c("share_hit", "passed")]
-  }
-  expect_equal(hit("."), list(share_hit = 0.7, passed = TRUE))
-  expect_equal(hit("^CAM"), list(share_hit = 0.7, passed = TRUE))
-  expect_equal(hit("^none$"), list(share_hit = 0.6, passed = FALSE))
+added <- unlist(m$cfg$matching$without_plant_cost)   # the two published gaps the third run added
+# batteries, wages version: how often it is right and whether it passes, with some published figures set aside
+battery_pass <- function(keep = ".", drop = added, publishers = unique(m$evidence$source)) {
+  cfg <- m$cfg; cfg$matching$restated <- cfg$matching$restated[grepl(keep, names(cfg$matching$restated))]
+  all_d <- cm_comparisons(m$evidence, cfg); all_d <- all_d[!all_d$row_id %in% drop & all_d$publisher %in% publishers, ]
+  d <- all_d[all_d$product_group %in% "batteries", ]
+  d$estimate <- cm_estimates(d, m$shares, cfg, m$ratios_for("location_only"))
+  cm_test(d, all_d, cfg$test$marks, m$bands, 5)[c("share_hit", "passed")]
+}
+
+test_that("the battery pass rests on the restated Stanford cathode figures and on the IEA's, as the page and note say", {
+  expect_equal(battery_pass(), list(share_hit = 0.7, passed = TRUE))
+  expect_equal(battery_pass("^CAM"), list(share_hit = 0.7, passed = TRUE))
+  expect_equal(battery_pass("^none$"), list(share_hit = 0.6, passed = FALSE))
+  no_iea <- setdiff(m$evidence$source, "iea_etp_2026")
+  expect_equal(battery_pass(publishers = no_iea), list(share_hit = 0.6, passed = FALSE))
+  # the third run: eleven comparisons, still one to spare
+  expect_equal(battery_pass(drop = NULL), list(share_hit = 8 / 11, passed = TRUE))
+  expect_equal(battery_pass("^none$", drop = NULL), list(share_hit = 7 / 11, passed = FALSE))
+  expect_equal(battery_pass(drop = NULL, publishers = no_iea), list(share_hit = 7 / 11, passed = FALSE))
 })
 
-test_that("both runs stay on file, the marks are as registered, and no estimate is exported", {
+test_that("the third run adds two published gaps and changes nothing else", {
+  second <- ref("run_2", "test_comparisons.csv"); third <- ref("test_comparisons.csv")
+  expect_setequal(setdiff(third$row_id, second$row_id), added)
+  # the evidence table shows the two without counting them, and they are the only such rows the test uses
+  used <- cm_comparisons(m$evidence, m$cfg)$row_id
+  expect_setequal(used[m$evidence$role[match(used, m$evidence$row_id)] != "estimate"], added)
+  same <- c("version", "row_id", "independent", "published", "estimate")
+  bare <- function(d) { rownames(d) <- NULL; d[same] }
+  expect_equal(bare(third[!third$row_id %in% added, ]), bare(second))
+  s2 <- ref("run_2", "test_summary.csv"); s3 <- ref("test_summary.csv")
+  expect_identical(s3[c("group", "version", "passed")], s2[c("group", "version", "passed")])
+  expect_equal(s3$comparisons - s2$comparisons, rep(1L, 4))
+  # the wider range turns one older comparison from wrong to right; setting the two gaps as not independent moves no verdict
+  a <- cm_comparisons(m$evidence, m$cfg)
+  in_range <- function(all_d) { i <- all_d[all_d$product == "module-chain" & all_d$group == "EUR", ]; third$estimate[third$row_id == "MODC-ISE-EUR" & third$version == "location_only"] >= min(i$published) }
+  expect_identical(c(in_range(a[!a$row_id %in% added, ]), in_range(a)), c(FALSE, TRUE))
+  a$independent[a$row_id %in% added] <- FALSE
+  for (i in seq_len(nrow(s3))) {
+    d <- a[a$product_group %in% s3$group[i], ]; d$estimate <- cm_estimates(d, m$shares, m$cfg, m$ratios_for(s3$version[i]))
+    expect_identical(cm_test(d, a, m$cfg$test$marks, m$bands, 5)$passed, s3$passed[i])
+  }
+})
+
+test_that("only a gap of cost against cost can join the test without being counted", {
+  with <- function(id) { cfg <- m$cfg; cfg$matching$without_plant_cost <- c(added, id); cm_comparisons(m$evidence, cfg) }
+  for (id in c("MODC-RB-EUU", "CELL-RB-CHN", "MODC-IEA26-USA", "CELL-TUM-USA45X")) expect_error(with(id), id)   # misspelt, China, a price, after credits
+  expect_error(with("TUR-RB-EU"), "not in the test: TUR-RB-EU")   # wind stays out
+})
+
+test_that("what the page and note say about the two new gaps is right", {
+  third <- ref("test_comparisons.csv")
+  at <- function(id, v, col) round(third[[col]][third$row_id == id & third$version == v])
+  expect_equal(c(at("CELL-RB-EU", "full", "published"), at("MODC-RB-EU", "full", "published")), c(45, 34))
+  expect_equal(c(at("CELL-RB-EU", "location_only", "estimate"), at("CELL-RB-EU", "full", "estimate"), at("MODC-RB-EU", "location_only", "estimate"), at("MODC-RB-EU", "full", "estimate")), c(37, 51, 44, 68))
+  # right for the wrong reason: the causes, in points of the cost in China without plant, on the slide's own cost lines
+  np <- cm_without_plant(m$shares)
+  own <- function(step, v) cm_cost(np, step, "EU", m$ratios_for(v), TRUE)$parts
+  weight <- function(step, of) np$share[np$product == of & np$component == paste0("upstream:", step)]
+  slide <- function(china, eu) 100 * (eu - china) / sum(china)   # materials, energy, labour, overhead
+  expect_equal(round(slide(c(60, 2, 7, 7), c(88, 3, 11, 11))), c(37, 1, 5, 5))
+  expect_equal(round(slide(c(129, 19, 9, 43), c(149, 56, 18, 43))[2]), 18); expect_equal(slide(c(129, 19, 9, 43), c(149, 56, 18, 43))[3], 4.5)
+  for (v in CM_VERSIONS) {   # cathode and anode are bought materials on the slide
+    cell <- own("battery-cells", v)
+    expect_equal(round(cell[["labour"]]), 29)
+    expect_equal(round(cell[["materials"]] + cell[["upstream"]]), c(location_only = 6, full = 10)[[v]])
+  }
+  # on solar the slide counts the energy in silicon as a material
+  w <- 1; without_silicon <- c(energy = 0, labour = 0)
+  for (k in list(c("module-assembly", "pv-cell"), c("pv-cell", "wafer"), c("wafer", NA))) {
+    without_silicon <- without_silicon + w * own(k[1], "location_only")[c("energy", "labour")]
+    if (!is.na(k[2])) w <- w * weight(k[2], k[1])
+  }
+  expect_equal(round(unname(without_silicon)), c(13, 24))
+  # with plant cost left in
+  s <- ref("test_secondary.csv"); s <- s[grepl("^GAP-RB", s$check_id), ]
+  expect_equal(round(s$estimate[match(paste0("GAP-RB-", c("CELL-EU-LOC", "CELL-EU-FULL", "MODC-EU-LOC", "MODC-EU-FULL")), s$check_id)]), c(32, 55, 39, 75))
+})
+
+test_that("every run stays on file, the marks are as registered, and no estimate is exported", {
   marks <- m$cfg$test$marks
   expect_identical(marks, list(max_median_abs_error = "publisher_disagreement", min_share_in_band_or_range = 0.667, max_abs_median_signed_error = 10L, must_beat = "economy_average_leave_product_out"))
   first <- ref("run_1", "test_summary.csv")
   expect_false(any(first$passed))
   expect_equal(first$share_in_band_or_range, c(0.6, 0.568, 0.2, 0.864))
+  second <- ref("run_2", "test_summary.csv")
+  expect_equal(second$passed, c(TRUE, FALSE, FALSE, FALSE))
+  expect_equal(second$share_in_band_or_range, c(0.7, 0.545, 0.3, 0.864))
+  expect_identical(vapply(m$cfg$test$runs, `[[`, character(1), "results"), c("run_1", "run_2", "."))
   expect_false(m$cfg$test$shows_estimates)
   b <- cm_bundle(m$shares, lapply(m$cfg$test$runs, function(r) list(summary = ref(r$results, "test_summary.csv"), comparisons = ref(r$results, "test_comparisons.csv"))), m$cfg)
   expect_setequal(names(b), c("schema", "version", "as_of", "groups", "makeup", "runs", "sources"))
