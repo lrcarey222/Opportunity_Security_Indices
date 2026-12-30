@@ -1,0 +1,4325 @@
+# UK Industrial Policy Institutional Atlas: legislation, provisions. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+legislation:
+- legislation_id: uk-aria-act-2022
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: Advanced Research and Invention Agency Act 2022
+  short_title: Advanced Research and Invention Agency Act 2022
+  public_law: 2022 c. 4
+  enactment_date: '2022-02-24'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets up the Advanced Research and Invention Agency, which funds high-risk research.
+  status_note: 'House of Commons: introduced 2 March 2021, second reading 23 March 2021, Public Bill Committee 14 April 2021
+    to 22 April 2021, report 7 June 2021, third reading 7 June 2021. House of Lords: introduced 8 June 2021, second reading
+    2 November 2021, committee 17 November 2021 to 22 November 2021, report 14 December 2021, third reading 10 January 2022.
+    Royal Assent 24 February 2022.'
+  provenance:
+    sources:
+    - source_id: uk_auth_aria2022_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_2836_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-climate-change-act-2008
+  congress: 54
+  bill_type: government_bill
+  bill_number: null
+  title: Climate Change Act 2008
+  short_title: Climate Change Act 2008
+  public_law: 2008 c. 27
+  enactment_date: '2008-11-26'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Sets the 2050 net zero target and carbon budgets, and allows emissions trading schemes.
+  status_note: Royal Assent 26 November 2008. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_auth_cca2008_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The published text may not include the most recent changes.
+- legislation_id: uk-crown-estate-act-2025
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Crown Estate Act 2025
+  short_title: Crown Estate Act 2025
+  public_law: 2025 c. 7
+  enactment_date: '2025-03-11'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Lets the Crown Estate borrow with Treasury consent and widens what it can invest in.
+  status_note: 'House of Lords: introduced 25 July 2024, second reading 2 September 2024, committee 14 October 2024 to 22
+    October 2024, report 5 November 2024, third reading 18 November 2024. House of Commons: introduced 19 November 2024, second
+    reading 7 January 2025, Public Bill Committee 6 February 2025, report 24 February 2025, third reading 24 February 2025.
+    Royal Assent 11 March 2025. The bill started in the House of Lords.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_7_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3739_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-cyber-security-resilience-bill-2025
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Cyber Security and Resilience (Network and Information Systems) Bill
+  short_title: Cyber Security and Resilience (Network and Information Systems) Bill
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_both_chambers
+  category: proposal
+  summary: Would update the security rules for network and information systems used in essential services, such as energy
+    and transport.
+  status_note: 'Not law on 27 December 2026. House of Commons: introduced 12 November 2025, second reading 6 January 2026,
+    Public Bill Committee 3 to 26 February 2026, report and third reading 16 June 2026. House of Lords: introduced 17 June
+    2026, third reading 2 November 2026. The Commons considered the last message from the Lords on 14 December 2026. Royal
+    Assent is the next stage, with no date listed on 27 December 2026.'
+  provenance:
+    sources:
+    - source_id: uk_bill_4035_page
+      location: dates of each stage
+    - source_id: uk_bill_4035_record
+      location: long title and current stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The bill text was not read. The description comes from its long title.
+- legislation_id: uk-electricity-act-1989
+  congress: 50
+  bill_type: government_bill
+  bill_number: null
+  title: Electricity Act 1989
+  short_title: Electricity Act 1989
+  public_law: 1989 c. 29
+  enactment_date: '1989-07-27'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Main law on licences, regulation and consents for electricity in Great Britain. It also holds the powers for the
+    Renewables Obligation.
+  status_note: Royal Assent 27 July 1989. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1989_29_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The published text may not include the most recent changes.
+- legislation_id: uk-energy-act-2013
+  congress: 55
+  bill_type: government_bill
+  bill_number: null
+  title: Energy Act 2013
+  short_title: Energy Act 2013
+  public_law: 2013 c. 32
+  enactment_date: '2013-12-18'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Legal basis for Contracts for Difference and the Capacity Market.
+  status_note: Royal Assent 18 December 2013. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2013_32_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The published text may not include the most recent changes.
+- legislation_id: uk-energy-act-2023
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: Energy Act 2023
+  short_title: Energy Act 2023
+  public_law: 2023 c. 52
+  enactment_date: '2023-10-26'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets up licences and support contracts for carbon capture and hydrogen, the independent system operator, regulation
+    of heat networks, and Great British Nuclear.
+  status_note: 'House of Lords: introduced 6 July 2022, second reading 19 July 2022, committee 5 September 2022 to 16 January
+    2023, report 28 March 2023 to 17 April 2023, third reading 24 April 2023. House of Commons: introduced 25 April 2023,
+    second reading 9 May 2023, Public Bill Committee 23 May 2023 to 29 June 2023, report 5 September 2023, third reading 5
+    September 2023. Royal Assent 26 October 2023. The bill started in the House of Lords.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3311_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Some Parts, such as those on the system operator and Great British Nuclear, extend to Great Britain only.
+      Parts of the Act start on different dates.
+- legislation_id: uk-energy-independence-bill-2026
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Energy Independence Bill
+  short_title: Energy Independence Bill
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Proposes changes to energy regulation, oil, gas and coal licensing, support for hydrogen power, heat networks,
+    and energy efficiency.
+  status_note: 'Not law on 27 December 2026. House of Commons: introduced 4 November 2026, second reading and carry-over motion
+    3 December 2026. Next stage: Commons committee. No sitting date is listed on 27 December 2026.'
+  provenance:
+    sources:
+    - source_id: uk_bill_4319_page
+      location: dates of each stage
+    - source_id: uk_bill_4319_record
+      location: long title and current stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The bill can still change. Its clauses were not read. The description comes from its long title and the government
+      factsheets.
+- legislation_id: uk-energy-oil-gas-profits-levy-act-2022
+  congress: 58
+  bill_type: budget
+  bill_number: null
+  title: Energy (Oil and Gas) Profits Levy Act 2022
+  short_title: Energy (Oil and Gas) Profits Levy Act 2022
+  public_law: 2022 c. 40
+  enactment_date: '2022-07-14'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Charges an extra tax on the profits of oil and gas companies in the United Kingdom and on the UK continental shelf.
+  status_note: 'House of Commons: introduced 5 July 2022, second reading 11 July 2022, Committee of the whole House 11 July
+    2022, third reading 11 July 2022. House of Lords: introduced 12 July 2022, second reading 13 July 2022, no committee stage,
+    third reading 13 July 2022. Royal Assent 14 July 2022.'
+  provenance:
+    sources:
+    - source_id: uk_auth_epl2022_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3306_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-energy-prices-act-2022
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: Energy Prices Act 2022
+  short_title: Energy Prices Act 2022
+  public_law: 2022 c. 44
+  enactment_date: '2022-10-25'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Gave powers for schemes that cut energy bills in the 2022 price crisis, and for a temporary charge on some generators.
+  status_note: 'House of Commons: introduced 12 October 2022, second reading 17 October 2022, Committee of the whole House
+    17 October 2022, third reading 17 October 2022. House of Lords: introduced 18 October 2022, second reading 19 October
+    2022, committee 24 October 2022, report 24 October 2022, third reading 25 October 2022. Royal Assent 25 October 2022.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_44_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3341_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Many powers were time limited.
+- legislation_id: uk-ets-order-2020
+  congress: 58
+  bill_type: legislative_instrument
+  bill_number: null
+  title: Greenhouse Gas Emissions Trading Scheme Order 2020
+  short_title: Greenhouse Gas Emissions Trading Scheme Order 2020
+  public_law: S.I. 2020/1265
+  enactment_date: '2020-11-11'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Sets up the UK Emissions Trading Scheme.
+  status_note: Statutory instrument made on 11 November 2020. It is not a bill, so it had no bill stages.
+  provenance:
+    sources:
+    - source_id: uk_auth_ets2020_text
+      location: title, date made and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date is the day the instrument was made, not the day it started. The four UK governments run the scheme
+      together.
+- legislation_id: uk-european-partnership-bill-2026
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: European Partnership Bill
+  short_title: European Partnership Bill
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Would give powers to carry out treaties with the European Union in UK law.
+  status_note: 'Not law on 27 December 2026. House of Commons: introduced 26 November 2026, second reading 7 December 2026.
+    Committee of the whole House is planned for 11 and 12 January 2027.'
+  provenance:
+    sources:
+    - source_id: uk_bill_4337_page
+      location: dates of each stage
+    - source_id: uk_bill_4337_record
+      location: long title and current stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The bill gives general powers. It does not itself name energy, emissions trading or battery rules in its
+      title.
+- legislation_id: uk-export-investment-guarantees-act-1991
+  congress: 50
+  bill_type: government_bill
+  bill_number: null
+  title: Export and Investment Guarantees Act 1991
+  short_title: Export and Investment Guarantees Act 1991
+  public_law: 1991 c. 67
+  enactment_date: '1991-10-22'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Legal basis for UK Export Finance to support exports with loans, guarantees and insurance.
+  status_note: Royal Assent 22 October 1991. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_auth_eiga1991_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The published text may not include the most recent changes.
+- legislation_id: uk-finance-act-2021
+  congress: 58
+  bill_type: budget
+  bill_number: null
+  title: Finance Act 2021
+  short_title: Finance Act 2021
+  public_law: 2021 c. 26
+  enactment_date: '2021-06-10'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Tax act for 2021. It gave a temporary extra tax deduction for new plant and machinery, allowed special tax sites
+    in freeports, and dropped the planned carbon emissions tax.
+  status_note: 'House of Commons: introduced 9 March 2021, second reading 13 April 2021, Committee of the whole House 19 April
+    2021 to 20 April 2021, Public Bill Committee 22 April 2021 to 27 April 2021, report 24 May 2021, third reading 24 May
+    2021. House of Lords: introduced 25 May 2021, second reading 8 June 2021, no committee stage, third reading 8 June 2021.
+    Royal Assent 10 June 2021.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_26_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_2835_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-finance-act-2023
+  congress: 58
+  bill_type: budget
+  bill_number: null
+  title: Finance Act 2023
+  short_title: Finance Act 2023
+  public_law: 2023 c. 1
+  enactment_date: '2023-01-10'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Raised and extended the profits levy on oil and gas, changed research tax credits, and ended the road tax exemption
+    for electric vehicles.
+  status_note: 'House of Commons: introduced 22 November 2022, second reading 28 November 2022, Committee of the whole House
+    30 November 2022, third reading 30 November 2022. House of Lords: introduced 1 December 2022, second reading 20 December
+    2022, no committee stage, third reading 20 December 2022. Royal Assent 10 January 2023.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_1_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3376_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-finance-act-2024
+  congress: 58
+  bill_type: budget
+  bill_number: null
+  title: Finance Act 2024
+  short_title: Finance Act 2024
+  public_law: 2024 c. 3
+  enactment_date: '2024-02-22'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Made full expensing permanent and merged two research tax reliefs.
+  status_note: 'House of Commons: introduced 27 November 2023, second reading 13 December 2023, Committee of the whole House
+    10 January 2024, Public Bill Committee 16 January 2024, report 5 February 2024, third reading 5 February 2024. House of
+    Lords: introduced 6 February 2024, second reading 21 February 2024, no committee stage, third reading 21 February 2024.
+    Royal Assent 22 February 2024.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_3_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3514_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-finance-act-2025
+  congress: 59
+  bill_type: budget
+  bill_number: null
+  title: Finance Act 2025
+  short_title: Finance Act 2025
+  public_law: 2025 c. 8
+  enactment_date: '2025-03-20'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Raised the profits levy on oil and gas to 38%, extended the tax allowance for charge points, and let officials
+    prepare for the carbon border tax.
+  status_note: 'House of Commons: introduced 6 November 2024, second reading 27 November 2024, Committee of the whole House
+    10 December 2024 to 11 December 2024, Public Bill Committee 28 January 2025 to 30 January 2025, report 3 March 2025, third
+    reading 3 March 2025. House of Lords: introduced 4 March 2025, second reading 19 March 2025, no committee stage, third
+    reading 19 March 2025. Royal Assent 20 March 2025.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_8_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3873_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-finance-act-2026
+  congress: 59
+  bill_type: budget
+  bill_number: null
+  title: Finance Act 2026
+  short_title: Finance Act 2026
+  public_law: 2026 c. 11
+  enactment_date: '2026-03-18'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Creates the carbon border adjustment mechanism and changes tax allowances for plant, machinery, electric cars and
+    charge points.
+  status_note: 'House of Commons: introduced 2 December 2025, second reading 16 December 2025, Committee of the whole House
+    12 January 2026 to 13 January 2026, Public Bill Committee 27 January 2026 to 3 February 2026, report 11 March 2026, third
+    reading 11 March 2026. House of Lords: introduced 12 March 2026, second reading 17 March 2026, no committee stage, third
+    reading 17 March 2026. Royal Assent 18 March 2026.'
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_4042_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The published text lists later changes that are not yet included. Many sections start on later dates.
+- legislation_id: uk-finance-bill-2026
+  congress: 59
+  bill_type: budget
+  bill_number: null
+  title: Finance Bill
+  short_title: Finance Bill
+  public_law: null
+  enactment_date: null
+  legislative_status: introduced
+  category: proposal
+  summary: Tax bill that follows the Budget of 28 October 2026.
+  status_note: 'Not law on 27 December 2026. House of Commons: introduced 3 November 2026, second reading 23 November 2026,
+    Committee of the whole House 30 November to 1 December 2026. Next stage: Public Bill Committee. No sitting date is listed
+    on 27 December 2026.'
+  provenance:
+    sources:
+    - source_id: uk_bill_4316_page
+      location: dates of each stage
+    - source_id: uk_bill_4316_record
+      location: long title and current stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The energy and vehicle clauses were not read, so none are recorded here.
+- legislation_id: uk-finance-no-2-act-2023
+  congress: 58
+  bill_type: budget
+  bill_number: null
+  title: Finance (No. 2) Act 2023
+  short_title: Finance (No. 2) Act 2023
+  public_law: 2023 c. 30
+  enactment_date: '2023-07-11'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Brought in full expensing for company investment in plant and machinery, and the electricity generator levy.
+  status_note: 'House of Commons: introduced 21 March 2023, second reading 29 March 2023, Committee of the whole House 18
+    April 2023 to 19 April 2023, Public Bill Committee 16 May 2023 to 18 May 2023, report 20 June 2023, third reading 20 June
+    2023. House of Lords: introduced 21 June 2023, second reading 4 July 2023, no committee stage, third reading 4 July 2023.
+    Royal Assent 11 July 2023.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_30_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3435_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-finance-no-2-act-2024
+  congress: 58
+  bill_type: budget
+  bill_number: null
+  title: Finance (No. 2) Act 2024
+  short_title: Finance (No. 2) Act 2024
+  public_law: 2024 c. 12
+  enactment_date: '2024-05-24'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Adds a rule that ends the profits levy on oil and gas early if prices fall below set levels.
+  status_note: 'House of Commons: introduced 12 March 2024, second reading 17 April 2024, Committee of the whole House 8 May
+    2024, Public Bill Committee 21 May 2024, third reading 23 May 2024. House of Lords: introduced 23 May 2024, second reading
+    24 May 2024, no committee stage, third reading 24 May 2024. Royal Assent 24 May 2024.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_12_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3690_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-great-british-energy-act-2025
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Great British Energy Act 2025
+  short_title: Great British Energy Act 2025
+  public_law: 2025 c. 16
+  enactment_date: '2025-05-15'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets the purpose of Great British Energy, lets the government fund it, and requires a statement of priorities.
+  status_note: 'House of Commons: introduced 25 July 2024, second reading 5 September 2024, Public Bill Committee 8 October
+    2024 to 15 October 2024, report 29 October 2024, third reading 29 October 2024. House of Lords: introduced 30 October
+    2024, second reading 18 November 2024, committee 3 December 2024 to 22 January 2025, report 11 February 2025, third reading
+    25 February 2025. Royal Assent 15 May 2025.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_16_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3738_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-highways-financing-bill-2026
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Highways (Financing) Bill
+  short_title: Highways (Financing) Bill
+  public_law: null
+  enactment_date: null
+  legislative_status: passed_one_chamber
+  category: proposal
+  summary: Would allow private companies to pay for and run trunk roads in England under a licence, with regulated revenue.
+  status_note: 'Not law on 27 December 2026. House of Commons: introduced 10 September 2026, second reading 15 October 2026,
+    Public Bill Committee from 29 October 2026, report and third reading 14 December 2026. House of Lords: introduced 15 December
+    2026. Second reading is planned for 5 January 2027.'
+  provenance:
+    sources:
+    - source_id: uk_bill_4290_page
+      location: dates of each stage
+    - source_id: uk_bill_4290_record
+      location: long title and current stage
+    - source_id: uk_highways_bill_overview_page
+      location: overview
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Recorded because it uses regulated revenue to pay for infrastructure. It does not fund an energy program.
+- legislation_id: uk-industrial-development-act-1982
+  congress: 48
+  bill_type: government_bill
+  bill_number: null
+  title: Industrial Development Act 1982
+  short_title: Industrial Development Act 1982
+  public_law: 1982 c. 52
+  enactment_date: '1982-10-28'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Lets the government give financial aid to industry, with an overall limit set in the Act.
+  status_note: Royal Assent 28 October 1982. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1982_52_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The published text may not include the most recent changes.
+- legislation_id: uk-industry-exports-act-2026
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Industry and Exports (Financial Assistance) Act 2026
+  short_title: Industry and Exports (Financial Assistance) Act 2026
+  public_law: 2026 c. 14
+  enactment_date: '2026-03-18'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Raises the legal limits on aid to industry and on UK Export Finance commitments.
+  status_note: 'House of Commons: introduced 12 November 2025, second reading 15 December 2025, Committee of the whole House
+    23 February 2026, third reading 23 February 2026. House of Lords: introduced 24 February 2026, second reading 12 March
+    2026, no committee stage, third reading 12 March 2026. Royal Assent 18 March 2026. The Act says it comes into force two
+    months after it was passed.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_14_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_4034_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-infrastructure-bank-act-2023
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: UK Infrastructure Bank Act 2023
+  short_title: UK Infrastructure Bank Act 2023
+  public_law: 2023 c. 10
+  enactment_date: '2023-03-23'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Puts the UK Infrastructure Bank, now called the National Wealth Fund, on a legal footing.
+  status_note: 'House of Lords: introduced 11 May 2022, second reading 24 May 2022, committee 14 June 2022, report 4 July
+    2022, third reading 11 July 2022. House of Commons: introduced 12 July 2022, second reading 1 November 2022, Public Bill
+    Committee 22 November 2022, report 1 February 2023, third reading 1 February 2023. Royal Assent 23 March 2023. The bill
+    started in the House of Lords.'
+  provenance:
+    sources:
+    - source_id: uk_auth_uib2023_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3158_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-national-security-investment-act-2021
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: National Security and Investment Act 2021
+  short_title: National Security and Investment Act 2021
+  public_law: 2021 c. 25
+  enactment_date: '2021-04-29'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Lets the government examine, and block or put conditions on, the purchase of companies and assets on national security
+    grounds.
+  status_note: 'House of Commons: introduced 11 November 2020, second reading 17 November 2020, Public Bill Committee 24 November
+    2020 to 10 December 2020, report 20 January 2021, third reading 20 January 2021. House of Lords: introduced 20 January
+    2021, second reading 4 February 2021, committee 2 March 2021 to 16 March 2021, report 15 April 2021, third reading 22
+    April 2021. Royal Assent 29 April 2021.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_25_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_2801_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-nuclear-energy-financing-act-2022
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: Nuclear Energy (Financing) Act 2022
+  short_title: Nuclear Energy (Financing) Act 2022
+  public_law: 2022 c. 15
+  enactment_date: '2022-03-31'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Allows a nuclear project company to receive regulated revenue during construction, paid by electricity suppliers.
+  status_note: 'House of Commons: introduced 26 October 2021, second reading 3 November 2021, Public Bill Committee 16 November
+    2021 to 25 November 2021, report 10 January 2022, third reading 10 January 2022. House of Lords: introduced 11 January
+    2022, second reading 21 February 2022, committee 8 March 2022, report 24 March 2022, third reading 30 March 2022. Royal
+    Assent 31 March 2022.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_15_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3057_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-petroleum-act-1998
+  congress: 52
+  bill_type: government_bill
+  bill_number: null
+  title: Petroleum Act 1998
+  short_title: Petroleum Act 1998
+  public_law: 1998 c. 17
+  enactment_date: '1998-06-11'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Vests petroleum rights in the Crown and allows licences to search for and produce oil and gas.
+  status_note: Royal Assent 11 June 1998. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1998_17_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The published text may not include the most recent changes.
+- legislation_id: uk-planning-act-2008
+  congress: 54
+  bill_type: government_bill
+  bill_number: null
+  title: Planning Act 2008
+  short_title: Planning Act 2008
+  public_law: 2008 c. 29
+  enactment_date: '2008-11-26'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Creates the single consent process for nationally significant infrastructure projects.
+  status_note: Royal Assent 26 November 2008. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_auth_pla2008_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The planning process applies mainly in England and Wales. The published text may not include the most recent changes.
+- legislation_id: uk-planning-infrastructure-act-2025
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Planning and Infrastructure Act 2025
+  short_title: Planning and Infrastructure Act 2025
+  public_law: 2025 c. 34
+  enactment_date: '2025-12-18'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Changes planning for major projects, the grid connection queue, support for long-duration storage, and consent
+    for charge points.
+  status_note: 'House of Commons: introduced 11 March 2025, second reading 24 March 2025, Public Bill Committee 24 April 2025
+    to 22 May 2025, report 9 June 2025 to 10 June 2025, third reading 10 June 2025. House of Lords: introduced 12 June 2025,
+    second reading 25 June 2025, committee 17 July 2025 to 17 September 2025, report 20 October 2025 to 3 November 2025, third
+    reading 10 November 2025. Royal Assent 18 December 2025.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3946_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Extent and start dates differ by section. Two of the sections in the Atlas subject area, 12 and 50, have
+      not started.
+- legislation_id: uk-procurement-act-2023
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: Procurement Act 2023
+  short_title: Procurement Act 2023
+  public_law: 2023 c. 54
+  enactment_date: '2023-10-26'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Replaces earlier public procurement rules with one set of rules for contracting authorities.
+  status_note: 'House of Lords: introduced 11 May 2022, second reading 25 May 2022, committee 4 July 2022 to 26 October 2022,
+    report 28 November 2022 to 30 November 2022, third reading 13 December 2022. House of Commons: introduced 14 December
+    2022, second reading 9 January 2023, Public Bill Committee 31 January 2023 to 21 February 2023, report 13 June 2023, third
+    reading 13 June 2023. Royal Assent 26 October 2023. The bill started in the House of Lords.'
+  provenance:
+    sources:
+    - source_id: uk_auth_pa2023_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3159_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Procurement rules in Scotland are mostly separate.
+- legislation_id: uk-public-charge-point-regulations-2023
+  congress: 58
+  bill_type: legislative_instrument
+  bill_number: null
+  title: Public Charge Point Regulations 2023
+  short_title: Public Charge Point Regulations 2023
+  public_law: S.I. 2023/1168
+  enactment_date: '2023-11-02'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets rules on payment, reliability and prices for public charge points for electric vehicles.
+  status_note: Statutory instrument made on 2 November 2023. It is not a bill, so it had no bill stages.
+  provenance:
+    sources:
+    - source_id: uk_auth_pcp2023_text
+      location: title, date made and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date is the day the instrument was made, not the day it started. Duties start on different dates.
+- legislation_id: uk-steel-industry-act-2025
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Steel Industry (Special Measures) Act 2025
+  short_title: Steel Industry (Special Measures) Act 2025
+  public_law: 2025 c. 13
+  enactment_date: '2025-04-12'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Lets the government direct a steel company in England to keep its plant in use, and take control of the plant if
+    it does not comply.
+  status_note: 'House of Commons: introduced 12 April 2025, second reading 12 April 2025, Committee of the whole House 12
+    April 2025, third reading 12 April 2025. House of Lords: introduced 12 April 2025, second reading 12 April 2025, committee
+    12 April 2025, report 12 April 2025, third reading 12 April 2025. Royal Assent 12 April 2025. Parliament passed all stages
+    in one day.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_13_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3961_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The Act extends to England and Wales. The directions concern plant used in England.
+- legislation_id: uk-steel-industry-nationalisation-act-2026
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Steel Industry (Nationalisation) Act 2026
+  short_title: Steel Industry (Nationalisation) Act 2026
+  public_law: 2026 c. 27
+  enactment_date: '2026-07-15'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Lets the government move a steel company, or its property, into public ownership by regulations.
+  status_note: 'House of Commons: introduced 14 May 2026, second reading 21 May 2026, Committee of the whole House 8 June
+    2026 to 9 June 2026, third reading 9 June 2026. House of Lords: introduced 10 June 2026, second reading 16 June 2026,
+    committee 29 June 2026 to 1 July 2026, report 8 July 2026, third reading 13 July 2026. Royal Assent 15 July 2026.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_27_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_4123_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: One section repeals the Steel Industry (Special Measures) Act 2025, but only from a date set by regulations.
+      It has not started.
+- legislation_id: uk-subsidy-control-act-2022
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: Subsidy Control Act 2022
+  short_title: Subsidy Control Act 2022
+  public_law: 2022 c. 23
+  enactment_date: '2022-04-28'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets the rules that public authorities must follow before they give a subsidy.
+  status_note: 'House of Commons: introduced 30 June 2021, second reading 22 September 2021, Public Bill Committee 26 October
+    2021 to 18 November 2021, report 13 December 2021, third reading 13 December 2021. House of Lords: introduced 14 December
+    2021, second reading 19 January 2022, committee 31 January 2022 to 9 February 2022, report 22 March 2022, third reading
+    28 March 2022. Royal Assent 28 April 2022.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_23_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3015_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-supply-act-2023
+  congress: 58
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Main Estimates) Act 2023
+  short_title: Supply and Appropriation (Main Estimates) Act 2023
+  public_law: 2023 c. 31
+  enactment_date: '2023-07-11'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Main Estimates for 2023-24.
+  status_note: 'House of Commons: introduced 5 July 2023, second reading 6 July 2023, no committee stage, third reading 6
+    July 2023. House of Lords: introduced 6 July 2023, second reading 10 July 2023, no committee stage, third reading 10 July
+    2023. Royal Assent 11 July 2023.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_31_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3484_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-supply-act-2023-adjustments
+  congress: 58
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Anticipation and Adjustments) Act 2023
+  short_title: Supply and Appropriation (Anticipation and Adjustments) Act 2023
+  public_law: 2023 c. 5
+  enactment_date: '2023-03-23'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Supplementary Estimates for 2022-23 and to advance funding for 2023-24.
+  status_note: 'House of Commons: introduced 8 March 2023, second reading 9 March 2023, no committee stage, third reading
+    9 March 2023. House of Lords: introduced 9 March 2023, second reading 16 March 2023, no committee stage, third reading
+    16 March 2023. Royal Assent 23 March 2023.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_5_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3431_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-supply-act-2024
+  congress: 59
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Main Estimates) Act 2024
+  short_title: Supply and Appropriation (Main Estimates) Act 2024
+  public_law: 2024 c. 23
+  enactment_date: '2024-07-30'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Main Estimates for 2024-25.
+  status_note: 'House of Commons: introduced 24 July 2024, second reading 25 July 2024, no committee stage, third reading
+    25 July 2024. House of Lords: introduced 26 July 2024, second reading 29 July 2024, no committee stage, third reading
+    29 July 2024. Royal Assent 30 July 2024.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_23_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3736_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-supply-act-2024-adjustments
+  congress: 58
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Anticipation and Adjustments) Act 2024
+  short_title: Supply and Appropriation (Anticipation and Adjustments) Act 2024
+  public_law: 2024 c. 4
+  enactment_date: '2024-03-20'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Supplementary Estimates for 2023-24 and to advance funding for 2024-25.
+  status_note: 'House of Commons: introduced 14 March 2024, second reading 18 March 2024, no committee stage, third reading
+    18 March 2024. House of Lords: introduced 18 March 2024, second reading 19 March 2024, no committee stage, third reading
+    19 March 2024. Royal Assent 20 March 2024.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_4_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3699_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-supply-act-2025
+  congress: 59
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Main Estimates) Act 2025
+  short_title: Supply and Appropriation (Main Estimates) Act 2025
+  public_law: 2025 c. 19
+  enactment_date: '2025-07-21'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Main Estimates for 2025-26.
+  status_note: 'House of Commons: introduced 25 June 2025, second reading 26 June 2025, no committee stage, third reading
+    26 June 2025. House of Lords: introduced 30 June 2025, second reading 10 July 2025, no committee stage, third reading
+    10 July 2025. Royal Assent 21 July 2025.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_19_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3993_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-supply-act-2025-adjustments
+  congress: 59
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Anticipation and Adjustments) Act 2025
+  short_title: Supply and Appropriation (Anticipation and Adjustments) Act 2025
+  public_law: 2025 c. 6
+  enactment_date: '2025-03-11'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Supplementary Estimates for 2024-25 and to advance funding for 2025-26.
+  status_note: 'House of Commons: introduced 5 March 2025, second reading 6 March 2025, no committee stage, third reading
+    6 March 2025. House of Lords: introduced 6 March 2025, second reading 11 March 2025, no committee stage, third reading
+    11 March 2025. Royal Assent 11 March 2025.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_6_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3941_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-supply-act-2026
+  congress: 59
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Main Estimates) Act 2026
+  short_title: Supply and Appropriation (Main Estimates) Act 2026
+  public_law: 2026 c. 25
+  enactment_date: '2026-07-15'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Main Estimates for 2026-27.
+  status_note: 'House of Commons: introduced 30 June 2026, second reading 1 July 2026, no committee stage, third reading 1
+    July 2026. House of Lords: introduced 2 July 2026, second reading 14 July 2026, no committee stage, third reading 14 July
+    2026. Royal Assent 15 July 2026.'
+  provenance:
+    sources:
+    - source_id: uk_auth_saa2026_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_4253_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-supply-act-2026-adjustments
+  congress: 59
+  bill_type: appropriation_bill
+  bill_number: null
+  title: Supply and Appropriation (Anticipation and Adjustments) Act 2026
+  short_title: Supply and Appropriation (Anticipation and Adjustments) Act 2026
+  public_law: 2026 c. 10
+  enactment_date: '2026-03-18'
+  legislative_status: enacted
+  category: appropriations
+  summary: Gives legal effect to the Supplementary Estimates for 2025-26 and to advance funding for 2026-27.
+  status_note: 'House of Commons: introduced 4 March 2026, second reading 5 March 2026, no committee stage, third reading
+    5 March 2026. House of Lords: introduced 5 March 2026, second reading 12 March 2026, no committee stage, third reading
+    12 March 2026. Royal Assent 18 March 2026.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_10_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_4095_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Covers all departments, not only energy and industry.
+- legislation_id: uk-sustainable-aviation-fuel-act-2026
+  congress: 59
+  bill_type: government_bill
+  bill_number: null
+  title: Sustainable Aviation Fuel Act 2026
+  short_title: Sustainable Aviation Fuel Act 2026
+  public_law: 2026 c. 9
+  enactment_date: '2026-03-05'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Allows price-guarantee contracts for makers of sustainable aviation fuel, paid for by a levy on fuel suppliers.
+  status_note: 'House of Commons: introduced 14 May 2025, second reading 11 June 2025, Public Bill Committee 15 July 2025
+    to 17 July 2025, report 15 October 2025, third reading 15 October 2025. House of Lords: introduced 20 October 2025, second
+    reading 20 November 2025, committee 10 December 2025, report 10 February 2026, third reading 24 February 2026. Royal Assent
+    5 March 2026.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_9_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_3972_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-taxation-cross-border-trade-act-2018
+  congress: 57
+  bill_type: government_bill
+  bill_number: null
+  title: Taxation (Cross-border Trade) Act 2018
+  short_title: Taxation (Cross-border Trade) Act 2018
+  public_law: 2018 c. 22
+  enactment_date: '2018-09-13'
+  legislative_status: enacted
+  category: enacted_pre2021
+  summary: Sets UK customs duty and allows anti-dumping, anti-subsidy and safeguard duties.
+  status_note: Royal Assent 13 September 2018. Still in force, with later changes.
+  provenance:
+    sources:
+    - source_id: uk_auth_tctb2018_text
+      location: title, date of Royal Assent and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Older law, recorded because current programs still rely on it. The stages in Parliament are not recorded.
+      The published text may not include the most recent changes.
+- legislation_id: uk-taxation-energy-vehicles-act-2026
+  congress: 59
+  bill_type: budget
+  bill_number: null
+  title: Taxation (Energy and Vehicles) Act 2026
+  short_title: Taxation (Energy and Vehicles) Act 2026
+  public_law: 2026 c. 26
+  enactment_date: '2026-07-15'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Raises the electricity generator levy to 55% and sets temporary road tax rates for goods vehicles.
+  status_note: 'House of Commons: introduced 24 June 2026, second reading 1 July 2026, Committee of the whole House 1 July
+    2026, third reading 1 July 2026. House of Lords: introduced 2 July 2026, second reading 14 July 2026, no committee stage,
+    third reading 14 July 2026. Royal Assent 15 July 2026.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_26_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_4207_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-trade-act-2021
+  congress: 58
+  bill_type: government_bill
+  bill_number: null
+  title: Trade Act 2021
+  short_title: Trade Act 2021
+  public_law: 2021 c. 10
+  enactment_date: '2021-04-29'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets up the Trade Remedies Authority as a separate public body and gives powers to carry out trade agreements.
+  status_note: 'House of Commons: introduced 19 March 2020, second reading 20 May 2020, Public Bill Committee 16 June 2020
+    to 25 June 2020, report 20 July 2020, third reading 20 July 2020. House of Lords: introduced 21 July 2020, second reading
+    8 September 2020, committee 29 September 2020 to 15 October 2020, report 7 December 2020 to 6 January 2021, third reading
+    18 January 2021. Royal Assent 29 April 2021.'
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_10_text
+      location: title, date of Royal Assent and extent
+    - source_id: uk_bill_2729_page
+      location: dates of each stage
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The summary is a paraphrase. It does not list every part of the Act.
+- legislation_id: uk-vehicle-emissions-trading-order-2023
+  congress: 58
+  bill_type: legislative_instrument
+  bill_number: null
+  title: Vehicle Emissions Trading Schemes Order 2023
+  short_title: Vehicle Emissions Trading Schemes Order 2023
+  public_law: S.I. 2023/1394
+  enactment_date: '2023-12-13'
+  legislative_status: enacted
+  category: enacted_major
+  summary: Sets yearly targets for zero emission cars and vans, with tradable allowances.
+  status_note: Statutory instrument made on 13 December 2023. It is not a bill, so it had no bill stages.
+  provenance:
+    sources:
+    - source_id: uk_auth_veto2023_text
+      location: title, date made and extent
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: The date is the day the instrument was made, not the day it started. First applied in Great Britain. Most
+      Parts apply in Northern Ireland from 1 January 2025.
+provisions:
+- provision_id: uk-aria-act-2022:agency
+  legislation_id: uk-aria-act-2022
+  section: ss. 1, 2 and 4
+  heading: The agency and its funding
+  effect: establishes
+  instruments:
+  - rd_grant_mission
+  financial_forms:
+  - grant
+  - equity
+  institutions_affected:
+  - uk_aria
+  - uk_dsit
+  sectors_affected:
+  - research_testing
+  techs_affected: []
+  effective_date: null
+  summary: Creates the agency, lists what it may do, and lets the Secretary of State make grants to it.
+  provenance:
+    sources:
+    - source_id: uk_auth_aria2022_text
+      location: ss. 1, 2 and 4
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The forms of support are a reading of the functions listed in the Act.
+- provision_id: uk-climate-change-act-2008:net-zero-target
+  legislation_id: uk-climate-change-act-2008
+  section: ss. 1 and 4
+  heading: Net zero target and carbon budgets
+  effect: establishes
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - uk_desnz
+  - uk_ccc
+  sectors_affected: []
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Sets a duty to cut net emissions by at least 100% by 2050 and to set carbon budgets for five-year periods.
+  provenance:
+    sources:
+    - source_id: uk_auth_cca2008_text
+      location: ss. 1 and 4
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-climate-change-act-2008:trading-schemes
+  legislation_id: uk-climate-change-act-2008
+  section: s. 44
+  heading: Emissions trading schemes
+  effect: establishes
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  sectors_affected: []
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Allows regulations that set up trading schemes for greenhouse gas emissions.
+  provenance:
+    sources:
+    - source_id: uk_auth_cca2008_text
+      location: s. 44
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-crown-estate-act-2025:borrowing
+  legislation_id: uk-crown-estate-act-2025
+  section: s. 1
+  heading: Borrowing by the Crown Estate
+  effect: amends
+  instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  - coordination
+  institutions_affected:
+  - uk_crown_estate
+  - uk_hmt
+  sectors_affected:
+  - wind
+  techs_affected:
+  - Wind
+  effective_date: null
+  summary: Gives the Crown Estate Commissioners the power to borrow, and widens how they can use their powers.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_7_text
+      location: s. 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The Act does not name wind. The link is that the Crown Estate leases the seabed for offshore
+      wind.
+- provision_id: uk-crown-estate-act-2025:seabed
+  legislation_id: uk-crown-estate-act-2025
+  section: s. 5
+  heading: No sale of the seabed without consent
+  effect: conditions
+  instruments: []
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_crown_estate
+  - uk_hmt
+  sectors_affected:
+  - wind
+  techs_affected:
+  - Wind
+  effective_date: null
+  summary: The Commissioners need Treasury consent to dispose of the seabed permanently.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_7_text
+      location: s. 5
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The Act does not name wind.
+- provision_id: uk-electricity-act-1989:licences
+  legislation_id: uk-electricity-act-1989
+  section: s. 6
+  heading: Licences
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_ofgem
+  - uk_desnz
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: null
+  summary: Lets the energy regulator grant licences, for example to generate, transmit or supply electricity.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1989_29_text
+      location: s. 6
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-electricity-act-1989:renewables-obligation
+  legislation_id: uk-electricity-act-1989
+  section: ss. 32 to 32B
+  heading: Renewables Obligation
+  effect: establishes
+  instruments:
+  - demand_mandate
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  - uk_ofgem
+  - uk_sub_scotland
+  sectors_affected:
+  - wind
+  - solar
+  techs_affected:
+  - Wind
+  - Solar
+  effective_date: null
+  summary: Allows orders that make electricity suppliers hold certificates for renewable electricity. Ministers in Scotland
+    make the order for Scotland.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1989_29_text
+      location: ss. 32 to 32B
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The technologies are examples.
+- provision_id: uk-energy-act-2013:capacity-market
+  legislation_id: uk-energy-act-2013
+  section: ss. 27 and 28
+  heading: Capacity Market
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - uk_desnz
+  - uk_lccc
+  - uk_neso
+  sectors_affected:
+  - grid_equipment
+  - batteries
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Allows regulations on capacity agreements. Electricity suppliers can be required to pay for the capacity.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2013_32_text
+      location: ss. 27 and 28
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The money comes from electricity suppliers, not from a departmental budget.
+- provision_id: uk-energy-act-2013:cfd-regulations
+  legislation_id: uk-energy-act-2013
+  section: ss. 6 and 10
+  heading: Contracts for Difference
+  effect: establishes
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - uk_desnz
+  - uk_lccc
+  - uk_neso
+  sectors_affected:
+  - wind
+  - solar
+  - nuclear
+  - geothermal
+  techs_affected:
+  - Wind
+  - Solar
+  - Nuclear
+  - Geothermal
+  effective_date: null
+  summary: Allows regulations on Contracts for Difference and lets the Secretary of State direct the contract body to offer
+    a contract.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2013_32_text
+      location: ss. 6 and 10
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The Act speaks of low carbon generation. The technologies are examples.
+- provision_id: uk-energy-act-2013:supplier-obligation
+  legislation_id: uk-energy-act-2013
+  section: s. 9
+  heading: Payments by electricity suppliers
+  effect: establishes
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_lccc
+  - uk_desnz
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Regulations must make electricity suppliers pay the contract body, so that it can make payments under Contracts
+    for Difference.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2013_32_text
+      location: s. 9
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The money comes from electricity suppliers, not from a departmental budget.
+- provision_id: uk-energy-act-2023:carbon-transport-storage-licences
+  legislation_id: uk-energy-act-2023
+  section: ss. 2 and 7
+  heading: Licences for carbon transport and storage
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_ofgem
+  - uk_desnz
+  - uk_nsta
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected: []
+  effective_date: null
+  summary: Makes it an offence to transport or store carbon dioxide without a licence, and lets the economic regulator grant
+    licences.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: ss. 2 and 7
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-energy-act-2023:competitive-tenders
+  legislation_id: uk-energy-act-2023
+  section: s. 203
+  heading: Tenders for electricity projects
+  effect: amends
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_ofgem
+  - uk_desnz
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: null
+  summary: Changes the Electricity Act 1989 to allow competitive tenders for electricity network projects.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: s. 203
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-energy-act-2023:fusion-licensing
+  legislation_id: uk-energy-act-2023
+  section: s. 156
+  heading: Fusion and nuclear site licences
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_onr
+  - uk_desnz
+  - uk_national_labs
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: A fusion energy facility does not need a nuclear site licence.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: s. 156
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-energy-act-2023:great-british-nuclear
+  legislation_id: uk-energy-act-2023
+  section: ss. 317 and 320
+  heading: Great British Nuclear
+  effect: establishes
+  instruments:
+  - public_equity
+  - supplier_development_cluster
+  financial_forms:
+  - grant
+  - direct_loan
+  - equity
+  institutions_affected:
+  - uk_gben
+  - uk_desnz
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: Lets the Secretary of State name a Crown-owned company as Great British Nuclear and give financial assistance to
+    nuclear projects.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: ss. 317 and 320
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The company is now called Great British Energy - Nuclear. The section sets no amount.
+- provision_id: uk-energy-act-2023:heat-networks
+  legislation_id: uk-energy-act-2023
+  section: s. 219
+  heading: Regulation of heat networks
+  effect: establishes
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_ofgem
+  - uk_desnz
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected: []
+  effective_date: null
+  summary: Allows regulations on heat networks.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: s. 219
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-energy-act-2023:hydrogen-counterparty
+  legislation_id: uk-energy-act-2023
+  section: ss. 65 and 66
+  heading: Contracts for hydrogen producers
+  effect: establishes
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - uk_desnz
+  - uk_lccc
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: null
+  summary: Lets the Secretary of State name a contract body and direct it to offer contracts to low carbon hydrogen producers.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: ss. 65 and 66
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The Act covers low carbon hydrogen, which is wider than green hydrogen.
+- provision_id: uk-energy-act-2023:revenue-support-contracts
+  legislation_id: uk-energy-act-2023
+  section: s. 57
+  heading: Revenue support contracts
+  effect: establishes
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - uk_desnz
+  - uk_lccc
+  sectors_affected:
+  - industrial_infrastructure
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: null
+  summary: Allows regulations on revenue support contracts for carbon transport and storage, hydrogen and carbon capture.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: s. 57
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-energy-act-2023:system-operator
+  legislation_id: uk-energy-act-2023
+  section: s. 161
+  heading: Independent System Operator and Planner
+  effect: establishes
+  instruments:
+  - market_design_reform
+  - interconnection_access_rules
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - uk_neso
+  - uk_ofgem
+  - uk_desnz
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: null
+  summary: Sets up the role of an independent planner and operator for the energy system. The National Energy System Operator
+    holds this role.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_52_text
+      location: s. 161
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-energy-independence-bill-2026:battery-smart-mandate
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Smart rules for batteries
+  effect: proposed_amendment
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  sectors_affected:
+  - batteries
+  techs_affected:
+  - Batteries
+  effective_date: null
+  summary: Would allow regulations that require battery storage systems to have smart functions.
+  provenance:
+    sources:
+    - source_id: uk_eib_extension_of_energy_smart_mandate_to_bat_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:coal
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Coal licences
+  effect: proposed_amendment
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Coal
+  effective_date: null
+  summary: Would end new licences for coal mining and rename the Coal Authority as the Mining Remediation Authority.
+  provenance:
+    sources:
+    - source_id: uk_bill_coal_factsheet_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:gas-resilience
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Resilience of the gas sector
+  effect: proposed_amendment
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Gas
+  effective_date: null
+  summary: Would let the government direct gas and liquefied petroleum gas facilities to act on risks to supply.
+  provenance:
+    sources:
+    - source_id: uk_eib_extending_the_core_fuels_regulatory_regi_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:hydrogen-to-power
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Hydrogen power stations
+  effect: proposed_amendment
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - uk_desnz
+  sectors_affected:
+  - hydrogen
+  techs_affected:
+  - Green Hydrogen
+  effective_date: null
+  summary: Would allow financial support for power stations that burn hydrogen.
+  provenance:
+    sources:
+    - source_id: uk_eib_hydrogen_to_power_business_model_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:national-pricing
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Electricity market rules
+  effect: proposed_amendment
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  - uk_ofgem
+  - uk_neso
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: null
+  summary: Would allow faster changes to licences and industry codes to carry out electricity market reform.
+  provenance:
+    sources:
+    - source_id: uk_eib_reformed_national_pricing_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:network-consents
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Consents for electricity networks
+  effect: proposed_amendment
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  - uk_ofgem
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: null
+  summary: Would change consents, land access and land rights for electricity networks.
+  provenance:
+    sources:
+    - source_id: uk_eib_electricity_network_infrastructure_conse_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:oil-gas-licences
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Oil and gas licences
+  effect: proposed_amendment
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_nsta
+  - uk_desnz
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: null
+  summary: Would end new licences to explore for oil and gas, and create certificates for some production near existing fields.
+  provenance:
+    sources:
+    - source_id: uk_bill_oil_gas_factsheet_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:renewables-obligation-funding
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Public funding of the Renewables Obligation
+  effect: proposed_amendment
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - grant
+  institutions_affected:
+  - uk_desnz
+  - uk_ofgem
+  sectors_affected:
+  - wind
+  - solar
+  techs_affected:
+  - Wind
+  - Solar
+  effective_date: null
+  summary: Would give a lasting legal basis for public funds to pay 75% of the household cost of the Renewables Obligation
+    for three years.
+  provenance:
+    sources:
+    - source_id: uk_eib_moving_the_renewables_obligation_to_the_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-independence-bill-2026:warm-homes-agency
+  legislation_id: uk-energy-independence-bill-2026
+  section: clause number not recorded
+  heading: Warm Homes Agency
+  effect: proposed_amendment
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - uk_desnz
+  - uk_ofgem
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Would support a new Warm Homes Agency to run national home energy schemes.
+  provenance:
+    sources:
+    - source_id: uk_eib_warm_homes_agency_page
+      location: summary
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Proposed, not law. The bill text was not read. The description comes from a government factsheet.
+- provision_id: uk-energy-oil-gas-profits-levy-act-2022:charge
+  legislation_id: uk-energy-oil-gas-profits-levy-act-2022
+  section: s. 1
+  heading: Charge on profits
+  effect: establishes
+  instruments: []
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: null
+  summary: Charges a levy on the profits of oil and gas companies. The current rate is 38%.
+  provenance:
+    sources:
+    - source_id: uk_auth_epl2022_text
+      location: s. 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The current text gives 38%. Earlier rates were 25% and 35%.
+- provision_id: uk-energy-prices-act-2022:generator-payments
+  legislation_id: uk-energy-prices-act-2022
+  section: s. 16
+  heading: Payments by generators
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Allows regulations that make electricity generators pay money for a limited time.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_44_text
+      location: s. 16
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-energy-prices-act-2022:price-reduction-schemes
+  legislation_id: uk-energy-prices-act-2022
+  section: ss. 1 and 9
+  heading: Help with energy bills
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - grant
+  institutions_affected:
+  - uk_desnz
+  sectors_affected: []
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Allows schemes that cut energy charges for homes and for other customers in Great Britain.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_44_text
+      location: ss. 1 and 9
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-ets-order-2020:scheme
+  legislation_id: uk-ets-order-2020
+  section: arts. 16, 18 and 19
+  heading: UK Emissions Trading Scheme
+  effect: establishes
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  - uk_environment_agency
+  - uk_sub_scotland
+  - uk_sub_wales
+  - uk_sub_northern_ireland
+  sectors_affected: []
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Sets up the scheme, creates allowances of one tonne each and caps their number.
+  provenance:
+    sources:
+    - source_id: uk_auth_ets2020_text
+      location: arts. 16, 18 and 19
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-export-investment-guarantees-act-1991:support-for-exports
+  legislation_id: uk-export-investment-guarantees-act-1991
+  section: ss. 1 and 6
+  heading: Support for exports and its limit
+  effect: establishes
+  instruments:
+  - export_finance_promotion
+  financial_forms:
+  - loan_guarantee
+  - direct_loan
+  - insurance
+  institutions_affected:
+  - uk_ukef
+  sectors_affected:
+  - capital_mobilization
+  techs_affected: []
+  effective_date: null
+  summary: Allows arrangements that support exports, within a limit on commitments. The current limit is £160 billion.
+  provenance:
+    sources:
+    - source_id: uk_auth_eiga1991_text
+      location: ss. 1 and 6
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2021:carbon-emissions-tax-repeal
+  legislation_id: uk-finance-act-2021
+  section: s. 112
+  heading: Carbon emissions tax dropped
+  effect: repeals
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Removes the carbon emissions tax from the Finance Acts 2019 and 2020.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_26_text
+      location: s. 112
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2021:special-tax-sites
+  legislation_id: uk-finance-act-2021
+  section: s. 113
+  heading: Special tax sites
+  effect: establishes
+  instruments:
+  - investment_tax_credit
+  - supplier_development_cluster
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - clusters
+  techs_affected: []
+  effective_date: null
+  summary: Lets the Treasury name special tax areas in Great Britain, where extra capital allowances apply.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_26_text
+      location: s. 113
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2021:super-deduction
+  legislation_id: uk-finance-act-2021
+  section: s. 9
+  heading: Super-deduction
+  effect: establishes
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Gives temporary extra first-year tax allowances for company spending on plant and machinery.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_26_text
+      location: s. 9
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2023:ev-road-tax
+  legislation_id: uk-finance-act-2023
+  section: s. 10
+  heading: Road tax for electric vehicles
+  effect: terminates
+  instruments: []
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: Ends the exemption of electric vehicles from vehicle excise duty.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_1_text
+      location: s. 10
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2023:profits-levy-rate
+  legislation_id: uk-finance-act-2023
+  section: s. 1
+  heading: Higher levy rate
+  effect: amends
+  instruments: []
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: null
+  summary: Raises the profits levy on oil and gas from 25% to 35%.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_1_text
+      location: s. 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2023:research-credit
+  legislation_id: uk-finance-act-2023
+  section: s. 4
+  heading: Research tax credit rates
+  effect: amends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - research_testing
+  techs_affected: []
+  effective_date: null
+  summary: Changes the rates of tax relief for research and development. The expenditure credit rises from 13% to 20%.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_1_text
+      location: s. 4
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2024:permanent-full-expensing
+  legislation_id: uk-finance-act-2024
+  section: s. 1
+  heading: Permanent full expensing
+  effect: extends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Removes the end date from full expensing.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_3_text
+      location: s. 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2024:research-regime
+  legislation_id: uk-finance-act-2024
+  section: s. 2
+  heading: New research tax regime
+  effect: amends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_credit
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - research_testing
+  techs_affected: []
+  effective_date: null
+  summary: Replaces the research expenditure credit and changes the relief for research-intensive firms.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_3_text
+      location: s. 2
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The detail is in a schedule.
+- provision_id: uk-finance-act-2025:carbon-border-preparation
+  legislation_id: uk-finance-act-2025
+  section: s. 84
+  heading: Preparing the carbon border tax
+  effect: establishes
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - tax_other
+  - trade_measure
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Lets the tax authority prepare for a new tax on emissions in imported goods.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_8_text
+      location: s. 84
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2025:charge-point-allowance
+  legislation_id: uk-finance-act-2025
+  section: s. 24
+  heading: Tax allowance for charge points
+  effect: extends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: Extends the first-year tax allowance for electric vehicle charge points to 2026.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_8_text
+      location: s. 24
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2025:profits-levy-rate
+  legislation_id: uk-finance-act-2025
+  section: s. 15
+  heading: Higher levy rate
+  effect: amends
+  instruments: []
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: '2024-11-01'
+  summary: Raises the profits levy on oil and gas from 35% to 38% from 1 November 2024.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_8_text
+      location: s. 15
+    effective_date: '2024-11-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2026:carbon-border-charge
+  legislation_id: uk-finance-act-2026
+  section: ss. 142 and 143
+  heading: Carbon border adjustment mechanism
+  effect: establishes
+  instruments:
+  - carbon_pricing
+  - import_tariff_or_restriction
+  financial_forms:
+  - tax_other
+  - trade_measure
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - advanced_manufacturing
+  - hydrogen
+  techs_affected:
+  - All
+  effective_date: '2027-01-01'
+  summary: Creates a tax on the emissions in imported aluminium, cement, fertilisers, hydrogen, iron and steel, for imports
+    from 1 January 2027.
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: ss. 142 and 143
+    effective_date: '2027-01-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The list of goods is in a schedule.
+- provision_id: uk-finance-act-2026:carbon-price-relief
+  legislation_id: uk-finance-act-2026
+  section: ss. 150 and 156
+  heading: Relief for carbon prices paid abroad
+  effect: conditions
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Cuts the charge where a carbon price was paid abroad, and lets the Treasury exclude goods from countries with a
+    linked trading scheme.
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: ss. 150 and 156
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2026:climate-change-levy-rates
+  legislation_id: uk-finance-act-2026
+  section: s. 100
+  heading: Climate change levy rates
+  effect: amends
+  instruments:
+  - carbon_pricing
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected: []
+  techs_affected:
+  - All
+  effective_date: '2027-04-01'
+  summary: Sets new rates of the climate change levy from 1 April 2027.
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: s. 100
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. Enacted, but the new rates do not apply yet.
+- provision_id: uk-finance-act-2026:first-year-allowance
+  legislation_id: uk-finance-act-2026
+  section: s. 29
+  heading: New first-year allowance
+  effect: establishes
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Adds a first-year tax allowance for main rate spending on plant and machinery.
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: s. 29
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2026:writing-down-rate
+  legislation_id: uk-finance-act-2026
+  section: s. 28
+  heading: Lower yearly allowance
+  effect: amends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Cuts the main yearly tax allowance for plant and machinery from 18% to 14%.
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: s. 28
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-act-2026:zero-emission-allowances
+  legislation_id: uk-finance-act-2026
+  section: s. 30
+  heading: Zero emission cars and charge points
+  effect: extends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: Extends the first-year tax allowances for zero emission cars and for charge points.
+  provenance:
+    sources:
+    - source_id: uk_auth_fa2026_text
+      location: s. 30
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-no-2-act-2023:charge-point-allowance
+  legislation_id: uk-finance-no-2-act-2023
+  section: s. 9
+  heading: Tax allowance for charge points
+  effect: extends
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: Extends the period of the first-year tax allowance for electric vehicle charge points.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_30_text
+      location: s. 9
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-no-2-act-2023:full-expensing
+  legislation_id: uk-finance-no-2-act-2023
+  section: s. 7
+  heading: Full expensing
+  effect: establishes
+  instruments:
+  - investment_tax_credit
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Lets companies deduct the full cost of qualifying plant and machinery in the first year, at first for a limited
+    time.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_30_text
+      location: s. 7
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-finance-no-2-act-2023:generator-levy
+  legislation_id: uk-finance-no-2-act-2023
+  section: s. 279
+  heading: Electricity generator levy
+  effect: establishes
+  instruments: []
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - wind
+  - solar
+  - nuclear
+  techs_affected:
+  - Wind
+  - Solar
+  - Nuclear
+  effective_date: null
+  summary: Charges a levy on exceptional receipts from generating electricity. The current rate is 55%.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_30_text
+      location: s. 279
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The current text gives 55%, after a change in 2026. The technologies are a reading of which
+      generators the levy mainly affects.
+- provision_id: uk-finance-no-2-act-2024:energy-security-mechanism
+  legislation_id: uk-finance-no-2-act-2024
+  section: s. 19
+  heading: Early end of the profits levy
+  effect: conditions
+  instruments: []
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: null
+  summary: The profits levy ends early if average oil and gas prices are at or below set levels.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_12_text
+      location: s. 19
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-great-british-energy-act-2025:company-and-objects
+  legislation_id: uk-great-british-energy-act-2025
+  section: ss. 1 and 3
+  heading: The company and its purpose
+  effect: establishes
+  instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  - coordination
+  institutions_affected:
+  - uk_gbe
+  - uk_desnz
+  sectors_affected:
+  - wind
+  - solar
+  - grid_equipment
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Names a Crown-owned company as Great British Energy and limits it to its objects, such as producing and storing
+    clean energy.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_16_text
+      location: ss. 1 and 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The sectors are examples. The Act speaks of clean energy in general.
+- provision_id: uk-great-british-energy-act-2025:financial-assistance
+  legislation_id: uk-great-british-energy-act-2025
+  section: s. 4
+  heading: Funding
+  effect: establishes
+  instruments:
+  - public_equity
+  financial_forms:
+  - grant
+  - direct_loan
+  - loan_guarantee
+  - equity
+  institutions_affected:
+  - uk_gbe
+  - uk_desnz
+  sectors_affected:
+  - capital_mobilization
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Lets the Secretary of State fund the company in any form, such as grants, loans, guarantees or shares.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_16_text
+      location: s. 4
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The section sets no amount.
+- provision_id: uk-great-british-energy-act-2025:priorities-and-directions
+  legislation_id: uk-great-british-energy-act-2025
+  section: ss. 5 and 6
+  heading: Priorities and directions
+  effect: establishes
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - coordination
+  institutions_affected:
+  - uk_gbe
+  - uk_desnz
+  sectors_affected: []
+  techs_affected:
+  - All
+  effective_date: null
+  summary: The Secretary of State must prepare a statement of priorities within six months and may give directions.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_16_text
+      location: ss. 5 and 6
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-industrial-development-act-1982:aid-in-assisted-areas
+  legislation_id: uk-industrial-development-act-1982
+  section: s. 7
+  heading: Aid in assisted areas
+  effect: establishes
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Allows financial aid to industry in assisted areas, with Treasury consent.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1982_52_text
+      location: s. 7
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-industrial-development-act-1982:general-aid
+  legislation_id: uk-industrial-development-act-1982
+  section: s. 8
+  heading: General aid to industry
+  effect: establishes
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  - batteries
+  - evs
+  techs_affected:
+  - All
+  effective_date: null
+  summary: Allows financial aid to industry anywhere in the United Kingdom, with Treasury consent and within a total limit.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1982_52_text
+      location: s. 8
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The Act does not name batteries or vehicles. They are examples of current use.
+- provision_id: uk-industry-exports-act-2026:export-limit
+  legislation_id: uk-industry-exports-act-2026
+  section: s. 2
+  heading: Limit on export finance
+  effect: amends
+  amount_gbp: 160000000000
+  fiscal_measure: loan_authority
+  instruments:
+  - export_finance_promotion
+  financial_forms:
+  - loan_guarantee
+  - direct_loan
+  - insurance
+  institutions_affected:
+  - uk_ukef
+  sectors_affected:
+  - capital_mobilization
+  techs_affected: []
+  effective_date: '2026-05-18'
+  summary: Sets the limit on commitments at £160 billion in place of 82,700 million special drawing rights, with later steps
+    of up to £15 billion.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_14_text
+      location: s. 2
+    effective_date: '2026-05-18'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. A legal ceiling on commitments for all exports. It is not a budget and not spending.
+- provision_id: uk-industry-exports-act-2026:industry-limit
+  legislation_id: uk-industry-exports-act-2026
+  section: s. 1
+  heading: Limit on aid to industry
+  effect: amends
+  amount_gbp: 20000000000
+  fiscal_measure: authorized
+  instruments:
+  - capital_grant
+  financial_forms:
+  - grant
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: '2026-05-18'
+  summary: Raises the limit in section 8 of the Industrial Development Act 1982 from £12 billion to £20 billion, and each
+    possible later step from £1 billion to £1.5 billion.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_14_text
+      location: s. 1
+    effective_date: '2026-05-18'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. A legal ceiling on total aid over time. It is not a budget and not spending.
+- provision_id: uk-infrastructure-bank-act-2023:financial-assistance
+  legislation_id: uk-infrastructure-bank-act-2023
+  section: s. 5
+  heading: Funding from the Treasury
+  effect: establishes
+  instruments:
+  - public_equity
+  - concessional_loan
+  financial_forms:
+  - direct_loan
+  - equity
+  institutions_affected:
+  - uk_nwf
+  - uk_hmt
+  sectors_affected:
+  - capital_mobilization
+  techs_affected: []
+  effective_date: null
+  summary: Lets the Treasury give financial assistance to the bank, including loans from the National Loans Fund.
+  provenance:
+    sources:
+    - source_id: uk_auth_uib2023_text
+      location: s. 5
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The bank is now called the National Wealth Fund. This section sets no amount.
+- provision_id: uk-infrastructure-bank-act-2023:objectives
+  legislation_id: uk-infrastructure-bank-act-2023
+  section: s. 2
+  heading: Objectives
+  effect: establishes
+  instruments:
+  - public_equity
+  - concessional_loan
+  financial_forms:
+  - direct_loan
+  - equity
+  - loan_guarantee
+  institutions_affected:
+  - uk_nwf
+  - uk_hmt
+  sectors_affected:
+  - capital_mobilization
+  techs_affected: []
+  effective_date: null
+  summary: Limits the bank to its objectives and activities, which must be written in its articles of association.
+  provenance:
+    sources:
+    - source_id: uk_auth_uib2023_text
+      location: s. 2
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The bank is now called the National Wealth Fund.
+- provision_id: uk-national-security-investment-act-2021:call-in
+  legislation_id: uk-national-security-investment-act-2021
+  section: s. 1
+  heading: Call-in notice
+  effect: establishes
+  instruments:
+  - export_investment_controls
+  financial_forms:
+  - investment_screening
+  institutions_affected:
+  - uk_isu
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: The Secretary of State may call in a deal if there is a reasonable suspicion of a national security risk.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_25_text
+      location: s. 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-national-security-investment-act-2021:final-order
+  legislation_id: uk-national-security-investment-act-2021
+  section: s. 26
+  heading: Final orders
+  effect: establishes
+  instruments:
+  - export_investment_controls
+  financial_forms:
+  - investment_screening
+  institutions_affected:
+  - uk_isu
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: After an assessment the Secretary of State must make a final order or notify that no further action is taken.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_25_text
+      location: s. 26
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-national-security-investment-act-2021:mandatory-notification
+  legislation_id: uk-national-security-investment-act-2021
+  section: ss. 6 and 13
+  heading: Deals that need approval
+  effect: establishes
+  instruments:
+  - export_investment_controls
+  financial_forms:
+  - investment_screening
+  institutions_affected:
+  - uk_isu
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Regulations can list types of deal that must be notified. Such a deal is void if it is completed without approval.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_25_text
+      location: ss. 6 and 13
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-nuclear-energy-financing-act-2022:designation
+  legislation_id: uk-nuclear-energy-financing-act-2022
+  section: ss. 2 and 6
+  heading: Designated nuclear companies
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  - uk_ofgem
+  - uk_sizewell_c
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: Lets the Secretary of State designate a nuclear company and change its licence so that it can receive regulated
+    revenue.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_15_text
+      location: ss. 2 and 6
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-nuclear-energy-financing-act-2022:supplier-obligation
+  legislation_id: uk-nuclear-energy-financing-act-2022
+  section: ss. 15 and 19
+  heading: Payments by electricity suppliers
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  - uk_lccc
+  sectors_affected:
+  - nuclear
+  techs_affected:
+  - Nuclear
+  effective_date: null
+  summary: Regulations must make electricity suppliers pay the body that passes the money to the nuclear company.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_15_text
+      location: ss. 15 and 19
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The money comes from electricity suppliers, not from a departmental budget.
+- provision_id: uk-petroleum-act-1998:licences
+  legislation_id: uk-petroleum-act-1998
+  section: ss. 2 and 3
+  heading: Oil and gas licences
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_nsta
+  - uk_desnz
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: null
+  summary: Gives the Crown the right to petroleum and allows licences to search for it and produce it.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1998_17_text
+      location: ss. 2 and 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-petroleum-act-1998:principal-objective
+  legislation_id: uk-petroleum-act-1998
+  section: s. 9A
+  heading: Main objective
+  effect: establishes
+  instruments:
+  - strategy_or_announcement
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_nsta
+  sectors_affected:
+  - fossil
+  techs_affected:
+  - Oil
+  - Gas
+  effective_date: null
+  summary: Sets the objective of getting the most economic value from UK petroleum.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_1998_17_text
+      location: s. 9A
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-planning-act-2008:development-consent
+  legislation_id: uk-planning-act-2008
+  section: ss. 14 and 31
+  heading: Development consent
+  effect: establishes
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_planning_inspectorate
+  - uk_mhclg
+  - uk_desnz
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected: []
+  effective_date: null
+  summary: Lists the types of nationally significant project and requires development consent for them.
+  provenance:
+    sources:
+    - source_id: uk_auth_pla2008_text
+      location: ss. 14 and 31
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-planning-infrastructure-act-2025:bill-discounts
+  legislation_id: uk-planning-infrastructure-act-2025
+  section: s. 27
+  heading: Benefits for homes near transmission lines
+  effect: establishes
+  instruments:
+  - enabling_infrastructure
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_desnz
+  - uk_ofgem
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: null
+  summary: Allows a scheme of benefits for homes near new or upgraded transmission lines.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: s. 27
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-planning-infrastructure-act-2025:charge-point-works
+  legislation_id: uk-planning-infrastructure-act-2025
+  section: s. 49
+  heading: Street works for charge points
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dft
+  - uk_ozev
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: '2026-03-13'
+  summary: Counts the installation of public charge points as street works, which changes the permission needed.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: s. 49
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. In force since 13 March 2026.
+- provision_id: uk-planning-infrastructure-act-2025:connections
+  legislation_id: uk-planning-infrastructure-act-2025
+  section: ss. 14 and 18
+  heading: Grid connections
+  effect: amends
+  instruments:
+  - interconnection_access_rules
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_neso
+  - uk_ofgem
+  - uk_desnz
+  sectors_affected:
+  - grid_equipment
+  techs_affected:
+  - Electric Grid
+  effective_date: null
+  summary: Allows changes to licences and rules on grid connections. The system operator must consider named strategic plans.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: ss. 14 and 18
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The geography follows the Great Britain electricity system.
+- provision_id: uk-planning-infrastructure-act-2025:development-consent
+  legislation_id: uk-planning-infrastructure-act-2025
+  section: s. 4
+  heading: Projects outside the consent process
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_mhclg
+  - uk_planning_inspectorate
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected: []
+  effective_date: '2026-07-24'
+  summary: Lets the government take a project out of the need for development consent.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: s. 4
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. In force since 24 July 2026. The planning process applies mainly in England and Wales.
+- provision_id: uk-planning-infrastructure-act-2025:long-duration-storage
+  legislation_id: uk-planning-infrastructure-act-2025
+  section: s. 26
+  heading: Long-duration electricity storage
+  effect: establishes
+  instruments:
+  - market_design_reform
+  - price_floor_cfd
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_ofgem
+  - uk_desnz
+  sectors_affected:
+  - batteries
+  - grid_equipment
+  techs_affected:
+  - Batteries
+  - Electric Grid
+  effective_date: '2026-02-18'
+  summary: The energy regulator must set up a scheme to support long-duration electricity storage.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: s. 26
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The Act does not name batteries. Other storage types can qualify.
+- provision_id: uk-planning-infrastructure-act-2025:policy-statements
+  legislation_id: uk-planning-infrastructure-act-2025
+  section: s. 1
+  heading: Review of national policy statements
+  effect: amends
+  instruments:
+  - permitting_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_mhclg
+  - uk_desnz
+  - uk_planning_inspectorate
+  sectors_affected:
+  - industrial_infrastructure
+  techs_affected: []
+  effective_date: '2026-02-18'
+  summary: Changes the duty to review national policy statements for major projects.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_34_text
+      location: s. 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: Great Britain
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. In force since 18 February 2026. The planning process applies mainly in England and Wales.
+- provision_id: uk-procurement-act-2023:objectives
+  legislation_id: uk-procurement-act-2023
+  section: ss. 12 and 13
+  heading: Objectives and policy statement
+  effect: establishes
+  instruments:
+  - government_procurement
+  financial_forms:
+  - procurement
+  institutions_affected:
+  - uk_no10_cabinet_office
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Lists what contracting authorities must consider and allows a national statement of procurement priorities.
+  provenance:
+    sources:
+    - source_id: uk_auth_pa2023_text
+      location: ss. 12 and 13
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-public-charge-point-regulations-2023:payment-and-reliability
+  legislation_id: uk-public-charge-point-regulations-2023
+  section: regs. 5 and 7
+  heading: Payment and reliability
+  effect: establishes
+  instruments:
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dft
+  - uk_ozev
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: Requires contactless payment at new public charge points of 8 kilowatts or more, and sets a reliability standard
+    for rapid charge points.
+  provenance:
+    sources:
+    - source_id: uk_auth_pcp2023_text
+      location: regs. 5 and 7
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-steel-industry-act-2025:directions
+  legislation_id: uk-steel-industry-act-2025
+  section: s. 2
+  heading: Directions about plant
+  effect: establishes
+  instruments: []
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Lets the Secretary of State direct a steel company on the use of plant in England that is at risk of closing.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_13_text
+      location: s. 2
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. A law of 2026 will repeal this Act from a date set by regulations.
+- provision_id: uk-steel-industry-act-2025:taking-control
+  legislation_id: uk-steel-industry-act-2025
+  section: s. 3
+  heading: Taking control of plant
+  effect: establishes
+  instruments: []
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Lets the Secretary of State take control of the plant if the company does not follow a direction.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_13_text
+      location: s. 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: England
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. A law of 2026 will repeal this Act from a date set by regulations.
+- provision_id: uk-steel-industry-nationalisation-act-2026:financial-assistance
+  legislation_id: uk-steel-industry-nationalisation-act-2026
+  section: s. 58
+  heading: Funding
+  effect: establishes
+  instruments:
+  - public_equity
+  financial_forms:
+  - grant
+  - direct_loan
+  - loan_guarantee
+  - equity
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Lets the Secretary of State give financial assistance in connection with a transfer.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_27_text
+      location: s. 58
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The section sets no amount.
+- provision_id: uk-steel-industry-nationalisation-act-2026:repeal-of-2025-act
+  legislation_id: uk-steel-industry-nationalisation-act-2026
+  section: s. 60
+  heading: Repeal of the 2025 steel act
+  effect: repeals
+  instruments: []
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Will repeal the Steel Industry (Special Measures) Act 2025 once regulations start this section.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_27_text
+      location: s. 60
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The section has not started, so the 2025 Act is still in force.
+- provision_id: uk-steel-industry-nationalisation-act-2026:transfer-powers
+  legislation_id: uk-steel-industry-nationalisation-act-2026
+  section: ss. 2, 4 and 15
+  heading: Transfer to public ownership
+  effect: establishes
+  instruments:
+  - public_equity
+  financial_forms:
+  - equity
+  institutions_affected:
+  - uk_dbt
+  sectors_affected:
+  - advanced_manufacturing
+  techs_affected: []
+  effective_date: null
+  summary: Lets the Secretary of State move the shares or the property of a steel company into public ownership if this is
+    needed in the public interest.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_27_text
+      location: ss. 2, 4 and 15
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-subsidy-control-act-2022:principles
+  legislation_id: uk-subsidy-control-act-2022
+  section: s. 12
+  heading: Subsidy control principles
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: A public authority must consider the subsidy control principles before it gives a subsidy.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_23_text
+      location: s. 12
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-subsidy-control-act-2022:referral
+  legislation_id: uk-subsidy-control-act-2022
+  section: ss. 52 and 68
+  heading: Reports by the competition authority
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_cma
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: An authority must ask for a report before it gives a subsidy of particular interest. The Subsidy Advice Unit does
+    this work.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_23_text
+      location: ss. 52 and 68
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-subsidy-control-act-2022:review
+  legislation_id: uk-subsidy-control-act-2022
+  section: s. 70
+  heading: Review by a tribunal
+  effect: establishes
+  instruments:
+  - market_design_reform
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: An interested party can ask the Competition Appeal Tribunal to review a subsidy decision.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2022_23_text
+      location: s. 70
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-supply-act-2023-adjustments:supplementary
+  legislation_id: uk-supply-act-2023-adjustments
+  section: ss. 2 and 3
+  heading: Supplementary provision for 2022-23
+  effect: amends
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Gives effect to the Supplementary Estimates. It cuts the total for 2022-23 by £1,987,407,000.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_5_text
+      location: ss. 2 and 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Net total for the whole government. It includes non-cash items.
+- provision_id: uk-supply-act-2023-adjustments:vote-on-account
+  legislation_id: uk-supply-act-2023-adjustments
+  section: s. 1
+  heading: Advance for 2023-24
+  effect: appropriates
+  amount_gbp: 463741347000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2023-04-01'
+  summary: Authorises resources of up to £463,741,347,000 for 2023-24, before the Main Estimates are voted.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_5_text
+      location: s. 1
+    effective_date: '2023-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. The Main Estimates later include this advance, so the two amounts belong
+      to the same year.
+- provision_id: uk-supply-act-2023:main-authorisation
+  legislation_id: uk-supply-act-2023
+  section: s. 1
+  heading: Main authorisation for 2023-24
+  effect: appropriates
+  amount_gbp: 509887984000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2023-04-01'
+  summary: Raises the resources authorised for 2023-24 by £509,887,984,000. This comes on top of the advance voted earlier
+    in the year.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2023_31_text
+      location: s. 1
+    effective_date: '2023-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. It covers current and capital purposes and includes non-cash items.
+- provision_id: uk-supply-act-2024-adjustments:supplementary
+  legislation_id: uk-supply-act-2024-adjustments
+  section: ss. 2 and 3
+  heading: Supplementary provision for 2023-24
+  effect: appropriates
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Gives effect to the Supplementary Estimates. It raises the total for 2023-24 by £18,577,452,000.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_4_text
+      location: ss. 2 and 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Net total for the whole government. It includes non-cash items.
+- provision_id: uk-supply-act-2024-adjustments:vote-on-account
+  legislation_id: uk-supply-act-2024-adjustments
+  section: s. 1
+  heading: Advance for 2024-25
+  effect: appropriates
+  amount_gbp: 472512874000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2024-04-01'
+  summary: Authorises resources of up to £472,512,874,000 for 2024-25, before the Main Estimates are voted.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_4_text
+      location: s. 1
+    effective_date: '2024-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. The Main Estimates later include this advance, so the two amounts belong
+      to the same year.
+- provision_id: uk-supply-act-2024:main-authorisation
+  legislation_id: uk-supply-act-2024
+  section: s. 1
+  heading: Main authorisation for 2024-25
+  effect: appropriates
+  amount_gbp: 566935188000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2024-04-01'
+  summary: Raises the resources authorised for 2024-25 by £566,935,188,000. This comes on top of the advance voted earlier
+    in the year.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2024_23_text
+      location: s. 1
+    effective_date: '2024-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. It covers current and capital purposes and includes non-cash items.
+- provision_id: uk-supply-act-2025-adjustments:supplementary
+  legislation_id: uk-supply-act-2025-adjustments
+  section: ss. 2 and 3
+  heading: Supplementary provision for 2024-25
+  effect: appropriates
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Gives effect to the Supplementary Estimates. It raises the total for 2024-25 by £84,001,132,000.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_6_text
+      location: ss. 2 and 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Net total for the whole government. It includes non-cash items.
+- provision_id: uk-supply-act-2025-adjustments:vote-on-account
+  legislation_id: uk-supply-act-2025-adjustments
+  section: s. 1
+  heading: Advance for 2025-26
+  effect: appropriates
+  amount_gbp: 494571152000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2025-04-01'
+  summary: Authorises resources of up to £494,571,152,000 for 2025-26, before the Main Estimates are voted.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_6_text
+      location: s. 1
+    effective_date: '2025-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. The Main Estimates later include this advance, so the two amounts belong
+      to the same year.
+- provision_id: uk-supply-act-2025:main-authorisation
+  legislation_id: uk-supply-act-2025
+  section: s. 1
+  heading: Main authorisation for 2025-26
+  effect: appropriates
+  amount_gbp: 607769235000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2025-04-01'
+  summary: Raises the resources authorised for 2025-26 by £607,769,235,000. This comes on top of the advance voted earlier
+    in the year.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2025_19_text
+      location: s. 1
+    effective_date: '2025-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. It covers current and capital purposes and includes non-cash items.
+- provision_id: uk-supply-act-2026-adjustments:supplementary
+  legislation_id: uk-supply-act-2026-adjustments
+  section: ss. 2 and 3
+  heading: Supplementary provision for 2025-26
+  effect: appropriates
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Gives effect to the Supplementary Estimates. It raises the total for 2025-26 by £56,913,922,000.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_10_text
+      location: ss. 2 and 3
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Net total for the whole government. It includes non-cash items.
+- provision_id: uk-supply-act-2026-adjustments:vote-on-account
+  legislation_id: uk-supply-act-2026-adjustments
+  section: s. 1
+  heading: Advance for 2026-27
+  effect: appropriates
+  amount_gbp: 520458767000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2026-04-01'
+  summary: Authorises resources of up to £520,458,767,000 for 2026-27, before the Main Estimates are voted.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_10_text
+      location: s. 1
+    effective_date: '2026-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. The Main Estimates later include this advance, so the two amounts belong
+      to the same year.
+- provision_id: uk-supply-act-2026:main-authorisation
+  legislation_id: uk-supply-act-2026
+  section: s. 1
+  heading: Main authorisation for 2026-27
+  effect: appropriates
+  amount_gbp: 634484239000
+  fiscal_measure: appropriated
+  instruments: []
+  financial_forms:
+  - none
+  institutions_affected:
+  - uk_hmt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2026-04-01'
+  summary: Raises the resources authorised for 2026-27 by £634,484,239,000. This comes on top of the advance voted earlier
+    in the year.
+  provenance:
+    sources:
+    - source_id: uk_auth_saa2026_text
+      location: s. 1
+    effective_date: '2026-04-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Total for the whole government. It covers current and capital purposes and includes non-cash items.
+- provision_id: uk-sustainable-aviation-fuel-act-2026:contracts
+  legislation_id: uk-sustainable-aviation-fuel-act-2026
+  section: s. 1
+  heading: Revenue certainty contracts
+  effect: establishes
+  instruments:
+  - price_floor_cfd
+  financial_forms:
+  - capacity_contract
+  institutions_affected:
+  - uk_dft
+  sectors_affected: []
+  techs_affected: []
+  effective_date: '2026-05-05'
+  summary: Lets the Secretary of State direct a contract body to offer contracts to makers of sustainable aviation fuel.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_9_text
+      location: s. 1
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-sustainable-aviation-fuel-act-2026:supplier-levy
+  legislation_id: uk-sustainable-aviation-fuel-act-2026
+  section: s. 6
+  heading: Levy on fuel suppliers
+  effect: establishes
+  instruments: []
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dft
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Allows regulations that make aviation fuel suppliers pay a levy to meet the cost of the contracts.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_9_text
+      location: s. 6
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase. The money comes from fuel suppliers, not from a departmental budget.
+- provision_id: uk-taxation-cross-border-trade-act-2018:trade-remedies
+  legislation_id: uk-taxation-cross-border-trade-act-2018
+  section: s. 13
+  heading: Dumping, foreign subsidies and rises in imports
+  effect: establishes
+  instruments:
+  - trade_remedy
+  financial_forms:
+  - trade_measure
+  institutions_affected:
+  - uk_tra
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Gives the Trade Remedies Authority functions on import duty in cases of dumping, foreign subsidies and rises in
+    imports.
+  provenance:
+    sources:
+    - source_id: uk_auth_tctb2018_text
+      location: s. 13
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-taxation-energy-vehicles-act-2026:generator-levy-rate
+  legislation_id: uk-taxation-energy-vehicles-act-2026
+  section: s. 1
+  heading: Higher generator levy
+  effect: amends
+  instruments: []
+  financial_forms:
+  - tax_other
+  institutions_affected:
+  - uk_hmrc
+  - uk_hmt
+  sectors_affected:
+  - wind
+  - solar
+  - nuclear
+  techs_affected:
+  - Wind
+  - Solar
+  - Nuclear
+  effective_date: '2026-07-01'
+  summary: Raises the electricity generator levy from 45% to 55% from 1 July 2026.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2026_26_text
+      location: s. 1
+    effective_date: '2026-07-01'
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-trade-act-2021:trade-remedies-authority
+  legislation_id: uk-trade-act-2021
+  section: s. 6
+  heading: Trade Remedies Authority
+  effect: establishes
+  instruments:
+  - trade_remedy
+  financial_forms:
+  - trade_measure
+  institutions_affected:
+  - uk_tra
+  - uk_dbt
+  sectors_affected: []
+  techs_affected: []
+  effective_date: null
+  summary: Creates the Trade Remedies Authority as a body corporate. Schedules set out how it works.
+  provenance:
+    sources:
+    - source_id: uk_ukpga_2021_10_text
+      location: s. 6
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.
+- provision_id: uk-vehicle-emissions-trading-order-2023:schemes
+  legislation_id: uk-vehicle-emissions-trading-order-2023
+  section: art. 4
+  heading: Vehicle trading schemes
+  effect: establishes
+  instruments:
+  - demand_mandate
+  - performance_standard
+  financial_forms:
+  - regulatory
+  institutions_affected:
+  - uk_dft
+  - uk_vca
+  - uk_ozev
+  sectors_affected:
+  - evs
+  techs_affected:
+  - Electric Vehicles
+  effective_date: null
+  summary: Sets up four trading schemes that limit the sale of new cars and vans that are not zero emission, and their carbon
+    dioxide emissions.
+  provenance:
+    sources:
+    - source_id: uk_auth_veto2023_text
+      location: art. 4
+    effective_date: null
+    date_accessed: '2026-12-27'
+    geography: United Kingdom (UK-wide)
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: Short paraphrase.

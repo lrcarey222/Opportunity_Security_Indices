@@ -1,0 +1,31 @@
+product,economy,value,unit,year,published_total
+polysilicon,China,10.44980,USD/kg,2025,
+wafer,China,0.03407,USD/W,2025,
+pv-cell,China,0.04028,USD/W,2025,
+module-assembly,China,0.08396,USD/W,2025,
+module-chain,China,0.18025,USD/W,2025,
+polysilicon,Viet Nam,11.13233,USD/kg,2025,
+wafer,Viet Nam,0.03313,USD/W,2025,
+pv-cell,Viet Nam,0.04017,USD/W,2025,
+module-assembly,Viet Nam,0.08329,USD/W,2025,
+module-chain,Viet Nam,0.17996,USD/W,2025,0.18
+polysilicon,India,12.66098,USD/kg,2025,
+wafer,India,0.03704,USD/W,2025,
+pv-cell,India,0.04291,USD/W,2025,
+module-assembly,India,0.08474,USD/W,2025,
+module-chain,India,0.19127,USD/W,2025,0.191
+polysilicon,Australia,14.76498,USD/kg,2025,
+wafer,Australia,0.05506,USD/W,2025,
+pv-cell,Australia,0.06397,USD/W,2025,
+module-assembly,Australia,0.10634,USD/W,2025,
+module-chain,Australia,0.25638,USD/W,2025,0.256
+polysilicon,Germany,19.22493,USD/kg,2025,
+wafer,Germany,0.06502,USD/W,2025,
+pv-cell,Germany,0.06975,USD/W,2025,
+module-assembly,Germany,0.10850,USD/W,2025,
+module-chain,Germany,0.28364,USD/W,2025,0.284
+polysilicon,United States,14.93044,USD/kg,2025,
+wafer,United States,0.05589,USD/W,2025,
+pv-cell,United States,0.06597,USD/W,2025,
+module-assembly,United States,0.10839,USD/W,2025,
+module-chain,United States,0.26160,USD/W,2025,

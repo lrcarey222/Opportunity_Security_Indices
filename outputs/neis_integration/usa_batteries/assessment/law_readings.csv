@@ -1,30 +1,30 @@
 "case","label","reading","portfolio","portfolio_label","status","cells_kept","shortfall","fiscal_pv","us_plants","odds_low","odds_high"
 "central","PAM central",,"no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
-"central","PAM central",,"half_cover","Half of cell demand, least cost","optimal",0.5,0,3147.61752091417,2.6999172527121,0.128964008790327,0.216554587176731
-"central","PAM central",,"existing_law_label","Existing powers, today's money","optimal",0.386940230858213,0,515.974067718094,0,0.107913973266073,0.181207657473099
-"central","PAM central",,"existing_law_funded","Existing powers, $500m a year","optimal",0.539385393884881,0,4463.91158514095,2.6999172527121,0.124408344060719,0.208904777713691
+"central","PAM central",,"half_cover","Half of cell demand, least cost","optimal",0.5,0,3305.32970714101,2.6999172527121,0.13542578365203,0.227405110518326
+"central","PAM central",,"existing_law_label","Existing powers, today's money","optimal",0.386940230858213,0,546.870050501162,0,0.114375748127795,0.192058180814725
+"central","PAM central",,"existing_law_funded","Existing powers, $500m a year","optimal",0.539385393884883,0,4655.54390583764,2.6999172527121,0.12974909941209,0.217872900534752
 "law_stockpile","Powers reach the stockpile only","stockpile_only","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
 "law_stockpile","Powers reach the stockpile only","stockpile_only","existing_law_label","Existing powers, today's money","optimal",0.25199760851521,0,0,0,,
 "law_stockpile","Powers reach the stockpile only","stockpile_only","existing_law_funded","Existing powers, $500m a year","optimal",0.25199760851521,0,0,0,,
 "law_us","Powers reach US material plants","us_materials","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
-"law_us","Powers reach US material plants","us_materials","half_cover","Half of cell demand, least cost","optimal",0.5,0,4890.59514960345,5.40065479248079,0.200377190580706,0.336470618375293
+"law_us","Powers reach US material plants","us_materials","half_cover","Half of cell demand, least cost","optimal",0.5,0,5048.30733583076,5.40065479248079,0.206838965442428,0.347321141716921
 "law_us","Powers reach US material plants","us_materials","existing_law_label","Existing powers, today's money","optimal",0.25199760851521,0,0,0,,
-"law_us","Powers reach US material plants","us_materials","existing_law_funded","Existing powers, $500m a year","optimal",0.446327615073597,0,3425.16053495025,3.60076767472676,0.229576638466777,0.385501929064752
+"law_us","Powers reach US material plants","us_materials","existing_law_funded","Existing powers, $500m a year","optimal",0.446327615073597,0,3521.56675637556,3.60076767472676,0.2360384133285,0.396352452406379
 "law_us_allied","Powers also reach allied purchases","us_and_allied","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
-"law_us_allied","Powers also reach allied purchases","us_and_allied","half_cover","Half of cell demand, least cost","optimal",0.5,0,3097.89474018123,2.70053577896891,0.12692676980277,0.213133683530289
-"law_us_allied","Powers also reach allied purchases","us_and_allied","existing_law_label","Existing powers, today's money","optimal",0.386940230858212,0,586.328104902008,0,0.122628247030648,0.205915663300318
-"law_us_allied","Powers also reach allied purchases","us_and_allied","existing_law_funded","Existing powers, $500m a year","optimal",0.528505477258817,0,3240.13160407764,2.70053577896891,0.110037290064485,0.184773101793872
+"law_us_allied","Powers also reach allied purchases","us_and_allied","half_cover","Half of cell demand, least cost","optimal",0.5,0,3255.60692640853,2.70053577896891,0.133388544664492,0.223984206871915
+"law_us_allied","Powers also reach allied purchases","us_and_allied","existing_law_label","Existing powers, today's money","optimal",0.386940230858213,0,621.10180571796,0,0.129901031565752,0.218128022914429
+"law_us_allied","Powers also reach allied purchases","us_and_allied","existing_law_funded","Existing powers, $500m a year","optimal",0.528505477258817,0,3430.40347758712,2.70053577896891,0.116499065046133,0.195623625336876
 "law_us_cells","Powers also reach US cell plants","us_and_cells","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
 "law_us_cells","Powers also reach US cell plants","us_and_cells","existing_law_label","Existing powers, today's money","optimal",0.25199760851521,0,0,0,,
-"law_us_cells","Powers also reach US cell plants","us_and_cells","existing_law_funded","Existing powers, $500m a year","optimal",0.446327615073597,0,3425.16053495025,3.60076767472676,0.229576638466777,0.385501929064752
+"law_us_cells","Powers also reach US cell plants","us_and_cells","existing_law_funded","Existing powers, $500m a year","optimal",0.446327615073597,0,3521.56675637556,3.60076767472676,0.2360384133285,0.396352452406379
 "law_all","Powers reach every use the statute lists","all_listed","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
-"law_all","Powers reach every use the statute lists","all_listed","half_cover","Half of cell demand, least cost","optimal",0.5,0,3097.89474018123,2.70053577896891,0.12692676980277,0.213133683530289
-"law_all","Powers reach every use the statute lists","all_listed","existing_law_label","Existing powers, today's money","optimal",0.386940230858213,0,586.328104902009,0,0.122628247030648,0.205915663300318
+"law_all","Powers reach every use the statute lists","all_listed","half_cover","Half of cell demand, least cost","optimal",0.5,0,3255.60692640853,2.70053577896891,0.133388544664492,0.223984206871915
+"law_all","Powers reach every use the statute lists","all_listed","existing_law_label","Existing powers, today's money","optimal",0.386940230858213,0,621.10180571796,0,0.129901031565752,0.218128022914429
 "law_all","Powers reach every use the statute lists","all_listed","existing_law_lapse","Existing powers, today's money, nothing appropriated after 2029","optimal",0.25199760851521,0,0,0,,
-"law_all","Powers reach every use the statute lists","all_listed","existing_law_funded","Existing powers, $500m a year","optimal",0.528505477258817,0,3240.13160323813,2.70053577896891,0.11003729041619,0.18477310238445
+"law_all","Powers reach every use the statute lists","all_listed","existing_law_funded","Existing powers, $500m a year","optimal",0.528505477258817,0,3430.40347255887,2.70053577896891,0.116499065277913,0.195623625726078
 "law_us_longer","US material plants, 15-year contracts","us_longer_contracts","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
-"law_us_longer","US material plants, 15-year contracts","us_longer_contracts","existing_law_funded","Existing powers, $500m a year","optimal",0.494861163120031,0,4927.29099577309,4.50005265992232,0.209684705749714,0.352099669642944
+"law_us_longer","US material plants, 15-year contracts","us_longer_contracts","existing_law_funded","Existing powers, $500m a year","optimal",0.494861163120031,0,5096.07769449624,4.50005265992232,0.216867555166684,0.364161011445473
 "law_us_loan","US material plants, 70% federal loan","us_bigger_loan","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
-"law_us_loan","US material plants, 70% federal loan","us_bigger_loan","existing_law_funded","Existing powers, $500m a year","optimal",0.462891798953537,0,3664.67996500802,4.49981964511802,0.205333442905802,0.344793089010879
+"law_us_loan","US material plants, 70% federal loan","us_bigger_loan","existing_law_funded","Existing powers, $500m a year","optimal",0.462891798953538,0,3780.00621941174,4.49981964511802,0.211795217767525,0.355643612352507
 "law_us_2029","US material plants, nothing signed after 2029","us_money_ends","no_new_money","No new money","optimal",0.25199760851521,0,0,0,,
-"law_us_2029","US material plants, nothing signed after 2029","us_money_ends","existing_law_funded","Existing powers, $500m a year","optimal",0.397744579192363,0,3029.99150699064,2.70056591034838,0.478549911979006,0.803574420523503
+"law_us_2029","US material plants, nothing signed after 2029","us_money_ends","existing_law_funded","Existing powers, $500m a year","optimal",0.397744579192363,0,3076.03994378255,2.70056591034838,0.485822696514111,0.815786780137615

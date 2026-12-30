@@ -9,6 +9,7 @@
 #   credit45x  every plant got about 3.5 years of 45X (cells, electrode materials; 4.5 lithium) whatever year it opened
 #   scoring    45X was charged in full for supported plants, including the part unsupported plants would have claimed anyway
 #   precursor  partner precursor counted twice: inside partner cathode, and as supply for US cathode plants (PAM's named case precursor_twice)
+#   stockpile  90% of a stockpile's price came back on the day of purchase (PAM's named case stockpile_undiscounted)
 # Tested on their own, because they cannot move the central cost of a coverage floor:
 #   timing     cutoff protection counted from 2031 (EVVALUE_EXPECTED scenario only)
 #   market     plants the market builds under a better 45X were not added (only when the credit is changed, --override)
@@ -84,9 +85,10 @@ old_packages <- function(path, file) {
   new <- readLines(file, warn = FALSE); old <- git_file(path); i <- block(new); j <- block(old)
   writeLines(c(new[seq_len(i[1] - 1)], old[j[1]:j[2]], new[-seq_len(i[2])]), file, useBytes = TRUE)
 }
-ds_name <- function(st) paste0("pilot_battery_chain", if (st$precursor) "_precursor_twice" else "")   # scripts/61 adds the case to the name
+old_case <- function(st) if (st$precursor && st$stockpile) "before_2026_12_23" else if (st$precursor) "precursor_twice" else if (st$stockpile) "stockpile_undiscounted" else ""
+ds_name <- function(st) paste0("pilot_battery_chain", if (nzchar(old_case(st))) paste0("_", old_case(st)) else "")   # scripts/61 adds the case to the name
 build_state <- function(root, st, args = character(0)) {
-  copy_tree(root); if (st$precursor) args <- c(args, "--case=precursor_twice")
+  copy_tree(root); if (nzchar(old_case(st))) args <- c(args, paste0("--case=", old_case(st)))
   if (st$contract) append_text(file.path(root, "R/portfolio/pm_econ.R"), pieces$cashflows)
   if (st$credit45x) for (f in c("battery_chain.yml", "graphite_plants.yml")) { writeLines(pieces[[f]], file.path(root, "config/portfolio/pilot_us", f), useBytes = TRUE) }
   if (st$scoring) {
@@ -119,7 +121,7 @@ pieces <- local({
   p
 })
 
-FAC <- c("learning", "contract", "credit45x", "scoring", "precursor"); NF <- length(FAC)
+FAC <- c("learning", "contract", "credit45x", "scoring", "precursor", "stockpile"); NF <- length(FAC)
 grid <- expand.grid(rep(list(c(FALSE, TRUE)), NF)); names(grid) <- FAC
 key <- function(st) if (any(unlist(st))) paste(FAC[unlist(st)], collapse = "+") else "corrected"
 scen <- c("CELLS50_2035", "CELLS80_2035", "B500_2035")
@@ -159,7 +161,7 @@ fa <- d[d$kind == "factorial" & !bad, setdiff(names(d), c("kind", "old_rule"))];
 w(d[d$kind == "timing" & !bad, c("state", "old_rule", "scenario", "status", "fiscal_pv", "coverage_min", "selected")], "timing.csv")
 w(d[d$kind == "market" & !bad, c("state", "old_rule", "scenario", "status", "fiscal_pv", "coverage_min", "credit_change_pv", "selected")], "market.csv")
 
-# Shapley share of each correction: average effect of fixing it over every order in which the five could have been fixed
+# Shapley share of each correction: average effect of fixing it over every order in which they could have been fixed
 if (nrow(fa) == 2^NF * length(scen)) {
   att <- do.call(rbind, lapply(scen, function(s) {
     x <- fa[fa$scenario == s, ]; metric <- if (s == "B500_2035") "coverage_min" else "fiscal_pv"

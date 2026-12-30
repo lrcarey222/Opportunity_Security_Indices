@@ -122,7 +122,7 @@ export function CellArchitecture({ cell, records, policyHref }: { cell: CellResu
       )}
 
       {cell.coverage.length > 0 && (
-        <Section title="Constraint need vs coverage" note="Need weights sum to 1. Coverage combines complementary mechanisms; policies sharing a mechanism count once (the strongest).">
+        <Section title="Constraint need vs coverage" note="Need weights sum to 1. A constraint's coverage is its best single policy; several policies on the same constraint do not add up.">
           <div className="overflow-x-auto">
             <table className="data-table w-full text-sm" data-testid="coverage-table">
               <thead>

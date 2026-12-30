@@ -26,6 +26,7 @@ Spot checks of module observations against independently published figures, made
 | 20 | `iea_critical_minerals` | Lithium refining CHN and total; battery-grade graphite US and total; cobalt mining COD and total (kt, 2025) | 235 of 319; 13.1 of 2,266; 210 of 320 | Read from the workbook by an independent reviewer | pass |
 | 21 | `census_trade_hs` | US imports of HS 850760, 2013 and 2025; sum of partner rows vs the world row for every battery-chain code and year | $1.67bn, $19.73bn; difference 0 | Recomputed from observations; identity | pass |
 | 22 | Battery extension | Observation counts of every pre-existing Census indicator after the industry filter was widened | identical | `qa/coverage.csv` at the previous commit | pass: the extension only adds rows |
+| 23 | `uspto_patentsview` panels (Output L) | A1, B1 and B2 first stage recomputed with separate code by independent reviewers; the hardware-only A1 ratios recomputed again after the corrections | batteries 1.77, 0.91; defense 1.66, 0.98; B1 0.54 | Reviewers' own SQL and models | pass. A3 and B3 were read, not re-estimated |
 
 ## 2026-12-21: Census country concordance
 

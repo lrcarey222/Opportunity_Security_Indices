@@ -93,7 +93,7 @@ Tags: [S] sourced, [D] derived, [J] judgement.
    - The BIS connected-vehicle rule bars China/Russia-nexus OEMs from MY2027, even for US-built vehicles.
    - The trade lever that matters for vehicles is §232 on **partners**: 15% all-in for Japan, the EU and Korea; USMCA content is exempt. The trade module has no partner duty today.
 5. **Valuing a lost vehicle.**
-   - Gross value added, assembly plus domestic parts, is about $19k per vehicle [D: FRED NAICS 3361-3363 $190.9bn (2024) / 9.92M; an upper bound].
+   - US value added is about $19,100 per electric car, range $10,000–21,000: assembler, parts makers and all other US suppliers. The low end counts only the assembler and parts makers. Source and method: [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md). *Before 2026-12-23 this used the same figure as an upper bound, from industry value added divided by vehicles built.*
    - Social-loss share [J]: about 0.6 in year 1 and 0.3 in year 3, as lines convert to ICE or hybrid.
    - About 65% of buyers of a lost BEV buy ICE or a hybrid instead [J]. The emissions are already counted by the deployment module; do not count them twice.
    - Tax losses, layoffs and multipliers are transfers or secondary effects, so they are left out of national cost.

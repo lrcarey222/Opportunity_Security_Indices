@@ -1,0 +1,5 @@
+"committee_id","committee","chamber","bases","instruments","authorities","programs"
+"uk_hc_business_trade","Business, Innovation, Science and Trade Committee","House of Commons","inferred","capital_grant","uk_science_technology_act_1965","UK-NUCLEAR-FUEL"
+"uk_hc_energy_security","Energy Security and Net Zero Committee","House of Commons","inferred","capital_grant; concessional_loan; foak_commercial_support; market_design_reform; public_equity","uk_energy_act_2023_system; uk_nuclear_energy_financing_act_2022; uk_nuclear_installations_act_1965; uk_science_technology_act_1965","UK-NUCLEAR-FUEL; UK-SIZEWELL-RAB; UK-SMR-PROGRAMME"
+"uk_hc_science_innovation","Science and Technology Committee (Commons)","House of Commons","inferred","capital_grant","uk_science_technology_act_1965","UK-NUCLEAR-FUEL"
+"uk_hc_treasury","Treasury Committee","House of Commons","inferred","concessional_loan; foak_commercial_support; market_design_reform; public_equity","uk_infrastructure_bank_act_2023","UK-SIZEWELL-RAB; UK-SMR-PROGRAMME"

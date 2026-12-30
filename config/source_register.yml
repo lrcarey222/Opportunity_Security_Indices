@@ -57,6 +57,63 @@ sources:
       - data/reference/iea_etp2026_electrolyser_shares.csv
     status: integrated
 
+  - source_id: cost_evidence_table
+    name: Cost evidence table, published production costs against China for batteries, graphite and solar
+    publisher: This project (NEIS, RMI), compiled from the eight studies listed in config/cost_evidence.yml (IEA, Stanford, TU Munich, Stanford and SLAC, NLR, Fraunhofer ISE, IRENA)
+    licence: Per source, in config/cost_evidence.yml (reuse open or cite_only)
+    redistribution: cite_only
+    retrieved: "2026-12-24"
+    published: 2024 to 2026, by source
+    coverage: 10 products; United States, Europe, Korea, India, Southeast Asia and Australia against China; cost years 2023 to 2025
+    units: Each source's own units; gaps in percent above China within one source
+    frequency: By hand, when a source publishes a new edition
+    limitations: Test page only (/lab/cost-evidence); feeds no score or choice. Sources differ in what they count, and several disagree by more than 50 points. Not yet reviewed by an expert.
+    consumers:
+      - script:cost_evidence/02_export_cost_evidence.R
+    location:
+      - data/reference/cost_evidence/cost_evidence.csv
+    status: integrated
+
+  - source_id: cost_model_inputs
+    name: Cost model inputs, China's cost shares by product and wages, energy prices, financing and plant costs in 14 economies
+    publisher: This project (NEIS, RMI), compiled from the sources listed in config/cost_model.yml (statistical offices, tariffs, the IEA, APVI, Damodaran, UN Comtrade, Chinese company filings)
+    licence: Per source, in config/cost_model.yml (reuse open or cite_only)
+    redistribution: cite_only
+    retrieved: "2026-12-27"
+    published: 2020 to 2026, by source
+    coverage: 17 products; China and 14 economies; mostly 2024 and 2025
+    units: Shares of China's cost; USD per hour and per MWh; ratios to China
+    frequency: By hand
+    limitations: Test page only (/lab/cost-evidence); feeds no score or choice. The model built on these inputs is not good enough to use yet (docs/cost-model.md), so no modelled cost is shown in the Explorer or on the test page. The IEA plant costs list Wood Mackenzie and BNEF among their inputs; only ratios of the IEA's own published averages are used.
+    consumers:
+      - script:cost_model/02_test_model.R
+      - script:cost_model/03_sensitivity.R
+      - script:cost_model/04_export_cost_model.R
+    location:
+      - data/reference/cost_model/iea_cost_shares.csv
+      - data/reference/cost_model/company_cost_shares.csv
+      - data/reference/cost_model/locations.csv
+      - data/reference/cost_model/parameters.csv
+      - data/reference/cost_model/secondary_checks.csv
+    status: integrated
+
+  - source_id: irena_solar_cost_tool
+    name: Solar PV Supply Chain Cost Tool, workbook v1 (six-country recalculation)
+    publisher: International Renewable Energy Agency (IRENA)
+    url: https://www.cleanenergyministerial.org/resource/solar-pv-supply-chain-cost-tool/
+    licence: Report free to use, share and reproduce with acknowledgement of IRENA; the workbook states no terms of its own
+    redistribution: cite_only
+    retrieved: "2026-12-23"
+    published: February 2026
+    coverage: China, Viet Nam, India, Australia, Germany, United States; polysilicon, wafer, cell and module, 2025
+    units: USD/kg (polysilicon), USD/W (other steps)
+    limitations: The workbook is not committed. Costs are recalculated at one plant scale for every country and reproduce the four totals in the report's Table 10; the China and United States results are not tabulated by IRENA.
+    consumers:
+      - script:cost_evidence/01_recalculate_irena_solar.py
+    location:
+      - data/reference/cost_evidence/irena_solar_recalculated.csv
+    status: integrated
+
   - source_id: institutional_atlas
     name: US Institutional Atlas (Handbook Part III), registries of US institutions, programmes, authorities and congressional jurisdictions
     publisher: This project (NEIS, RMI), compiled from public US government sources (Congress.gov, govinfo, agency and statute pages)
@@ -254,6 +311,7 @@ sources:
       (use/make before and after redefinitions, direct requirements CxI, total requirements
       CxC/IxC/IxI, import matrix, SUT use and supply).
     consumers:
+      - script:68_build_io_multipliers.R
       - script:capability_space/fetch_bea_io_mne.R
       - script:66_build_capability_space.R
       - script:67_capability_space_diagnostics.R
@@ -309,6 +367,7 @@ sources:
       nothing is spliced. The motor-vehicle line maps across editions only partially:
       see data/capability_space/concordances/bea_industry_sic_naics_motor_vehicles.csv.'
     consumers:
+      - script:68_build_io_multipliers.R
       - script:capability_space/fetch_bea_industry.R
       - script:66_build_capability_space.R
       - script:67_capability_space_diagnostics.R
@@ -817,8 +876,25 @@ sources:
       - script:capability_space/fetch_commuting_zones.R
       - script:capability_space/diag_anchor_regions.R
       - script:capability_space/diag_anchor_events.R
+      - script:82_portfolio_macro_scenarios.R
     location:
       - data/raw/capability_space/usda_ers_commuting_zones
+      - data/raw/labour/2020-commuting-zones.csv
+    status: integrated
+
+  - source_id: usda_ers_county_unemployment
+    name: USDA ERS county-level unemployment and median household income, 2000-2023
+    publisher: USDA Economic Research Service (from BLS Local Area Unemployment Statistics)
+    url: https://www.ers.usda.gov/data-products/county-level-data-sets/county-level-data-sets-download-data
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-22'
+    coverage: Labour force, employed, unemployed and unemployment rate for US counties, 2000-2023; 3,212 of the 3,222 counties in the commuting-zone file.
+    limitations: Unemployment, not the employment rate that Bartik uses to define distress; 2023 is the latest year.
+    consumers:
+      - script:82_portfolio_macro_scenarios.R
+    location:
+      - data/raw/labour/ers_unemployment_2000_23.csv
     status: integrated
 
   - source_id: oecd_stan
@@ -968,6 +1044,40 @@ sources:
       - script:66_build_capability_space.R
     location:
       - data/capability_space/curated/us_battery_chain_facilities.csv
+    status: integrated
+
+  - source_id: census_cps_asec
+    name: Current Population Survey, Annual Social and Economic Supplement, person records
+    publisher: U.S. Census Bureau and U.S. Bureau of Labor Statistics
+    url: https://api.census.gov/data/2026/cps/asec/mar
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-28'
+    coverage: USA, survey years 1992-1993 and 1995-2026; employed people who worked last calendar year (industry last year
+      and now). The main analysis uses 2003-2026.
+    limitations: Small samples (489 auto leavers with clean records); batteries and robotics cannot be separated; some
+      imputed industry values are not marked from 2003. Microdata stay git-ignored.
+    consumers:
+      - script:capability_space/fetch_cps_asec.R
+      - script:capability_space/diag_spillover_workers.R
+    location:
+      - data/raw/capability_space/census_cps_asec
+    status: integrated
+
+  - source_id: bls_tfp_detail
+    name: BLS Total Factor Productivity for Detailed Industries, 4-digit manufacturing, with the BEA R&D price index
+    publisher: U.S. Bureau of Labor Statistics; U.S. Bureau of Economic Analysis
+    url: https://api.bls.gov/publicAPI/v2/timeseries/data/
+    licence: Public domain (US Government work)
+    redistribution: open
+    retrieved: '2026-12-28'
+    coverage: USA, annual 1987-2023, 4-digit NAICS manufacturing; R&D price indexes to 2025.
+    limitations: One national R&D series per source industry, so spillover tests built on it have very little power.
+    consumers:
+      - script:capability_space/fetch_bls_tfp_detail.R
+      - script:capability_space/diag_spillover_tfp.R
+    location:
+      - data/raw/capability_space/bls_tfp_detail
     status: integrated
 
   # --- Staged only on unmerged branches ----------------------------------------------------
