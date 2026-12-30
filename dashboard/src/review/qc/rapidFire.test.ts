@@ -12,7 +12,7 @@ import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
 import { bareAcronymsInText } from '../../components/testing/acronyms.ts';
 import { AVOID_RE } from '../../content/vocabulary.ts';
-import { validateRapidFireFile } from '../manifest.ts';
+import { validateRapidFireFile } from './rapidFireValidate.ts';
 import type { CaseDefinition, RapidFireFile, RapidFireStatement } from '../model.ts';
 import { checkRapidFireFile, memoryReviewSource, ReviewStore } from '../data/store.ts';
 import { HAVE_REAL, loadReal, mkAibDoc, mkDecoded, mkNode, mkPosture, triageTrace } from './__tests__/fixtures.ts';

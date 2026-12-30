@@ -2,7 +2,7 @@
   "schema": "neis-integration-links/0.2.0",
   "contract_version": "0.2.0",
   "status": "draft",
-  "inputs_id": "ni-f3287a285ecd",
+  "inputs_id": "ni-f0db4961ec67",
   "inputs": [
     {
       "id": "aib_brief",
@@ -16,7 +16,7 @@
       "module": "aib",
       "path": "dashboard/public/data/posture/manifest.json",
       "vintage": "2026-12-23T17:53:57Z",
-      "md5": "md5:d71472923ca27a268e383c377ba4eed6"
+      "md5": "md5:a8087240dfef2def5fe8ea64e853935a"
     },
     {
       "id": "aib_partners",
@@ -29,14 +29,14 @@
       "id": "cap_mapping",
       "module": "capability",
       "path": "data/capability_space/mappings/extension_battery_supply_chain.yml",
-      "vintage": "2026-12-23T20:45:54-05:00",
+      "vintage": "2026-12-23T06:57:52-05:00",
       "md5": "md5:3724a3ada84cbf821ae16dfbad2a4869"
     },
     {
       "id": "cap_pilot",
       "module": "capability",
       "path": "data/capability_space/mappings/pilot_activities.yml",
-      "vintage": "2026-12-23T20:45:54-05:00",
+      "vintage": "2026-12-23T06:57:52-05:00",
       "md5": "md5:3dd0bc5c6209f35eed3cce8e1c7228fe"
     },
     {

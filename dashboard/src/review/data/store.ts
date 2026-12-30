@@ -14,6 +14,7 @@
 
 import { CASES_SCHEMA, REVIEW_MANIFEST_SCHEMA, type AssignmentRules, type Campaign, type CampaignStatus, type CasesFile, type FrameworkScenario, type MethodCard, type RapidFireFile, type ReviewType, type Submission } from '../model.ts';
 import type { ReleaseStamps } from '../release.ts';
+import { FLAGS_FILE, FLAGS_SCHEMA, type FlagsDoc } from '../flags.ts';
 
 export const REVIEW_DATA_DIR = 'data/review/';
 export const REVIEW_MANIFEST_FILE = 'manifest.json';
@@ -171,7 +172,7 @@ export function checkCasesFile(x: unknown): string[] {
 
 /**
  * Problems with the rapid-fire file (empty when usable): the shape the rapid-fire page reads. The full check (lengths,
- * wording, hashes, assertions, case subjects) is review/manifest.ts validateRapidFireFile, run by the build.
+ * wording, hashes, assertions, case subjects) is review/qc/rapidFireValidate.ts validateRapidFireFile, run by the build.
  */
 export function checkRapidFireFile(x: unknown): string[] {
   const e: string[] = [];
@@ -307,6 +308,11 @@ export class ReviewStore {
 
   qcSummary(): Promise<unknown> {
     return this.load('qc_summary.json', 'The QC summary', (x) => (isObj(x) ? [] : ['not an object']));
+  }
+
+  /** NEIS Intelligence's review flags (review/flags.ts); a release built before flags existed has none. */
+  intelligenceFlags(): Promise<FlagsDoc> {
+    return this.load(FLAGS_FILE, 'The intelligence flags', (x) => (isObj(x) && x.schema === FLAGS_SCHEMA && Array.isArray(x.flags) ? [] : ['an aib-intelligence-flags document required']));
   }
 
   /** The rapid-fire statements (/review/rapid; step 2 of the journey but never a gate, so a missing file is a NETWORK error the page can explain and step past). */

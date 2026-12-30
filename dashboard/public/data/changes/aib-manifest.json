@@ -1,0 +1,8 @@
+{
+  "schema": "osi-aib-changes",
+  "schema_version": 1,
+  "created": "2026-12-15T14:49:56Z",
+  "changes": "aib-changes.7c61388b.json",
+  "latest": "2026-12-15-82f3bb30",
+  "latest_doc": "compacts.82f3bb30.json"
+}
