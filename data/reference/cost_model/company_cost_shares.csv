@@ -1,0 +1,26 @@
+product,component,share,year,tag,source,locator,note
+precursor,materials,0.829,2025,S,cngr_2025,"Annual report 2025, PDF pp. 26-27","The whole precursor segment, which also makes cobalt oxide and iron phosphate."
+precursor,energy,0.027,2019,J,cngr_2020,"Listing prospectus, PDF p. 207",Electricity only: use and price in 2019 over the 2025 cost of nickel precursor.
+precursor,labour,0.023,2025,S,cngr_2025,"Annual report 2025, PDF pp. 26-27",The whole segment.
+precursor,other,0.079,2025,D,cngr_2025,"Annual report 2025, PDF pp. 26-27","What is left over: steam, consumables, repairs and waste treatment. Steam alone may be about 6 points."
+precursor,capex,0.042,2025,J,cngr_2025,"Annual report 2025, PDF pp. 26-27","Book depreciation, with no return on capital. Estimated for the segment."
+lfp-cathode,materials,0.753,2025,S,yuneng_ar_2025,"Annual report 2025, PDF p. 21",Iron phosphate and lithium together.
+lfp-cathode,energy,0.108,2025,S,yuneng_2025,"Offering document, PDF p. 34",Electricity 6.8% and gas 4.0%.
+lfp-cathode,labour,0.022,2021,J,yuneng_2023,"Listing prospectus, PDF p. 299","From the 2023 listing prospectus, for 2021."
+lfp-cathode,other,0.049,2025,D,yuneng_ar_2025,"Annual report 2025, PDF p. 21",What is left over.
+lfp-cathode,capex,0.068,2025,S,yuneng_ar_2025,"Annual report 2025, PDF pp. 20 and 165","Book depreciation, with no return on capital."
+lithium-hydroxide,materials,0.577,2025,S,chengxin_2025,"Annual report 2025, PDF p. 26, lithium products","All lithium products, including the company's own mine and an Indonesian plant. A second producer, Yahua, reports materials at 89% in the same year, so the split moves a lot with the ore price."
+lithium-hydroxide,energy,0.137,2025,S,chengxin_2025,"Annual report 2025, PDF p. 26, lithium products","All lithium products, including the company's own mine and an Indonesian plant. A second producer, Yahua, reports materials at 89% in the same year, so the split moves a lot with the ore price."
+lithium-hydroxide,labour,0.061,2025,S,chengxin_2025,"Annual report 2025, PDF p. 26, lithium products","All lithium products, including the company's own mine and an Indonesian plant. A second producer, Yahua, reports materials at 89% in the same year, so the split moves a lot with the ore price."
+lithium-hydroxide,other,0.113,2025,S,chengxin_2025,"Annual report 2025, PDF p. 26, lithium products",The filing's manufacturing cost line.
+lithium-hydroxide,capex,0.112,2025,S,chengxin_2025,"Annual report 2025, PDF p. 26, lithium products","Book depreciation, with no return on capital."
+ndfeb-magnets,materials,0.787,2025,S,sanhuan_2025,"Annual report 2025, PDF p. 17",
+ndfeb-magnets,energy,0.03,2025,S,sanhuan_2025,"Annual report 2025, PDF p. 17",
+ndfeb-magnets,labour,0.106,2025,S,sanhuan_2025,"Annual report 2025, PDF p. 17",
+ndfeb-magnets,other,0.052,2025,D,sanhuan_2025,"Annual report 2025, PDF p. 17","What is left over: repairs, outside processing and freight."
+ndfeb-magnets,capex,0.025,2025,S,sanhuan_2025,"Annual report 2025, PDF p. 17","Book depreciation, with no return on capital."
+large-power-transformer,materials,0.845,2025,S,baobian_2025,"Annual report 2025, PDF p. 11",
+large-power-transformer,energy,0.017,2025,S,baobian_2025,"Annual report 2025, PDF p. 11",
+large-power-transformer,labour,0.048,2025,S,baobian_2025,"Annual report 2025, PDF p. 11",
+large-power-transformer,other,0.071,2025,S,baobian_2025,"Annual report 2025, PDF p. 11","Delivery freight 4.6%, other plant overhead 2.1%, other 0.4%."
+large-power-transformer,capex,0.019,2025,S,baobian_2025,"Annual report 2025, PDF p. 11","Book depreciation, with no return on capital. Much of the plant is already written down."

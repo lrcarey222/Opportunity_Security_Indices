@@ -4,9 +4,9 @@ Status: **phase 1 built (2026-12-16)**. The code is `R/portfolio/pm_trade.R` and
 - **Demand is anchored on today's duties:** demand under regime r = configured × mult(r) / mult(current). A `none` regime is the untariffed comparator.
 - **Emissions use segment factors:** EV NMC 0.60, EV LFP 0.75, storage 0.10 Mt/GWh.
 - **Social values exclude duties:** social price and social variable cost stay untariffed.
-- **A market response is added:** the rise in the counterfactual investment probability × capacity over the configured candidate plants, capped at the 2035 import gap, entered as committed capacity from 2031.
+- **A market response is added:** the rise in the counterfactual investment probability × capacity over the configured candidate plants, capped at the 2035 import gap, entered as committed capacity from 2031. Since 2026-12-28 the number of candidate plants is its own setting (`market_candidate_plants`, 12 for LFP cathode `[J]`), separate from the number the government may support.
 - **Graphite options are re-priced** at the regime's US AAM price (graphite_plants.yml `tariff_*` price scenarios).
-- **Revenue counts only direct imports** (cells, LFP CAM and AAM net of what is inside imported cells), over 2027–2052.
+- **Revenue counts only direct imports** (cells, LFP CAM and AAM net of what is inside imported cells), over 2027–2052. Since 2026-12-28 it also leaves out the Chinese NMC cells that duty-driven US plants replace. Gross revenue under current duties is $43.3bn, not $44.8bn.
 - **FEOC/MACR sourcing rules are not yet in.**
 - Parameters: `outputs/portfolio/pilot_us/battery_chain/research/price_deployment_parameters.csv`.
 - Checked reports: `price_deployment_verification.md`.
@@ -25,6 +25,8 @@ The model's plant economics price competing Chinese supply **without US duties**
 - LFP cathode: $8,000/t, "excludes US duties".
 
 Under December 2026 duties, a Chinese LFP storage cell lands at about **$64/kWh**: $48 ex-works × (1 + 28.4% × 0.94 pass-through) + freight [D]. (With the corrected 40.9% duty it lands at about $70/kWh.) That is about the model's $64.7 CfD strike price. So:
+
+*The costs in the next three bullets are from the design stage (2026-12-16) and are superseded. As rebuilt on 2026-12-29, 80% trusted cells cost $28.0bn with no tariffs and $9.3bn under current duties ([BATTERY_CHAIN.md](BATTERY_CHAIN.md)). The trade-off holds, but the second bullet went too far: under current duties the first four US LFP cell plants still need $4.4bn of federal support.*
 
 - **The headline cost is the "no tariffs" case.** The $14.8bn federal cost of 80% trusted cells, about $13bn of it LFP, is what taxpayers would pay if buyers faced untariffed Chinese prices.
 - **Under today's duties, buyers already pay most of the LFP premium.** The federal CfD cost for LFP cells would fall close to zero. The cost has not gone away: buyers now carry it, and deployment falls.

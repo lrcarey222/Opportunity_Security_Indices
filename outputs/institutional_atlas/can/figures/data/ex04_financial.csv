@@ -1,0 +1,21 @@
+"actor_id","inst","fiscal_measure","amount"
+"ca_qc_government","Government of Quebec","obligated",37750000
+"ca_hicc","HICC","obligated",1106589357
+"ca_on_government","Government of Ontario","obligated",1903594000
+"ca_ised","ISED","obligated",2823098294
+"ca_nrcan","NRCan","obligated",3642377648
+"ca_cgf","CGF","loan_principal",629400000
+"ca_qc_investissement_quebec","Investissement Québec","loan_principal",924474630
+"ca_ised","ISED","loan_principal",1008419000
+"ca_cmhc","CMHC","loan_principal",2.9e+09
+"ca_cib","CIB","loan_principal",8911200000
+"ca_finance","Finance Canada","loan_principal",1.87e+10
+"ca_cib","CIB","equity_exposure",2.85e+08
+"ca_cgf","CGF","equity_exposure",3.74e+08
+"ca_qc_investissement_quebec","Investissement Québec","equity_exposure",7.45e+08
+"ca_qc_investissement_quebec","Investissement Québec","guarantee_exposure",18400000
+"ca_ab_government","Government of Alberta","tax_expenditure_revenue_loss",166248000
+"ca_on_government","Government of Ontario","tax_expenditure_revenue_loss",2.6e+08
+"ca_qc_government","Government of Quebec","tax_expenditure_revenue_loss",655700000
+"ca_cra","CRA","tax_expenditure_revenue_loss",2.08e+09
+"ca_bc_government","Government of British Columbia","tax_expenditure_revenue_loss",3.319e+09

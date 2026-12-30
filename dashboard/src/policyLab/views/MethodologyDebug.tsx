@@ -63,7 +63,7 @@ export function MethodologyDebug({ bundle }: { bundle: PolicyStrengthBundle }) {
       <Section title="Instrument archetypes">
         <RowsTable rows={bundle.ontology.instruments} columns={['instrument_id', 'name', 'primary_mechanism', 'primary_constraints', 'secondary_constraints', 'typical_maturity_fit', 'typical_supply_chain_fit', 'conditionality_relevant']} testId="instruments" />
       </Section>
-      <Section title="Matrix: instrument × maturity" note="0 poor · 1 weak · 2 useful · 3 strong · ? open judgement (in the review queue).">
+      <Section title="Matrix: instrument × maturity" note="0 poor · 1 weak · 2 useful · 3 strong · ? open judgement (in the review queue). Shown for reference: not scored since 0.10.0.">
         <FitGrid rows={bundle.matrices.maturity} cols={MATURITY_IDS} testId="matrix-maturity" />
       </Section>
       <Section title="Matrix: instrument × supply-chain stage">
@@ -84,7 +84,7 @@ export function MethodologyDebug({ bundle }: { bundle: PolicyStrengthBundle }) {
       <Section title="Need profiles (draft)">
         <RowsTable rows={bundle.need_profiles} columns={['profile_id', 'tech', 'stage', 'constraint_id', 'weight', 'gateway', 'confidence', 'rationale', 'sources']} />
       </Section>
-      <Section title="Sequencing rules">
+      <Section title="Sequencing rules" note="Shown for reference: replaced by gateway requirements in 0.10.0, which are reported in the build outputs and not scored.">
         <RowsTable rows={bundle.ontology.sequencing} />
       </Section>
       <Section title={`Review queue (${bundle.review_queue.length})`} note="Open judgements NEIS should settle before the US pilot.">

@@ -154,9 +154,10 @@ test_that("a package's duty revenue leaves out nickel cells the market builds, a
   inp <- pg_inputs(bc_goals, ry("pilot_us/graphite_plants.yml"), ry("pilot_us/goals.yml"), utils::read.csv(file.path(eco, "io_multipliers.csv"), colClasses = c(bea_code = "character")), rec, sites, rd("pilot_battery_chain_trade-none")$interventions)
   d <- rd("pilot_battery_chain_trade-current"); y <- ry("scenarios_pilot_battery_chain_trade-current.yml"); p <- pg_package(d, y, "current", inp); du <- p$g$duty; yr <- pm_years(p$sc)
   iv <- d$interventions; k <- grepl("^MARKET_", iv$intervention_id) & iv$capability_id == "US_CELLS_NMC"; gwh <- sum(iv$gross_capacity[k] * iv$additionality[k]); op <- function(z) pm_outcome_param(d, z); expect_gt(gwh, 1)
-  expect_equal(du$raised[["US_CELLS_NMC"]], op("trade_revenue_2035_cells_nmc") - gwh * du$unit[["US_CELLS_NMC"]]); expect_equal(du$by_year[, yr == 2035], du$raised)
+  expect_equal(du$raised[["US_CELLS_NMC"]], op("trade_revenue_2035_cells_nmc")); expect_equal(du$by_year[, yr == 2035], du$raised)   # the dataset leaves those plants out itself: taking them out again would count them twice
+  r <- du$by_year["US_CELLS_NMC", ] / colSums(du$by_year); expect_gt(r[yr == 2030], r[yr == 2035])   # they open from 2031, so 2030 still taxes the cells they replace
   disc <- 1.03^-(yr - 2027); expect_equal(sum(du$market_credit * disc), op("credit_change_pv_usd_m")); expect_equal(du$market_credit[yr == 2031] / du$market_credit[yr == 2032], 2); expect_equal(sum(colSums(du$by_year) * disc), p$g$regime$revenue_pv)
-  expect_lt(p$g$regime$revenue_pv, op("trade_revenue_pv_usd_m")); d$interventions$gross_capacity[k] <- 0; expect_equal(pg_package(d, y, "current", inp)$g$regime$revenue_pv, op("trade_revenue_pv_usd_m"), tolerance = 1e-6)
+  expect_equal(p$g$regime$revenue_pv, op("trade_revenue_pv_usd_m"), tolerance = 1e-6)
 })
 
 test_that("a floor turns a goal that cannot be reached into an infeasible solve, and leaves a reachable one alone", {

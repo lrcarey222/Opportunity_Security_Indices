@@ -109,7 +109,7 @@ ia_financial_positions <- function(inp_institutions) {
     rows[[length(rows) + 1]] <- data.frame(institution_id = r[["institution_id"]], name = r[["name"]],
       measure = as.character(f[["measure"]] %||% NA), program_or_authority = as.character(f[["program_or_authority"]] %||% NA),
       amount = ia_amt(f), unit = if (identical(f[["measure"]], "staffing")) "staff" else
-        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]]) && is.null(f[["amount_krw"]]) && is.null(f[["amount_eur"]]) && is.null(f[["amount_gbp"]])) "USD" else "local",
+        if (!is.null(f[["amount_usd"]]) && is.null(f[["amount"]]) && is.null(f[["amount_aud"]]) && is.null(f[["amount_jpy"]]) && is.null(f[["amount_krw"]]) && is.null(f[["amount_eur"]]) && is.null(f[["amount_gbp"]]) && is.null(f[["amount_cad"]])) "USD" else "local",
       as_of = as.character(f[["as_of"]] %||% NA),
       period = as.character(f[["period"]] %||% NA), basis = as.character(f[["basis"]] %||% NA),
       source_id = as.character(f[["source_id"]] %||% NA), location = as.character(f[["location"]] %||% NA),

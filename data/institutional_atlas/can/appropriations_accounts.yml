@@ -1,0 +1,1129 @@
+# Canadian Industrial Policy Institutional Atlas: accounts. Schema: docs/institutional_atlas/DATA_DICTIONARY.md.
+# Descriptive records only. Status: AI-provisional (see provenance.verification_status per record).
+accounts:
+- account_id: CA-EST-AECL-OPERATIONS
+  title: 'Atomic Energy of Canada Limited: payments to the corporation'
+  institution_id: ca_aecl
+  agency_code: AECL
+  budget_function: Nuclear laboratories, clean-up of old nuclear sites and nuclear science.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Vote 1 of the corporation, which pays for the contract to run the Canadian Nuclear Laboratories.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_organizations_text
+      location: Atomic Energy of Canada Limited, vote 1
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-CRA-CLEAN-ECONOMY-CREDITS
+  title: 'Canada Revenue Agency: running the clean economy investment tax credits'
+  institution_id: ca_cra
+  agency_code: CRA
+  budget_function: Running costs of the clean economy tax credits.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Supplementary Estimates (C) 2025-26 give CAD 16,762,220 in vote 1c and CAD 195,939 in vote 5c for all the credits
+    together. The amounts are not split by credit. The credits themselves are tax expenditures and are not voted.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_c_2026_explanations_text
+      location: Canada Revenue Agency, votes 1C and 5C
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-DND-DEFENCE-INDUSTRY
+  title: 'Department of National Defence: defence industry support'
+  institution_id: ca_dnd
+  agency_code: DND
+  budget_function: Support for Canadian defence industry.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Two contribution lines in vote 10. Part of the 2025-26 money was later moved to other departments and agencies.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of National Defence, line "Contributions for the Canadian Defence Industry Resilience Program"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-ECCC-CARBON-PRICING
+  title: 'Environment and Climate Change Canada: carbon pricing and Clean Fuel Regulations'
+  institution_id: ca_eccc
+  agency_code: ECCC
+  budget_function: Running costs of carbon pricing and the fuel rules.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Item in Supplementary Estimates (B) 2023-24. It is shown under carbon pricing only, so that it is not counted twice.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2023_24_text
+      location: Department of the Environment, carbon pricing item
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-ECCC-CLEAN-FUEL
+  title: 'Environment and Climate Change Canada: clean fuel standards regulations'
+  institution_id: ca_eccc
+  agency_code: ECCC
+  budget_function: Running costs of the fuel rules.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Item in Supplementary Estimates (B) 2022-23.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2023_explanations_text
+      location: Department of the Environment, clean fuel item
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-ECCC-LOW-CARBON-ECONOMY-FUND
+  title: 'Environment and Climate Change Canada: Low Carbon Economy Fund'
+  institution_id: ca_eccc
+  agency_code: ECCC
+  budget_function: Support for projects that cut greenhouse gas emissions.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Contributions line and, to 2024-25, a grants line in vote 10.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of the Environment, line "Contributions in support of the Low Carbon Economy Fund"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-FIN-HIBERNIA-NET-PROFITS
+  title: 'Department of Finance: Hibernia net profits passed to Newfoundland and Labrador'
+  institution_id: ca_finance
+  agency_code: FIN
+  budget_function: Transfer of income from the Hibernia oil field.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One-time conditional transfers, voted year by year in vote 1.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_transfers_text
+      location: Department of Finance, line "Nonrecurring conditional transfer of Hibernia Net Profits Interest and Incidental
+        Net Profits Interest to Newfoundland and Labrador"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-HICC-GRANTS-CONTRIBUTIONS
+  title: 'Housing, Infrastructure and Communities Canada: grants and contributions'
+  institution_id: ca_hicc
+  agency_code: HICC
+  budget_function: Transfers for infrastructure, transit and housing.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Vote 10 of the department, before 2025-26 the Office of Infrastructure of Canada. Large lines include the Investing
+    in Canada Infrastructure Program and the Canada Public Transit Fund.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_organizations_text
+      location: Department of Housing, Infrastructure and Communities, vote 10
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-INDIGENOUS-MAJOR-PROJECTS
+  title: 'Crown-Indigenous Relations and Indigenous Services: Major Projects Office and Indigenous Advisory Council'
+  institution_id: ca_isc_cirnac
+  agency_code: CIRNAC and ISC
+  budget_function: Indigenous Advisory Council and related support.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Items in votes 1 and 10 of the two departments.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_explanations_text
+      location: Department of Indigenous Services, Major Projects Office items
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-ISED-BATTERY-MANUFACTURERS
+  title: 'Innovation, Science and Economic Development Canada: electric vehicle battery manufacturers'
+  institution_id: ca_ised
+  agency_code: ISED
+  budget_function: Production support for battery plants.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10, from 2024-25. It is not split by company.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Industry, line "Contributions to electric vehicle battery manufacturers"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-ISED-SDTC
+  title: 'Innovation, Science and Economic Development Canada: Sustainable Development Technology Canada'
+  institution_id: ca_ised
+  agency_code: ISED
+  budget_function: Funding of the clean technology foundation.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10. It ends in 2025-26, when the work moved to the National Research Council of Canada.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2026_transfers_text
+      location: Department of Industry, line "Contributions to the Canada Foundation for Sustainable Development Technology"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-ISED-SEMICONDUCTORS
+  title: 'Innovation, Science and Economic Development Canada: semiconductor industry'
+  institution_id: ca_ised
+  agency_code: ISED
+  budget_function: Running costs of semiconductor support.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Item in Supplementary Estimates (B) 2022-23. Project support is in the Strategic Innovation Fund line.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2023_explanations_text
+      location: Department of Industry, semiconductor item
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-ISED-STRATEGIC-RESPONSE-FUND
+  title: 'Innovation, Science and Economic Development Canada: Strategic Innovation Fund, now Strategic Response Fund'
+  institution_id: ca_ised
+  agency_code: ISED
+  budget_function: Large contributions to industrial projects.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10. It was named the Strategic Innovation Fund to 2025-26 and the Strategic Response Fund in 2026-27.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Industry, line "Contributions under the Strategic Response Fund"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-CLEAN-FUELS-FUND
+  title: 'Natural Resources Canada: Clean Fuels Fund and Codes and Standards Program'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Support for clean fuel production.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10. It also covers the codes and standards program.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of the Clean Fuels Fund and Codes and Standards
+        Program"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-CRITICAL-MINERALS
+  title: 'Natural Resources Canada: Critical minerals, infrastructure and first and last mile funds'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Support for critical mineral projects and their infrastructure.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Several lines in vote 10. From 2026-27 the First and Last Mile Fund appears and the Critical Minerals Infrastructure
+    Fund line stops.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Grants in support of the First and Last Mile Fund"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-CRITICAL-MINERALS-OPERATING
+  title: 'Natural Resources Canada: critical minerals strategy, items in Supplementary Estimates'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Running costs, capital and some transfers for the critical minerals strategy.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: New money named for critical minerals in the explanations of Supplementary Estimates. The Main Estimates do not show
+    running costs by program.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2023_24_text
+      location: Department of Natural Resources, critical minerals items
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-ELECTRICITY-PREDEVELOPMENT
+  title: 'Natural Resources Canada: Electricity pre-development and strategic interties'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Early work on electricity projects and links between provinces.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Two lines in vote 10. The interties line ends after 2024-25 and the pre-development line after 2025-26.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2026_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of Electricity Pre-Development Projects"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-EMISSIONS-REDUCTION-FUND
+  title: 'Natural Resources Canada: Emissions Reduction Fund'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Support for methane cuts at oil and gas sites.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10, seen only in the 2022-23 Main Estimates within the years covered.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2023_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of the Emissions Reduction Fund"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-ENERGY-EFFICIENCY
+  title: 'Natural Resources Canada: Energy efficiency'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Energy efficiency programs.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10 for energy efficiency in all sectors.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of Energy Efficiency"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-ENERGY-INNOVATION
+  title: 'Natural Resources Canada: Energy Innovation Program'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Energy research, development and demonstration.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Grants and contributions lines in vote 10. Research done by the department itself is in vote 1 and is not shown.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of the Energy Innovation Program"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-G7-CRITICAL-MINERALS
+  title: 'Natural Resources Canada: G7 commitment on critical minerals supply chains'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: International work on critical minerals supply chains.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Item in Supplementary Estimates (B) 2025-26.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2026_explanations_text
+      location: Department of Natural Resources, G7 item
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-HOME-RETROFITS
+  title: 'Natural Resources Canada: Home retrofits'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Grants for home energy retrofits and heat pumps.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Grants and contributions lines in vote 10. The lines are named for home retrofits in general.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of Home Retrofits"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-INDIGENOUS-LOAN-DILIGENCE
+  title: 'Natural Resources Canada: Indigenous Loan Guarantee Program, analysis and due diligence'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Help for Indigenous groups to prepare investments.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10. The guarantees are not in it.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2026_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of the Indigenous Loan Guarantee Program for
+        Investment Analysis and Due Diligence"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-OFFSHORE-WIND
+  title: 'Natural Resources Canada: Offshore Wind Predevelopment Program'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Early work on offshore wind.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Small grants line in vote 10.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Grants in support of the Offshore Wind Predevelopment Program"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-RURAL-REMOTE
+  title: 'Natural Resources Canada: Clean Energy for Rural and Remote Communities'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Clean energy in communities that rely on diesel.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Grants and contributions lines in vote 10.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of Clean Energy for Rural and Remote Communities"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-SMR
+  title: 'Natural Resources Canada: Small modular reactor deployment and nuclear innovation'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Research and supply chains for small modular reactors.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions Enabling Responsible Small Modular Reactor Deployment
+        and Nuclear Innovation"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-SREPS
+  title: 'Natural Resources Canada: Smart Renewables and Electrification Pathways'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Grants for renewable power, storage and grid projects.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: 'Two lines in vote 10: contributions to projects and small grants for engagement and capacity.'
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of Smart Renewables and Electrification Pathways
+        projects"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-SUSTAINABLE-JOBS
+  title: 'Natural Resources Canada: Sustainable jobs capacity building'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Capacity for the sustainable jobs work.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Small contributions line in vote 10.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of Sustainable Jobs Capacity Building"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-TRANS-MOUNTAIN-ACCOMMODATION
+  title: 'Natural Resources Canada: Trans Mountain accommodation measures'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Measures that accommodate Indigenous rights affected by the pipeline expansion.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10, seen to 2023-24.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2024_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of Accommodation Measures for the Trans Mountain
+        Expansion project"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-WOODFIBRE-LNG
+  title: 'Natural Resources Canada: Woodfibre LNG Project'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Support for one liquefied natural gas project.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10, first seen in Supplementary Estimates (B) 2026-27.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of the Woodfibre LNG Project"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-NRCAN-ZEVIP
+  title: 'Natural Resources Canada: Zero Emission Vehicle Infrastructure Program'
+  institution_id: ca_nrcan
+  agency_code: NRCan
+  budget_function: Support for electric vehicle charging and hydrogen refuelling.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Contributions and, from 2023-24, a grants line in vote 10.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_transfers_text
+      location: Department of Natural Resources, line "Contributions in support of the Zero Emission Vehicle Infrastructure
+        program"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-PCO-MAJOR-PROJECTS-OFFICE
+  title: 'Privy Council Office: Major Projects Office'
+  institution_id: ca_mpo
+  agency_code: PCO
+  budget_function: Running costs of the Major Projects Office.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: The office has no vote of its own. Its money is in vote 1 of the Privy Council Office and is named only in Supplementary
+    Estimates.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_explanations_text
+      location: Privy Council Office, Major Projects Office items
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-PSPC-BUY-CANADIAN
+  title: 'Public Services and Procurement Canada: Buy Canadian Policy'
+  institution_id: ca_pspc
+  agency_code: PSPC
+  budget_function: Running costs of the Buy Canadian Policy.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Item in Supplementary Estimates (B) 2026-27.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_explanations_text
+      location: Department of Public Works and Government Services, Buy Canadian item
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-RDAS-REGIONAL-TARIFF-RESPONSE
+  title: 'Regional development agencies: Regional Tariff Response Initiative'
+  institution_id: ca_rdas
+  agency_code: RDAs
+  budget_function: Support for firms hit by tariffs, through the regional agencies.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Item shared by the regional agencies in Supplementary Estimates (B) 2026-27, in the running cost vote and the grants
+    and contributions vote of each agency. The Main Estimates do not name the initiative.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_explanations_text
+      location: Items of the regional development agencies
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-TBS-BUY-CANADIAN
+  title: 'Treasury Board Secretariat: Buy Canadian Policy'
+  institution_id: ca_tbs
+  agency_code: TBS
+  budget_function: Running costs of the Buy Canadian Policy.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: Item in Supplementary Estimates (B) 2026-27.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_explanations_text
+      location: Treasury Board Secretariat, Buy Canadian item
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-TC-STEEL-FREIGHT
+  title: 'Transport Canada: Commodities Sectoral Support Program'
+  institution_id: ca_tc
+  agency_code: TC
+  budget_function: Lower rail and marine freight rates for Canadian steel.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10, first seen in Supplementary Estimates (B) 2026-27.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_transfers_text
+      location: Department of Transport, line "Commodities Sectoral Support Program"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-EST-TC-ZERO-EMISSION-VEHICLE-INCENTIVES
+  title: 'Transport Canada: Incentives for Zero-Emission Vehicles Program'
+  institution_id: ca_tc
+  agency_code: TC
+  budget_function: Purchase incentives for zero-emission vehicles.
+  funding_type: annual_appropriation
+  appropriations_bill: Appropriation Acts of each fiscal year
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: program
+  note: One line in vote 10. Money for the newer Electric Vehicle Affordability Program is shown on the same line in 2026-27.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_transfers_text
+      location: Department of Transport, line "Incentives for Zero-Emission Vehicles Program"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-LIM-CANADA-ACCOUNT
+  title: 'Canada Account: limit on liabilities'
+  institution_id: ca_edc
+  agency_code: FIN
+  budget_function: Ceiling on export finance on behalf of the government.
+  funding_type: none
+  appropriations_bill: Limit set in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: financing
+  note: 'Section 24 of the Export Development Act: CAD 100,000,000,000 since 2024. It was CAD 115,000,000,000 before. A bill
+    before Parliament would raise it to CAD 150 billion. It does not limit the business that Export Development Canada does
+    on its own account.'
+  provenance:
+    sources:
+    - source_id: ca_bill_44_1_c69_text
+      location: s. 178
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A ceiling. It is not a budget and not the amount used. The text speaks of transactions under section 23.
+      Canada Account is the name in common use for them.
+  as_of: '2026-12-28'
+- account_id: CA-LIM-CANADA-GROWTH-FUND
+  title: 'Canada Growth Fund: limit on share purchases'
+  institution_id: ca_cgf
+  agency_code: FIN
+  budget_function: Ceiling on capital for the Canada Growth Fund.
+  funding_type: none
+  appropriations_bill: Limit set in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: financing
+  note: CAD 15,000,000,000 since June 2023. It was CAD 2,000,000,000 before.
+  provenance:
+    sources:
+    - source_id: ca_bill_44_1_c47_text
+      location: s. 514
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A ceiling. It is not a budget and not the amount used.
+  as_of: '2026-12-28'
+- account_id: CA-LIM-CIB-CAPITAL
+  title: 'Canada Infrastructure Bank: limit on payments'
+  institution_id: ca_cib
+  agency_code: FIN
+  budget_function: Ceiling on capital for the infrastructure bank.
+  funding_type: none
+  appropriations_bill: Limit set in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: financing
+  note: 'Section 23 of the Canada Infrastructure Bank Act: CAD 45,000,000,000 since 26 March 2026.'
+  provenance:
+    sources:
+    - source_id: ca_bill_45_1_c15_text
+      location: s. 202
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A ceiling. It is not a budget and not the amount used.
+  as_of: '2026-12-28'
+- account_id: CA-LIM-INDIGENOUS-LOAN-GUARANTEES
+  title: 'Indigenous loan guarantees: limit in statute'
+  institution_id: ca_iilgc
+  agency_code: FIN
+  budget_function: Ceiling on Indigenous loan guarantees.
+  funding_type: none
+  appropriations_bill: Limit set in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: financing
+  note: CAD 5,000,000,000 in the Act, or a higher amount set by the Governor in Council.
+  provenance:
+    sources:
+    - source_id: ca_bill_44_1_c69_text
+      location: ss. 261 to 263
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: A ceiling. It is not a budget and not the amount used. No order that sets a higher amount was found.
+  as_of: '2026-12-28'
+- account_id: CA-STAT-CANADA-GROWTH-FUND-SHARES
+  title: Purchase of Canada Growth Fund shares
+  institution_id: ca_cgf
+  agency_code: FIN
+  budget_function: Capital for the Canada Growth Fund.
+  funding_type: special_appropriation
+  appropriations_bill: Permanent authority in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: financing
+  note: Statutory item of the Department of Finance. Later Estimates show CAD 1,390,000,000 spent in 2023-24 and CAD 3,000,000,000
+    in 2024-25.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_c_2024_statutory_text
+      location: Statutory forecasts, "Payment for the acquisition of shares in the Canada Growth Fund pursuant to the Fall
+        Economic Statement"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-STAT-CIB-PAYMENTS
+  title: Payments to the Canada Infrastructure Bank
+  institution_id: ca_cib
+  agency_code: FIN
+  budget_function: Capital for the infrastructure bank.
+  funding_type: special_appropriation
+  appropriations_bill: Permanent authority in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: financing
+  note: Statutory item of the Department of Finance under section 23 of the Canada Infrastructure Bank Act.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_statutory_text
+      location: Statutory forecasts, "Payments to the Canada Infrastructure Bank pursuant to section 23 of the Canada Infrastructure
+        Bank"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-STAT-HIBERNIA-ANNUITY
+  title: Hibernia Dividend Backed Annuity Agreement payments
+  institution_id: ca_finance
+  agency_code: FIN
+  budget_function: Annual payments to Newfoundland and Labrador.
+  funding_type: special_appropriation
+  appropriations_bill: Permanent authority in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: none
+  note: Statutory item under section 200 of the Budget Implementation Act, 2021, No. 1.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_statutory_text
+      location: Statutory forecasts, "Payment to Newfoundland and Labrador related to the Hibernia Dividend Backed Annuity
+        Agreement (Section 200 -"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-STAT-OUTPUT-BASED-PRICING-PROCEEDS
+  title: Return of industrial carbon price proceeds
+  institution_id: ca_eccc
+  agency_code: ECCC
+  budget_function: Return of proceeds from industrial carbon pricing.
+  funding_type: special_appropriation
+  appropriations_bill: Permanent authority in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: none
+  note: Statutory item under section 188 of the Greenhouse Gas Pollution Pricing Act.
+  provenance:
+    sources:
+    - source_id: ca_estimates_main_2027_statutory_text
+      location: Statutory forecasts, "Distribution of revenues from excess emissions charge payments under the Output-Based
+        Pricing System pursuant"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'
+- account_id: CA-STAT-TARIFF-LOAN-SHARES
+  title: Purchase of shares in the Canada Enterprise Emergency Funding Corporation for the Large Enterprise Tariff Loan Facility
+  institution_id: ca_ceefc
+  agency_code: FIN
+  budget_function: Capital for loans to large firms hit by tariffs.
+  funding_type: special_appropriation
+  appropriations_bill: Permanent authority in statute
+  house_subcommittee_id: ca_hc_supply
+  senate_subcommittee_id: ca_sen_nffn
+  in_fedspend: false
+  credit_account_type: financing
+  note: Statutory item of the Department of Finance under paragraph 60.2(2)(a) of the Financial Administration Act.
+  provenance:
+    sources:
+    - source_id: ca_estimates_supp_b_2027_statutory_text
+      location: Statutory forecasts, "Payment to the Canada Enterprise Emergency Funding Corporation to purchase shares pursuant
+        to paragraph"
+    effective_date: null
+    date_accessed: '2026-12-28'
+    geography: Canada
+    verification_status: source_checked
+    verified_by: ''
+    conflict: none
+    limitations: null
+  as_of: '2026-12-28'

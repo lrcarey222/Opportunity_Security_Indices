@@ -10,7 +10,8 @@ A constrained resource-allocation model. It chooses which policy interventions t
 | [GRAPHITE_NEIS_DECISIONS.md](GRAPHITE_NEIS_DECISIONS.md) | Judgement calls NEIS must make before graphite can be calibrated |
 | [BATTERY_CHAIN.md](BATTERY_CHAIN.md) | Linked battery supply chain (lithium, pCAM, NMC/LFP cathode, graphite, NMC/LFP cells): embedded China content, plant-pipeline baselines, current-law options, cell floors and budget curve (provisional) |
 | [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md) | Settled battery assumptions: what a stockpile really costs, what a lost car is worth, and the cutoff odds that stay a judgement |
-| [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md) | Correction of 2026-12-23: allied battery precursor was counted twice |
+| [ALLIED_SUPPLY_CORRECTED.md](ALLIED_SUPPLY_CORRECTED.md) | Correction of 2026-12-28: allied iron phosphate counted as lithium, and purchases that always delivered in full. Limit of 12 US LFP cathode plants removed. 80% of cells costs $24.5bn and needs 14 such plants. That is a best case: about five times the announced capacity that is not Chinese-owned, with iron phosphate supply unchecked |
+| [PRECURSOR_COUNTED_ONCE.md](PRECURSOR_COUNTED_ONCE.md) | Correction of 2026-12-23: allied battery precursor was counted twice (figures superseded by the row above) |
 | [GOALS.md](GOALS.md) | Optimising for each outcome in normal years and in a cutoff: security, competitiveness, GDP, jobs, trade, affordability, climate, states (provisional) |
 | [OUTCOMES.md](OUTCOMES.md) | Investment, jobs (Bartik job accounting) and emissions (production location; transition potential and efficiency) for every scenario (provisional) |
 | [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md) | Rare-earth magnets pilot: committed DoD-MP capacity, stockpiles, direct vs consumption demand (provisional) |
@@ -42,7 +43,7 @@ Rscript scripts/59_build_portfolio_graphite_dataset.R [china_parity|protected_pr
 Rscript scripts/55_build_portfolio_model.R pilot_graphite_china_parity                  # graphite floor scenarios
 Rscript scripts/60_build_portfolio_magnets_dataset.R [--basis=direct|consumption] [--demand=] [--completion=] [--credit=none|mineral]  # magnets dataset
 Rscript scripts/55_build_portfolio_model.R pilot_magnets                                # magnets floor scenarios
-Rscript scripts/61_build_portfolio_battery_chain.R [--disruption-years=1|3] [--pipeline=central|slip] [--links=on|off] [--demand=]  # battery chain dataset + its scenario file
+Rscript scripts/61_build_portfolio_battery_chain.R [--disruption-years=1|3] [--pipeline=central|slip] [--links=on|off] [--demand=] [--case=]  # battery chain dataset + its scenario file
 Rscript scripts/55_build_portfolio_model.R pilot_battery_chain                          # (or _dy3, _slip, _nolinks)
 Rscript scripts/61_build_portfolio_battery_chain.R --trade=none|current|excess_capacity   # trade regime datasets (prices, deployment, buyer cost)
 Rscript scripts/63_portfolio_trade_sensitivity.R [--workers=4] [--keep]   # one-at-a-time sensitivity of the trade regimes (about 1 hour)

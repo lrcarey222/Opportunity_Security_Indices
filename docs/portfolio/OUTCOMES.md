@@ -1,4 +1,4 @@
-# Outcomes beyond cost and coverage: investment, jobs, emissions (2026-12-12)
+# Outcomes beyond cost and coverage: investment, jobs, emissions (updated 2026-12-29)
 
 **PROVISIONAL.** Every portfolio run now writes `outcomes.csv` alongside cost and coverage. Outcomes are **reported, not optimised**: they never enter the objective.
 
@@ -98,44 +98,46 @@ No Rhodium TAF numbers are used. The report's licence is for the recipient only.
 
 ## Results: US battery chain, 2035
 
-The 1-year cutoff is shown first, with the 3-year cutoff in brackets. Source: `outputs/portfolio/pilot_battery_chain*/outcomes.csv`. These are the results after the NAATBatt pipeline update of 2026-12-13; see `BATTERY_CHAIN.md`.
+The 1-year cutoff is shown first, with the 3-year cutoff in brackets. Source: `outputs/portfolio/pilot_battery_chain*/outcomes.csv`, rebuilt 2026-12-29 after the [correction to allied supply](ALLIED_SUPPLY_CORRECTED.md). The table that stood here before was from 2026-12-13.
+
+**Read the 80% column as a best case.** It assumes 14 supported US LFP cathode plants (12 for a 3-year cutoff). That is about five times the announced capacity that is not Chinese-owned, and the model does not check their iron phosphate supply. If the plants are not built, neither the coverage nor the jobs appear.
 
 | | 80% cells | 50% cells | NMC only 80% | LFP only 80% | Graphite only 80% | $1bn/yr budget |
 |---|---|---|---|---|---|---|
-| Federal PV, $bn | 14.8 (17.3) | 2.8 (3.9) | 0.1 (0.2) | 12.9 (13.1) | 2.4 (5.4) | 10.7 (10.9) |
-| Investment, $bn (private) | 8.6 (9.7), private 2.6 (2.9) | 1.2 (1.6), private 0.4 (0.5) | 0 | 8.2 (8.2), private 2.5 (2.5) | 0.4 (1.5), private 0.1 (0.4) | 5.2 (4.9), private 1.6 (1.4) |
-| Additional direct jobs | 3,700 (4,200) | 360 (540) | 0 | 3,500 (3,500) | 170 (680) | 2,100 (1,900) |
-| Total local jobs, ×1.5 | 5,500 (6,300) | 550 (800) | 0 | 5,300 (5,300) | 260 (1,000) | 3,100 (2,900) |
-| National net jobs, range | 180–2,600 (central 1,100) | 18–260 | 0 | 180–2,500 | 9–120 | 100–1,400 |
-| Construction job-years | 17,200 (19,300) | 2,500 (3,300) | 0 | 16,400 | 800 (2,900) | 10,500 |
-| Local earnings gain, $m/yr (average site; distressed ×1.8) | 66 (76) | 7 (10) | 0 | 63 | 3 (12) | 37 |
-| Federal PV per direct job, $m | 4.0 | 7.6 | — | 3.7 | 1.4 | 5.2 |
-| Production-location emissions, lifetime Mt | 3.1 (5.1) | 0.5 (1.2) | 0 | 2.4 (2.4) | 0.7 (2.7) | 1.6 (3.2) |
-| Transition potential if the cutoff happens, Mt | 22 (121) | 11 (65) | 5 (23) | 9 (56) | 10 (75) | 18 (92) |
-| Efficiency, Mt per $bn of federal PV | 1.5 (7.0) | 3.8 (16.8) | 63 (102) | 0.7 (4.3) | 4.3 (13.7) | 1.7 (8.5) |
+| Federal PV, $bn | 24.5 (26.3) | 6.7 (6.5) | 2.2 (1.6) | 20.8 (20.5) | 2.2 (5.7) | 9.9 (9.9) |
+| Investment, $bn (private) | 11.3 (11.7), private 3.4 (3.5) | 3.2 (2.5), private 1.0 (0.7) | 0.8 (0.4), private 0.2 (0.1) | 10.5 (9.7), private 3.1 (2.9) | 0 (1.5), private 0 (0.4) | 4.0 (3.3), private 1.2 (1.0) |
+| Additional direct jobs | 4,400 (4,700) | 970 (730) | 280 (140) | 4,100 (3,900) | 0 (680) | 1,200 (1,000) |
+| Total local jobs, ×1.5 | 6,600 (7,100) | 1,460 (1,090) | 420 (210) | 6,200 (5,800) | 0 (1,020) | 1,800 (1,500) |
+| National net jobs, range | 220–3,100 (central 1,300) | 49–680 | 14–200 | 210–2,900 | 0 | 61–850 |
+| Construction job-years | 22,600 (23,300) | 6,500 (4,900) | 1,700 (900) | 20,900 | 0 (3,000) | 8,000 |
+| Local earnings gain, $m/yr (average site; distressed ×1.8) | 79 (85) | 17 (13) | 5 (3) | 74 | 0 (12) | 22 |
+| Federal PV per direct job, $m | 5.5 | 6.9 | 7.6 | 5.0 | – | 8.1 |
+| Production-location emissions, lifetime Mt | 4.0 (6.0) | 1.3 (1.0) | 0.8 (0.4) | 3.2 (2.9) | 0 (2.7) | 1.6 (1.8) |
+| Transition potential if the cutoff happens, Mt | 28 (121) | 10 (35) | 11 (30) | 8 (30) | 0 (0) | 16 (60) |
+| Efficiency, Mt per $bn of federal PV | 1.1 (4.6) | 1.5 (5.5) | 5.0 (18.7) | 0.4 (1.4) | 0 (0) | 1.6 (6.0) |
 
 In the 80% cells portfolio, the production-location saving comes from:
-- LFP cathode: about 1.4 Mt;
+- LFP cathode: about 2.3 Mt;
 - cells: about 0.9 Mt;
-- graphite: about 0.7 Mt.
+- precursor: about 0.8 Mt.
 
-No lithium plant is selected.
+No US graphite or lithium plant is selected.
 
 ## What it says
 
 1. **This is a security programme, not a jobs programme.**
-   - The 80% cell floor buys about 3,700 additional direct jobs at about $4.0m of federal PV each.
-   - About 5,500 local jobs follow, but only a few hundred to about 2,600 are net new nationally.
+   - The 80% cell floor buys about 4,400 additional direct jobs at about $5.5m of federal PV each.
+   - About 6,600 local jobs follow, but only a few hundred to about 3,100 are net new nationally.
    - Bartik's state incentives cost about $200k per job created "but for" the incentive. The comparison is only indicative, since the purposes differ.
-2. **Siting matters for the jobs case.** Earnings gains to residents are about 1.8× higher in a distressed commuting zone than in an average one, and half in a booming one. The model needs plant locations to say more.
+2. **Siting matters for the jobs case.** Earnings gains to residents are about 1.8× higher in a distressed commuting zone than in an average one, and half in a booming one. Plant locations are used in [ECONOMIC_IMPACT.md](ECONOMIC_IMPACT.md), "Macro conditions".
 3. **The climate value is mainly insurance.**
-   - Making in the US instead of China avoids about 3 Mt over plant lives in the 80% portfolio. The gap shrinks as China's grid cleans up.
-   - The larger value is deployment kept going in a cutoff: about 22 Mt for a 1-year cutoff, and about 120 Mt for a 3-year one because more deployment is lost rather than deferred.
-4. **Cheap security is the most climate-efficient.**
-   - The NMC-only floor, mostly a graphite stockpile, gives 63–102 Mt per federal $bn.
-   - The graphite-only floor gives 4–14.
-   - LFP is expensive, and storage has a low, uncertain avoided-emissions value per GWh, so the LFP floor gives 0.7–4.3.
-5. **The first dollars are the most climate-efficient.** At $250m/yr the efficiency is about 4.0 Mt per $bn (20 for a 3-year cutoff). At $2bn/yr it is about 1.4 (6.3).
+   - Making in the US instead of China avoids about 4 Mt over plant lives in the 80% portfolio. The gap shrinks as China's grid cleans up.
+   - The larger value is deployment kept going in a cutoff: about 28 Mt for a 1-year cutoff, and about 120 Mt for a 3-year one because more deployment is lost rather than deferred.
+4. **The most climate-efficient spending protects NMC cells.**
+   - The NMC-only floor gives 5 Mt per federal $bn (19 for a 3-year cutoff). The expected-value EV optimum gives 5.7 (20). Both pay for US precursor plants.
+   - **Graphite alone now gives nothing.** Cathode runs out first, so extra graphite keeps no more cells going. In the table of 2026-12-13 it gave 4 (14).
+   - LFP is expensive, and storage has a low, uncertain avoided-emissions value per GWh, so the LFP floor gives 0.4 (1.4).
+5. **The first dollars are no longer the most climate-efficient.** The budget runs aim at the weaker cell type, which is LFP. At $250m a year they give 1.3 Mt per $bn (1.9 for a 3-year cutoff), at $1bn 1.6 (6.0) and at $2bn 1.1 (4.8).
 
 ## Caveats
 
@@ -143,4 +145,4 @@ No lithium plant is selected.
 - **The wage** ($60k) is Bartik's worked example. Use QCEW battery-manufacturing wages by site once plant locations exist.
 - **Production emissions** use average grids. A plant on a coal-heavy grid (Missouri, Kentucky) can be dirtier than China unless it contracts clean power. The lithium figure depends on what US output displaces. Shipping emissions (about 0.7 kg/kWh for cells) are left out.
 - **Transition potential** rests on judgements about forgone shares. It is conditional on the cutoff and not probability-weighted. Storage's avoided-emissions value can be negative. Global diffusion (learning spilling over abroad) is set to zero for mature, China-scale LFP.
-- **The baseline allocation rule** (graphite to NMC first) is a convention. Under the budget runs' maximin allocation, coverage would be split equally instead (both cell types at 24% with no new money).
+- **The baseline allocation rule** (graphite to NMC first) is a convention. Under the budget runs' maximin allocation, scarce inputs go to the weaker cell type first. That no longer changes much with no new money, because LFP cells (11%) are limited by LFP cathode, which NMC cells do not use.

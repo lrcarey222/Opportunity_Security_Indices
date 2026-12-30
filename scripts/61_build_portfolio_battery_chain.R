@@ -11,7 +11,8 @@
 #          [--case=<settings case>] [--override=<draw.yml>] [--tag=<suffix>] [--graphite-dataset=pilot_graphite_china_parity_learn-central_allied-central]
 # AIB Explorer labels (stage, strategic choice) and the last year each legal power can be used come from the integration links
 # (outputs/neis_integration/usa_batteries/links/, written by scripts/neis_integration/01_build_links.R): run that first if they change.
-# --case=before_2026_12_23 gives PAM as it was until then; precursor_twice and stockpile_undiscounted undo one correction each (settings_cases).
+# --case=before_2026_12_28 and --case=before_2026_12_23 give PAM as it was until then; the other settings_cases undo one correction each,
+# and several can be given with commas (--case=precursor_twice,stockpile_undiscounted).
 # Writes config/portfolio/pilot_battery_chain[_demand-<x>][_dy<n>][_slip][_nolinks][_<settings case>]/ (GENERATED),
 #        config/portfolio/scenarios_<that name>.yml (GENERATED from pilot_us/battery_chain_scenarios.yml) and
 #        outputs/portfolio/pilot_us/battery_chain/chain_packages_<name>.csv
@@ -38,10 +39,11 @@ psk <- as.numeric(opt("programme-scale", "1"))   # multiplies every option size 
 stopifnot(dy %in% c("1", "3"), pipe %in% c("central", "slip"))
 cfg_dir <- file.path(repo_root, "config", "portfolio")
 bc <- yaml::read_yaml(file.path(cfg_dir, "pilot_us", "battery_chain.yml"))
-if (nzchar(scase)) {
-  sc_set <- bc$settings_cases[[scase]]$set; if (is.null(sc_set)) stop("unknown --case: ", scase, " (battery_chain.yml settings_cases)")
+for (cs in strsplit(scase, ",", fixed = TRUE)[[1]]) {
+  sc_set <- bc$settings_cases[[cs]]$set; if (is.null(sc_set)) stop("unknown --case: ", cs, " (battery_chain.yml settings_cases)")
   for (pth in names(sc_set)) bc <- pm_set_path(bc, pth, sc_set[[pth]])
 }
+scase <- gsub(",", "_", scase, fixed = TRUE)
 bc_ref <- bc   # the configured world (no overrides, no duties): what the plant pipeline already reflects
 if (nzchar(ovr)) { ov <- yaml::read_yaml(ovr); for (pth in names(ov)) bc <- pm_set_path(bc, pth, ov[[pth]]) }
 if (nzchar(tcase)) {
@@ -49,11 +51,16 @@ if (nzchar(tcase)) {
   bc$trade <- pm_trade_case(bc$trade, cs)
 }
 bc$allied <- Filter(function(a) !identical(a$enabled, FALSE), bc$allied)   # options switched off in the settings
-max_plants_cfg <- vapply(bc$programmes, function(pg) as.numeric(pg$max_plants), numeric(1))   # before --programme-scale
+# plants of each programme the market might build unsupported, when duties or credits change or once supported plants have cut costs
+market_plants <- vapply(names(bc$programmes), function(id) {
+  pg <- bc$programmes[[id]]; n <- suppressWarnings(as.numeric(pg$market_candidate_plants %||% pg$max_plants))
+  if (is.na(n)) stop(id, ": max_plants is not a number, so market_candidate_plants must be given"); n
+}, numeric(1))
+no_limit <- function(pg) identical(pg$max_plants, "demand")
 if (nzchar(trade) && !any(grepl("^--graphite-dataset=", commandArgs(trailingOnly = TRUE))) && !is.null(bc$trade$graphite_dataset[[trade]]))
   gds <- bc$trade$graphite_dataset[[trade]]   # graphite options priced at the regime's US AAM price
 if (psk != 1) {
-  for (id in names(bc$programmes)) bc$programmes[[id]]$max_plants <- ceiling(bc$programmes[[id]]$max_plants * psk)
+  for (id in names(bc$programmes)) if (!no_limit(bc$programmes[[id]])) bc$programmes[[id]]$max_plants <- ceiling(bc$programmes[[id]]$max_plants * psk)
   for (id in names(bc$allied)) { a <- bc$allied[[id]]
     if (!is.null(a$max_plants)) bc$allied[[id]]$max_plants <- ceiling(a$max_plants * psk)
     if (!is.null(a$cap)) bc$allied[[id]]$cap <- a$cap * psk }
@@ -151,14 +158,20 @@ demand_mult_2035 <- round(d35[caps$capability_id] / d30[caps$capability_id], 4)
 
 # --- chain links ------------------------------------------------------------------------------------------------------
 ps <- bc$partner_china_share[[dy]]
+# Allied LFP cathode loses the larger of its two Chinese inputs. Iron precursor has no US substitute, so it is taken off that output
+# directly (disruptions, below); the lithium link carries only the loss beyond it, which US lithium can restore. Without links
+# neither applies.
+iron <- if (links_on) as.numeric(ps$cam_lfp_iron) else 0
+li_beyond_iron <- if (iron >= 1) 0 else max(0, round(1 - (1 - ps$cam_lfp_li) / (1 - iron), 6))
 links <- data.frame(
   link_id = c("CELLN_CAM", "CELLN_AAM", "CELLL_CAM", "CELLL_AAM", "CAMN_PCAM", "CAMN_LI", "CAML_LI"),
   downstream = c("US_CELLS_NMC", "US_CELLS_NMC", "US_CELLS_LFP", "US_CELLS_LFP", "US_CAM_NMC", "US_CAM_NMC", "US_CAM_LFP"),
   input = c("US_CAM_NMC", "US_GRAPHITE", "US_CAM_LFP", "US_GRAPHITE", "US_PCAM", "US_LI_CHEM", "US_LI_CHEM"),
   intensity = c(it$cam_nmc_t_per_gwh / 1000, it$aam_t_per_gwh_nmc / 1000, it$cam_lfp_t_per_gwh / 1000, it$aam_t_per_gwh_lfp / 1000,
                 it$pcam_t_per_t_cam, it$lce_t_per_t_cam_nmc, it$lce_t_per_t_cam_lfp),
-  partner_china_share = c(ps$cells_nmc_cam, ps$cells_aam, ps$cells_lfp_cam, ps$cells_aam, ps$cam_nmc_pcam, ps$cam_nmc_li, ps$cam_lfp_li),
+  partner_china_share = c(ps$cells_nmc_cam, ps$cells_aam, ps$cells_lfp_cam, ps$cells_aam, ps$cam_nmc_pcam, ps$cam_nmc_li, li_beyond_iron),
   note = sprintf("BatPaC intensity; partner China share for a %s-year cutoff (research/china_content.md) [D/J]", dy))
+if (iron > 0) links$note[links$link_id == "CAML_LI"] <- sprintf("BatPaC intensity; loss of allied output from Chinese lithium beyond the loss from Chinese iron precursor (shares %g and %g), %s-year cutoff (research/lfp_partner_iron.md) [D/J]", ps$cam_lfp_li, iron, dy)
 if (!links_on) links <- links[0, ]
 
 # --- programmes ---------------------------------------------------------------------------------------------------------
@@ -173,14 +186,35 @@ p0_of <- function(b, id) {
 # last year each legal power can sign (Atlas, via the links); it binds only where a scenario sets institutional$enforce_end_dates
 law_end <- function(k) { x <- law_link$last_signing_year[law_link$pam_kind == k]; stopifnot(length(x) == 1); as.numeric(x) }
 auth <- function(k) list(institution = au[[k]]$institution, authority = au[[k]]$authority, authority_status = au[[k]]$status, authority_ends = law_end(k))
+# max_plants: demand = no limit on plants. The solver needs a finite whole number, so it gets the plants that would meet all demand for
+# the product with no other supply, in the larger of the two modelled years, if every plant were in its first year of production:
+# demand / (expected output of one supported plant / ramp years), rounded up. No later year needs more, so the bound cannot matter.
+# (Without the ramp it does in 2030: plants opening then make a third of full output.) Precursor demand is taken for all NMC cathode,
+# because more US cathode plants need more of it. Not scaled by --programme-scale. Where the market would build nearly every plant anyway,
+# support adds almost nothing per plant; the share it adds is then taken as at least 1%, which keeps the number finite.
+plants_for_demand <- function(pg, row) {
+  need <- pmax(d30, d35); need[["US_PCAM"]] <- need[["US_CAM_NMC"]] * it$pcam_t_per_t_cam
+  max(1, ceiling(need[[pg$capability]] * row$ramp_years / (row$gross_capacity * max(0.01, row$additionality))))
+}
+# Second-wave plants left to the market (_U rows) cost nothing, so they must not follow the bound: with n1 plants finished the market
+# may add n_market - n1, as many as when that number was also the limit on supported plants. The shared total leaves room for both.
+market_followers <- function(fw, n_market, bound) {
+  u <- vapply(fw, function(z) z$instruments == "follow_on_market", logical(1)); n1 <- vapply(fw, function(z) z$follows_min_plants, numeric(1))
+  for (k in which(u)) { fw[[k]]$n_tranches <- n_market - n1[k]; fw[[k]]$tranche_cost_mult <- if (fw[[k]]$n_tranches > 1) "1" else "" }
+  keep <- !u | n_market > n1; room <- bound + max(0, (n_market - n1)[u & keep])
+  lapply(fw[keep], function(z) { z$follows_max_total <- room; z })
+}
 for (id in names(bc$programmes)) {
   pg <- bc$programmes[[id]]; pl <- bc$plants[[pg$plant]]; ctx <- ctx_for(pl, pg$capability, pg$unit_div)
   pol_fun <- function(p, y) pm_package_policy(bc$packages[[pg$pol]], p, y); cfp_fun <- function(p, y) pm_package_policy(bc$packages[[pg$cf]], p, y)
   # plants the configured world would build anyway are already in the baseline: a case that lowers P0 does not hand them to the programme
   if (nzchar(trade) || nzchar(ovr)) ctx$p0_ref <- p0_of(bc_ref, id)
   ex <- c(list(ramp_years = 3, life_years = pl$life, source_ids = "EV-PCAM-LFP;EV-BAT-PLANTS-2026;EV-CURRENT-LAW-2026"), auth(pg$kind))
-  b1 <- pm_cfd_programme(id, paste(pl$label, sprintf("- loan + %g-yr CfD at %%s + 45X", bc$contract$years %||% 15)), pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = c(list(exclusive_group = id), ex))
-  rows <- c(rows, list(b1), pm_follow_on_rows(b1, pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = ex))   # second wave learns from finished plants
+  first_wave <- function(n) pm_cfd_programme(id, paste(pl$label, sprintf("- loan + %g-yr CfD at %%s + 45X", bc$contract$years %||% 15)), pl, n, pol_fun, cfp_fun, ctx, extra = c(list(exclusive_group = id), ex))
+  if (no_limit(pg)) { pg$max_plants <- plants_for_demand(pg, first_wave(1)); message(sprintf("%s: no plant limit; solver bound %d plants (all demand)", id, pg$max_plants)) }
+  b1 <- first_wave(pg$max_plants)
+  fw <- pm_follow_on_rows(b1, pl, pg$max_plants, pol_fun, cfp_fun, ctx, extra = ex)   # second wave learns from finished plants
+  rows <- c(rows, list(b1), if (no_limit(bc$programmes[[id]])) market_followers(fw, ceiling(market_plants[[id]] * psk), pg$max_plants) else fw)
 }
 for (id in names(bc$allied)) {
   a <- bc$allied[[id]]
@@ -207,7 +241,10 @@ for (id in names(bc$stockpiles)) {
     c(list(delivery = "stockpile", instruments = "stockpile", equity_gross = val, equity_recovery_rate = 1 - net, lead_time_years = 1, ramp_years = 1,
            life_years = 25, support_years = 25, n_tranches = s$max_tranches, learning = FALSE, param_status = "illustrative"), auth("stockpile")))
 }
-# Committed 2031-35 additions from the pipeline (zero additional cost; online from 2031, so 2030 runs cannot use them).
+# Committed 2031-35 additions from the pipeline (zero additional cost; online from 2031, so 2030 runs cannot use them). Allied ones are
+# ordinary trade, not US contracts: where the delivery rate covers contracts only they carry no country, so that no contract row fits them.
+scope <- bc$allied_delivery_scope; stopifnot(scope %in% c("all", "contracts", "co_funded"))
+par_ctry <- if (scope == "contracts") "" else "KOR"
 committed <- function(id, capid, add, delivery, partner = "", label = NULL, src = SRC_P, res = 0) if (add > 1e-6)
   rows[[length(rows) + 1]] <<- pm_row(id, label %||% sprintf("Pipeline additions %s 2030 -> 2035 (%s) [existing policy, zero additional cost]", capid, delivery),
     pm_fixed_numbers(add, res = res), list(capability_id = capid),
@@ -216,11 +253,11 @@ committed <- function(id, capid, add, delivery, partner = "", label = NULL, src 
          param_status = "estimated", source_ids = src))
 for (s in list(c("lithium", "US_LI_CHEM"), c("pcam", "US_PCAM"), c("cam_nmc", "US_CAM_NMC"), c("cam_lfp", "US_CAM_LFP"), c("graphite", "US_GRAPHITE"), c("cells_lfp", "US_CELLS_LFP"))) {
   committed(paste0(toupper(s[1]), "_COMMITTED_DOM"), s[2], dom(s[1], "2035") - dom(s[1], "2030"), "domestic")
-  committed(paste0(toupper(s[1]), "_COMMITTED_PAR"), s[2], par(s[1], "2035") - par(s[1], "2030"), "sourcing", "KOR")
+  committed(paste0(toupper(s[1]), "_COMMITTED_PAR"), s[2], par(s[1], "2035") - par(s[1], "2030"), "sourcing", par_ctry)
 }
 if (nmc_capped) {
   committed("CELLS_NMC_COMMITTED_DOM", "US_CELLS_NMC", nmc_dom("2035") - nmc_dom("2030"), "domestic")
-  committed("CELLS_NMC_COMMITTED_PAR", "US_CELLS_NMC", bl$cells_nmc$par_share * (nmc_dem("2035") - nmc_dem("2030")), "sourcing", "KOR")
+  committed("CELLS_NMC_COMMITTED_PAR", "US_CELLS_NMC", bl$cells_nmc$par_share * (nmc_dem("2035") - nmc_dem("2030")), "sourcing", par_ctry)
 }
 # Plants the market now builds without new support. The investment response gives each candidate plant a counterfactual
 # probability P0, and supported plants count only for P1 - P0. Whatever raises P0 above the configured world (duties, a better
@@ -230,13 +267,13 @@ if (nmc_capped) {
 # P0 is not subtracted: the pipeline baseline is judged plant by plant (use --pipeline=slip).
 market_tab <- NULL
 if (nzchar(trade) || nzchar(ovr)) {
-  # expected market-built capacity over the configured candidate plants (not --programme-scale), model units, for plants opening
+  # expected market-built capacity over the configured candidate plants (market_candidate_plants, not --programme-scale), model units, for plants opening
   # in 2031 (when it is counted), and the social loss per unit of it (resource cost at untariffed prices)
   mk <- function(b, id) {
     pg <- b$programmes[[id]]; pl <- b$plants[[pg$plant]]; cx <- ctx_for(pl, pg$capability, pg$unit_div, b); p <- pm_ctx_learning(pl, cx, 1)
     cfp <- pm_package_policy(b$packages[[pg$cf]], p, 2031); q <- pm_project_cashflows(p, cfp)$output / pg$unit_div
     d <- pm_derive_intervention(p, cfp, list(), resp = b$response, credit = list(observed_rate = b$credit_rate), social_price = cx$social)
-    list(cap = q * d$p_invest_policy * max_plants_cfg[[id]], res_unit = max(0, -d$social_npv_per_plant) / 1e6 / q)
+    list(cap = q * d$p_invest_policy * market_plants[[id]], res_unit = max(0, -d$social_npv_per_plant) / 1e6 / q)
   }
   cap_key <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_CELLS_LFP = "cells_lfp")
   gap35 <- function(cid) if (cid == "US_CELLS_NMC") max(0, d35[[cid]] * (1 - bl$cells_nmc$par_share) - nmc_dom("2035")) else
@@ -360,9 +397,10 @@ if (!is.null(trade_tab)) {
   adv <- function(yr) {   # untrusted (import) volume by stage in the dataset as solved, before any new policy
     D <- if (yr == "2030") d30 else d35
     v <- vapply(names(stg), function(cid) {
-      if (cid == "US_CELLS_NMC") return(max(0, D[[cid]] - nmc_dom(yr) - bl$cells_nmc$par_share * D[[cid]]))
-      s <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_GRAPHITE = "graphite", US_CELLS_LFP = "cells_lfp")[[cid]]
       mr <- if (yr == "2035" && !is.null(market_tab)) sum(market_tab$market_response[market_tab$capability_id == cid]) else 0
+      # until 2026-12-28 duty was also counted on Chinese NMC cells that market-built US plants replace
+      if (cid == "US_CELLS_NMC") return(max(0, D[[cid]] - nmc_dom(yr) - bl$cells_nmc$par_share * D[[cid]] - if (isFALSE(bc$trade$market_cuts_nmc_cell_duty)) 0 else mr))
+      s <- c(US_LI_CHEM = "lithium", US_PCAM = "pcam", US_CAM_NMC = "cam_nmc", US_CAM_LFP = "cam_lfp", US_GRAPHITE = "graphite", US_CELLS_LFP = "cells_lfp")[[cid]]
       max(0, D[[cid]] - dom(s, yr) - par(s, yr) - mr)
     }, numeric(1))
     stats::setNames(v, stg)
@@ -406,15 +444,40 @@ if (!is.null(trade_tab)) {
 rownames(outcome_params) <- NULL
 
 # --- disruptions: ADV_CUTOFF reaches partners' Chinese inputs; ADV_US_ONLY cuts off the US only ---------------------------
-pcs <- bc$pcam_partner_survival[[dy]]
-disr <- rbind(
-  gdis[, c("disruption_id", "capability_id", "source_class", "survival", "note")],
-  data.frame(disruption_id = "ADV_CUTOFF", capability_id = c("*", "US_PCAM", "US_PCAM"), source_class = c("partner:KOR", "partner", "sourcing"),
-             survival = c(bc$crisis_survival_partner, pcs, pcs),
-             note = c("share of US-contracted allied output delivered in a crisis [J]", "partner pCAM: Chinese-owned nickel intermediates [J]", "partner pCAM offtake [J]")),
-  data.frame(disruption_id = "ADV_US_ONLY", capability_id = "*", source_class = c("adversary", "embedded", "partner:KOR", "partner:CAN"),
-             survival = c(0, 1, bc$crisis_survival_partner, bc$crisis_survival_partner),
-             note = c("China cuts off the US only", "partners keep their Chinese inputs (no re-export enforcement)", "allied output delivered [J]", "allied output delivered [J]")))
+# Allied output is delivered at the rate dlv (political) x what survives the loss of Chinese inputs that the US cannot replace: nickel
+# for precursor, iron precursor for LFP cathode. pm_survival() reads a country row before a capability row, so where the rate covers all
+# allied supply there are no country rows at all; where it covers contracts only, each contract country gets its own set.
+pcs <- bc$pcam_partner_survival[[dy]]; dlv <- bc$crisis_survival_partner
+disr <- if (scope == "co_funded") {   # until 2026-12-28: only co-funded plants (class "partner" with a country) were reached
+  rbind(
+    gdis[, c("disruption_id", "capability_id", "source_class", "survival", "note")],
+    data.frame(disruption_id = "ADV_CUTOFF", capability_id = c("*", "US_PCAM", "US_PCAM"), source_class = c("partner:KOR", "partner", "sourcing"),
+               survival = c(bc$crisis_survival_partner, pcs, pcs),
+               note = c("share of US-contracted allied output delivered in a crisis [J]", "partner pCAM: Chinese-owned nickel intermediates [J]", "partner pCAM offtake [J]")),
+    data.frame(disruption_id = "ADV_US_ONLY", capability_id = "*", source_class = c("adversary", "embedded", "partner:KOR", "partner:CAN"),
+               survival = c(0, 1, bc$crisis_survival_partner, bc$crisis_survival_partner),
+               note = c("China cuts off the US only", "partners keep their Chinese inputs (no re-export enforcement)", "allied output delivered [J]", "allied output delivered [J]")),
+    if (iron > 0) data.frame(disruption_id = "ADV_CUTOFF", capability_id = "US_CAM_LFP", source_class = c("partner", "sourcing"), survival = 1 - iron,
+                             note = "share left without Chinese iron precursor, which the US cannot replace [J]"))
+} else {
+  lost <- c(US_PCAM = pcs, if (iron > 0) c(US_CAM_LFP = 1 - iron))
+  why <- c(US_PCAM = "Chinese-owned nickel intermediates", US_CAM_LFP = "Chinese iron precursor, which the US cannot replace")
+  row <- function(d, cap, cls, s, note) data.frame(disruption_id = d, capability_id = cap, source_class = cls, survival = s, note = note)
+  # rows for one set of source classes: everything at rate r; in the main cutoff the two products above at r x what survives
+  set <- function(d, cls, r) rbind(
+    if (r < 1) row(d, "*", cls, r, "share of allied output delivered in a crisis [J]"),
+    if (d == "ADV_CUTOFF") do.call(rbind, lapply(names(lost), function(k) row(d, k, cls, r * lost[[k]],
+      paste0(if (r < 1) "share delivered in a crisis x ", "share left without ", why[[k]], " [J]")))))
+  cls <- c("partner", "sourcing", "joint")
+  signed <- unique(iv[iv$delivery %in% cls & iv$instruments != "existing_policy", c("delivery", "partner_country")])
+  keyed <- if (scope == "contracts") paste0(signed$delivery, ":", signed$partner_country)
+  both <- function(d) rbind(set(d, cls, if (scope == "all") dlv else 1), if (length(keyed)) set(d, keyed, dlv))
+  rbind(gdis[!grepl("^(partner|sourcing|joint)", gdis$source_class), c("disruption_id", "capability_id", "source_class", "survival", "note")],
+        both("ADV_CUTOFF"),
+        row("ADV_US_ONLY", "*", "adversary", 0, "China cuts off the US only"),
+        row("ADV_US_ONLY", "*", "embedded", 1, "partners keep their Chinese inputs (no re-export enforcement)"),
+        both("ADV_US_ONLY"))
+}
 disr <- disr[!duplicated(disr[, c("disruption_id", "capability_id", "source_class")]), ]
 inst <- do.call(rbind, lapply(names(bc$institutions), function(n) data.frame(institution_id = n, env = "*", max_new_starts = bc$institutions[[n]]$max_new_starts, max_load = NA)))
 tabs <- list(capabilities = caps, interventions = iv, disruptions = disr, institutions = inst, chain_links = links, outcome_params = outcome_params,

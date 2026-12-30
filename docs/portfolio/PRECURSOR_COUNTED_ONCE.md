@@ -1,6 +1,10 @@
 # Partner precursor counted once: what moved
 
-*Later the same day the stockpile's resale value was corrected too, which moves most costs here by a further $0.1–0.5bn. Current figures: [STOCKPILE_AND_CAR_VALUE.md](STOCKPILE_AND_CAR_VALUE.md) and [BATTERY_CHAIN.md](BATTERY_CHAIN.md).*
+*Superseded, 29 December 2026: this note records what one correction did on 23 December, and its figures are kept as they were. The [correction to allied supply](ALLIED_SUPPLY_CORRECTED.md) has since raised most costs. 80% of both cell types costs $24.5bn, half of both $6.7bn, 80% of NMC cells $2.2bn, and keeping 70% of vehicle output $3.7bn. Coverage with no new money is 11%, not 25%.*
+
+*Three conclusions below no longer hold. Keeping 70% of vehicle output now takes five supported US precursor plants, not two. 80% of NMC cells takes two, not one. A graphite stockpile on its own is no longer worth buying. The conclusion that US cathode plants lack trusted precursor still stands.*
+
+*Later the same day the stockpile's resale value was corrected too, which moves most costs here by a further $0.1–0.5bn. Current figures: [BATTERY_CHAIN.md](BATTERY_CHAIN.md).*
 
 Correction of 23 December 2026 to PAM's US battery results. Before is commit `001804dd`, on `main` since pull request 452; after is the branch `fix/pam-precursor-once`. Costs are federal, present value 2027–52, with no US duties on Chinese goods unless stated.
 
@@ -273,6 +277,8 @@ The draws are the same ones as before. No draw got cheaper: 80% of cells rose by
 Federal cost rises under every set of duties. National cost falls slightly under broad duties, because PAM had also counted the extra profit duties give allied suppliers on that same precursor. No tariffs is still the cheapest choice nationally, for 80% and for half of cells.
 
 ## Agreement with the NEIS integration
+
+*Still true on 29 December, when the integration was rebuilt on the correction of 28 December.*
 
 The integration's special case `precursor_once` is gone: its central case and PAM's stored results now give the same cost for every portfolio both solve, and a test checks it. The inverted case `precursor_twice` puts the old figures back in the runs where it matters.
 

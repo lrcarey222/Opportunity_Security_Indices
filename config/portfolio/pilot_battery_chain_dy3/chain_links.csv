@@ -5,4 +5,4 @@
 "CELLL_AAM","US_CELLS_LFP","US_GRAPHITE",1.028,0.5,"BatPaC intensity; partner China share for a 3-year cutoff (research/china_content.md) [D/J]"
 "CAMN_PCAM","US_CAM_NMC","US_PCAM",0.969,0.15,"BatPaC intensity; partner China share for a 3-year cutoff (research/china_content.md) [D/J]"
 "CAMN_LI","US_CAM_NMC","US_LI_CHEM",0.389,0.2,"BatPaC intensity; partner China share for a 3-year cutoff (research/china_content.md) [D/J]"
-"CAML_LI","US_CAM_LFP","US_LI_CHEM",0.236,0.35,"BatPaC intensity; partner China share for a 3-year cutoff (research/china_content.md) [D/J]"
+"CAML_LI","US_CAM_LFP","US_LI_CHEM",0.236,0,"BatPaC intensity; loss of allied output from Chinese lithium beyond the loss from Chinese iron precursor (shares 0.08 and 0.4), 3-year cutoff (research/lfp_partner_iron.md) [D/J]"

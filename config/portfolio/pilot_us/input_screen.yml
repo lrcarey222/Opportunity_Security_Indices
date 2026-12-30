@@ -1,0 +1,182 @@
+# Screen of battery inputs the US portfolio model leaves out (2026-12-28). Read by scripts/102_screen_battery_inputs.R.
+# Each input is a REQUIREMENT with no funding option. This is a screen, not a costed result: it changes no published figure.
+#
+# low / central / high are the SIZE of the number. The script picks favourable and adverse by EFFECT (R/portfolio_screen/pis_inputs.R):
+#   favourable = high supply, low intensity, low partner China share;  adverse = low supply, high intensity, high partner China share.
+# Tags: [S] sourced, [D] derived, [J] judgement. "Snippet" = seen in a search result, page not opened.
+# Units: supply in `unit`; intensity in `unit` per GWh of cells, or per kt of the downstream material.
+# trusted_us_2035 = expected output of trusted US plants (house probabilities 0.80 / 0.30 / 0.20, or lower where stated).
+# partner_to_us_2035 = allied output that could reach US buyers, beyond what allied makers need themselves. The model then delivers 90%
+#   of it in a cutoff, like all other allied supply (crisis_survival_partner in battery_chain.yml), so 10 kt here counts as 9 kt.
+# partner_china_share = share of the input that allied makers of the downstream product buy from China.
+# Full evidence and plant lists: outputs/portfolio/pilot_us/battery_chain/research/input_{electrolyte,foils,separator,metal_salts}.md
+
+inputs:
+  US_ELYTE:
+    label: Liquid electrolyte
+    short: Electrolyte
+    unit: kt/yr
+    supply_basis: "US plants are mostly sourced nameplates; allied shipments are judgement"
+    weakest: "allied shipments, then NAATBatt nameplates"
+    links:
+      US_CELLS_NMC:
+        intensity: {low: 0.35, central: 0.50, high: 0.80, tag: D/J, src: "pack teardowns and Argonne recipes plus losses"}
+        partner_china_share: {low: 0.57, central: 0.79, high: 0.93, tag: D/J, src: "1 - 0.85 x 0.25: 15% Chinese-made electrolyte [J], and Chinese salt inside the rest"}
+      US_CELLS_LFP:
+        intensity: {low: 0.95, central: 1.15, high: 1.45, tag: D/J, src: "pack teardowns and Argonne recipes plus losses"}
+        partner_china_share: {low: 0.57, central: 0.79, high: 0.93, tag: D/J, src: "as for NMC cells"}
+    trusted_us_2035: {low: 150, central: 255, high: 325, tag: S/D/J, src: "273 kt of operating Korean- and Japanese-owned plants [S] x 0.80 use [J] + Anthro 7.7 + Enchem expansion 130 x 0.30 x 0.80; Tinci and Capchem count 0"}
+    partner_to_us_2035: {low: 10, central: 30, high: 70, tag: J, src: "no source for shipments to US cell plants"}
+
+  US_LIPF6:
+    label: LiPF6 salt (or LiFSI equivalent)
+    short: LiPF6 salt
+    unit: kt/yr
+    supply_basis: "US plant is sourced (Orbia); allied shipments are judgement built on sourced plants"
+    weakest: "allied shipments: 2025 flows were under 0.5 kt"
+    # used through electrolyte: when electrolyte is not itself being screened, a stage with ample mixing capacity carries the salt
+    via: US_ELYTE
+    links:
+      US_ELYTE:
+        intensity: {low: 0.115, central: 0.13, high: 0.15, tag: D, src: "salt share of electrolyte: 14% (Sunyes, [S]), 12.3% (audit, snippet)"}
+        partner_china_share: {low: 0.55, central: 0.75, high: 0.90, tag: D/J, src: "2025 trade: Korea 0.87, Japan 0.67, less working stocks; mixed trade code"}
+    trusted_us_2035: {low: 3, central: 7, high: 13.5, tag: S/D/J, src: "Orbia, Louisiana, 10 kt (DOE assessment) x 0.80 x 0.80 = 6.4; stale Enchem plan 0.8"}
+    partner_to_us_2035: {low: 2, central: 10, high: 22, tag: D/J, src: "21.8 kt expected output of Korean, Japanese and Indian plants less 11.8 kt for cells made in Korea and Japan"}
+
+  US_CU_FOIL:
+    label: Battery-grade copper foil
+    short: Copper foil
+    unit: kt/yr
+    supply_basis: "allied plants are sourced, their spare output is judgement; no live US plant was found"
+    weakest: "allied supply to the US, and copper per GWh of LFP cells (6 or 8 micron foil)"
+    links:
+      US_CELLS_NMC:
+        intensity: {low: 0.19, central: 0.26, high: 0.36, tag: D/J, src: "Argonne BatPaC and foil geometry (6 / 8 micron)"}
+        partner_china_share: {low: 0.05, central: 0.15, high: 0.30, tag: D/J, src: "2025 Comtrade: China 20% of Korea's and 11% of Japan's imports"}
+      US_CELLS_LFP:
+        intensity: {low: 0.35, central: 0.50, high: 0.63, tag: D/J, src: "geometry 0.36 at 6 micron, 0.49 at 8 micron"}
+        partner_china_share: {low: 0.06, central: 0.18, high: 0.35, tag: D/J, src: "as for NMC cells"}
+    trusted_us_2035: {low: 0, central: 4, high: 15, tag: J, src: "announced plans at 0.03-0.10; no live, sited US project found"}
+    partner_to_us_2035: {low: 40, central: 85, high: 160, tag: J, src: "216 kt weighted allied output less 95 own needs less 22 to circuit foil, x 0.85"}
+
+  US_AL_FOIL:
+    label: Battery-grade aluminium foil
+    short: Aluminium foil
+    unit: kt/yr
+    supply_basis: "US plants are sourced nameplates, not yet in volume output; allied shipments are judgement"
+    weakest: "partner China share, the cut to allied supply, and Granges"
+    links:
+      US_CELLS_NMC:
+        intensity: {low: 0.10, central: 0.13, high: 0.19, tag: D/J, src: "Argonne BatPaC and foil geometry"}
+        partner_china_share: {low: 0.25, central: 0.46, high: 0.70, tag: J, src: "Korean cell makers met 40% of need at home in 2023 [S]; Japan 0.25 [J]"}
+      US_CELLS_LFP:
+        intensity: {low: 0.19, central: 0.25, high: 0.33, tag: D/J, src: "Argonne BatPaC and foil geometry"}
+        partner_china_share: {low: 0.35, central: 0.60, high: 0.85, tag: J, src: "as for NMC cells, Korean makers only"}
+    trusted_us_2035: {low: 8, central: 29, high: 46, tag: S/D/J, src: "Lotte Kentucky 36 x 0.80 x 0.80 + Granges 10 x 0.80 x 0.70"}
+    partner_to_us_2035: {low: 25, central: 55, high: 95, tag: J, src: "148 kt weighted allied output less 45 own needs, then cut by 45%"}
+
+  US_SEPARATOR:
+    label: Battery separator film
+    short: Separator film
+    unit: million m2/yr
+    supply_basis: "US plants are sourced nameplates (ENTEK not yet confirmed as running); allied shares to the US are judgement"
+    weakest: "allied shares to the US, film per GWh of LFP cells, and ENTEK's 0.80 chance"
+    links:
+      US_CELLS_NMC:
+        intensity: {low: 7.5, central: 9.5, high: 12, tag: D/J, src: "producers' own ratios 8.8 to 12; market total 15.8"}
+        partner_china_share: {low: 0.35, central: 0.55, high: 0.75, tag: J, src: "press: most Korean makers use Chinese film, no percentage"}
+      US_CELLS_LFP:
+        intensity: {low: 9, central: 11.5, high: 15, tag: D/J, src: "producers' own ratios and cell geometry"}
+        partner_china_share: {low: 0.45, central: 0.65, high: 0.85, tag: J, src: "as for NMC cells"}
+    trusted_us_2035: {low: 365, central: 936, high: 1691, tag: S/D/J, src: "ENTEK 1,400 in two phases (0.80, 0.30) + Celgard 550, with use rates [J]"}
+    partner_to_us_2035: {low: 286, central: 925, high: 1947, tag: J, src: "about 3,170 of allied output, times a judged share to the US for each plant"}
+
+  US_NI_SULPHATE:
+    label: Battery nickel sulphate
+    short: Nickel sulphate
+    unit: kt nickel/yr
+    supply_basis: "both US and allied figures are judgement on weak or uncommitted projects"
+    weakest: "share of allied output available to the US"
+    links:
+      US_PCAM:
+        intensity: {low: 0.39, central: 0.519, high: 0.58, tag: D, src: "NMC811 content 0.508 plus 2% loss"}
+        # the high value repeats the Chinese-owned Indonesian nickel already in pcam_partner_survival (0.80), so adverse stops at central
+        partner_china_share: {low: 0.01, central: 0.05, high: 0.30, cap_adverse_at_central: true, tag: S/D, src: "2025 trade: China 6% of Korea's and 3% of Japan's imports"}
+    trusted_us_2035: {low: 0, central: 3.4, high: 15, tag: J, src: "Electra US study 0.10, Precision Periodic 0.10, Cirba 0.50"}
+    partner_to_us_2035: {low: 4, central: 12.4, high: 45, tag: J, src: "25% of Terrafame's 27 kt, 15% of Kemco, Vale Becancour at 0.20; high case dissolves allied nickel metal"}
+
+  US_CO_SULPHATE:
+    label: Battery cobalt sulphate
+    short: Cobalt sulphate
+    unit: kt cobalt/yr
+    supply_basis: "allied plants are sourced, shares to the US are judgement"
+    weakest: "China's share, because the trade code mixes sulphates"
+    links:
+      US_PCAM:
+        intensity: {low: 0.032, central: 0.065, high: 0.131, tag: D, src: "NMC811 content 0.064 plus loss; NMC622 to 90% nickel"}
+        partner_china_share: {low: 0.15, central: 0.35, high: 0.65, tag: J, src: "mixed trade code"}
+    trusted_us_2035: {low: 0, central: 0.9, high: 4, tag: J, src: "by-product of weak nickel projects and US Strategic Metals"}
+    partner_to_us_2035: {low: 1.5, central: 3.5, high: 8, tag: S/J, src: "half of Electra Ontario 5.12 kt and 35% of Jervois's 6.25 kt at Kokkola"}
+
+  US_MN_SULPHATE:
+    label: Battery manganese sulphate
+    short: Manganese sulphate
+    unit: kt manganese/yr
+    supply_basis: "US figure averages two plants at 0.20 each: the likeliest US output is about 0"
+    weakest: "the US probabilities, and allied shares"
+    links:
+      US_PCAM:
+        intensity: {low: 0.03, central: 0.061, high: 0.122, tag: D, src: "NMC811 content 0.059 plus loss"}
+        partner_china_share: {low: 0.70, central: 0.85, high: 0.95, tag: J, src: "China 73% by weight of Korea's 2025 imports in the mixed code"}
+    trusted_us_2035: {low: 0, central: 6.3, high: 30, tag: J, src: "Element 25 Louisiana and South32 Arizona at 0.20 each"}
+    partner_to_us_2035: {low: 0.4, central: 3.4, high: 12, tag: J, src: "Vibrantz Mexico (unconfirmed), MMC South Africa"}
+
+  US_FEPO4:
+    label: Iron phosphate for LFP cathode
+    short: Iron phosphate
+    unit: kt/yr
+    supply_basis: "US and allied supply are placeholders for plants that are not built"
+    weakest: "process routes at the US pipeline plants, and China's share of allied makers' iron phosphate"
+    # Iron phosphate cannot be one intensity per kt of US cathode: ICL-design plants (all plants the model can fund) use iron powder
+    # and need none, pipeline plants may use some, allied makers use a lot. The engine's link has one intensity for all three. So the
+    # script adds its own rows (pis_add_split_link). `averaged_link` is the checked single intensity, run as a comparison only.
+    split:
+      downstream: US_CAM_LFP
+      pipeline_kt: 10.5                 # US LFP cathode from the plant pipeline in 2035 (8.8 + 1.7, battery_chain.yml)
+      us_pipeline_intensity: {low: 0, central: 0.34, high: 0.68, tag: D/J, src: "0.976 t per t x 35% of plants [J]; routes at Mitra Chem, Wildcat and the South Carolina plant are not published"}
+      us_policy_plant_intensity: {low: 0, central: 0, high: 0.68, tag: S/J, src: "ICL design uses iron powder (DOE EA-2229); high is a labelled worst case in which funded plants use iron phosphate like the rest"}
+      partner_intensity: {low: 0.83, central: 0.83, high: 0.83, tag: D/J, src: "0.976 t per t x 85% of Korean output [J]"}
+      partner_china_share: {low: 0.30, central: 0.60, high: 0.90, tag: J, src: "same as the model: battery_chain.yml partner_china_share.1.cam_lfp_iron; research/lfp_partner_iron.md (0.70 describes today, not 2030-35)"}
+      # since 2026-12-28 the stored dataset takes the iron loss off allied LFP cathode (its US_CAM_LFP rows in disruptions.csv). Those rows stay, and
+      # the screen adds only a loss BEYOND them: none at low or central, 0.90 instead of 0.60 at high. A lower share than the model's is
+      # a question about the model (its uncertainty draws cover 0.30 to 0.90), not something a further requirement can improve
+      in_model: US_CAM_LFP
+    averaged_link:
+      US_CAM_LFP:
+        intensity: {low: 0, central: 0.0114, high: 0.68, tag: D/J, src: "10.5 x 0.34 / 312.9 kt of US cathode in the 80% portfolio: 14 funded plants at 21.6 kt expected each, plus the 10.5 kt pipeline; comparison run only"}
+        partner_china_share: {low: 0.30, central: 0.60, high: 0.90, tag: J, src: "as above"}
+    trusted_us_2035: {low: 0, central: 2.1, high: 10, tag: J, src: "Innophos has published no tonnage; 10 kt is a placeholder"}
+    partner_to_us_2035: {low: 0, central: 1.1, high: 15, tag: J, src: "First Phosphate 10 kt at 0.20; not built, no financing found"}
+
+# Single changes to the central case, all inputs in, fixed 80% portfolio.
+sensitivities:
+  lipf6_hf_cut: {label: "Chinese hydrogen fluoride also cut: allied salt 5 kt", input: US_LIPF6, partner_to_us_2035: 5}
+  lipf6_allied_quarter: {label: "Allies keep only a quarter of their salt: 19 kt", input: US_LIPF6, partner_to_us_2035: 19}
+  lipf6_orbia_announced: {label: "Orbia counted as announced (0.30), not under construction: US salt 3.2 kt", input: US_LIPF6, trusted_us_2035: 3.2}
+  cu_6_micron: {label: "Copper foil 6 micron", input: US_CU_FOIL, intensity: {US_CELLS_NMC: 0.19, US_CELLS_LFP: 0.36}}
+  cu_no_malaysia: {label: "No copper foil from Malaysia: allied supply 5 kt", input: US_CU_FOIL, partner_to_us_2035: 5}
+  sep_no_entek: {label: "ENTEK never runs: US film 359", input: US_SEPARATOR, trusted_us_2035: 359}
+  # DOE EA for ENTEK: 1.4 billion m2 for about 1.4 million EVs [S] = 1,000 m2 each, at 70 to 75 kWh [J] = 13 to 14 m2 per kWh [D]
+  sep_more_film: {label: "Film use 13.5 million m2 per GWh, both cell types", input: US_SEPARATOR, intensity: {US_CELLS_NMC: 13.5, US_CELLS_LFP: 13.5}}
+  mn_no_us_plant: {label: "No US manganese sulphate plant", input: US_MN_SULPHATE, trusted_us_2035: 0}
+  # the funded plants copy the ICL design, which uses iron powder; the model does not check that. Here a share of them uses iron phosphate
+  # (0.976 t per t) and the rest none, so only the plants that use it can stop. 0.35 and 0.70 are the note's central and high shares [J]
+  fepo4_35: {label: "35% of funded US cathode plants use iron phosphate", input: US_FEPO4, us_policy_plant_share: 0.35, intensity_where_used: 0.976}
+  fepo4_70: {label: "70% of funded US cathode plants use iron phosphate", input: US_FEPO4, us_policy_plant_share: 0.70, intensity_where_used: 0.976}
+
+portfolios: {"50%": CELLS50_2035, "80%": CELLS80_2035}
+floors: {"50%": 0.5, "80%": 0.8}
+cells: [US_CELLS_NMC, US_CELLS_LFP]
+year: 2035
+disruption: ADV_CUTOFF
+us_only: {disruption: ADV_US_ONLY, portfolio: CELLS80_2035_us_only_cutoff}

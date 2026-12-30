@@ -53,12 +53,12 @@ pg_package <- function(data, y, regime, inp, levels = inp$gy$credits$levels) {
   alone <- stats::setNames(pm_num0(base_iv$competitive_share[fb]), id)
   # duty revenue by year before any new policy, per stage: 2035 by stage from the dataset, and the 2030 total that its present value implies
   pvc <- bc$trade$pv; r35 <- duty$raised; r30 <- if (sum(r35) > 0) (op("trade_revenue_pv_usd_m") - pm_trade_pv(0, 1, pvc) * sum(r35)) / pm_trade_pv(1, 0, pvc) else 0
-  # The dataset (scripts/61 adv()) leaves the nickel-cell plants the market builds from 2031 in the import volume: take them out here
+  # split 2030 as 2035 would look without the nickel-cell plants the market builds, which open from 2031: their cells still pay duty
+  # as imports, with the graphite inside them. The dataset's 2035 revenue already leaves those cells out (scripts/61, since 2026-12-28).
   mb <- grepl("^MARKET_", id) & iv$capability_id == "US_CELLS_NMC"; mb <- sum(pm_num0(iv$gross_capacity[mb]) * pm_num0(iv$additionality[mb])); lk <- data$chain_links
-  ga <- pm_num0(lk$intensity[lk$input == "US_GRAPHITE" & lk$downstream == "US_CELLS_NMC"])[1]   # their graphite is no longer inside an imported cell, so it pays its own duty
-  if (mb > 0 && sum(r35) > 0) { was <- r35; r35[["US_CELLS_NMC"]] <- max(0, r35[["US_CELLS_NMC"]] - mb * duty$unit[["US_CELLS_NMC"]])
-    if (duty$unit[["US_CELLS_NMC"]] > 0) r35[["US_GRAPHITE"]] <- r35[["US_GRAPHITE"]] + duty$unit[["US_GRAPHITE"]] * ga * (was - r35)[["US_CELLS_NMC"]] / duty$unit[["US_CELLS_NMC"]]
-    early <- was / sum(was) * r30 } else early <- if (sum(r35) > 0) r35 / sum(r35) * r30 else r35
+  ga <- pm_num0(lk$intensity[lk$input == "US_GRAPHITE" & lk$downstream == "US_CELLS_NMC"])[1]; was <- r35
+  if (duty$unit[["US_CELLS_NMC"]] > 0) { was[["US_CELLS_NMC"]] <- was[["US_CELLS_NMC"]] + mb * duty$unit[["US_CELLS_NMC"]]; was[["US_GRAPHITE"]] <- max(0, was[["US_GRAPHITE"]] - mb * ga * duty$unit[["US_GRAPHITE"]]) }
+  early <- if (sum(was) > 0) was / sum(was) * r30 else was
   duty$raised <- r35; yv <- pm_years(sc); dsc <- (1 + pvc$discount)^-(yv - pvc$base_year)
   duty$by_year <- vapply(pm_years(sc), function(v) { z <- pg_path(1, 0, v); early * z + r35 * (1 - z) }, numeric(length(dk))); rownames(duty$by_year) <- dk
   # 45X the package changes: the credit of plants the market builds behind the duties (credit_change_pv_usd_m, paid 2031-32 as the

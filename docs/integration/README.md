@@ -23,7 +23,7 @@ Information moves forward only. The feedback is a read-only export. No module ma
 | 4. Assessment | `scripts/neis_integration/03_assess.R` | `assessment/`: the tables behind the six answers |
 | 5. Feedback | `scripts/neis_integration/04_feedback.R` | `feedback/`: `current.json` and every past release. Also the short file the Explorer shows beside a battery cell |
 | 6. Page | `scripts/neis_integration/06_build_page.py` | `docs/integration/us_battery_assessment/index.html` |
-| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the known model faults. Six cost terms were removed in every order, two faults were tested alone. Rerun it when PAM's engine changes |
+| Separate | `scripts/neis_integration/05_pam_fault_decomposition.R` | `pam_faults/`: the known model faults. Seven corrections were removed in every order, two faults were tested alone. Rerun it when PAM's engine changes |
 
 Rebuild everything:
 
@@ -52,15 +52,32 @@ Rscript -e "testthat::test_file('tests/testthat/test-neis-integration.R')"
 
 Until 23 December 2026 PAM let US cathode plants use 110 kt of Korean and Japanese precursor that is already inside the cathode those countries ship, and buy 40 kt more from the same plants. This integration found the double count, and PAM no longer makes it. The central case here is PAM's own dataset, with no special treatment.
 
-The old treatment is a named case in PAM's settings (`settings_cases` in `battery_chain.yml`, `scripts/61 --case=precursor_twice`). Four portfolios are run under it to show what the correction moved: the cost of keeping half of cells is unchanged, and the cost of protecting car output is about ten times higher. [`BATTERY_CHAIN.md`](../portfolio/BATTERY_CHAIN.md) has the full before-and-after table.
+The old treatment is a named case in PAM's settings (`settings_cases` in `battery_chain.yml`, `scripts/61 --case=precursor_twice`). Four portfolios are run under it to show what the correction moved: it raises the cost of keeping half of cells by 2%, and triples the cost of protecting car output. [`BATTERY_CHAIN.md`](../portfolio/BATTERY_CHAIN.md) has the full before-and-after table.
 
 ## Stockpile resale and the value of a lost car
 
 PAM used to take 90% of a stockpile's price back on the day it was bought. It now takes half back after 19 years, so a stockpile costs 71% of its price. The value of a lost car stays at $19,100, with a range of $10,000 to $21,000. [`STOCKPILE_AND_CAR_VALUE.md`](../portfolio/STOCKPILE_AND_CAR_VALUE.md) gives the evidence and what moved.
 
+## Allied supply in a cutoff
+
+On 28 December 2026 PAM was corrected again, and everything here was rebuilt on it on 29 December. Three things changed: Korean LFP cathode makers now lose their Chinese iron phosphate in a cutoff, all allied supply is delivered at 90%, and the limit of 12 supported US LFP cathode plants is gone. [`ALLIED_SUPPLY_CORRECTED.md`](../portfolio/ALLIED_SUPPLY_CORRECTED.md) gives the evidence.
+
+| Central case | 23 December | Now |
+|---|---|---|
+| Cells kept with no new money | 25% | 11% |
+| Half of cells | $3.3bn | $6.7bn |
+| 80% of cells | $20.0bn | $24.5bn |
+| 70% of electric car output | $2.8bn | $3.7bn |
+| Yearly cutoff odds at which half of cells pays | 14% to 23% | 15% to 25% |
+| The same, if allied graphite is scarce | 4% to 7% | 8% to 14% |
+
+- **Half of cells no longer pays at PAM's 5% odds in any case.** Before, it was a close call if allied graphite was scarce.
+- **Protecting car output is still a close call,** at 3.4% to 5.7%.
+- **$24.5bn is a best case.** It needs 14 US LFP cathode plants, about five times the capacity announced by owners not known to be Chinese. PAM does not check where they get their iron. When nine inputs that PAM leaves out are required too, the plan covers about 42% of cells ([`INPUT_SCREEN.md`](../portfolio/INPUT_SCREEN.md)).
+
 ## What changed inside PAM
 
-Apart from the precursor and stockpile corrections above, defaults are the same and the central dataset's numbers are identical. The additions are switches.
+Apart from the precursor, stockpile and allied-supply corrections above, defaults are the same and the central dataset's numbers are identical. The additions are switches.
 
 - `learning$by_capability` lets a step have its own learning rate.
 - `contract$years` sets contract length. The default is 15.
