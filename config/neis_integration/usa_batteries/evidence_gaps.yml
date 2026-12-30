@@ -1,6 +1,8 @@
 # Evidence gaps that limit the US battery assessment. `effect` is a sentence; where a case tests the gap, `tested` names it and
 # scripts/neis_integration/03_assess.R fills in the numbers. priority: high = could change an answer, medium = moves a number,
 # low = improves the record. questions: which of the brief's six questions it bears on.
+# Closed gaps are removed and their numbers are not reused. EG-15 (PAM side runs predating the corrected model) closed on
+# 24 December 2026, when PAM rebuilt them all on the settled model.
 gaps:
   - {id: EG-01, topic: "Qualified allied graphite", owner: aib, questions: [1, 5], capabilities: [US_GRAPHITE], priority: high,
      gap: "No public record shows how much allied graphite is battery grade, qualified and under contract to US buyers.",
@@ -58,10 +60,6 @@ gaps:
      gap: "The largest allied purchases PAM allows rest on an old demand forecast and no supplier offers.",
      effect: "They cap how much of the target can be met without US plants.",
      closes_with: "Capacity open for contract, by supplier."}
-  - {id: EG-15, topic: "Some side runs not refreshed", owner: pam, questions: [5], capabilities: [US_LI_CHEM, US_PCAM, US_CAM_NMC, US_CAM_LFP, US_GRAPHITE, US_CELLS_NMC, US_CELLS_LFP], priority: medium,
-     gap: "PAM's stored tariff sensitivities, demand cases, one-year delay cases and political profile predate the corrected model.",
-     effect: "They are not used here. The 100-draw uncertainty run and the duty comparison were redone and are used.",
-     closes_with: "Rerun them on the corrected dataset."}
   - {id: EG-16, topic: "Workforce", owner: capability, questions: [2, 3], capabilities: [US_CAM_LFP, US_CELLS_LFP, US_GRAPHITE], priority: low,
      gap: "No record of process engineers and technicians needed or available for each step.",
      effect: "PAM caps plant starts by agency, not by skilled people.",
